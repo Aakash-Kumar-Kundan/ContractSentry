@@ -1,0 +1,1929 @@
+[
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "restraint_months": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U138",
+    "quote": "On request of TCS, Associate shall execute from time to time, during or after the termination of his or her employment, such further instruments, including"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E01",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "restraint_months": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U138",
+    "quote": "On request of TCS, Associate shall execute from time to time, during or after the termination of his or her employment, such further instruments, including"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E02",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "amount": null,
+   "period_months": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U028",
+    "quote": "Premium - For Higher Hospitalisation, a part of the premium will be recovered from your salary and the differential premium will be borne by TCSL."
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E03",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "employer_notice_days": null,
+   "employee_notice_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U040",
+    "quote": "This confirmation will be communicated to you in writing. If your performance is found unsatisfactory during the training period, the company may afford you opportunities"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E04",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U153",
+    "quote": "(f) The obligations of Associate in terms of this Confidentiality clause shall continue during the term of or in the course of the employment of"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E05",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U037",
+    "quote": "It is mandatory to declare the gaps/arrears/backlogs, if any, during your academics and work experience. The management reserves the right to withdraw/revoke the offer/appointment at"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E06",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "amount": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U012",
+    "quote": "The components under Bouquet of Benefits are listed below. The amounts given here for each of the components below are as per pre-defined structure. However"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E07",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "cap_amount": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U131",
+    "quote": "(b) All other information and material of TCS relating to design, method of construction, manufacture, operation, specifications, use and services of the TCS equipment and"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E08",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "confidentiality_years": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U049",
+    "quote": "As part of your acceptance of this appointment as an employee with TCS you are required to maintain strict confidentiality of the intellectual property rights"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E09",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "governing_law": null,
+   "forum": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U065",
+    "quote": "- Permanent Account Number (PAN) Card - You are required to submit a copy of your PAN card along with other joining forms, immediately on"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E10",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "N",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "probation_months": null,
+   "notice_during_probation_days": null
+  },
+  "evidence": [],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "N",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E11",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "training_months": null,
+   "standard_stated": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U038",
+    "quote": "To enable your readiness to work on assignments upon joining, we have put together a comprehensive learning program named TCS Xplore which is made available"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E12",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "notice_before_transfer_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U044",
+    "quote": "TCSL reserves the right to transfer you at any of its offices, work sites, or associated or affiliated companies in India or outside India, on"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E13",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U048",
+    "quote": "confirmed employee of TCSL, you are not permitted to undertake any other employment, business, assume any public or private office, honorary or remunerative, without the"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E14",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "verification_period_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U009",
+    "quote": "Conditions). You will also be issued a letter of appointment at the time of your joining after completing joining formalities as per company policy. Your"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E15",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U037",
+    "quote": "It is mandatory to declare the gaps/arrears/backlogs, if any, during your academics and work experience. The management reserves the right to withdraw/revoke the offer/appointment at"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E16",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U086",
+    "quote": "(a) Your personal data collected and developed during recruitment process will be processed in accordance with the TCS Data Privacy Policy. The personal data referred"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E17",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U054",
+    "quote": "You are required to sign the TATA Code of Conduct and follow the same in your day-to-day conduct as an associate of TCSL."
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E18",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "deadline_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U038",
+    "quote": "To enable your readiness to work on assignments upon joining, we have put together a comprehensive learning program named TCS Xplore which is made available"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "E19",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "restraint_months": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U138",
+    "quote": "On request of TCS, Associate shall execute from time to time, during or after the termination of his or her employment, such further instruments, including"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R01",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U049",
+    "quote": "As part of your acceptance of this appointment as an employee with TCS you are required to maintain strict confidentiality of the intellectual property rights"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R02",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "N",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "N",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R03",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "employee_notice_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U007",
+    "quote": "Kindly confirm your acceptance of this offer online through the option 'Accept Offer letter'. If not accepted within 7 Days, it will be construed that"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R04",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "amount": 100.0,
+   "period_months": 6.0
+  },
+  "evidence": [
+   {
+    "unit_id": "U071",
+    "quote": "- Gap/Break in career affidavit on Rs100 stamp paper, if gap is more than 6 months - 4 passport sized photographs"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R05",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U055",
+    "quote": "During your tenure with TCSL, either you or TCSL may terminate your traineeship / employment under this Agreement by providing 90 days written notice. The"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R06",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "governing_law": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U012",
+    "quote": "The components under Bouquet of Benefits are listed below. The amounts given here for each of the components below are as per pre-defined structure. However"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R07",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "N",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "N",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R08",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U044",
+    "quote": "TCSL reserves the right to transfer you at any of its offices, work sites, or associated or affiliated companies in India or outside India, on"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R09",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U048",
+    "quote": "confirmed employee of TCSL, you are not permitted to undertake any other employment, business, assume any public or private office, honorary or remunerative, without the"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R10",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U009",
+    "quote": "Conditions). You will also be issued a letter of appointment at the time of your joining after completing joining formalities as per company policy. Your"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R11",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U086",
+    "quote": "(a) Your personal data collected and developed during recruitment process will be processed in accordance with the TCS Data Privacy Policy. The personal data referred"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL14",
+  "qid": "R12",
+  "template": "T04",
+  "employer": "TCS",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": true,
+  "review_reasons": [
+   "check_failed:evidence_from_unfilled_template"
+  ],
+  "n_valid": 3,
+  "values": {
+   "restraint_months": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U119",
+    "quote": "To prevent this kind of irreparable harm and to protect Company's trade secrets, I agree that during my employment and for a period of twelve"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [
+   "evidence_from_unfilled_template"
+  ],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E01",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": true,
+  "review_reasons": [
+   "check_failed:evidence_from_unfilled_template"
+  ],
+  "n_valid": 3,
+  "values": {
+   "restraint_months": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U119",
+    "quote": "To prevent this kind of irreparable harm and to protect Company's trade secrets, I agree that during my employment and for a period of twelve"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [
+   "evidence_from_unfilled_template"
+  ],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E02",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "amount": null,
+   "period_months": 12.0
+  },
+  "evidence": [
+   {
+    "unit_id": "U026",
+    "quote": "This amount is fully recoverable in the event you leave the Company within 12 months from your date of joining the company."
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E03",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "employer_notice_days": null,
+   "employee_notice_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U034",
+    "quote": "This offer of appointment is subject to reference and background checks to be conducted by the company or through designated third parties. If for any"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E04",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U046",
+    "quote": "IV. You will be covered by DXC Technology Employee's Intellectual Property Policy, the Company's Standards of Business Conduct and other policies, procedures and other rules"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E05",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U029",
+    "quote": "Salary Grade: 51007431 You are initially appointed to work in our office in Bangalore. You may be transferred or required to travel for the Company's"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E06",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "amount": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U014",
+    "quote": "*Subject to deduction of the statutory liabilities, if any."
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E07",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "cap_amount": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U016",
+    "quote": "You will be eligible to receive benefits under the Flexible Benefit Plan of the company and the maximum cost to company in providing such benefits"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E08",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "confidentiality_years": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U030",
+    "quote": "You will be on probation for a period of six months from the date of joining. At the end of the probation period, subject to"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E09",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "governing_law": null,
+   "forum": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U047",
+    "quote": "V. The terms of the employment shall be governed by the laws of India."
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E10",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "probation_months": null,
+   "notice_during_probation_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U031",
+    "quote": "deemed confirmed unless notified otherwise. The company reserves the right to extend the probation for a further period of three months. During probation, your employment"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E11",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "training_months": null,
+   "standard_stated": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U029",
+    "quote": "Salary Grade: 51007431 You are initially appointed to work in our office in Bangalore. You may be transferred or required to travel for the Company's"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E12",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "notice_before_transfer_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U025",
+    "quote": "In the event of you having to relocate to your place of posting, you would be eligible for relocation expenses as per the Company Policy"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E13",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U037",
+    "quote": "Your position with the Company calls for your whole time employment and you will devote yourself exclusively to the business of the Company. You will"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E14",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "verification_period_days": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U004",
+    "quote": "This offer of appointment is subject to positive feedback on your reference checks and conditional upon successful background checks (which may include criminal checks, verification"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E15",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U004",
+    "quote": "This offer of appointment is subject to positive feedback on your reference checks and conditional upon successful background checks (which may include criminal checks, verification"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E16",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "N",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "N",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E17",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 0.667,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U035",
+    "quote": "Your services can be terminated by either party by giving to the other, a notice of two months in writing (hereinafter referred to as 'Notice"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E18",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "N",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "deadline_days": null
+  },
+  "evidence": [],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "N",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "E19",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": true,
+  "review_reasons": [
+   "check_failed:evidence_from_unfilled_template"
+  ],
+  "n_valid": 3,
+  "values": {
+   "restraint_months": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U119",
+    "quote": "To prevent this kind of irreparable harm and to protect Company's trade secrets, I agree that during my employment and for a period of twelve"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [
+   "evidence_from_unfilled_template"
+  ],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R01",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U039",
+    "quote": "All employees are expected to maintain the confidentiality and integrity of the information assets and comply with the Information Security Policies. Employees are expected to"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R02",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": true,
+  "review_reasons": [
+   "check_failed:evidence_from_unfilled_template"
+  ],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U104",
+    "quote": "Consideration and Relationship to Employment. As a condition of my employment with DXC or one of its subsidiaries, successors, assigns, or affiliates (referred to collectively"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [
+   "evidence_from_unfilled_template"
+  ],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R03",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "employee_notice_days": 15.0
+  },
+  "evidence": [
+   {
+    "unit_id": "U023",
+    "quote": "You are entitled for 15 days of annual Leave per annum as per the Company's leave policy."
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [
+   "threshold_flag:employee notice under 30 days"
+  ],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R04",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "amount": null,
+   "period_months": 36.0
+  },
+  "evidence": [
+   {
+    "unit_id": "U074",
+    "quote": "* Employees can purchase a vehicle with max ex−showroom price + Accessories of INR 9,00,000. The tenure of the lease is 3 years. Please refer"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R05",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "B",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U023",
+    "quote": "You are entitled for 15 days of annual Leave per annum as per the Company's leave policy."
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "B",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R06",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {
+   "governing_law": null
+  },
+  "evidence": [
+   {
+    "unit_id": "U038",
+    "quote": "In addition to the Terms & Conditions contained herein above, your employment will be governed by the \"Standards of Business Conduct\" of the company. In"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R07",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": true,
+  "review_reasons": [
+   "check_failed:evidence_from_unfilled_template"
+  ],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U117",
+    "quote": "Company Property. I will not remove any Company property from Company premises without Company's permission. Upon the end of my employment with Company, I will"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [
+   "evidence_from_unfilled_template"
+  ],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R08",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U029",
+    "quote": "Salary Grade: 51007431 You are initially appointed to work in our office in Bangalore. You may be transferred or required to travel for the Company's"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R09",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "N",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "N",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R10",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "A",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [
+   {
+    "unit_id": "U004",
+    "quote": "This offer of appointment is subject to positive feedback on your reference checks and conditional upon successful background checks (which may include criminal checks, verification"
+   }
+  ],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "A",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R11",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ },
+ {
+  "option": "N",
+  "agreement": 1.0,
+  "review": false,
+  "review_reasons": [],
+  "n_valid": 3,
+  "values": {},
+  "evidence": [],
+  "reason": "mock answer from keyword rules",
+  "failures": [],
+  "flags": [],
+  "single_run_option": "N",
+  "run_tags": [
+   "r0",
+   "r1",
+   "r2",
+   "t0"
+  ],
+  "letter": "OL36",
+  "qid": "R12",
+  "template": "T11",
+  "employer": "DXC Technology",
+  "read_mode": "digital",
+  "set": "development"
+ }
+]

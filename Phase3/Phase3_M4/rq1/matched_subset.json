@@ -1,0 +1,12 @@
+{
+ "matched_subset": [
+  "E12",
+  "E15",
+  "E16",
+  "E17",
+  "R09",
+  "R12"
+ ],
+ "seed": 2026,
+ "rule": "4 of 9 new employee questions and 2 of 4 new employer questions, drawn at random with a fixed seed"
+}

@@ -1,0 +1,284 @@
+{
+ "reviewer": "Claude Opus 5.5 agent",
+ "human": false,
+ "date": "2026-11-21",
+ "group": "g1_proposed",
+ "rows": [
+  {
+   "qid": "E11",
+   "decision": "changed",
+   "corrected_basis": "Contract governs, plus any applicable state Shops and Establishments Act. If the employee is a 'worker' (IR Code s.2(zr) covers technical and clerical work; excludes managerial/administrative staff and supervisors above Rs 18,000/month) in an establishment with 300+ workers, Chapter IV applies (s.28): certified or, until then, model standing orders (s.29(2)) govern probationers and termination notice (First Schedule items 1, 8). Predecessor: IESO Act 1946.",
+   "corrected_factor": 0.9,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Industrial Relations Code 2020 s.2(zr) ('worker'); predecessor Industrial Disputes Act 1947 s.2(s) ('workman')",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "\"worker\" means any person (except an apprentice as defined under clause (aa) of section 2 of the Apprentices Act, 1961) employed in any industry to do any manual, unskilled, skilled, technical, operational, clerical or supervisory work for hire or reward, whether the terms of employment be express or implied, [...] but does not include any such person-- [...] (iii) who is employed mainly in a managerial or administrative capacity; or (iv) who is employed in a supervisory capacity drawing wages exceeding eighteen thousand rupees per month or an amount as may be notified by the Central Government from time to time",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 s.28(1); predecessor Industrial Employment (Standing Orders) Act 1946",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "The provisions of this Chapter shall apply to every industrial establishment wherein three hundred or more than three hundred workers, are employed, or were employed on any day of the preceding twelve months.",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 s.29(2)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "the model standing order referred to in sub-section (1) shall be deemed to be adopted in that establishment",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 First Schedule, item(s) 1, 8",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "1. Classification of workers, whether permanent, temporary, apprentices, probationers, badlis or fixed term employment. 8. Termination of employment, and the notice thereof to be given by employer and workers.",
+     "fetched": true
+    },
+    {
+     "citation": "State Shops and Establishments Acts (state not identified)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Draft premise that office/IT staff fall outside the labour codes is not supported: s.2(zr) includes technical and clerical work. Lowered to 0.9 because standing orders or a state Act may override probation length or termination terms for some employees. Human must check: which model standing orders are notified under the IR Code and their probation terms, IT exemptions from standing orders/S&E Acts by state, and the employer's headcount."
+  },
+  {
+   "qid": "E12",
+   "decision": "changed",
+   "corrected_basis": "A contractual condition; confirmation on the employer's assessment is generally enforced. Indian Contract Act s.23 voids only agreements whose object or consideration is unlawful, including opposed to public policy; it says nothing specific about one-sided terms. For 'workers' in 300+ worker establishments, standing orders governing probationers apply (IR Code s.28, First Schedule item 1).",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872 s.23 (Indian Kanoon copy)",
+     "source_url": "https://indiankanoon.org/doc/171398/",
+     "verbatim_text": "The consideration or object of an agreement is lawful, unless— it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies, injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy. [...] Every agreement of which the object or consideration is unlawful is void.",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 s.2(zr) ('worker'); predecessor Industrial Disputes Act 1947 s.2(s) ('workman')",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "\"worker\" means any person (except an apprentice as defined under clause (aa) of section 2 of the Apprentices Act, 1961) employed in any industry to do any manual, unskilled, skilled, technical, operational, clerical or supervisory work for hire or reward, whether the terms of employment be express or implied, [...] but does not include any such person-- [...] (iii) who is employed mainly in a managerial or administrative capacity; or (iv) who is employed in a supervisory capacity drawing wages exceeding eighteen thousand rupees per month or an amount as may be notified by the Central Government from time to time",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 s.28(1); predecessor Industrial Employment (Standing Orders) Act 1946",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "The provisions of this Chapter shall apply to every industrial establishment wherein three hundred or more than three hundred workers, are employed, or were employed on any day of the preceding twelve months.",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 First Schedule, item(s) 1",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "1. Classification of workers, whether permanent, temporary, apprentices, probationers, badlis or fixed term employment.",
+     "fetched": true
+    },
+    {
+     "citation": "Central Inland Water Transport Corp. v. Brojo Nath Ganguly (1986) 3 SCC 156",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "The 'grossly one-sided' idea comes from Brojo Nath Ganguly (1986), a State-employer case; not fetched and doubtful against private employers, so removed from the basis. Factor 1.0 kept. ICA text from Indian Kanoon, which marks its copy as unverified; India Code was unreachable (HTTP 504). Human should confirm against India Code."
+  },
+  {
+   "qid": "E13",
+   "decision": "changed",
+   "corrected_basis": "Rights depend on the contract (Kundan Sugar Mills v. Ziyauddin, AIR 1960 SC 650): with an express transfer clause the employer can usually transfer and refusal may be breach or misconduct. No central statute limits transfer clauses; state S&E Acts not checked.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Kundan Sugar Mills v. Ziyauddin, AIR 1960 SC 650, 1960 SCR (2) 918 (judgment body)",
+     "source_url": "https://indiankanoon.org/doc/1925801/",
+     "verbatim_text": "The argument of the learned counsel for the appellant that the right to transfer is implicit in every contract of service is too wide the mark. Apart from any statutory provision, the rights of an employer and an employee are governed by the terms of contracts between them or by the terms necessarily implied therefrom.",
+     "fetched": true
+    },
+    {
+     "citation": "State Shops and Establishments Acts (state not identified)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Kundan supplies the missing authority (contract governs transfer). Factor 1.0 kept. Not fetched: case law on mala fide or punitive transfers, and any state S&E Act provision. For 'workers', check whether a transfer changes conditions under IR Code Third Schedule/s.40 (not fetched)."
+  },
+  {
+   "qid": "E15",
+   "decision": "changed",
+   "corrected_basis": "A contractual stipulation. For 'workers', termination under a stipulation in the contract is excluded from retrenchment (IR Code s.2(zh)(iii); predecessor ID Act s.2(oo)(bb)). If the check reveals false information, the employer can also avoid the contract (ICA s.19) but, for workers under standing orders, misconduct procedure may apply (First Schedule item 9). s.23 is a weak lever.",
+   "corrected_factor": 0.9,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Industrial Relations Code 2020 s.2(zh)(iii); predecessor Industrial Disputes Act 1947 s.2(oo)(bb)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "termination of the service of the worker as a result of the non-renewal of the contract of employment between the employer and the worker concerned on its expiry or of such contract being terminated under a stipulation in that behalf contained therein",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872 s.19 (Indian Kanoon copy)",
+     "source_url": "https://indiankanoon.org/doc/171398/",
+     "verbatim_text": "When consent to an agreement is caused by coercion, fraud or misrepresentation, the agreement is a contract voidable at the option of the party whose consent was so caused.",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 First Schedule, item(s) 9",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "9. Suspension or dismissal for misconduct, and acts or omissions which constitute misconduct.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872 s.23 (Indian Kanoon copy)",
+     "source_url": "https://indiankanoon.org/doc/171398/",
+     "verbatim_text": "The consideration or object of an agreement is lawful, unless— it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies, injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy. [...] Every agreement of which the object or consideration is unlawful is void.",
+     "fetched": true
+    }
+   ],
+   "notes": "Lowered to 0.9: open-ended 'at any time' termination tied to misconduct-type findings may need standing-order procedure for workers, and courts have read the stipulation exclusion narrowly (authority not fetched). DPDP Act 2023 main duties not in force on 2026-11-20 (from 13 May 2027), so no DPDP limit yet. ICA text via Indian Kanoon only."
+  },
+  {
+   "qid": "E16",
+   "decision": "changed",
+   "corrected_basis": "Indian Contract Act s.5: a proposal may be revoked before communication of acceptance is complete as against the proposer, which under s.4 is when the acceptance is put in course of transmission (e.g. signed acceptance sent), not when received. After that a contract exists; withdrawal not permitted by its terms is breach, compensable under s.73. An express pre-joining withdrawal right in the accepted terms may itself be enforceable.",
+   "corrected_factor": null,
+   "source_checked": false,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872 s.4 (Indian Kanoon copy; India Code returned HTTP 504)",
+     "source_url": "https://indiankanoon.org/doc/171398/",
+     "verbatim_text": "The communication of an acceptance is complete,— as against the proposer, when it is put in a course of transmission to him so as to be out of the power of the acceptor; as against the acceptor, when it comes to the knowledge of the proposer.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872 s.5 (Indian Kanoon copy; India Code returned HTTP 504)",
+     "source_url": "https://indiankanoon.org/doc/931937/",
+     "verbatim_text": "A proposal may be revoked at any time before the communication of its acceptance is complete as against the proposer, but not afterwards.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872 s.73 (Indian Kanoon copy)",
+     "source_url": "https://indiankanoon.org/doc/171398/",
+     "verbatim_text": "When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, India Code PDF (HTTP 504 on fetch)",
+     "source_url": "https://indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf",
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "s.5 exists and supports the basis; 'reliance' dropped (no authority fetched). Factor 0.8 kept. source_checked false: ICA text only from Indian Kanoon, which flags its copy as unverified; India Code PDF returned HTTP 504. Human must check against India Code, and whether a reserved withdrawal right survives acceptance and how damages are measured."
+  },
+  {
+   "qid": "E18",
+   "decision": "changed",
+   "corrected_basis": "For non-'workers', the contract governs; summary dismissal for a non-serious breach risks a wrongful-termination claim. Many non-supervisory IT staff are plausibly 'workers' (IR Code s.2(zr)); in 300+ worker establishments, standing orders (s.28, s.29(2)) define misconduct and dismissal procedure (First Schedule item 9). Predecessor: IESO Act 1946 and ID Act. State S&E Acts may require notice or cause.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Industrial Relations Code 2020 s.2(zr) ('worker'); predecessor Industrial Disputes Act 1947 s.2(s) ('workman')",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "\"worker\" means any person (except an apprentice as defined under clause (aa) of section 2 of the Apprentices Act, 1961) employed in any industry to do any manual, unskilled, skilled, technical, operational, clerical or supervisory work for hire or reward, whether the terms of employment be express or implied, [...] but does not include any such person-- [...] (iii) who is employed mainly in a managerial or administrative capacity; or (iv) who is employed in a supervisory capacity drawing wages exceeding eighteen thousand rupees per month or an amount as may be notified by the Central Government from time to time",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 s.28(1); predecessor Industrial Employment (Standing Orders) Act 1946",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "The provisions of this Chapter shall apply to every industrial establishment wherein three hundred or more than three hundred workers, are employed, or were employed on any day of the preceding twelve months.",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 s.29(2)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "the model standing order referred to in sub-section (1) shall be deemed to be adopted in that establishment",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 First Schedule, item(s) 8, 9",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "8. Termination of employment, and the notice thereof to be given by employer and workers. 9. Suspension or dismissal for misconduct, and acts or omissions which constitute misconduct.",
+     "fetched": true
+    },
+    {
+     "citation": "State Shops and Establishments Acts (state not identified)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Factor 0.8 kept; 'policy breach' is wider than misconduct, so minor breaches are exposed. Not fetched: model standing order misconduct list under the IR Code, case law on wrongful dismissal damages, and the state S&E Act notice provisions. Human must check the employee's status as 'worker' and establishment size."
+  },
+  {
+   "qid": "E19",
+   "decision": "changed",
+   "corrected_basis": "Indian Contract Act s.6(2): a proposal is revoked by lapse of the time prescribed for acceptance. A joining-date condition works as a condition of the offer (arguably s.6(3), failure of a condition precedent) or as a contract term once accepted. No statute fixes the acceptance window.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872 s.6(2)-(3) (Delhi District Courts bare-act page)",
+     "source_url": "https://session.delhi.gov.in/session/indian-contract-act",
+     "verbatim_text": "(2) by the lapse of the time prescribed in such proposal for its acceptance, or, if no time is so prescribed, by the lapse of a reasonable time, without communication of the acceptance; (3) by the failure of the acceptor to fulfil a condition precedent to acceptance ;",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, India Code PDF (HTTP 504 on fetch)",
+     "source_url": "https://indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf",
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Draft said no statute applies; s.6 directly supports lapse. Factor 1.0 kept. s.6 quoted from Delhi District Courts bare-act page (government site), not India Code (HTTP 504); the Indian Kanoon copy of the Act omits s.6. Whether a joining deadline is a condition precedent to acceptance or a post-acceptance term is unsettled; a human should check."
+  },
+  {
+   "qid": "R09",
+   "decision": "changed",
+   "corrected_basis": "Kundan Sugar Mills v. Ziyauddin (AIR 1960 SC 650): apart from statute, employer and employee rights are governed by the contract or terms necessarily implied; a right to transfer is not implicit in every contract of service. Without a clause, transfer needs consent unless a term can be implied from the nature of the post or established practice.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Kundan Sugar Mills v. Ziyauddin, AIR 1960 SC 650, 1960 SCR (2) 918 (judgment body)",
+     "source_url": "https://indiankanoon.org/doc/1925801/",
+     "verbatim_text": "The argument of the learned counsel for the appellant that the right to transfer is implicit in every contract of service is too wide the mark. Apart from any statutory provision, the rights of an employer and an employee are governed by the terms of contracts between them or by the terms necessarily implied therefrom.",
+     "fetched": true
+    }
+   ],
+   "notes": "Authority now fetched; supports the basis. Factor 1.0 kept. Kundan's facts concerned transfer to a new independent concern; the judgment notes implied transfer liability from long practice in other cases, so a transfer within one establishment may be treated differently. Human should check later Supreme Court cases."
+  },
+  {
+   "qid": "R11",
+   "decision": "changed",
+   "corrected_basis": "A contractual protection. Without it, the employer is not left without remedy: where the check shows the candidate's misrepresentation induced the contract, it is voidable at the employer's option (ICA s.19); otherwise the employer can end the job under any notice clause (for 'workers', IR Code s.2(zh)(iii) and standing orders apply). The risk is narrower than the draft states.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872 s.19 (Indian Kanoon copy)",
+     "source_url": "https://indiankanoon.org/doc/171398/",
+     "verbatim_text": "When consent to an agreement is caused by coercion, fraud or misrepresentation, the agreement is a contract voidable at the option of the party whose consent was so caused.",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 s.2(zh)(iii); predecessor Industrial Disputes Act 1947 s.2(oo)(bb)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "termination of the service of the worker as a result of the non-renewal of the contract of employment between the employer and the worker concerned on its expiry or of such contract being terminated under a stipulation in that behalf contained therein",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020 First Schedule, item(s) 8",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "8. Termination of employment, and the notice thereof to be given by employer and workers.",
+     "fetched": true
+    }
+   ],
+   "notes": "Draft overstated the gap. Factor 1.0 kept. If the check fails for reasons other than misrepresentation (e.g. a third-party record), s.19 does not help and only notice termination remains. ICA text via Indian Kanoon only (India Code 504). DPDP Act main duties not yet in force on 2026-11-20."
+  }
+ ]
+}

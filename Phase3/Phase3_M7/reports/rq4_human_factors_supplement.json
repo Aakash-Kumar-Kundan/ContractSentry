@@ -1,0 +1,321 @@
+{
+ "what": "RQ4 recomputed with the human-reviewed enforceability factors; official results unchanged (bank 0.1, scored once)",
+ "answers": "../../Phase3_M5/runs/test_k1_lite/answers.json",
+ "expert_sheet": "../../Phase3_M6/rq4/expert_ranking_sheet_AGENT.json",
+ "factor_changes": {
+  "E07": {
+   "bank_0.1": 0.7,
+   "human": 0.6
+  },
+  "E08": {
+   "bank_0.1": 1.0,
+   "human": 0.9
+  },
+  "E09": {
+   "bank_0.1": 1.0,
+   "human": 0.9
+  },
+  "E10": {
+   "bank_0.1": 1.0,
+   "human": 0.9
+  },
+  "E11": {
+   "bank_0.1": 1.0,
+   "human": 0.8
+  },
+  "E12": {
+   "bank_0.1": 1.0,
+   "human": 0.8
+  },
+  "E13": {
+   "bank_0.1": 1.0,
+   "human": 0.8
+  },
+  "R05": {
+   "bank_0.1": 0.7,
+   "human": 0.7
+  }
+ },
+ "reviewed_rows": 8,
+ "self_check": "official RQ4 reproduced exactly",
+ "official": {
+  "template_scores": {
+   "model_weighted": {
+    "T01": {
+     "employee": 8.0,
+     "employer": 61.29
+    },
+    "T03": {
+     "employee": 62.41,
+     "employer": 14.15
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 89.47
+    },
+    "T08": {
+     "employee": 44.4,
+     "employer": 32.26
+    },
+    "T09": {
+     "employee": 5.8,
+     "employer": 62.35
+    },
+    "T12": {
+     "employee": 18.4,
+     "employer": 58.06
+    }
+   },
+   "model_unweighted": {
+    "T01": {
+     "employee": 10.53,
+     "employer": 58.33
+    },
+    "T03": {
+     "employee": 62.14,
+     "employer": 15.37
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 85.71
+    },
+    "T08": {
+     "employee": 47.89,
+     "employer": 25.0
+    },
+    "T09": {
+     "employee": 7.63,
+     "employer": 59.66
+    },
+    "T12": {
+     "employee": 20.0,
+     "employer": 50.0
+    }
+   },
+   "gold_weighted": {
+    "T01": {
+     "employee": 6.0,
+     "employer": 54.84
+    },
+    "T03": {
+     "employee": 52.77,
+     "employer": 20.17
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 61.29
+    },
+    "T08": {
+     "employee": 52.4,
+     "employer": 45.48
+    },
+    "T09": {
+     "employee": 25.7,
+     "employer": 48.39
+    },
+    "T12": {
+     "employee": 23.6,
+     "employer": 58.06
+    }
+   },
+   "gold_unweighted": {
+    "T01": {
+     "employee": 5.26,
+     "employer": 58.33
+    },
+    "T03": {
+     "employee": 51.34,
+     "employer": 22.74
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 58.33
+    },
+    "T08": {
+     "employee": 53.16,
+     "employer": 39.17
+    },
+    "T09": {
+     "employee": 28.16,
+     "employer": 50.0
+    },
+    "T12": {
+     "employee": 29.47,
+     "employer": 50.0
+    }
+   }
+  },
+  "expert_spearman": {
+   "model_weighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.7714285714285715
+   },
+   "model_unweighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.7714285714285715
+   },
+   "gold_weighted": {
+    "employee": 0.7714285714285715,
+    "employer": 1.0
+   },
+   "gold_unweighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.8533103351879245
+   }
+  },
+  "sensitivity_one_step_weight_changes": {
+   "employee": {
+    "variations": 33,
+    "changed_ranking": 0,
+    "min_spearman_vs_base": 1.0,
+    "mean_spearman_vs_base": 1.0
+   },
+   "employer": {
+    "variations": 21,
+    "changed_ranking": 0,
+    "min_spearman_vs_base": 1.0,
+    "mean_spearman_vs_base": 1.0
+   }
+  }
+ },
+ "with_human_factors": {
+  "template_scores": {
+   "model_weighted": {
+    "T01": {
+     "employee": 7.2,
+     "employer": 61.29
+    },
+    "T03": {
+     "employee": 59.3,
+     "employer": 14.15
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 89.47
+    },
+    "T08": {
+     "employee": 40.6,
+     "employer": 32.26
+    },
+    "T09": {
+     "employee": 5.2,
+     "employer": 62.35
+    },
+    "T12": {
+     "employee": 17.6,
+     "employer": 58.06
+    }
+   },
+   "model_unweighted": {
+    "T01": {
+     "employee": 9.47,
+     "employer": 58.33
+    },
+    "T03": {
+     "employee": 59.01,
+     "employer": 15.37
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 85.71
+    },
+    "T08": {
+     "employee": 43.68,
+     "employer": 25.0
+    },
+    "T09": {
+     "employee": 6.84,
+     "employer": 59.66
+    },
+    "T12": {
+     "employee": 18.95,
+     "employer": 50.0
+    }
+   },
+   "gold_weighted": {
+    "T01": {
+     "employee": 5.4,
+     "employer": 54.84
+    },
+    "T03": {
+     "employee": 49.66,
+     "employer": 20.17
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 61.29
+    },
+    "T08": {
+     "employee": 48.6,
+     "employer": 45.48
+    },
+    "T09": {
+     "employee": 23.5,
+     "employer": 48.39
+    },
+    "T12": {
+     "employee": 22.8,
+     "employer": 58.06
+    }
+   },
+   "gold_unweighted": {
+    "T01": {
+     "employee": 4.74,
+     "employer": 58.33
+    },
+    "T03": {
+     "employee": 48.04,
+     "employer": 22.74
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 58.33
+    },
+    "T08": {
+     "employee": 49.47,
+     "employer": 39.17
+    },
+    "T09": {
+     "employee": 26.05,
+     "employer": 50.0
+    },
+    "T12": {
+     "employee": 28.42,
+     "employer": 50.0
+    }
+   }
+  },
+  "expert_spearman": {
+   "model_weighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.7714285714285715
+   },
+   "model_unweighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.7714285714285715
+   },
+   "gold_weighted": {
+    "employee": 0.7714285714285715,
+    "employer": 1.0
+   },
+   "gold_unweighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.8533103351879245
+   }
+  },
+  "sensitivity_one_step_weight_changes": {
+   "employee": {
+    "variations": 33,
+    "changed_ranking": 0,
+    "min_spearman_vs_base": 1.0,
+    "mean_spearman_vs_base": 1.0
+   },
+   "employer": {
+    "variations": 21,
+    "changed_ranking": 0,
+    "min_spearman_vs_base": 1.0,
+    "mean_spearman_vs_base": 1.0
+   }
+  }
+ }
+}

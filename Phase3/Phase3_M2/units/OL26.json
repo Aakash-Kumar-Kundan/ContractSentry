@@ -1,0 +1,350 @@
+{
+ "letter_id": "OL26",
+ "employer": "Cognizant",
+ "template_id": "T09",
+ "masked_text_sha256": "0a49dd1a547931d1",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "Annexure A",
+   "start": 2521,
+   "end": 2531
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "Rl'qd. Office: 115/535, Old Mahabalipuram Road, Okkiam Thoraipakkam, Chennai - 600 097",
+   "start": 0,
+   "end": 86,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": null,
+   "text": "16-Dec-2019 Dear [CANDIDATE], [COLLEGE] [COLLEGE]",
+   "start": 87,
+   "end": 136,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": null,
+   "text": "Candidate ID – [ID] In continuation to our discussions, we are pleased to offer you the role of Programmer Analyst Trainee in Cognizant Technology Solutions India Private Limited (\"Cognizant\").",
+   "start": 137,
+   "end": 330,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": null,
+   "text": "During your probation period of 12 months, which includes your training program, you are entitled to an Annual Total Remuneration (ATR) of Rs.401,986/-. This includes an annual incentive indication of Rs.22,500/- as well as Cognizant's contribution of Rs.23,986/- towards benefits such as Medical, Accident, Life Insurance and Gratuity. The break up is presented in Annexure A.",
+   "start": 331,
+   "end": 708,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U005",
+   "heading": null,
+   "text": "On successful completion of the probation period, clearing the required training assessments and subject to you being part of a delivery project, your annual Total Remuneration (ATR) would stand revised to Rs.455,880/-. This includes an annual incentive indication of Rs.22,500/- as well as Cognizant's contribution of Rs. 24,880/- towards benefits such as Medical, Accident, Life Insurance and Gratuity.",
+   "start": 709,
+   "end": 1113,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U006",
+   "heading": null,
+   "text": "Your appointment will be governed by the terms and conditions of employment presented in Annexure B. You will also be governed by the other rules, regulations and practices in vogue and those that may change from time to time. Your compensation is highly confidential and if the need arises, you may discuss it only with your Manager.",
+   "start": 1114,
+   "end": 1448,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": null,
+   "text": "Cognizant is keen that there is a secure environment for clients and internally too. You are required to be registered with the National Skills Registry (NSR) and provide the ITPIN while joining the organization. Please refer Annexure B for more details.",
+   "start": 1449,
+   "end": 1703,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": null,
+   "text": "Please note •This appointment is subject to satisfactory professional reference checks and you securing a minimum of 60% aggregate (all subjects taken into consideration) with no standing arrears in your Graduation/Post-Graduation.",
+   "start": 1704,
+   "end": 1935,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U009",
+   "heading": null,
+   "text": "•Prior to commencing employment with Cognizant you must provide Cognizant with evidence of your right to work in India and other such documents as Cognizant may request.",
+   "start": 1936,
+   "end": 2105,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": null,
+   "text": "We look forward to you joining us. Should you have any further questions or clarifications, please log into [URL]",
+   "start": 2106,
+   "end": 2219,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": null,
+   "text": "Yours sincerely, For Cognizant Technology Solutions India Pvt. Ltd.,",
+   "start": 2220,
+   "end": 2288,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": null,
+   "text": "[PERSON] Global Head-Talent Acquisition I have read the offer, understood and accept the above mentioned terms and conditions.",
+   "start": 2289,
+   "end": 2415,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": null,
+   "text": "Signature : Date: Rl'qd. Office: 115/535, Old Mahabalipuram Road, Okkiam Thoraipakkam, Chennai - 600 097",
+   "start": 2416,
+   "end": 2520,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": "Annexure A",
+   "text": "Name: [CANDIDATE] Designation: Programmer Analyst Trainee",
+   "start": 2532,
+   "end": 2589,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "Annexure A",
+   "text": "Sl. No.",
+   "start": 2590,
+   "end": 2597,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "Annexure A",
+   "text": "Description Monthly Yearly Basic 124,500",
+   "start": 2598,
+   "end": 2638,
+   "clause_labels": []
+  },
+  {
+   "id": "U017",
+   "heading": "Annexure A",
+   "text": "HRA @60% of basic* 74,700 Conveyance Allowance*",
+   "start": 2639,
+   "end": 2686,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "Annexure A",
+   "text": "9,600 Medical Allowance* 15,000 Company's contribution of PF #",
+   "start": 2687,
+   "end": 2749,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "Annexure A",
+   "text": "21,600 Advance Statutory Bonus*** 24,000",
+   "start": 2750,
+   "end": 2790,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "Annexure A",
+   "text": "Special Allowance* 86,100 Annual Gross Compensation",
+   "start": 2791,
+   "end": 2842,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "Annexure A",
+   "text": "355,500 Incentive Indication (per annum)**",
+   "start": 2843,
+   "end": 2885,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "Annexure A",
+   "text": "22,500 Annual Total Compensation 378,000",
+   "start": 2886,
+   "end": 2926,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "Annexure A",
+   "text": "Company's contribution towards benefits (Medical, Accident and Life Insurance)",
+   "start": 2927,
+   "end": 3005,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "Annexure A",
+   "text": "18,000 Gratuity 5,986 Annual Total Remuneration",
+   "start": 3006,
+   "end": 3053,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "Annexure A",
+   "text": "401,986 As an associate you are also entitled to the following additional benefits:",
+   "start": 3054,
+   "end": 3137,
+   "clause_labels": []
+  },
+  {
+   "id": "U026",
+   "heading": "Annexure A",
+   "text": "• Floating Medical Insurance Coverage • Round the Clock Group personal accident Insurance coverage",
+   "start": 3138,
+   "end": 3236,
+   "clause_labels": []
+  },
+  {
+   "id": "U027",
+   "heading": "Annexure A",
+   "text": "• Group Term Life Insurance Coverage • Employees' compensation insurance benefit as per the Employees' Compensation Act, 2010",
+   "start": 3237,
+   "end": 3362,
+   "clause_labels": []
+  },
+  {
+   "id": "U028",
+   "heading": "Annexure A",
+   "text": "• Gratuity, on separation after 4 years and 240 calendar days of continuous service, payable as per Payment of Gratuity Act",
+   "start": 3363,
+   "end": 3486,
+   "clause_labels": []
+  },
+  {
+   "id": "U029",
+   "heading": "Annexure A",
+   "text": "• Women associates joining Cognizant will be entitled to Maternity leave as per the Maternity Benefit (Amendment) Act, 2017",
+   "start": 3487,
+   "end": 3610,
+   "clause_labels": []
+  },
+  {
+   "id": "U030",
+   "heading": "Annexure A",
+   "text": "# Provident Fund Wages: For the purpose of computing contribution to Provident Fund, Pension Fund & EDLI Scheme, \"Monthly Gross Salary as per Annexure A of this letter excluding \"Advance Statutory Bonus\" & \"House Rent Allowance\" will be considered. This does not include payments made through \"Special Payout\". Determination of PF Wages for the purpose of contribution: PF contribution shall be payable on the earned PF wages or PF wages as per this letter, whichever is lesser. ESI Eligible Wages Eligibility to ESI shall be decided by deducting the Advanced Statutory Bonus, Employer PF & ESI contribution from the monthly Gross Compensation (AGC/12) as per Annexure A of this letter. Earned ESI Wages: Monthly ESI contribution will be computed on total remuneration paid to an Associate in a particular month which includes any recurring (or) adhoc special payouts during the month.",
+   "start": 3611,
+   "end": 4496,
+   "clause_labels": []
+  },
+  {
+   "id": "U031",
+   "heading": "Annexure A",
+   "text": "ESI Contribution shall be continued till end of the contribution period (Apr to Sep & Oct to Mar), if the Associate contributes even for one month in the said contribution period",
+   "start": 4497,
+   "end": 4675,
+   "clause_labels": []
+  },
+  {
+   "id": "U032",
+   "heading": "Annexure A",
+   "text": "* Flexible Benefit Plan: Your Compensation has been structured to ensure that you are adequately empowered to apportion components of your salary in a manner that suits you the best. This plan will enable you to",
+   "start": 4676,
+   "end": 4887,
+   "clause_labels": []
+  },
+  {
+   "id": "U033",
+   "heading": "Annexure A",
+   "text": "Choose from a bouquet of allowance or benefits",
+   "start": 4888,
+   "end": 4934,
+   "clause_labels": []
+  },
+  {
+   "id": "U034",
+   "heading": "Annexure A",
+   "text": "Redefine your salary structure within prescribed guidelines",
+   "start": 4935,
+   "end": 4994,
+   "clause_labels": []
+  },
+  {
+   "id": "U035",
+   "heading": "Annexure A",
+   "text": "Optimize your earnings ** Incentive Indication: Incentive amount may be higher, lower or nil as per the terms described herein. The incentive program is discretionary, subject to change, and based on individual and company performance. It is pro-rated to the duration spent with Cognizant India for a calendar year and will be paid to you only if you are active on Cognizant's payroll on the day the incentive is paid.",
+   "start": 4995,
+   "end": 5413,
+   "clause_labels": []
+  },
+  {
+   "id": "U036",
+   "heading": "Annexure A",
+   "text": "*** Language Premium: This allowance is applicable only for Japanese, German & French language. It will be paid along with the Apr, July, Oct and Jan payroll for the previous quarter and will be subject to tax deductions as applicable in India. The amount will be pro-rated to the duration spent with Cognizant India and will be",
+   "start": 5414,
+   "end": 5742,
+   "clause_labels": []
+  },
+  {
+   "id": "U037",
+   "heading": "Annexure A",
+   "text": "Rl'qd. Office: 115/535, Old Mahabalipuram Road, Okkiam Thoraipakkam, Chennai - 600 097 paid out on the condition that you continue to use the foreign language skill as required by your role/project/account.",
+   "start": 5743,
+   "end": 5949,
+   "clause_labels": []
+  },
+  {
+   "id": "U038",
+   "heading": "Annexure A",
+   "text": "**** Advance Statutory Bonus is in line with the provisions of Payment of Bonus Act, 1965.",
+   "start": 5950,
+   "end": 6040,
+   "clause_labels": []
+  },
+  {
+   "id": "U039",
+   "heading": "Annexure A",
+   "text": "Note: Any statutory revision of Provident Fund/ESI Contribution or any other similar statutory benefits will result in a change in the Net take home salary and the Annual Gross Compensation will remain the same.",
+   "start": 6041,
+   "end": 6252,
+   "clause_labels": []
+  },
+  {
+   "id": "U040",
+   "heading": "Annexure A",
+   "text": "Cognizant has made this offer in good faith after expending significant time and resources in the hiring process. We hope you will join us, but appreciate your right to pursue another path. Your formal commitment to joining us forms the basis of further planning and client communication at Cognizant. If you renege on the commitment and decide not to join us after signing the offer letter, Cognizant reserves the right to not consider you for future career opportunities in the company. We look forward to welcoming you to Cognizant.",
+   "start": 6253,
+   "end": 6788,
+   "clause_labels": []
+  },
+  {
+   "id": "U041",
+   "heading": "Annexure A",
+   "text": "Login to https:\\\\onecognizant.cognizant.com->Total Rewards App for more details",
+   "start": 6789,
+   "end": 6868,
+   "clause_labels": []
+  }
+ ]
+}

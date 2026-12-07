@@ -1,0 +1,127 @@
+{
+ "milestone": "3 (stage 3a, clause inventory)",
+ "development_letters": [
+  "OL14",
+  "OL15",
+  "OL23",
+  "OL34",
+  "OL17",
+  "OL18",
+  "OL22",
+  "OL27",
+  "OL36",
+  "OL49"
+ ],
+ "units_in_development_letters": 1048,
+ "unique_units": 574,
+ "note_unique": "1,048 units in the 10 development letters reduce to 574 unique units: 45% are exact repeats of the same template text, mainly the 4 TCS letters and 2 Capgemini letters",
+ "method": "TF-IDF (1-2 grams) + SVD(80) + average-linkage clustering on cosine distance",
+ "clusters": 45,
+ "clusters_by_relevance": {
+  "risk": 21,
+  "information": 6,
+  "artifact": 1,
+  "administrative": 6,
+  "benefit": 11
+ },
+ "unique_units_by_relevance": {
+  "risk": 302,
+  "information": 84,
+  "artifact": 33,
+  "administrative": 66,
+  "benefit": 89
+ },
+ "proposed_clause_types": {
+  "confidentiality_and_ip": {
+   "units": 46,
+   "development_templates": 3
+  },
+  "non_solicitation_and_non_compete": {
+   "units": 18,
+   "development_templates": 2
+  },
+  "notice_period_and_termination": {
+   "units": 48,
+   "development_templates": 6
+  },
+  "service_agreement_bond_and_cost_recovery": {
+   "units": 57,
+   "development_templates": 6
+  },
+  "probation_training_and_confirmation": {
+   "units": 28,
+   "development_templates": 4
+  },
+  "relocation_and_transfer": {
+   "units": 22,
+   "development_templates": 3
+  },
+  "outside_employment": {
+   "units": 18,
+   "development_templates": 3
+  },
+  "background_verification_and_documents": {
+   "units": 51,
+   "development_templates": 4
+  },
+  "conditions_precedent_and_offer_withdrawal": {
+   "units": 55,
+   "development_templates": 4
+  },
+  "data_privacy_consent": {
+   "units": 9,
+   "development_templates": 2
+  },
+  "code_of_conduct": {
+   "units": 4,
+   "development_templates": 3
+  },
+  "general_terms_and_governing_law": {
+   "units": 37,
+   "development_templates": 3
+  },
+  "acceptance_and_joining_deadline": {
+   "units": 17,
+   "development_templates": 3
+  }
+ },
+ "vs_provisional_rules": {
+  "kept_as_a_type": [
+   "confidentiality (with ip_ownership)",
+   "non_solicit (with non_compete)",
+   "notice_period (with termination)",
+   "bond_service (with recovery_clawback)",
+   "probation",
+   "relocation_transfer",
+   "moonlighting_outside_work (renamed outside_employment)",
+   "background_check"
+  ],
+  "too_broad": {
+   "termination": "38 hits but only 34% fall in clusters about termination; it fires on 'terminate' in conflict-of-interest, IP and similar text; merged into notice_period_and_termination",
+   "relocation_transfer": "38%; it fires on 'location of posting' and 'any location' in leave and working-hours text",
+   "confidentiality": "61%; 8 of its hits are the unfilled IP agreement template"
+  },
+  "new_types_found_by_clustering": [
+   "data_privacy_consent",
+   "code_of_conduct",
+   "conditions_precedent_and_offer_withdrawal",
+   "acceptance_and_joining_deadline",
+   "general_terms_and_governing_law"
+  ]
+ },
+ "thin_development_evidence": [
+  "non-compete: one development template (Amdocs) and 7 unique units",
+  "bond or service agreement: 3 unique units hit the keyword rule (TCS); the Wipro training agreement is in the test set",
+  "recovery or clawback: 2 unique units (Amdocs offset); the Wipro clawback is in the test set",
+  "so these questions are drafted from the Phase 2 research (E01 to E03, E07) and checked on the development letters, not discovered from them"
+ ],
+ "artifact": "cluster C17 (33 units) is the unfilled IP agreement template attached to the DXC letter (OL36), full of 'pls insert employee' placeholders; it is not the letter's own terms and needs a rule in stage 4",
+ "blind_spot": "clause types that occur only in test templates (Wipro, Cognizant, Zifo, NRI Fintech, CBNITS, Sopra Steria) cannot appear in this inventory, by design; the first run on test letters will show how many are missed",
+ "names": "cluster names are proposals made by reading each cluster (cluster_names.json); a team member must confirm or rename them before the bank is drafted",
+ "files": {
+  "inventory.json": "45 clusters with size, templates, top terms, headings, keyword-rule hits, proposed name, relevance and 3 example units; proposed clause types; comparison with the provisional rules",
+  "unit_assignments.json": "each unique unit id with its cluster and the letters and unit ids where it occurs",
+  "cluster_names.json": "the names, editable",
+  "code/": "inventory.py, build_inventory.py, embed_units.py (optional embedding run)"
+ }
+}

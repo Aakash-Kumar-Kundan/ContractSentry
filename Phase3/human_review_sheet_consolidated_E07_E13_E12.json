@@ -1,0 +1,608 @@
+{
+  "about": "Legal review sheet for a person (legal or HR background). decision: confirmed | changed | rejected. Paste the exact provision text into the library for each entry you rely on.",
+  "rows": [
+    {
+      "qid": "E01",
+      "party": "employee",
+      "title": "Post-employment non-compete",
+      "claim_basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade  is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980).",
+      "claim_effect": "A post-employment restraint is likely unenforceable, so the practical exposure is lower than the text suggests, but the clause can still deter job changes.",
+      "claim_factor": 0.4,
+      "library_ids": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ],
+      "agent_verdict": "SUPPORTED",
+      "agent_finding": "Sources agree that a post-employment restraint is void under s.27 and a covenant during employment is not; factor 0.4 reflects likely unenforceability. One secondary summary of Krishan Murgai says the Court did not rule on s.27 itself, so the reviewer confirms the holding from the judgment (L03).",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E02",
+      "party": "employee",
+      "title": "Post-employment non-solicitation",
+      "claim_basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980). Whether narrow non-solicitation covenants survive s.27 after employment is less settled than for non-competes.",
+      "claim_effect": "Likely weaker than a non-compete in practice, but enforceability of narrow covenants is less settled.",
+      "claim_factor": 0.6,
+      "library_ids": [
+        "L01",
+        "L03",
+        "L04"
+      ],
+      "agent_verdict": "SUPPORTED_WITH_CAVEAT",
+      "agent_finding": "Several sources treat post-employment non-solicitation like a non-compete (void). Phase 2 rated it 'less settled' with factor 0.6. The reviewer decides whether 0.6 is right or lower.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E03",
+      "party": "employee",
+      "title": "Bond or payment for leaving early",
+      "claim_basis": "Indian Contract Act 1872, s.74: where a sum is named as payable on breach, the injured party is entitled to reasonable compensation not exceeding that sum; courts can reduce a penal amount. Also s.23 (public policy).",
+      "claim_effect": "Reasonable, proportionate bonds are generally enforceable; an excessive or penal amount may be cut down.",
+      "claim_factor": 0.8,
+      "library_ids": [
+        "L15",
+        "L12"
+      ],
+      "agent_verdict": "CARRIED_OVER",
+      "agent_finding": "s.74 and s.23 were not re-retrieved in milestone 4; the claim matches the Phase 2 sheet only.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E04",
+      "party": "employee",
+      "title": "Employer can end the job more easily than the employee",
+      "claim_basis": "No general statute fixes notice for private-sector non-workmen; the contract and any applicable state Shops and Establishments Act or labour code govern. Grossly one-sided terms can be challenged as unconscionable or contrary to public policy (Indian Contract Act s.23). Update 2026-11-20: the Industrial Relations Code 2020, in force from 21 Nov 2025, replaced the Industrial Disputes Act 1947 and the Industrial Employment (Standing Orders) Act 1946 but applies to workers; whether IT staff are workers and which state Shops and Establishments Act applies is not established.",
+      "claim_effect": "No automatic remedy; depends on the contract and the employee's category.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L08",
+        "L20"
+      ],
+      "agent_verdict": "UPDATED",
+      "agent_finding": "Basis extended: the Industrial Relations Code replaced the Industrial Disputes Act 1947 and the Standing Orders Act 1946 on 21 Nov 2025, but applies to workers; whether IT staff are workers and which state Act applies are not established.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E05",
+      "party": "employee",
+      "title": "Employer owns all the employee's work",
+      "claim_basis": "Copyright Act 1957, s.17(c): the employer is first owner of a work made in the course of employment under a contract of service, unless agreed otherwise. s.19(5)-(6): if an assignment states no period it is deemed to run five years, and if no territory it is presumed to be India.",
+      "claim_effect": "An assignment reaching beyond the course of employment is broader than the default rule and may be contested.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L17"
+      ],
+      "agent_verdict": "CARRIED_OVER",
+      "agent_finding": "Copyright Act s.17(c) not re-retrieved.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E06",
+      "party": "employee",
+      "title": "Employer can change terms unilaterally",
+      "claim_basis": "Indian Contract Act 1872, s.62: parties may alter a contract by agreement. A term letting one side vary the contract unilaterally departs from this and can be challenged as unfair.",
+      "claim_effect": "No automatic remedy; depends on the term and the facts.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L14"
+      ],
+      "agent_verdict": "CARRIED_OVER",
+      "agent_finding": "Contract Act s.62 not re-retrieved.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E07",
+      "party": "employee",
+      "title": "Withholding or forfeiting pay",
+      "claim_basis": "Code on Wages 2019, ss.17 to 24: wages must be paid within the s.17 time limits, and no deduction may be made except those the Code authorises (fines, absence, damage or loss, services, advances, loans), with a cap on total deductions in a wage period. A clause letting the employer withhold or forfeit wages beyond these is likely ineffective for wages.",
+      "claim_effect": "For covered employees, unlisted deductions from wages are restricted.",
+      "claim_factor": 0.7,
+      "library_ids": [
+        "L05",
+        "L06",
+        "L07"
+      ],
+      "agent_verdict": "UPDATED",
+      "agent_finding": "Basis rewritten: the Code on Wages ss.17 to 24 replaced the Payment of Wages Act 1936 on 21 Nov 2025. The cap on total deductions comes from a secondary source; the reviewer confirms it from the Code. Whether non-wage amounts can be forfeited is a separate point.",
+      "reviewer": "K.V.",
+      "decision": "changed",
+      "corrected_basis": "Code on Wages, 2019, Chapter III (in force from 21 November 2025; the Payment of Wages Act 1936 was repealed under s.69). Section 17 prescribes time limits for payment of wages, including payment on termination or resignation. Section 18(1) permits only deductions authorised by the Code; s.18(2) specifies the permitted categories, and s.18(3) generally caps total deductions in a wage period at 50% of wages, with s.18(4) addressing excess deductions. Sections 19–24 impose additional conditions on particular deductions. Section 25 excludes Government establishments unless the appropriate Government extends the Chapter by notification. Sections 60 and 61 prevent contractual terms from waiving statutory wage entitlements or overriding inconsistent Code provisions. These protections apply to amounts qualifying as “wages” under s.2(y); they do not automatically determine the treatment of excluded or non-wage payments. A clause authorising withholding or forfeiture of earned wages outside the Code's permitted deductions is therefore likely ineffective to that extent.",
+      "corrected_factor": 0.6,
+      "source_checked": true,
+      "minutes": 15
+    },
+    {
+      "qid": "E08",
+      "party": "employee",
+      "title": "Uncapped liability or indemnity",
+      "claim_basis": "Indian Contract Act 1872, ss.124-125: a contract of indemnity and the indemnity-holder's rights. Courts may still read an unlimited indemnity against an employee narrowly.",
+      "claim_effect": "An unlimited indemnity can expose an individual to large claims; its enforceability against an employee is fact-dependent.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L16"
+      ],
+      "agent_verdict": "CARRIED_OVER",
+      "agent_finding": "Contract Act ss.124 to 125 not re-retrieved.",
+      "reviewer": "K.V.",
+      "decision": "changed",
+      "corrected_basis": "Indian Contract Act, 1872, sections 124–125 define a contract of indemnity and the indemnity-holder’s rights; they do not prescribe a general monetary ceiling. Section 73 limits compensation for breach to loss that naturally arose or was within the parties’ contemplation and excludes remote or indirect loss. Where an indemnity or employment bond is in substance a stipulated sum or penalty for breach, section 74 requires reasonable compensation not exceeding the amount stipulated; Fateh Chand v. Balkishan Das (1963) and Kailash Nath Associates v. Delhi Development Authority (2015) explain that section 74 does not permit a windfall and compensation must be reasonable. These rules do not automatically cap every genuine indemnity, which may cover third-party claims or liabilities independently of a breach-penalty clause. Sections 23, 16 and 19A may be relevant where the particular term is opposed to public policy or consent was obtained through legally established undue influence; Central Inland Water Transport Corporation Ltd. v. Brojo Nath Ganguly (1986) addresses an unfair and unreasonable standard-form employment term in a materially unequal bargaining relationship, but is not a blanket rule against all indemnities. Gajanan Moreshwar Parelkar v. Moreshwar Madan Mantri (Bombay High Court, 1942) explains the scope of indemnity and that sections 124–125 are not exhaustive of all indemnity rights. Conversely, Vijaya Bank v. Prashant B. Narnaware, 2025 INSC 691 upheld a fixed employee bond/liquidated-damages condition on its facts; it supports the proposition that employment bonds are not inherently unenforceable, not that an unlimited indemnity is automatically valid. Code on Wages, 2019, section 18 generally limits deductions from covered wages to authorised categories and 50% in a wage period; it is a wage-deduction protection, not a general ceiling on underlying indemnity liability. The enforceability and recoverable amount therefore depend on the wording, whether the clause is a true indemnity or a breach penalty, the loss/claim, statutory context and facts. A factor of 0.9 is a reviewer assessment of fact-specific legal risk, not a statutory probability or legal formula.",
+      "corrected_factor": 0.9,
+      "source_checked": true,
+      "minutes": 37
+    },
+    {
+      "qid": "E09",
+      "party": "employee",
+      "title": "Confidentiality with no end date",
+      "claim_basis": "No statutory limit on duration. Courts enforce reasonable confidentiality duties through contract and equity; there is no dedicated trade-secret statute.",
+      "claim_effect": "A perpetual duty is common and usually enforceable for genuine trade secrets, but wide definitions can be hard to comply with.",
+      "claim_factor": 1.0,
+      "library_ids": [],
+      "agent_verdict": "ABSENCE_CLAIM",
+      "agent_finding": "The basis says no statute limits confidentiality duration. Retrieval cannot prove an absence; a person confirms.",
+      "reviewer": "K.V.",
+      "decision": "changed",
+      "corrected_basis": "No general statutory maximum duration for confidentiality obligations or trade-secret protection was identified under Indian law as at 21 November 2026. India has no standalone trade-secrets statute; protection is primarily based on contract law and equitable principles of breach of confidence. A confidentiality obligation may continue after employment and may remain effective indefinitely while the information retains its confidential character. However, it cannot automatically cover information already in the public domain or an employee’s general skills, experience and knowledge. An excessively broad clause may also operate as a post-employment restraint of trade, engaging section 27 of the Indian Contract Act, 1872. Section 72A of the Information Technology Act, 2000 is a limited provision concerning personal information obtained under a lawful contract, not a general trade-secrets statute. Factor 0.9 reflects that perpetual protection is generally supportable for genuine trade secrets, but the scope and nature of the information limit enforceability.",
+      "corrected_factor": 0.9,
+      "source_checked": true,
+      "minutes": 27
+    },
+    {
+      "qid": "E10",
+      "party": "employee",
+      "title": "Foreign law or foreign courts",
+      "claim_basis": "Indian Contract Act 1872, s.28: agreements restraining legal proceedings are void, subject to exceptions such as arbitration. Choice among competent forums is generally upheld, but a foreign forum raises cost and access risk for an Indian employee.",
+      "claim_effect": "A foreign forum is usually upheld between competent courts but is costly for an individual.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L13",
+        "L18"
+      ],
+      "agent_verdict": "CARRIED_OVER",
+      "agent_finding": "Contract Act s.28 and the Arbitration Act not re-retrieved.",
+      "reviewer": "K.V.",
+      "decision": "changed",
+      "corrected_basis": "Indian Contract Act, 1872, s.28 invalidates agreements that absolutely restrict a party from enforcing contractual rights through legal proceedings; it does not automatically invalidate every clause selecting a particular court or arbitration forum. An exclusive jurisdiction clause can be enforceable where the selected court already has jurisdiction, the clause does not absolutely bar proceedings, and the parties clearly designate that court. Rakesh Kumar Verma v. HDFC Bank Ltd., 2025 INSC 473, applied these principles to an exclusive Indian court clause in employment appointment letters. Modi Entertainment Network v. WSG Cricket Pte. Ltd. (2003) recognises that parties may, depending on wording and circumstances, submit to a foreign court, including a neutral forum; this is not a rule that any foreign court can be chosen regardless of jurisdiction. Foreign arbitration is distinct from choosing court jurisdiction and is governed separately by the Arbitration and Conciliation Act, 1996, including the statutory framework for foreign awards and limited refusal/enforcement grounds. A foreign forum may create practical cost, travel, language, and access-to-remedy burdens for an employee. The 0.9 factor is a reviewer risk assessment, not a statutory formula; enforceability depends on the clause, chosen forum's jurisdiction, governing law, and facts.",
+      "corrected_factor": 0.9,
+      "source_checked": true,
+      "minutes": 7
+    },
+    {
+      "qid": "E11",
+      "party": "employee",
+      "title": "Probation with easier termination",
+      "claim_basis": "No general statute fixes probation terms for most private-sector office employees; the contract and any applicable state Shops and Establishments Act govern, and probation terms are generally enforced as written.",
+      "claim_effect": "The employer can usually rely on the clause as written.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L20"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Drafted by the agent with no retrieved source; the state Shops and Establishments Act position is unknown.",
+      "reviewer": "K.V.",
+      "decision": "changed",
+      "corrected_basis": "Probation and termination are governed by the appointment terms, subject to applicable law. The employer cannot be assumed to have unrestricted power to terminate solely because the employee is on probation. Under Section 39(1) of the Karnataka Shops and Commercial Establishments Act, 1961, an employee covered by the Act who has completed at least six months of continuous service generally cannot be removed or dismissed without reasonable cause and one month's prior notice or pay in lieu. The proviso excludes notice/pay where misconduct is proved at an enquiry held for that purpose. Section 39(7) preserves longer notice or more favourable benefits under another law or the contract. The Act contains exemptions, so coverage must be checked under Section 3 and other applicable provisions. The Supreme Court's decision in Sarita Choudhary v. High Court of Madhya Pradesh, 2025 INSC 289, discusses the distinction between a non-punitive probation termination based on suitability and a termination founded on misconduct or stigmatic circumstances; that case concerned judicial officers and is not a direct ruling on every private-sector probation clause. The result depends on the actual clause, employee coverage, service duration, and circumstances.\n\nSources checked: Karnataka Shops and Commercial Establishments Act, 1961, official India Code PDF (Section 39 and Section 3): https://www.indiacode.nic.in/bitstream/123456789/7609/1/8_of_1962_%28e%29.pdf ; Supreme Court of India, Sarita Choudhary v. High Court of Madhya Pradesh, 2025 INSC 289, official judgment: https://api.sci.gov.in/supremecourt/2023/50146/50146_2023_7_1501_59845_Judgement_28-Feb-2025.pdf",
+      "corrected_factor": 0.8,
+      "source_checked": true,
+      "minutes": 16
+    },
+    {
+      "qid": "E12",
+      "party": "employee",
+      "title": "Continuance depends on the employer's opinion of training",
+      "claim_basis": "A contractual condition; no statute regulates training-linked confirmation for most private-sector office employees. Terms that are grossly one-sided can be challenged as against public policy (Indian Contract Act s.23, carried over from Phase 2).",
+      "claim_effect": "Enforceable as written in most cases; an arbitrary decision can be challenged only on narrow grounds.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L12",
+        "L21"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Drafted by the agent; s.23 is carried over, nothing retrieved for training-linked confirmation.",
+      "reviewer": "K.V.",
+      "decision": "changed",
+      "corrected_basis": "A training-linked confirmation condition is primarily governed by the employment contract and any applicable statutory standing orders. Indian Contract Act, 1872, s.23 does not make a clause invalid merely because the employer assesses training or confirmation; it voids agreements whose object or consideration is unlawful, including where opposed to public policy. The Industrial Relations Code, 2020, ss.2(zr) and 28(1), read with First Schedule item 1, provides for standing orders covering classification of workers including probationers, but Chapter IV applies only to industrial establishments with 300 or more workers and only to persons falling within the Code's definition of 'worker' (which excludes managerial/administrative employees and specified supervisory employees). It is therefore not a universal statutory rule for every private-sector office employee, nor does it by itself establish that employer assessment is arbitrary or unlawful. Enforceability and any challenge depend on the actual wording, covered status, applicable standing orders/service rules, and evidence of arbitrary, discriminatory, mala fide, or otherwise unlawful application. The 0.8 factor is a reviewer assessment, not a statutory formula.",
+      "corrected_factor": 0.8,
+      "source_checked": true,
+      "minutes": 20
+    },
+    {
+      "qid": "E13",
+      "party": "employee",
+      "title": "Transfer or relocation at the employer's discretion",
+      "claim_basis": "Transfer clauses in service contracts are generally enforced as an incident of the job; no statute limits them for most private-sector office employees. The supporting case law has not been retrieved; a reviewer confirms authority and any state Act.",
+      "claim_effect": "The employer can usually transfer the employee; refusing may count as breach.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L20"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Drafted by the agent; no case law on transfer clauses was retrieved.",
+      "reviewer": "K.V.",
+      "decision": "changed",
+      "corrected_basis": "Transfer or relocation may be permitted where the employment contract, applicable service rules or standing orders provide for it, or where transferability can properly be implied from the nature of the employment. The power is not unlimited. A transfer may be challenged if it violates applicable terms or rules, is made in bad faith or as victimisation, or unlawfully changes service conditions. Whether refusal amounts to breach depends on the valid transfer obligation and the circumstances. This corrected basis reflects separate legal research; the original E13 agent finding remains that its supporting case law had not been retrieved.",
+      "corrected_factor": 0.8,
+      "source_checked": true,
+      "minutes": 24
+    },
+    {
+      "qid": "E14",
+      "party": "employee",
+      "title": "Ban on all other work during employment",
+      "claim_basis": "Indian Contract Act 1872, s.27 does not strike down a covenant that operates only during the employment (Niranjan Shankar Golikari v Century Spinning, SC 1967), so a ban during employment is generally enforceable.",
+      "claim_effect": "The employee is bound for as long as the employment lasts.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L01",
+        "L02"
+      ],
+      "agent_verdict": "SUPPORTED",
+      "agent_finding": "Golikari, as reported in several sources, supports enforcement of a covenant that operates during employment.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E15",
+      "party": "employee",
+      "title": "Verification can end the job at any time",
+      "claim_basis": "A contractual condition; no statute regulates verification-linked termination for most private-sector office employees. Unreasonable open-ended terms can be challenged as against public policy (Indian Contract Act s.23, carried over).",
+      "claim_effect": "The employer can usually rely on the clause as written.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L12",
+        "L20"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Drafted by the agent; nothing retrieved on verification-linked termination.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E16",
+      "party": "employee",
+      "title": "Offer can be withdrawn before joining",
+      "claim_basis": "An offer may be revoked before acceptance is communicated (Indian Contract Act s.5; not retrieved, a person confirms it). After acceptance and reliance, the employee may have a claim in damages, so the employer's freedom is narrower than the clause suggests.",
+      "claim_effect": "Withdrawal is easy before acceptance and riskier for the employer after it.",
+      "claim_factor": 0.8,
+      "library_ids": [
+        "L19"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Relies on Contract Act s.5, which was neither retrieved nor in the Phase 2 sheet; the factor 0.8 is the agent's judgment.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E17",
+      "party": "employee",
+      "title": "Broad consent to use and share personal data",
+      "claim_basis": "Digital Personal Data Protection Act 2023, ss.4, 5 and 7(i): processing needs consent with notice or a legitimate use, and processing for the purposes of employment is a legitimate use that is not a blanket licence. The main obligations start on 13 May 2027, so on 20 Nov 2026 the earlier regime still applies.",
+      "claim_effect": "A blanket consent may give the employer less than it appears to once the Act is in force.",
+      "claim_factor": 0.8,
+      "library_ids": [
+        "L10",
+        "L11"
+      ],
+      "agent_verdict": "SUPPORTED_NOT_YET_IN_FORCE",
+      "agent_finding": "DPDP ss.4, 5 and 7(i) are supported by retrieved sources, but the main obligations start on 13 May 2027, so the earlier regime governs on 20 Nov 2026 and was not retrieved.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E18",
+      "party": "employee",
+      "title": "Policy breach can end the job without notice",
+      "claim_basis": "Summary dismissal for misconduct is a matter of contract and, for some employees, the labour codes or a state Act. Whether the Industrial Relations Code applies depends on whether the employee is a worker, which is not established here; a reviewer confirms.",
+      "claim_effect": "The employer can usually rely on the clause for serious misconduct; other breaches are open to challenge.",
+      "claim_factor": 0.8,
+      "library_ids": [
+        "L08",
+        "L20"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Drafted by the agent; worker status under the IR Code and the state Act are not established.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "E19",
+      "party": "employee",
+      "title": "Offer lapses if not accepted or joined by a date",
+      "claim_basis": "A contractual term. An offer ordinarily lapses on its stated conditions; no statute regulates the length of the acceptance window.",
+      "claim_effect": "Missing the date ends the offer.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L20"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Drafted by the agent; a contractual term with nothing to retrieve.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R01",
+      "party": "employer",
+      "title": "Relies on a post-employment restraint",
+      "claim_basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980).",
+      "claim_effect": "The employer may be relying on a restraint a court is unlikely to enforce after employment; confidentiality and IP terms are safer protection.",
+      "claim_factor": 0.8,
+      "library_ids": [
+        "L01",
+        "L03"
+      ],
+      "agent_verdict": "SUPPORTED",
+      "agent_finding": "Same authority as E01, seen from the employer's side.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R02",
+      "party": "employer",
+      "title": "Confidentiality duty is missing",
+      "claim_basis": "No dedicated trade-secret statute in India; protection of business information rests on contract and equity, so an express confidentiality clause matters.",
+      "claim_effect": "Without an express clause the employer relies on weaker implied duties.",
+      "claim_factor": 1.0,
+      "library_ids": [],
+      "agent_verdict": "ABSENCE_CLAIM",
+      "agent_finding": "The basis says there is no dedicated trade-secret statute; a person confirms.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R03",
+      "party": "employer",
+      "title": "Intellectual property assignment is missing",
+      "claim_basis": "Copyright Act 1957, s.17(c) gives the employer first ownership of works made in the course of employment under a contract of service, but patents and works outside a contract of service need an express written assignment (s.19: writing, and period and territory default to five years and India if unstated).",
+      "claim_effect": "Without an express assignment the employer may not own what a contractor or non-standard employee creates.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L17"
+      ],
+      "agent_verdict": "CARRIED_OVER",
+      "agent_finding": "Copyright Act s.17(c) not re-retrieved.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R04",
+      "party": "employer",
+      "title": "Employee can leave on very short notice",
+      "claim_basis": "No statute sets the employee's notice period for most private-sector roles; the contract governs. The 30-day threshold in this question is a project parameter and can be changed. Update 2026-11-20: same as E04.",
+      "claim_effect": "Short notice leaves little time to hand over work or hire a replacement.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L08",
+        "L20"
+      ],
+      "agent_verdict": "UPDATED",
+      "agent_finding": "Same update as E04.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R05",
+      "party": "employer",
+      "title": "Bond is missing its amount or period",
+      "claim_basis": "Indian Contract Act 1872, s.74: a named sum is the ceiling on compensation and courts require it to be a reasonable pre-estimate; a bond that names no amount or period invites challenge.",
+      "claim_effect": "A vague bond is harder to enforce.",
+      "claim_factor": 0.7,
+      "library_ids": [
+        "L15"
+      ],
+      "agent_verdict": "CARRIED_OVER",
+      "agent_finding": "Contract Act s.74 not re-retrieved.",
+      "reviewer": "K.V.",
+      "decision": "changed",
+      "corrected_basis": "Section 74 applies where a sum is named as payable on breach or the contract contains a stipulation by way of penalty. It permits reasonable compensation not exceeding the named sum or penalty. Where the bond names no amount and contains no other relevant penalty stipulation, Section 74’s named-sum ceiling does not directly apply; a compensation claim for breach generally falls to be assessed under Section 73, based on loss caused by the breach and the applicable rules on remoteness and mitigation. If the bond period is unclear, Section 29 may be relevant only if the term is uncertain and cannot be made certain from the contract or context. A vague or incomplete bond may therefore be harder to enforce, but it is not automatically invalid in every case. This review reflects the reviewer’s source-check confirmation and supplementary legal research.",
+      "corrected_factor": 0.7,
+      "source_checked": true,
+      "minutes": 20
+    },
+    {
+      "qid": "R06",
+      "party": "employer",
+      "title": "Employer's right to end the job is restricted",
+      "claim_basis": "No statute is needed to restrict termination in a private contract; the term itself creates the restriction. Statutory protections for workmen under labour law are separate. Update 2026-11-20: same as E04.",
+      "claim_effect": "The employer may be unable to exit quickly if performance or business needs change.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L08"
+      ],
+      "agent_verdict": "UPDATED",
+      "agent_finding": "Same update as E04.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R07",
+      "party": "employer",
+      "title": "No governing law or dispute clause",
+      "claim_basis": "Indian Contract Act 1872, s.28 and the Arbitration and Conciliation Act 1996: an express forum or arbitration clause avoids uncertainty about where a dispute is heard.",
+      "claim_effect": "Without a clause the usual rules on territorial jurisdiction decide, which is less predictable.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L13",
+        "L18"
+      ],
+      "agent_verdict": "CARRIED_OVER",
+      "agent_finding": "Contract Act s.28 and the Arbitration Act not re-retrieved.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R08",
+      "party": "employer",
+      "title": "No return-of-property clause",
+      "claim_basis": "No statute is needed; an express clause makes the duty clear and supports a claim if property is kept.",
+      "claim_effect": "Without an express clause the employer must rely on general law to recover property.",
+      "claim_factor": 1.0,
+      "library_ids": [],
+      "agent_verdict": "ABSENCE_CLAIM",
+      "agent_finding": "The basis says no statute is needed; a person confirms.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R09",
+      "party": "employer",
+      "title": "Employer has no right to transfer the employee",
+      "claim_basis": "Transfer is generally treated as an incident of service only when the contract allows it or the post is transferable; without an express clause the employer may have to rely on implied terms. Authority not retrieved; a reviewer confirms.",
+      "claim_effect": "Without a clause, transferring the employee may need the employee's agreement.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L20"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Drafted by the agent; no authority retrieved.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R10",
+      "party": "employer",
+      "title": "Employer has no restriction on other work",
+      "claim_basis": "Indian Contract Act 1872, s.27 does not strike down a covenant operating only during the employment (Golikari, SC 1967), so an express clause is enforceable and worth having.",
+      "claim_effect": "Without a clause the employer relies on weaker implied duties of fidelity.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L01",
+        "L02"
+      ],
+      "agent_verdict": "SUPPORTED",
+      "agent_finding": "Same authority as E14, seen from the employer's side.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R11",
+      "party": "employer",
+      "title": "Employer has no verification or withdrawal conditions",
+      "claim_basis": "A contractual protection; without an express condition the employer has no clear right to withdraw or terminate on a failed check.",
+      "claim_effect": "Without the clause, ending the job after a failed check may be disputed.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L20"
+      ],
+      "agent_verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "agent_finding": "Drafted by the agent; nothing retrieved.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    },
+    {
+      "qid": "R12",
+      "party": "employer",
+      "title": "Employer has no personal data clause",
+      "claim_basis": "Digital Personal Data Protection Act 2023, ss.4, 5 and 7(i): notice and a lawful basis are needed. The main obligations and penalties start on 13 May 2027, so an employer drafting letters now needs a notice or clause ready for that date.",
+      "claim_effect": "After the main provisions start, processing without notice or a lawful basis exposes the employer to penalties.",
+      "claim_factor": 1.0,
+      "library_ids": [
+        "L10",
+        "L11"
+      ],
+      "agent_verdict": "SUPPORTED_NOT_YET_IN_FORCE",
+      "agent_finding": "Same as E17; penalties and notice duties start on 13 May 2027.",
+      "reviewer": null,
+      "decision": null,
+      "corrected_basis": null,
+      "corrected_factor": null,
+      "source_checked": null,
+      "minutes": null
+    }
+  ]
+}

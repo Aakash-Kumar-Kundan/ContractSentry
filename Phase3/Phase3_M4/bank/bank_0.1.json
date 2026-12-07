@@ -1,0 +1,3842 @@
+{
+ "bank_id": "offer_letter",
+ "doc_type": "offer_letter",
+ "version": "0.1",
+ "frozen": true,
+ "bank_hash": "a7e27eb2ff0ea5da",
+ "human_review_complete": false,
+ "review_status": "Drafted, rated and legally pre-checked by model agents only (Claude, 2026-11-20). No person has reviewed any legal basis, hierarchy score or question. Frozen so that labels and results tie to one version; the freeze is not a review.",
+ "clause_types": [
+  "acceptance_and_joining_deadline",
+  "background_verification_and_documents",
+  "code_of_conduct",
+  "conditions_precedent_and_offer_withdrawal",
+  "confidentiality_and_ip",
+  "data_privacy_consent",
+  "general_terms_and_governing_law",
+  "non_solicitation_and_non_compete",
+  "notice_period_and_termination",
+  "other",
+  "outside_employment",
+  "probation_training_and_confirmation",
+  "relocation_and_transfer",
+  "service_agreement_bond_and_cost_recovery"
+ ],
+ "questions": [
+  {
+   "id": "E01",
+   "title": "Post-employment non-compete",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "non_solicitation_and_non_compete",
+   "instructions": "Does this text restrict the employee from working for a competitor or starting a competing business AFTER the employment has ended?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the restriction continues after the employment ends",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, the restriction applies only while the employee is still employed",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address competing with the employer",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "restraint_months",
+     "type": "duration",
+     "description": "length of the post-employment restriction",
+     "unit": "months"
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade  is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980).",
+    "effect": "A post-employment restraint is likely unenforceable, so the practical exposure is lower than the text suggests, but the clause can still deter job changes.",
+    "factor": 0.4,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L01",
+     "L02",
+     "L03",
+     "L04"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "SUPPORTED",
+      "library_ids": [
+       "L01",
+       "L02",
+       "L03",
+       "L04"
+      ],
+      "finding": "Sources agree that a post-employment restraint is void under s.27 and a covenant during employment is not; factor 0.4 reflects likely unenforceability. One secondary summary of Krishan Murgai says the Court did not rule on s.27 itself, so the reviewer confirms the holding from the judgment (L03).",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "compet",
+    "non-?compete",
+    "similar business",
+    "rival",
+    "restraint of trade"
+   ],
+   "rules": {
+    "A": [
+     "after (the )?(termination|cessation|end|expiry|expiration|separation)",
+     "following (the )?(termination|cessation|end|expiry|separation|leaving)",
+     "post[- ]?(employment|termination)",
+     "(for|of) a period of .{0,40}(after|following)",
+     "(after|upon) (leaving|resignation|exit)",
+     "for (a|the) .{0,30}(after|following) (he|she|the employee|you)"
+    ],
+    "B": [
+     "during (the )?(term|tenure|continuance|period) of (this agreement|employment|his|her|the employment|service)",
+     "while (the employee )?(is |remains |shall remain )?(employed|in (the )?(service|employment))",
+     "during (his|her) employment",
+     "during the employment"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Employee shall not, for a period of 12 months after termination of employment, engage in any business competing with the Company.",
+     "option": "A"
+    },
+    {
+     "text": "Following cessation of service the Employee agrees not to join or assist any competitor of the Company for two years.",
+     "option": "A"
+    },
+    {
+     "text": "During the term of this Agreement the Employee shall not engage in any business that competes with the Company.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall receive a CTC of Rs. 12,00,000 per annum, payable monthly.",
+     "option": "N"
+    }
+   ],
+   "intimation": "This clause tries to stop you working for a competitor for {duration} after you leave. Restraints like this are generally unenforceable in India (Section 27), but get advice before relying on that.",
+   "core": true,
+   "cuad_categories": [
+    "Non-Compete"
+   ],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.8,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 3,
+     "reason": "Bars working for others after leaving: freedom to work. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Bars working for others after leaving: freedom to work. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.4,
+     "reason": "From the legal check: A post-employment restraint is likely unenforceable, so the practical exposure is lower than the text suggests, but the clause can still deter job changes."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 1.0,
+   "tier": 1
+  },
+  {
+   "id": "E02",
+   "title": "Post-employment non-solicitation",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "non_solicitation_and_non_compete",
+   "instructions": "Does this text restrict the employee, AFTER the employment has ended, from soliciting or hiring the employer's customers, clients or employees?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the restriction continues after the employment ends",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, the restriction applies only while the employee is still employed",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address soliciting customers or employees",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "restraint_months",
+     "type": "duration",
+     "description": "",
+     "unit": "months"
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980). Whether narrow non-solicitation covenants survive s.27 after employment is less settled than for non-competes.",
+    "effect": "Likely weaker than a non-compete in practice, but enforceability of narrow covenants is less settled.",
+    "factor": 0.6,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L01",
+     "L03",
+     "L04"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "SUPPORTED_WITH_CAVEAT",
+      "library_ids": [
+       "L01",
+       "L03",
+       "L04"
+      ],
+      "finding": "Several sources treat post-employment non-solicitation like a non-compete (void). Phase 2 rated it 'less settled' with factor 0.6. The reviewer decides whether 0.6 is right or lower.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "solicit",
+    "poach",
+    "entice",
+    "induce",
+    "non-?solicit"
+   ],
+   "rules": {
+    "A": [
+     "after (the )?(termination|cessation|end|expiry|expiration|separation)",
+     "following (the )?(termination|cessation|end|expiry|separation|leaving)",
+     "post[- ]?(employment|termination)",
+     "(for|of) a period of .{0,40}(after|following)",
+     "(after|upon) (leaving|resignation|exit)",
+     "for (a|the) .{0,30}(after|following) (he|she|the employee|you)"
+    ],
+    "B": [
+     "during (the )?(term|tenure|continuance|period) of (this agreement|employment|his|her|the employment|service)",
+     "while (the employee )?(is |remains |shall remain )?(employed|in (the )?(service|employment))",
+     "during (his|her) employment",
+     "during the employment"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Employee shall not, for 12 months after leaving, solicit or hire any employee of the Company.",
+     "option": "A"
+    },
+    {
+     "text": "During the employment the Employee shall not solicit the Company's customers for any competing business.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall be on probation for a period of six months.",
+     "option": "N"
+    }
+   ],
+   "intimation": "This clause stops you from approaching the employer's customers or staff for {duration} after you leave. Narrow clauses of this kind may be enforced more readily than a non-compete; read it closely.",
+   "core": false,
+   "cuad_categories": [
+    "No-Solicit Of Employees",
+    "No-Solicit Of Customers"
+   ],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.5,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "C"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Limits approaching clients or colleagues, not working; continues after exit. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Limits approaching clients or colleagues, not working; continues after exit. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.6,
+     "reason": "From the legal check: Likely weaker than a non-compete in practice, but enforceability of narrow covenants is less settled."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  },
+  {
+   "id": "E03",
+   "title": "Bond or payment for leaving early",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "service_agreement_bond_and_cost_recovery",
+   "instructions": "Must the employee pay money to the employer (a bond, liquidated damages, or repayment of training or joining costs) if the employee leaves before a minimum period of service?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must pay or repay money if they leave early",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, there is no payment for leaving early",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address leaving early",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "amount",
+     "type": "money",
+     "description": "sum payable on leaving early",
+     "unit": "INR"
+    },
+    {
+     "name": "period_months",
+     "type": "duration",
+     "description": "service period it applies to",
+     "unit": "months"
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.74: where a sum is named as payable on breach, the injured party is entitled to reasonable compensation not exceeding that sum; courts can reduce a penal amount. Also s.23 (public policy).",
+    "effect": "Reasonable, proportionate bonds are generally enforceable; an excessive or penal amount may be cut down.",
+    "factor": 0.8,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L15",
+     "L12"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "CARRIED_OVER",
+      "library_ids": [
+       "L15",
+       "L12"
+      ],
+      "finding": "s.74 and s.23 were not re-retrieved in milestone 4; the claim matches the Phase 2 sheet only.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "bond",
+    "liquidated damages",
+    "training cost",
+    "repay",
+    "reimburse",
+    "minimum (period|service)",
+    "lock-?in",
+    "sign-?on",
+    "joining bonus",
+    "recover"
+   ],
+   "rules": {
+    "A": [
+     "shall (pay|repay|reimburse|refund)",
+     "liquidated damages",
+     "recover",
+     "bond"
+    ],
+    "B": [
+     "no (amount|sum|penalty|payment) (shall be|is|will be) (payable|due|recoverable)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "If the Employee resigns within 24 months of joining, the Employee shall pay Rs. 2,00,000 to the Company as liquidated damages towards training costs.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee shall repay the sign-on bonus in full if employment ends before completion of 18 months.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee may resign at any time by giving 30 days notice and no amount shall be payable on resignation.",
+     "option": "B"
+    },
+    {
+     "text": "This Agreement shall be governed by the laws of India.",
+     "option": "N"
+    }
+   ],
+   "intimation": "If you leave within {duration}, this clause says you must pay {amount}. Courts may reduce an excessive amount (Section 74), but the clause can still be enforced if it is reasonable.",
+   "core": true,
+   "cuad_categories": [
+    "Liquidated Damages"
+   ],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.9,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 3,
+     "reason": "A named sum is due on leaving early. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "A named sum is due on leaving early. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.8,
+     "reason": "From the legal check: Reasonable, proportionate bonds are generally enforceable; an excessive or penal amount may be cut down."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 1.0,
+   "tier": 1
+  },
+  {
+   "id": "E04",
+   "title": "Employer can end the job more easily than the employee",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "notice_period_and_termination",
+   "instructions": "Does this text let the employer end the employment on shorter notice, or without notice or cause, than the employee must give?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer can end it on shorter notice or without cause, while the employee must give longer notice",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, both parties have the same notice terms, or the employee has the shorter notice",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ending the employment",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "employer_notice_days",
+     "type": "duration",
+     "description": "",
+     "unit": "days"
+    },
+    {
+     "name": "employee_notice_days",
+     "type": "duration",
+     "description": "",
+     "unit": "days"
+    }
+   ],
+   "legal": {
+    "type": "doctrine",
+    "basis": "No general statute fixes notice for private-sector non-workmen; the contract and any applicable state Shops and Establishments Act or labour code govern. Grossly one-sided terms can be challenged as unconscionable or contrary to public policy (Indian Contract Act s.23). Update 2026-11-20: the Industrial Relations Code 2020, in force from 21 Nov 2025, replaced the Industrial Disputes Act 1947 and the Industrial Employment (Standing Orders) Act 1946 but applies to workers; whether IT staff are workers and which state Shops and Establishments Act applies is not established.",
+    "effect": "No automatic remedy; depends on the contract and the employee's category.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "Basis extended; see the update sentence.",
+    "citations": [
+     "L08",
+     "L20"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "UPDATED",
+      "library_ids": [
+       "L08",
+       "L20"
+      ],
+      "finding": "Basis extended: the Industrial Relations Code replaced the Industrial Disputes Act 1947 and the Standing Orders Act 1946 on 21 Nov 2025, but applies to workers; whether IT staff are workers and which state Act applies are not established.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "terminat",
+    "notice",
+    "resign",
+    "without cause",
+    "in lieu"
+   ],
+   "rules": {
+    "A": [
+     "(company|employer|management).{0,80}without (assigning |giving |any |prior )*(reason|cause|notice)",
+     "immediate(ly)? terminat",
+     "forthwith"
+    ],
+    "B": [
+     "either party",
+     "both parties",
+     "(employee|company|employer) (may|shall).{0,40}(thirty|30|sixty|60|ninety|90) ?(\\(\\d+\\) )?days"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company may terminate this Agreement at any time without assigning any reason or notice, whereas the Employee must give 90 days notice.",
+     "option": "A"
+    },
+    {
+     "text": "Either party may terminate this Agreement by giving 30 days written notice to the other.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall receive a CTC of Rs. 12,00,000 per annum, payable monthly.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The employer can end your job on {employer_notice} but you must give {employee_notice}. Check whether this one-sided notice is acceptable before you sign.",
+   "core": true,
+   "cuad_categories": [
+    "Termination For Convenience"
+   ],
+   "provenance": {
+    "origin": "phase2_updated",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.7,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Unequal notice, but it acts at exit, not after. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Unequal notice, but it acts at exit, not after. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: No automatic remedy; depends on the contract and the employee's category."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E05",
+   "title": "Employer owns all the employee's work",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "confidentiality_and_ip",
+   "instructions": "Does this text give the employer ownership of ALL of the employee's work or inventions, including things created outside working hours or unrelated to the job?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it covers work created outside working hours or unrelated to the employment",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, it covers only work done for the employer or in the course of employment",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ownership of work or inventions",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [],
+   "legal": {
+    "type": "statute",
+    "basis": "Copyright Act 1957, s.17(c): the employer is first owner of a work made in the course of employment under a contract of service, unless agreed otherwise. s.19(5)-(6): if an assignment states no period it is deemed to run five years, and if no territory it is presumed to be India.",
+    "effect": "An assignment reaching beyond the course of employment is broader than the default rule and may be contested.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L17"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "CARRIED_OVER",
+      "library_ids": [
+       "L17"
+      ],
+      "finding": "Copyright Act s.17(c) not re-retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "intellectual property",
+    "invention",
+    "work product",
+    "copyright",
+    "patent",
+    "assign",
+    "ownership",
+    "proprietary rights"
+   ],
+   "rules": {
+    "A": [
+     "whether or not (during|within|in) (working|office|business) hours",
+     "outside (of )?(working|office|business) hours",
+     "unrelated to",
+     "any and all (inventions|works|ideas|creations)"
+    ],
+    "B": [
+     "in the course of (his|her|the|their)? ?(employment|duties|services)",
+     "arising out of (the )?(employment|services)",
+     "in connection with (the )?(employment|services|business of the company)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "All inventions, works and ideas created by the Employee, whether or not during working hours and whether or not related to the business, shall belong to the Company.",
+     "option": "A"
+    },
+    {
+     "text": "All work product created by the Employee in the course of employment shall be the sole property of the Company.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall be on probation for a period of six months.",
+     "option": "N"
+    }
+   ],
+   "intimation": "This clause gives the employer ownership of things you create even outside work. Indian law's default covers only work made in the course of employment; consider asking to narrow it.",
+   "core": true,
+   "cuad_categories": [
+    "Ip Ownership Assignment"
+   ],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.6,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Employer owns the work and keeps owning it after exit. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Employer owns the work and keeps owning it after exit. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: An assignment reaching beyond the course of employment is broader than the default rule and may be contested."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  },
+  {
+   "id": "E06",
+   "title": "Employer can change terms unilaterally",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "general_terms_and_governing_law",
+   "instructions": "Does this text let the employer change the employee's role, pay, location or terms at its sole discretion, without the employee's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer can change them at its sole discretion",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, changes need the employee's agreement or consent",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address changes to the terms",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.62: parties may alter a contract by agreement. A term letting one side vary the contract unilaterally departs from this and can be challenged as unfair.",
+    "effect": "No automatic remedy; depends on the term and the facts.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L14"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "CARRIED_OVER",
+      "library_ids": [
+       "L14"
+      ],
+      "finding": "Contract Act s.62 not re-retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "sole discretion",
+    "at its discretion",
+    "transfer",
+    "amend",
+    "modify",
+    "vary",
+    "revise",
+    "from time to time"
+   ],
+   "rules": {
+    "A": [
+     "sole (and absolute )?discretion",
+     "at (its|the company's|the management's) (sole )?discretion",
+     "without (the )?(employee's )?consent"
+    ],
+    "B": [
+     "mutual(ly)? (agree|consent)",
+     "written (consent|agreement)",
+     "with the (prior )?consent of the employee"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company may amend the Employee's designation, duties, salary structure or place of work at its sole discretion from time to time.",
+     "option": "A"
+    },
+    {
+     "text": "Any change to the terms of this Agreement shall be made only by mutual written agreement.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall report to the Head of Engineering.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The employer can change your role, pay or location without asking you. Ask for changes to need your written consent.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.5,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Terms can shift during the job; limited to the employment. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Terms can shift during the job; limited to the employment. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: No automatic remedy; depends on the term and the facts."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E07",
+   "title": "Withholding or forfeiting pay",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "service_agreement_bond_and_cost_recovery",
+   "instructions": "Does this text let the employer withhold, deduct or forfeit the employee's salary, bonus or dues (for example on resignation or breach)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may withhold, deduct or forfeit pay or dues",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, the text says no such deduction or forfeiture is allowed",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address withholding or forfeiting pay",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "amount",
+     "type": "money",
+     "description": "amount withheld or forfeited, if stated",
+     "unit": "INR"
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Code on Wages 2019, ss.17 to 24: wages must be paid within the s.17 time limits, and no deduction may be made except those the Code authorises (fines, absence, damage or loss, services, advances, loans), with a cap on total deductions in a wage period. A clause letting the employer withhold or forfeit wages beyond these is likely ineffective for wages.",
+    "effect": "For covered employees, unlisted deductions from wages are restricted.",
+    "factor": 0.7,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "Replaced the Payment of Wages Act 1936, s.7, which applied to letters dated before 21 Nov 2025 (the letters in the corpus date from 2019 to 2022). Whether bonus or other non-wage amounts can be forfeited is a separate point for the reviewer.",
+    "citations": [
+     "L05",
+     "L06",
+     "L07"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "UPDATED",
+      "library_ids": [
+       "L05",
+       "L06",
+       "L07"
+      ],
+      "finding": "Basis rewritten: the Code on Wages ss.17 to 24 replaced the Payment of Wages Act 1936 on 21 Nov 2025. The cap on total deductions comes from a secondary source; the reviewer confirms it from the Code. Whether non-wage amounts can be forfeited is a separate point.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "withhold",
+    "deduct",
+    "forfeit",
+    "set-?off",
+    "recover from",
+    "full and final"
+   ],
+   "rules": {
+    "A": [
+     "withhold",
+     "deduct",
+     "forfeit",
+     "set[- ]?off"
+    ],
+    "B": [
+     "no (deduction|forfeiture|set[- ]?off)",
+     "shall not (withhold|deduct|forfeit)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company may deduct from the final settlement any amount it considers due from the Employee and may forfeit unpaid bonus on resignation.",
+     "option": "A"
+    },
+    {
+     "text": "No deduction shall be made from the Employee's salary except as required by law.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee is entitled to 24 days of paid leave per year.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The employer may hold back or deduct pay and dues in the situations this clause describes. For many employees the law limits such deductions; check before you agree.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase2_updated",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.6,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 3,
+     "reason": "Pay withheld or forfeited, including final settlement. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Pay withheld or forfeited, including final settlement. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.7,
+     "reason": "From the legal check: For covered employees, unlisted deductions from wages are restricted."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 1.0,
+   "tier": 1
+  },
+  {
+   "id": "E08",
+   "title": "Uncapped liability or indemnity",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "general_terms_and_governing_law",
+   "instructions": "Must the employee compensate or indemnify the employer for losses without any cap or limit on the amount?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must indemnify or compensate without a stated limit",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, the liability is capped, limited, or only for wilful misconduct",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's liability for losses",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "cap_amount",
+     "type": "money",
+     "description": "liability cap, null if none",
+     "unit": "INR"
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, ss.124-125: a contract of indemnity and the indemnity-holder's rights. Courts may still read an unlimited indemnity against an employee narrowly.",
+    "effect": "An unlimited indemnity can expose an individual to large claims; its enforceability against an employee is fact-dependent.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L16"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "CARRIED_OVER",
+      "library_ids": [
+       "L16"
+      ],
+      "finding": "Contract Act ss.124 to 125 not re-retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "indemnif",
+    "liable",
+    "liability",
+    "damages",
+    "losses",
+    "hold harmless"
+   ],
+   "rules": {
+    "A": [
+     "indemnif",
+     "hold harmless",
+     "any and all (loss|losses|damages|claims)"
+    ],
+    "B": [
+     "limited to",
+     "not exceed",
+     "capped",
+     "wilful (misconduct|default)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Employee shall indemnify and hold harmless the Company against any and all losses, damages and claims arising from the Employee's acts or omissions.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee's total liability under this Agreement shall not exceed the salary received in the preceding 12 months.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall be on probation for a period of six months.",
+     "option": "N"
+    }
+   ],
+   "intimation": "This clause makes you responsible for the employer's losses with no upper limit. Ask for a cap tied to your salary.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.6,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 3,
+     "reason": "Open-ended money liability that outlives the job. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Open-ended money liability that outlives the job. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: An unlimited indemnity can expose an individual to large claims; its enforceability against an employee is fact-dependent."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 1.0,
+   "tier": 1
+  },
+  {
+   "id": "E09",
+   "title": "Confidentiality with no end date",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "confidentiality_and_ip",
+   "instructions": "Does this text make the employee's confidentiality duty last indefinitely or without a stated end date?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the duty is perpetual or has no stated end",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, the duty lasts for a stated limited period",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address confidentiality",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "confidentiality_years",
+     "type": "duration",
+     "description": "how long the duty lasts, null if no end date",
+     "unit": "years"
+    }
+   ],
+   "legal": {
+    "type": "none",
+    "basis": "No statutory limit on duration. Courts enforce reasonable confidentiality duties through contract and equity; there is no dedicated trade-secret statute.",
+    "effect": "A perpetual duty is common and usually enforceable for genuine trade secrets, but wide definitions can be hard to comply with.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "ABSENCE_CLAIM",
+      "library_ids": [],
+      "finding": "The basis says no statute limits confidentiality duration. Retrieval cannot prove an absence; a person confirms.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "confidential",
+    "non-?disclosure",
+    "proprietary information",
+    "trade secret"
+   ],
+   "rules": {
+    "A": [
+     "perpetual",
+     "indefinite",
+     "forever",
+     "survive.{0,40}(termination|expiry|expiration)",
+     "at all times"
+    ],
+    "B": [
+     "(for|period of|term of) (a period of )?\\w+ ?(\\(\\d+\\) )?(years?|months?)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Employee shall keep all Confidential Information secret during and after the employment, without limit in time.",
+     "option": "A"
+    },
+    {
+     "text": "The confidentiality obligations shall continue for a period of three years after the end of employment.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N"
+    }
+   ],
+   "intimation": "Your duty to keep information confidential never ends under this clause. Check what counts as confidential information.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.4,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "C"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "No end date, so the duty continues after exit. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "No end date, so the duty continues after exit. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: A perpetual duty is common and usually enforceable for genuine trade secrets, but wide definitions can be hard to comply with."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  },
+  {
+   "id": "E10",
+   "title": "Foreign law or foreign courts",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "general_terms_and_governing_law",
+   "instructions": "Does this text make a foreign law, or a court outside India, govern disputes under this contract?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, a foreign law or a court outside India applies",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, Indian law or Indian courts apply",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not say which law or court applies",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "governing_law",
+     "type": "text",
+     "description": ""
+    },
+    {
+     "name": "forum",
+     "type": "text",
+     "description": ""
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.28: agreements restraining legal proceedings are void, subject to exceptions such as arbitration. Choice among competent forums is generally upheld, but a foreign forum raises cost and access risk for an Indian employee.",
+    "effect": "A foreign forum is usually upheld between competent courts but is costly for an individual.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L13",
+     "L18"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "CARRIED_OVER",
+      "library_ids": [
+       "L13",
+       "L18"
+      ],
+      "finding": "Contract Act s.28 and the Arbitration Act not re-retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "governed by",
+    "governing law",
+    "jurisdiction",
+    "courts? of",
+    "arbitration",
+    "laws? of"
+   ],
+   "rules": {
+    "A": [
+     "laws? of (the )?(state of |england|singapore|united states|usa|delaware|california|new york|uk|united kingdom|dubai|uae)",
+     "courts? (of|in|at) (london|singapore|new york|delaware|california|dubai)"
+    ],
+    "B": [
+     "laws? of india",
+     "courts? (at|of|in) (bengaluru|bangalore|mumbai|delhi|chennai|hyderabad|pune|kolkata)",
+     "indian"
+    ]
+   },
+   "examples": [
+    {
+     "text": "This Agreement shall be governed by the laws of the State of California and the courts of San Francisco shall have exclusive jurisdiction.",
+     "option": "A"
+    },
+    {
+     "text": "This Agreement shall be governed by the laws of India and the courts at Bengaluru shall have exclusive jurisdiction.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall report to the Head of Engineering.",
+     "option": "N"
+    }
+   ],
+   "intimation": "Disputes under this contract go to {forum}. If that is outside India it could be costly for you to defend or bring a claim.",
+   "core": false,
+   "cuad_categories": [
+    "Governing Law"
+   ],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.4,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Foreign forum raises cost of any later dispute. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Foreign forum raises cost of any later dispute. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: A foreign forum is usually upheld between competent courts but is costly for an individual."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  },
+  {
+   "id": "E11",
+   "title": "Probation with easier termination",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "probation_training_and_confirmation",
+   "instructions": "Does this letter put the employee on probation and let the employer end the employment during probation on shorter notice, without notice, or without giving a reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, there is probation and the employer can end it more easily than after confirmation",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "probation exists but the same notice and reasons apply as after confirmation",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter has no probation period",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A. A probation above 6 months (the longest in the development letters is 180 days) is reported as a flag, not scored.",
+   "extract": [
+    {
+     "name": "probation_months",
+     "type": "duration",
+     "unit": "months",
+     "description": "length of the probation period"
+    },
+    {
+     "name": "notice_during_probation_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "notice the employer must give during probation, 0 if none"
+    }
+   ],
+   "legal": {
+    "type": "none",
+    "basis": "No general statute fixes probation terms for most private-sector office employees; the contract and any applicable state Shops and Establishments Act govern, and probation terms are generally enforced as written.",
+    "effect": "The employer can usually rely on the clause as written.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L20"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L20"
+      ],
+      "finding": "Drafted by the agent with no retrieved source; the state Shops and Establishments Act position is unknown.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "probation",
+    "probationary",
+    "confirmation of (your )?(service|employment)"
+   ],
+   "rules": {
+    "A": [
+     "probation.{0,250}(without (any )?(prior )?notice|shorter notice|at any time|without assigning)",
+     "during (the )?probation.{0,150}terminat"
+    ],
+    "B": [
+     "probation.{0,250}(same notice|notice period of|notice as per)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "During your probation of 6 months the Company may terminate your employment at any time without notice.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "This letter puts you on probation for {probation_months} months and lets the employer end your job with {notice_during_probation_days} days' notice or less during that time. Check what protection you get after confirmation.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "C"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Easier dismissal while on probation only. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Easier dismissal while on probation only. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: The employer can usually rely on the clause as written."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E12",
+   "title": "Continuance depends on the employer's opinion of training",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "probation_training_and_confirmation",
+   "instructions": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it depends on the employer's opinion or on a standard that is not stated",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "yes, but against stated objective criteria such as a minimum assessment score",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not make continuance or confirmation depend on training",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A.",
+   "extract": [
+    {
+     "name": "training_months",
+     "type": "duration",
+     "unit": "months",
+     "description": "length of the training period"
+    },
+    {
+     "name": "standard_stated",
+     "type": "boolean",
+     "description": "true if an objective standard is given"
+    }
+   ],
+   "legal": {
+    "type": "none",
+    "basis": "A contractual condition; no statute regulates training-linked confirmation for most private-sector office employees. Terms that are grossly one-sided can be challenged as against public policy (Indian Contract Act s.23, carried over from Phase 2).",
+    "effect": "Enforceable as written in most cases; an arbitrary decision can be challenged only on narrow grounds.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L12",
+     "L20"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L12",
+       "L20"
+      ],
+      "finding": "Drafted by the agent; s.23 is carried over, nothing retrieved for training-linked confirmation.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "training",
+    "assess(ment)?",
+    "continuance",
+    "confirmation",
+    "performance"
+   ],
+   "rules": {
+    "A": [
+     "(continuance|confirmation).{0,200}(in its opinion|sole discretion|its discretion)",
+     "(depending|subject(ed)?) (on|to) your performance.{0,80}(opinion|discretion)"
+    ],
+    "B": [
+     "minimum (score|marks|percentage).{0,120}(assessment|training)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "Capgemini reserves the right to decide the continuance of your training and employment depending on your performance in its opinion.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "Your job after training depends on the employer's own view of your performance, and no standard is stated. Ask what score or result counts as passing.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Job depends on an unstated standard. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Job depends on an unstated standard. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Enforceable as written in most cases; an arbitrary decision can be challenged only on narrow grounds."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E13",
+   "title": "Transfer or relocation at the employer's discretion",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "relocation_and_transfer",
+   "instructions": "Can the employer transfer or relocate the employee to another location, department or group company at its own discretion, without the employee's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at the employer's discretion, to any location, without the employee's consent",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "only with the employee's consent, or only to named locations",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A.",
+   "extract": [
+    {
+     "name": "notice_before_transfer_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "notice given before a transfer, null if not stated"
+    }
+   ],
+   "legal": {
+    "type": "doctrine",
+    "basis": "Transfer clauses in service contracts are generally enforced as an incident of the job; no statute limits them for most private-sector office employees. The supporting case law has not been retrieved; a reviewer confirms authority and any state Act.",
+    "effect": "The employer can usually transfer the employee; refusing may count as breach.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L20"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L20"
+      ],
+      "finding": "Drafted by the agent; no case law on transfer clauses was retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "transfer(red)?",
+    "relocat",
+    "any (other )?(location|office|branch)",
+    "place of (work|posting)"
+   ],
+   "rules": {
+    "A": [
+     "(transfer|relocate|post).{0,120}(any (other )?(location|office|branch)|at its (sole )?discretion|without (your )?consent)"
+    ],
+    "B": [
+     "(with|subject to) (your )?(prior )?consent"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company may transfer you to any of its offices or group companies in India or abroad at its discretion.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The employer can move you to any location without your consent. Ask about relocation support and what happens if you decline.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "C"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Can be moved without consent; ends with the job. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Can be moved without consent; ends with the job. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: The employer can usually transfer the employee; refusing may count as breach."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E14",
+   "title": "Ban on all other work during employment",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "outside_employment",
+   "instructions": "Does this letter bar the employee from any other paid work, business or public office during the employment, even work that does not compete with the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, all other work is barred, including work that does not compete",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "only work that conflicts with the employer's interests is barred, or other work is allowed with written permission",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address other work during employment",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A.",
+   "extract": [],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.27 does not strike down a covenant that operates only during the employment (Niranjan Shankar Golikari v Century Spinning, SC 1967), so a ban during employment is generally enforceable.",
+    "effect": "The employee is bound for as long as the employment lasts.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L01",
+     "L02"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "SUPPORTED",
+      "library_ids": [
+       "L01",
+       "L02"
+      ],
+      "finding": "Golikari, as reported in several sources, supports enforcement of a covenant that operates during employment.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "other (employment|occupation|business)",
+    "alternative (employment|occupation)",
+    "moonlight",
+    "outside (employment|work)",
+    "part[- ]time"
+   ],
+   "rules": {
+    "A": [
+     "not (be )?(permitted|allowed|engage).{0,80}(any )?other (employment|business|occupation|office)"
+    ],
+    "B": [
+     "(without|except with) (the )?(prior )?(written )?(consent|permission|approval)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "You shall not undertake any other employment, business or honorary office during your service.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "You cannot take any other paid work or business while employed here, even unrelated work. Ask whether written permission is possible.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Bars other work, but only while employed. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Bars other work, but only while employed. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: The employee is bound for as long as the employment lasts."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E15",
+   "title": "Verification can end the job at any time",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "background_verification_and_documents",
+   "instructions": "Can the employer withdraw the offer or end the employment if background, reference, education or medical verification is unsatisfactory, including after the employee has joined and with no time limit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at any time, including after joining, with no time limit or stated standard",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "only before joining, or within a stated period after joining",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A.",
+   "extract": [
+    {
+     "name": "verification_period_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "period after joining within which verification must finish, null if none"
+    }
+   ],
+   "legal": {
+    "type": "none",
+    "basis": "A contractual condition; no statute regulates verification-linked termination for most private-sector office employees. Unreasonable open-ended terms can be challenged as against public policy (Indian Contract Act s.23, carried over).",
+    "effect": "The employer can usually rely on the clause as written.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L12",
+     "L20"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L12",
+       "L20"
+      ],
+      "finding": "Drafted by the agent; nothing retrieved on verification-linked termination.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "background (check|verification|screening)",
+    "reference check",
+    "verification",
+    "medical (examination|fitness)"
+   ],
+   "rules": {
+    "A": [
+     "(verification|background check|reference check).{0,200}(at any time|after (you )?join|any stage)"
+    ],
+    "B": [
+     "(verification|background check).{0,120}(prior to|before) (you )?join"
+    ]
+   },
+   "examples": [
+    {
+     "text": "This appointment is subject to satisfactory verification, and the Company may terminate your employment at any stage if it is not.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "Your job can be ended at any time if a background check turns up a problem, even long after you join. Ask when verification will finish.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Job at risk at any time after a failed check. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Job at risk at any time after a failed check. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: The employer can usually rely on the clause as written."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E16",
+   "title": "Offer can be withdrawn before joining",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "conditions_precedent_and_offer_withdrawal",
+   "instructions": "Can the employer withdraw or cancel the offer before joining at its own discretion or on broad grounds (business needs, documents, marks), without any liability to the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at its discretion or on broad grounds, with no liability",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "only on stated objective conditions such as a minimum academic score or a clean verification",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address withdrawal of the offer",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A.",
+   "extract": [],
+   "legal": {
+    "type": "doctrine",
+    "basis": "An offer may be revoked before acceptance is communicated (Indian Contract Act s.5; not retrieved, a person confirms it). After acceptance and reliance, the employee may have a claim in damages, so the employer's freedom is narrower than the clause suggests.",
+    "effect": "Withdrawal is easy before acceptance and riskier for the employer after it.",
+    "factor": 0.8,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L19"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L19"
+      ],
+      "finding": "Relies on Contract Act s.5, which was neither retrieved nor in the Phase 2 sheet; the factor 0.8 is the agent's judgment.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "withdraw",
+    "cancel(l)?ed",
+    "revoke",
+    "right to (withdraw|cancel)",
+    "offer (stands|shall be) (void|withdrawn)"
+   ],
+   "rules": {
+    "A": [
+     "(right to|may) (withdraw|cancel|revoke).{0,150}(offer|appointment).{0,120}(any (time|reason)|discretion|without)"
+    ],
+    "B": [
+     "(provided|subject to|conditional (up)?on).{0,120}(marks|percentage|aggregate|verification)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company reserves the right to withdraw this offer at any time prior to your joining without assigning any reason.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The employer can cancel this offer before you join without giving a reason. Avoid resigning from another job until the offer is unconditional.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Offer can vanish before joining. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Offer can vanish before joining. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.8,
+     "reason": "From the legal check: Withdrawal is easy before acceptance and riskier for the employer after it."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E17",
+   "title": "Broad consent to use and share personal data",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "data_privacy_consent",
+   "instructions": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, broadly: any purpose, third parties or other countries, not limited to the employment",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "limited to employment purposes and stated recipients",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A.",
+   "extract": [],
+   "legal": {
+    "type": "statute",
+    "basis": "Digital Personal Data Protection Act 2023, ss.4, 5 and 7(i): processing needs consent with notice or a legitimate use, and processing for the purposes of employment is a legitimate use that is not a blanket licence. The main obligations start on 13 May 2027, so on 20 Nov 2026 the earlier regime still applies.",
+    "effect": "A blanket consent may give the employer less than it appears to once the Act is in force.",
+    "factor": 0.8,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "Until the DPDP provisions start, the IT Act and the SPDI Rules 2011 are understood to apply; not retrieved here.",
+    "citations": [
+     "L10",
+     "L11"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "SUPPORTED_NOT_YET_IN_FORCE",
+      "library_ids": [
+       "L10",
+       "L11"
+      ],
+      "finding": "DPDP ss.4, 5 and 7(i) are supported by retrieved sources, but the main obligations start on 13 May 2027, so the earlier regime governs on 20 Nov 2026 and was not retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "personal data",
+    "personal information",
+    "data privacy",
+    "consent.{0,40}(data|information)",
+    "process(ing)? of (your )?(personal )?data"
+   ],
+   "rules": {
+    "A": [
+     "(consent|agree).{0,120}(personal (data|information)).{0,200}(third part(y|ies)|affiliates|group compan|outside india|overseas|any purpose)"
+    ],
+    "B": [
+     "(solely|only|exclusively).{0,60}(employment|recruitment).{0,40}purposes?"
+    ]
+   },
+   "examples": [
+    {
+     "text": "You consent to the collection, use and transfer of your personal data to group companies and third parties in any country for business purposes.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "You are agreeing to broad use and sharing of your personal data. Ask which purposes and which recipients are covered.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Data already shared stays shared after exit. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Data already shared stays shared after exit. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.8,
+     "reason": "From the legal check: A blanket consent may give the employer less than it appears to once the Act is in force."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  },
+  {
+   "id": "E18",
+   "title": "Policy breach can end the job without notice",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "code_of_conduct",
+   "instructions": "Does this letter say that breaching a code of conduct or a company policy can lead to termination without notice, or without an inquiry?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, termination without notice or without an inquiry",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "termination only after notice, an inquiry or a stated procedure",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address breach of conduct or policy",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A.",
+   "extract": [],
+   "legal": {
+    "type": "doctrine",
+    "basis": "Summary dismissal for misconduct is a matter of contract and, for some employees, the labour codes or a state Act. Whether the Industrial Relations Code applies depends on whether the employee is a worker, which is not established here; a reviewer confirms.",
+    "effect": "The employer can usually rely on the clause for serious misconduct; other breaches are open to challenge.",
+    "factor": 0.8,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L08",
+     "L20"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L08",
+       "L20"
+      ],
+      "finding": "Drafted by the agent; worker status under the IR Code and the state Act are not established.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "code of conduct",
+    "misconduct",
+    "violation of (any )?(policy|policies)",
+    "breach of (any )?(policy|policies|code)",
+    "summar(y|ily) (dismiss|terminat)"
+   ],
+   "rules": {
+    "A": [
+     "(breach|violation|misconduct).{0,200}(terminat|dismiss).{0,120}(without (any )?(prior )?(notice|inquiry|enquiry|compensation))"
+    ],
+    "B": [
+     "(after|following).{0,60}(inquiry|enquiry|notice|opportunity)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "Any violation of the Code of Conduct may result in immediate termination of your services without notice.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "A breach of company policy can end your job without notice. Ask for the code of conduct before you accept.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Dismissal without notice for policy breach. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Dismissal without notice for policy breach. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.8,
+     "reason": "From the legal check: The employer can usually rely on the clause for serious misconduct; other breaches are open to challenge."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "E19",
+   "title": "Offer lapses if not accepted or joined by a date",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "acceptance_and_joining_deadline",
+   "instructions": "Does this letter say the offer lapses or is cancelled automatically if the employee does not accept, register or join by a stated date?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the offer lapses automatically if the date is missed",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "a date is stated but the employer must give notice or may extend it",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter states no such date",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if option A. A deadline under 7 days is reported as a flag, not scored.",
+   "extract": [
+    {
+     "name": "deadline_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "days allowed, counted from the letter"
+    }
+   ],
+   "legal": {
+    "type": "none",
+    "basis": "A contractual term. An offer ordinarily lapses on its stated conditions; no statute regulates the length of the acceptance window.",
+    "effect": "Missing the date ends the offer.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L20"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L20"
+      ],
+      "finding": "Drafted by the agent; a contractual term with nothing to retrieve.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "within .{0,20}days",
+    "stands (cancelled|withdrawn)",
+    "automatically",
+    "register your credentials",
+    "last date",
+    "accept this offer"
+   ],
+   "rules": {
+    "A": [
+     "(within|before|on or before).{0,60}(days|date).{0,200}(stands (automatically )?(cancel|withdraw)|lapse|void)"
+    ],
+    "B": [
+     "(may|will).{0,40}(extend|grant).{0,40}(time|period)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "If you do not register your credentials within seven days of this letter, the offer automatically stands cancelled.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "You must act by {deadline_days} days from this letter or the offer is cancelled. Note the date now.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 1,
+     "reason": "A date to meet; paperwork-level. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "A date to meet; paperwork-level. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Missing the date ends the offer."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.25,
+   "tier": 3
+  },
+  {
+   "id": "R01",
+   "title": "Relies on a post-employment restraint",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "non_solicitation_and_non_compete",
+   "instructions": "Does this text restrict the employee, AFTER the employment has ended, from competing or from soliciting the employer's customers or staff?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the restriction continues after the employment ends",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, the restriction applies only while the employee is still employed",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address competing or soliciting",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "restraint_months",
+     "type": "duration",
+     "description": "",
+     "unit": "months"
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980).",
+    "effect": "The employer may be relying on a restraint a court is unlikely to enforce after employment; confidentiality and IP terms are safer protection.",
+    "factor": 0.8,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L01",
+     "L03"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "SUPPORTED",
+      "library_ids": [
+       "L01",
+       "L03"
+      ],
+      "finding": "Same authority as E01, seen from the employer's side.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "compet",
+    "non-?compete",
+    "solicit",
+    "poach",
+    "entice",
+    "restraint of trade"
+   ],
+   "rules": {
+    "A": [
+     "after (the )?(termination|cessation|end|expiry|expiration|separation)",
+     "following (the )?(termination|cessation|end|expiry|separation|leaving)",
+     "post[- ]?(employment|termination)",
+     "(for|of) a period of .{0,40}(after|following)",
+     "(after|upon) (leaving|resignation|exit)",
+     "for (a|the) .{0,30}(after|following) (he|she|the employee|you)"
+    ],
+    "B": [
+     "during (the )?(term|tenure|continuance|period) of (this agreement|employment|his|her|the employment|service)",
+     "while (the employee )?(is |remains |shall remain )?(employed|in (the )?(service|employment))",
+     "during (his|her) employment",
+     "during the employment"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Employee shall not, for a period of 12 months after termination of employment, engage in any business competing with the Company.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee shall not, for 12 months after leaving, solicit any customer of the Company.",
+     "option": "A"
+    },
+    {
+     "text": "During the term of this Agreement the Employee shall not engage in any business that competes with the Company.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall be on probation for a period of six months.",
+     "option": "N"
+    }
+   ],
+   "intimation": "This restriction on what the employee may do after leaving is likely unenforceable in India (Section 27). Do not rely on it alone; strengthen confidentiality and IP terms.",
+   "core": true,
+   "cuad_categories": [
+    "Non-Compete",
+    "No-Solicit Of Employees",
+    "No-Solicit Of Customers"
+   ],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.8,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Employer relies on a clause that is likely void after exit. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Employer relies on a clause that is likely void after exit. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.8,
+     "reason": "From the legal check: The employer may be relying on a restraint a court is unlikely to enforce after employment; confidentiality and IP terms are safer protection."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  },
+  {
+   "id": "R02",
+   "title": "Confidentiality duty is missing",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "confidentiality_and_ip",
+   "instructions": "Does this text impose a duty of confidentiality on the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must keep information confidential",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address confidentiality",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "extract": [],
+   "legal": {
+    "type": "none",
+    "basis": "No dedicated trade-secret statute in India; protection of business information rests on contract and equity, so an express confidentiality clause matters.",
+    "effect": "Without an express clause the employer relies on weaker implied duties.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "ABSENCE_CLAIM",
+      "library_ids": [],
+      "finding": "The basis says there is no dedicated trade-secret statute; a person confirms.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "confidential",
+    "non-?disclosure",
+    "proprietary information",
+    "trade secret"
+   ],
+   "rules": {
+    "A": [
+     "confidential",
+     "non-?disclosure",
+     "not disclose",
+     "trade secret",
+     "proprietary information"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Employee shall not disclose any Confidential Information of the Company to any third party.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The contract has no confidentiality clause. Add one to protect business information.",
+   "core": true,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.8,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 3,
+     "reason": "Business information unprotected, loss can be large. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Business information unprotected, loss can be large. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Without an express clause the employer relies on weaker implied duties."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 1.0,
+   "tier": 1
+  },
+  {
+   "id": "R03",
+   "title": "Intellectual property assignment is missing",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "confidentiality_and_ip",
+   "instructions": "Does this text assign to the employer the intellectual property that the employee creates for the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, work the employee creates for the employer belongs to the employer",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ownership of work or inventions",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "extract": [],
+   "legal": {
+    "type": "statute",
+    "basis": "Copyright Act 1957, s.17(c) gives the employer first ownership of works made in the course of employment under a contract of service, but patents and works outside a contract of service need an express written assignment (s.19: writing, and period and territory default to five years and India if unstated).",
+    "effect": "Without an express assignment the employer may not own what a contractor or non-standard employee creates.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L17"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "CARRIED_OVER",
+      "library_ids": [
+       "L17"
+      ],
+      "finding": "Copyright Act s.17(c) not re-retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "intellectual property",
+    "invention",
+    "work product",
+    "copyright",
+    "patent",
+    "assign",
+    "ownership",
+    "proprietary rights"
+   ],
+   "rules": {
+    "A": [
+     "(assign|vest|belong|property of|owned by).{0,80}(company|employer)",
+     "(company|employer).{0,40}(shall (own|be the owner)|sole (and exclusive )?(property|owner))"
+    ]
+   },
+   "examples": [
+    {
+     "text": "All work product created by the Employee in the course of employment shall be the sole property of the Company.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee shall be on probation for a period of six months.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The contract does not say who owns what the employee creates. Add an express written IP assignment, stating period and territory.",
+   "core": true,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.8,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 3,
+     "reason": "Employer may not own the employee's work. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Employer may not own the employee's work. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Without an express assignment the employer may not own what a contractor or non-standard employee creates."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 1.0,
+   "tier": 1
+  },
+  {
+   "id": "R04",
+   "title": "Employee can leave on very short notice",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "notice_period_and_termination",
+   "instructions": "Does this text let the employee leave on less than 30 days' notice, or without notice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, notice shorter than 30 days, or none",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, the notice is 30 days or longer",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's notice",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "employee_notice_days",
+     "type": "duration",
+     "description": "",
+     "unit": "days"
+    }
+   ],
+   "legal": {
+    "type": "none",
+    "basis": "No statute sets the employee's notice period for most private-sector roles; the contract governs. The 30-day threshold in this question is a project parameter and can be changed. Update 2026-11-20: same as E04.",
+    "effect": "Short notice leaves little time to hand over work or hire a replacement.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "Basis extended; see the update sentence.",
+    "citations": [
+     "L08",
+     "L20"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "UPDATED",
+      "library_ids": [
+       "L08",
+       "L20"
+      ],
+      "finding": "Same update as E04.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "notice",
+    "resign",
+    "terminat",
+    "leave"
+   ],
+   "rules": {
+    "A": [
+     "(seven|7|fifteen|15|ten|10|fourteen|14) ?(\\(\\d+\\) )?days?",
+     "immediate",
+     "forthwith",
+     "without (any )?notice"
+    ],
+    "B": [
+     "(thirty|30|sixty|60|ninety|90|forty[- ]five|45) ?(\\(\\d+\\) )?days?",
+     "(one|two|three|1|2|3) ?(\\(\\d\\) )?months?"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Employee may resign by giving 7 days written notice to the Company.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee shall give the Company not less than 60 days notice of resignation.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall report to the Head of Engineering.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The employee can leave on {employee_notice}. Short notice leaves little time for handover; consider a longer period.",
+   "core": true,
+   "cuad_categories": [
+    "Termination For Convenience"
+   ],
+   "provenance": {
+    "origin": "phase2_updated",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.6,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Employee can leave quickly; operational cost. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Employee can leave quickly; operational cost. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Short notice leaves little time to hand over work or hire a replacement."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "R05",
+   "title": "Bond is missing its amount or period",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "service_agreement_bond_and_cost_recovery",
+   "instructions": "Does this text set a bond or liquidated-damages payment WITHOUT stating both the amount and the minimum service period?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the amount or the period is missing",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, it states both the amount and the period",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not set a bond or a payment for leaving early",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [
+    {
+     "name": "amount",
+     "type": "money",
+     "description": "",
+     "unit": "INR"
+    },
+    {
+     "name": "period_months",
+     "type": "duration",
+     "description": "",
+     "unit": "months"
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.74: a named sum is the ceiling on compensation and courts require it to be a reasonable pre-estimate; a bond that names no amount or period invites challenge.",
+    "effect": "A vague bond is harder to enforce.",
+    "factor": 0.7,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L15"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "CARRIED_OVER",
+      "library_ids": [
+       "L15"
+      ],
+      "finding": "Contract Act s.74 not re-retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "bond",
+    "liquidated damages",
+    "training cost",
+    "repay",
+    "reimburse",
+    "minimum (period|service)",
+    "lock-?in"
+   ],
+   "rules": {
+    "B": [
+     [
+      "(rs\\.?|inr|₹)\\s?[\\d,]+",
+      "\\d+\\s*(\\(\\w+\\))?\\s*(months?|years?)"
+     ]
+    ],
+    "A": [
+     "shall (pay|repay|reimburse|refund)",
+     "liquidated damages",
+     "bond",
+     "recover"
+    ]
+   },
+   "examples": [
+    {
+     "text": "If the Employee leaves early the Employee shall pay the Company the cost of training as determined by the Company.",
+     "option": "A"
+    },
+    {
+     "text": "If the Employee resigns within 24 months of joining, the Employee shall pay Rs. 2,00,000 as liquidated damages.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall be on probation for a period of six months.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The bond clause does not state both an amount and a period, which makes it hard to enforce. Fix it so you can rely on it.",
+   "core": false,
+   "cuad_categories": [
+    "Liquidated Damages"
+   ],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.5,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "C"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Bond may not be recoverable once the employee has left. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Bond may not be recoverable once the employee has left. (rater A)"
+    },
+    "enforceability": {
+     "value": 0.7,
+     "reason": "From the legal check: A vague bond is harder to enforce."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  },
+  {
+   "id": "R06",
+   "title": "Employer's right to end the job is restricted",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "notice_period_and_termination",
+   "instructions": "Does this text restrict the employer's right to end the employment, for example by allowing it only for cause, or only after long notice of 60 days or more?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, termination is only for cause or needs long notice",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "no, the employer can end it on short notice or without cause",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ending the employment",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "risk_rule": "risky if the option marked risky is chosen.",
+   "extract": [],
+   "legal": {
+    "type": "none",
+    "basis": "No statute is needed to restrict termination in a private contract; the term itself creates the restriction. Statutory protections for workmen under labour law are separate. Update 2026-11-20: same as E04.",
+    "effect": "The employer may be unable to exit quickly if performance or business needs change.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "Basis extended; see the update sentence.",
+    "citations": [
+     "L08"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "UPDATED",
+      "library_ids": [
+       "L08"
+      ],
+      "finding": "Same update as E04.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "terminat",
+    "notice",
+    "without cause",
+    "for cause"
+   ],
+   "rules": {
+    "A": [
+     "only (for|on) (cause|the ground)",
+     "for cause only",
+     "(sixty|60|ninety|90) ?(\\(\\d+\\) )?days"
+    ],
+    "B": [
+     "without (assigning |giving )?(any )?(reason|cause)",
+     "(thirty|30|fifteen|15|seven|7) ?(\\(\\d+\\) )?days"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company may terminate the Employee's services only for misconduct proved in a domestic enquiry.",
+     "option": "A"
+    },
+    {
+     "text": "The Company may terminate this Agreement at any time by giving 30 days notice or salary in lieu.",
+     "option": "B"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The employer's ability to end the job is limited by this clause. Check that this fits how the business may need to change.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase2_updated",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.4,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Employer's exit rights are restricted. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Employer's exit rights are restricted. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: The employer may be unable to exit quickly if performance or business needs change."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "R07",
+   "title": "No governing law or dispute clause",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "general_terms_and_governing_law",
+   "instructions": "Does this text say which law governs the contract or how disputes are resolved (courts or arbitration)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it names a governing law, a court or arbitration",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address governing law or disputes",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "extract": [
+    {
+     "name": "governing_law",
+     "type": "text",
+     "description": ""
+    }
+   ],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.28 and the Arbitration and Conciliation Act 1996: an express forum or arbitration clause avoids uncertainty about where a dispute is heard.",
+    "effect": "Without a clause the usual rules on territorial jurisdiction decide, which is less predictable.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L13",
+     "L18"
+    ],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "CARRIED_OVER",
+      "library_ids": [
+       "L13",
+       "L18"
+      ],
+      "finding": "Contract Act s.28 and the Arbitration Act not re-retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "governed by",
+    "governing law",
+    "jurisdiction",
+    "arbitrat",
+    "courts? (at|of|in)"
+   ],
+   "rules": {
+    "A": [
+     "governed by",
+     "governing law",
+     "jurisdiction",
+     "arbitrat",
+     "courts? (at|of|in)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "This Agreement shall be governed by the laws of India and the courts at Bengaluru shall have exclusive jurisdiction.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee shall be on probation for a period of six months.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The contract does not say which law applies or where disputes are heard. Add a governing-law and forum clause.",
+   "core": false,
+   "cuad_categories": [
+    "Governing Law"
+   ],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.5,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "B"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 1,
+     "reason": "Missing forum clause: administrative but matters after exit. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Missing forum clause: administrative but matters after exit. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Without a clause the usual rules on territorial jurisdiction decide, which is less predictable."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 3
+  },
+  {
+   "id": "R08",
+   "title": "No return-of-property clause",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "other",
+   "instructions": "Does this text require the employee to return company property, data or documents when the employment ends?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must return property, data or documents on exit",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "this text does not address returning property or data",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "extract": [],
+   "legal": {
+    "type": "none",
+    "basis": "No statute is needed; an express clause makes the duty clear and supports a claim if property is kept.",
+    "effect": "Without an express clause the employer must rely on general law to recover property.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [],
+    "phase2_review": "User-confirmed (2026-10-18)",
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "ABSENCE_CLAIM",
+      "library_ids": [],
+      "finding": "The basis says no statute is needed; a person confirms.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "return",
+    "property",
+    "laptop",
+    "documents",
+    "hand ?over",
+    "equipment",
+    "assets"
+   ],
+   "rules": {
+    "A": [
+     "return.{0,60}(property|documents|laptop|equipment|assets|data)",
+     "hand ?over"
+    ]
+   },
+   "examples": [
+    {
+     "text": "On the last working day the Employee shall return the laptop, documents and all other property of the Company.",
+     "option": "A"
+    },
+    {
+     "text": "The Employee shall be on probation for a period of six months.",
+     "option": "N"
+    }
+   ],
+   "intimation": "The contract has no clause requiring the return of company property and data on exit. Add one.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase2_reused",
+    "drafted_by": "project team (Phase 2)",
+    "phase2_weight": 0.4,
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "B"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Property may not be recoverable after exit. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "Property may not be recoverable after exit. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Without an express clause the employer must rely on general law to recover property."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  },
+  {
+   "id": "R09",
+   "title": "Employer has no right to transfer the employee",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "relocation_and_transfer",
+   "instructions": "Does this letter give the employer the right to transfer or relocate the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may transfer or relocate the employee",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "extract": [],
+   "legal": {
+    "type": "doctrine",
+    "basis": "Transfer is generally treated as an incident of service only when the contract allows it or the post is transferable; without an express clause the employer may have to rely on implied terms. Authority not retrieved; a reviewer confirms.",
+    "effect": "Without a clause, transferring the employee may need the employee's agreement.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L20"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L20"
+      ],
+      "finding": "Drafted by the agent; no authority retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "transfer(red)?",
+    "relocat",
+    "any (other )?(location|office|branch)"
+   ],
+   "rules": {
+    "A": [
+     "(may|right to|shall be liable to).{0,60}(transfer|relocate)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company may transfer you to any of its offices.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The contract does not say the employee can be transferred. Add a transfer clause if the role may move between sites.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "C"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 1,
+     "reason": "No transfer right; limited effect. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "No transfer right; limited effect. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Without a clause, transferring the employee may need the employee's agreement."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.25,
+   "tier": 3
+  },
+  {
+   "id": "R10",
+   "title": "Employer has no restriction on other work",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "outside_employment",
+   "instructions": "Does this letter restrict the employee from other employment or business during the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, other work is restricted or needs permission",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address other work",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "extract": [],
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.27 does not strike down a covenant operating only during the employment (Golikari, SC 1967), so an express clause is enforceable and worth having.",
+    "effect": "Without a clause the employer relies on weaker implied duties of fidelity.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L01",
+     "L02"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "SUPPORTED",
+      "library_ids": [
+       "L01",
+       "L02"
+      ],
+      "finding": "Same authority as E14, seen from the employer's side.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "other (employment|occupation|business)",
+    "alternative (employment|occupation)",
+    "moonlight"
+   ],
+   "rules": {
+    "A": [
+     "not (be )?(permitted|allowed|engage).{0,80}other (employment|business|occupation)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "You shall not take up any other employment during your service.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The contract does not stop the employee taking other work. Add a clause on outside employment.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "Employee free to take other work while employed. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "Employee free to take other work while employed. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Without a clause the employer relies on weaker implied duties of fidelity."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "R11",
+   "title": "Employer has no verification or withdrawal conditions",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "background_verification_and_documents",
+   "instructions": "Does this letter make the offer or the employment conditional on verification of documents, background or references?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it is conditional on verification",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "extract": [],
+   "legal": {
+    "type": "none",
+    "basis": "A contractual protection; without an express condition the employer has no clear right to withdraw or terminate on a failed check.",
+    "effect": "Without the clause, ending the job after a failed check may be disputed.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L20"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "AGENT_PROPOSED_UNVERIFIED",
+      "library_ids": [
+       "L20"
+      ],
+      "finding": "Drafted by the agent; nothing retrieved.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "verification",
+    "background (check|screening)",
+    "reference check"
+   ],
+   "rules": {
+    "A": [
+     "subject to.{0,60}(verification|background|reference)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "This offer is subject to satisfactory verification of your documents and references.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The contract has no verification condition. Add one so the employer can act if a check fails.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": []
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "No condition to act on a failed check. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 0,
+     "reason": "No condition to act on a failed check. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: Without the clause, ending the job after a failed check may be disputed."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.5,
+   "tier": 2
+  },
+  {
+   "id": "R12",
+   "title": "Employer has no personal data clause",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "data_privacy_consent",
+   "instructions": "Does this letter say how the employee's personal data may be used, or give the employee notice of it or ask for consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it explains or asks consent for the use of personal data",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "extract": [],
+   "legal": {
+    "type": "statute",
+    "basis": "Digital Personal Data Protection Act 2023, ss.4, 5 and 7(i): notice and a lawful basis are needed. The main obligations and penalties start on 13 May 2027, so an employer drafting letters now needs a notice or clause ready for that date.",
+    "effect": "After the main provisions start, processing without notice or a lawful basis exposes the employer to penalties.",
+    "factor": 1.0,
+    "law_as_of": "law in force on 2026-11-20",
+    "predecessor_note": "none",
+    "citations": [
+     "L10",
+     "L11"
+    ],
+    "checks": [
+     {
+      "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+      "verdict": "SUPPORTED_NOT_YET_IN_FORCE",
+      "library_ids": [
+       "L10",
+       "L11"
+      ],
+      "finding": "Same as E17; penalties and notice duties start on 13 May 2027.",
+      "needs_human": true
+     }
+    ],
+    "human_reviewed": false
+   },
+   "keywords": [
+    "personal data",
+    "personal information",
+    "data privacy"
+   ],
+   "rules": {
+    "A": [
+     "(personal (data|information)).{0,200}(process|use|collect|consent)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "Your personal data will be processed in accordance with the Company's Data Privacy Policy.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The contract has no personal data clause. Add a notice or clause before the data protection rules start in May 2027.",
+   "core": false,
+   "cuad_categories": [],
+   "provenance": {
+    "origin": "phase3_new",
+    "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+    "reviewed_by": [
+     "claude agents: hierarchy raters A, B, C (model)",
+     "claude agent: legal pre-checker (model, 2026-11-20)"
+    ],
+    "bank_version": "0.1",
+    "minutes": null,
+    "hierarchy_raters_differed": [
+     "C"
+    ]
+   },
+   "hierarchy": {
+    "severity": {
+     "value": 2,
+     "reason": "No notice or basis for processing data. (rater A)"
+    },
+    "binds_after_exit": {
+     "value": 1,
+     "reason": "No notice or basis for processing data. (rater A)"
+    },
+    "enforceability": {
+     "value": 1.0,
+     "reason": "From the legal check: After the main provisions start, processing without notice or a lawful basis exposes the employer to penalties."
+    },
+    "variability": {
+     "value": null,
+     "reason": "computed from the labels at milestone 7, not judged"
+    }
+   },
+   "weight": 0.75,
+   "tier": 1
+  }
+ ]
+}

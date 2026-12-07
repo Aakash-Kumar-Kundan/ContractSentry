@@ -1,0 +1,216 @@
+{
+ "WARNING": null,
+ "run_id": "check_OL14_lite_k1",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "split": "custom",
+ "letters": [
+  "OL14"
+ ],
+ "questions": 31,
+ "k": 1,
+ "calls": 1,
+ "json_valid_rate": 1.0,
+ "evidence_items": 27,
+ "quote_verbatim_rate": 0.963,
+ "quote_exact_rate": 0.963,
+ "quote_in_other_unit": 0,
+ "quote_fuzzy": 1,
+ "quote_not_found": 0,
+ "values_extracted": 14,
+ "value_parse_rate": 0.8571,
+ "value_in_quote_rate": 0.8571,
+ "value_in_cited_unit_rate": 0.8571,
+ "answers": 31,
+ "agreement_distribution": {
+  "1.0": 31
+ },
+ "review_rate": 0.0968,
+ "review_reasons": {
+  "check_failed:evidence_missing": 2,
+  "check_failed:value_unparseable:notice_during_probation_days": 1
+ },
+ "check_failures": {
+  "evidence_missing": 2,
+  "value_unparseable": 1
+ },
+ "single_run_matches_modal_rate": null,
+ "review_by_read_mode": {
+  "digital": {
+   "answers": 31,
+   "review": 3
+  }
+ },
+ "per_question": {
+  "E01": {
+   "answers": 1,
+   "review": 1,
+   "failures": {
+    "evidence_missing": 1
+   }
+  },
+  "E02": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E03": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E04": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E05": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E06": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E07": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E08": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E09": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E10": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E11": {
+   "answers": 1,
+   "review": 1,
+   "failures": {
+    "value_unparseable": 1
+   }
+  },
+  "E12": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E13": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E14": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E15": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E16": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E17": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E18": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "E19": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R01": {
+   "answers": 1,
+   "review": 1,
+   "failures": {
+    "evidence_missing": 1
+   }
+  },
+  "R02": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R03": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R04": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R05": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R06": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R07": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R08": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R09": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R10": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R11": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  },
+  "R12": {
+   "answers": 1,
+   "review": 0,
+   "failures": {}
+  }
+ },
+ "tokens": {
+  "input": 12936,
+  "output": 3625,
+  "thinking": 0
+ },
+ "latency_seconds_total": 17.9,
+ "cost_usd": null,
+ "cost_note": "set prices_per_million_tokens_usd in config/m5_config.json to get a cost figure",
+ "not_measured": "accuracy: there are no labels until milestone 6"
+}

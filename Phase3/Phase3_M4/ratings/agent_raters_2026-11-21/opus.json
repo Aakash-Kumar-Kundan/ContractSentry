@@ -1,0 +1,194 @@
+{
+ "rater": "claude-opus agent",
+ "human": false,
+ "date": "2026-11-21",
+ "blind": "saw only qid, party, title, instructions and the scale; no files",
+ "rows": [
+  {
+   "qid": "E01",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Restricts freedom to work after leaving; void under Sec 27 but still deters."
+  },
+  {
+   "qid": "E02",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Limits post-exit business and hiring activity, which restricts livelihood."
+  },
+  {
+   "qid": "E03",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Direct money liability triggered by leaving; payment demanded at or after exit."
+  },
+  {
+   "qid": "E04",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Unequal notice terms; costly but bounded by notice pay."
+  },
+  {
+   "qid": "E05",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Takes ownership of personal and outside work; assignment survives exit."
+  },
+  {
+   "qid": "E06",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Pay and role can change without consent, putting money at stake."
+  },
+  {
+   "qid": "E07",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Earned pay or final dues forfeited, often at resignation and full settlement."
+  },
+  {
+   "qid": "E08",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Unlimited financial exposure; indemnity typically survives termination."
+  },
+  {
+   "qid": "E09",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Perpetual duty after exit; burdensome but limited to genuine confidential information."
+  },
+  {
+   "qid": "E10",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Foreign forum raises dispute costs, and disputes usually arise after exit."
+  },
+  {
+   "qid": "E11",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Weaker job security during a limited probation period."
+  },
+  {
+   "qid": "E12",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Subjective confirmation standard; job security depends on employer opinion."
+  },
+  {
+   "qid": "E13",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Unilateral relocation imposes personal cost but still within employment."
+  },
+  {
+   "qid": "E14",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Blocks side income during employment only; common and reasonably enforceable."
+  },
+  {
+   "qid": "E15",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Job can be lost at any time on open-ended verification grounds."
+  },
+  {
+   "qid": "E16",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Candidate may have resigned elsewhere; no compensation if offer is pulled."
+  },
+  {
+   "qid": "E17",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Broad privacy exposure; shared data persists beyond employment."
+  },
+  {
+   "qid": "E18",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Summary dismissal risk without inquiry for vague policy breaches."
+  },
+  {
+   "qid": "E19",
+   "severity_S": 1,
+   "binds_after_exit_E": 0,
+   "reason": "Deadline is procedural; candidate just needs to act in time."
+  },
+  {
+   "qid": "R01",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Post-exit restraint likely void under Sec 27, giving false protection."
+  },
+  {
+   "qid": "R02",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Trade secrets unprotected, especially after the employee leaves."
+  },
+  {
+   "qid": "R03",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Ownership of valuable work product uncertain; employee may claim it post-exit."
+  },
+  {
+   "qid": "R04",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Sudden departure disrupts business, but the cost is bounded."
+  },
+  {
+   "qid": "R05",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Vague bond hard to enforce; recovery fails when employee leaves."
+  },
+  {
+   "qid": "R06",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Limits flexibility to exit poor performers; costly but bounded."
+  },
+  {
+   "qid": "R07",
+   "severity_S": 1,
+   "binds_after_exit_E": 1,
+   "reason": "Paperwork gap; Indian default law applies, but disputes arise post-exit."
+  },
+  {
+   "qid": "R08",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Weaker basis to recover assets and data after the employee leaves."
+  },
+  {
+   "qid": "R09",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Cannot redeploy staff without consent; an operational limitation."
+  },
+  {
+   "qid": "R10",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Moonlighting or conflicts possible during employment; limited harm."
+  },
+  {
+   "qid": "R11",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Harder to withdraw an offer or terminate for fraudulent credentials."
+  },
+  {
+   "qid": "R12",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "DPDP Act non-compliance risk; notice or consent missing for processing."
+  }
+ ]
+}

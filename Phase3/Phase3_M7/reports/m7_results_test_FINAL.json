@@ -1,0 +1,601 @@
+{
+ "set": "test",
+ "final": true,
+ "generated": "2026-11-21 19:25",
+ "inputs": {
+  "answers": "../../Phase3_M5/runs/test_k1_lite/answers.json",
+  "answers_sha": "ef204b5ba5339653",
+  "gold_sha": "9e5903e83fe03061",
+  "bank_hash": "a7e27eb2ff0ea5da"
+ },
+ "PROVISIONAL_LABELS": "Every label was made by model agents (no human annotator). Scoring against these labels measures agreement with the agents, not accuracy, until a human audit says how often they are right.",
+ "pipeline_freeze": {
+  "recorded": true,
+  "matches": true,
+  "mismatches": {}
+ },
+ "letters": 17,
+ "rows_per_arm": 523,
+ "templates": 6,
+ "questions_evaluable": [
+  "E01",
+  "E02",
+  "E03",
+  "E04",
+  "E05",
+  "E06",
+  "E07",
+  "E08",
+  "E09",
+  "E10",
+  "E11",
+  "E12",
+  "E13",
+  "E14",
+  "E15",
+  "E16",
+  "E17",
+  "E18",
+  "E19",
+  "R01",
+  "R02",
+  "R03",
+  "R04",
+  "R05",
+  "R06",
+  "R07",
+  "R08",
+  "R09",
+  "R10",
+  "R11",
+  "R12"
+ ],
+ "questions_not_evaluable": [],
+ "notes": [
+  "arm main_single_run has no answers: not measured (main_single_run needs a temperature-0 run)"
+ ],
+ "metrics_by_arm": {
+  "main": {
+   "rows": 523,
+   "accuracy_evaluable": 0.7782,
+   "rows_evaluable": 523,
+   "accuracy_not_evaluable_questions": null,
+   "rows_not_evaluable": 0,
+   "risky_accuracy_evaluable": 0.8069,
+   "macro_f1_mean_over_evaluable_questions": 0.5485,
+   "macro_f1_per_question": {
+    "E01": 0.4353,
+    "E02": 0.4353,
+    "E03": 0.6364,
+    "E04": 0.4308,
+    "E05": 0.7857,
+    "E06": 0.4725,
+    "E07": 0.4259,
+    "E08": 0.1875,
+    "E09": 0.35,
+    "E10": 0.6559,
+    "E11": 0.3571,
+    "E12": 0.1071,
+    "E13": 0.6364,
+    "E14": 0.6337,
+    "E15": 0.2241,
+    "E16": 0.3829,
+    "E17": 1.0,
+    "E18": 0.3632,
+    "E19": 0.2321,
+    "R01": 0.4139,
+    "R02": 0.6222,
+    "R03": 1.0,
+    "R04": 0.4661,
+    "R05": 0.4583,
+    "R06": 0.3333,
+    "R07": 0.6559,
+    "R08": 1.0,
+    "R09": 1.0,
+    "R10": 1.0,
+    "R11": 0.3011,
+    "R12": 1.0
+   },
+   "value_accuracy": 0.5748,
+   "values_in_gold": 127,
+   "values_given_where_gold_has_none": 1
+  },
+  "keyword_rules": {
+   "rows": 523,
+   "accuracy_evaluable": 0.608,
+   "rows_evaluable": 523,
+   "accuracy_not_evaluable_questions": null,
+   "rows_not_evaluable": 0,
+   "risky_accuracy_evaluable": 0.6979,
+   "macro_f1_mean_over_evaluable_questions": 0.5011,
+   "macro_f1_per_question": {
+    "E01": 0.6444,
+    "E02": 0.6444,
+    "E03": 1.0,
+    "E04": 0.4,
+    "E05": 0.614,
+    "E06": 0.6222,
+    "E07": 0.8365,
+    "E08": 0.4385,
+    "E09": 0.4722,
+    "E10": 1.0,
+    "E11": 0.1451,
+    "E12": 0.3929,
+    "E13": 0.7059,
+    "E14": 0.2696,
+    "E15": 0.037,
+    "E16": 0.3556,
+    "E17": 1.0,
+    "E18": 0.1818,
+    "E19": 0.2889,
+    "R01": 0.6444,
+    "R02": 1.0,
+    "R03": 0.32,
+    "R04": 0.1481,
+    "R05": 0.2222,
+    "R06": 0.3111,
+    "R07": 0.2246,
+    "R08": 1.0,
+    "R09": 0.6458,
+    "R10": 0.2917,
+    "R11": 0.3561,
+    "R12": 0.32
+   },
+   "value_accuracy": 0.0,
+   "values_in_gold": 127,
+   "values_given_where_gold_has_none": 0
+  },
+  "tfidf_trained_on_development_labels": {
+   "rows": 523,
+   "accuracy_evaluable": 0.4933,
+   "rows_evaluable": 523,
+   "accuracy_not_evaluable_questions": null,
+   "rows_not_evaluable": 0,
+   "risky_accuracy_evaluable": 0.5698,
+   "macro_f1_mean_over_evaluable_questions": 0.3876,
+   "macro_f1_per_question": {
+    "E01": 0.5362,
+    "E02": 0.1944,
+    "E03": 0.2609,
+    "E04": 0.4,
+    "E05": 0.2133,
+    "E06": 0.4396,
+    "E07": 0.2246,
+    "E08": 0.2857,
+    "E09": 0.1053,
+    "E10": 1.0,
+    "E11": 0.4825,
+    "E12": 0.3929,
+    "E13": 0.3561,
+    "E14": 0.2696,
+    "E15": 0.127,
+    "E16": 0.037,
+    "E17": 0.32,
+    "E18": 0.3632,
+    "E19": 0.2889,
+    "R01": 0.5362,
+    "R02": 0.1053,
+    "R03": 0.32,
+    "R04": 1.0,
+    "R05": 0.1739,
+    "R06": 1.0,
+    "R07": 1.0,
+    "R08": 0.32,
+    "R09": 0.3561,
+    "R10": 0.3953,
+    "R11": 0.1905,
+    "R12": 0.32
+   },
+   "value_accuracy": 0.0,
+   "values_in_gold": 127,
+   "values_given_where_gold_has_none": 0
+  }
+ },
+ "bootstrap_over_templates": {
+  "accuracy_evaluable": {
+   "templates_resampled": 6,
+   "B": 1000,
+   "seed": 2026,
+   "arms": {
+    "main": {
+     "estimate": 0.7782,
+     "ci95": [
+      0.6344,
+      0.8233
+     ]
+    },
+    "keyword_rules": {
+     "estimate": 0.608,
+     "ci95": [
+      0.5193,
+      0.8065
+     ],
+     "difference_vs_main": {
+      "estimate": -0.1702,
+      "ci95": [
+       -0.2967,
+       0.1505
+      ]
+     }
+    },
+    "tfidf_trained_on_development_labels": {
+     "estimate": 0.4933,
+     "ci95": [
+      0.3383,
+      0.8065
+     ],
+     "difference_vs_main": {
+      "estimate": -0.2849,
+      "ci95": [
+       -0.4749,
+       0.172
+      ]
+     }
+    }
+   }
+  },
+  "macro_f1_mean": {
+   "templates_resampled": 6,
+   "B": 1000,
+   "seed": 2026,
+   "arms": {
+    "main": {
+     "estimate": 0.5485,
+     "ci95": [
+      0.5078,
+      0.7225
+     ]
+    },
+    "keyword_rules": {
+     "estimate": 0.5011,
+     "ci95": [
+      0.4313,
+      0.7198
+     ],
+     "difference_vs_main": {
+      "estimate": -0.0474,
+      "ci95": [
+       -0.2488,
+       0.19
+      ]
+     }
+    },
+    "tfidf_trained_on_development_labels": {
+     "estimate": 0.3876,
+     "ci95": [
+      0.2915,
+      0.7418
+     ],
+     "difference_vs_main": {
+      "estimate": -0.1609,
+      "ci95": [
+       -0.3857,
+       0.2127
+      ]
+     }
+    }
+   }
+  },
+  "risky_accuracy_evaluable": {
+   "templates_resampled": 6,
+   "B": 1000,
+   "seed": 2026,
+   "arms": {
+    "main": {
+     "estimate": 0.8069,
+     "ci95": [
+      0.6703,
+      0.8628
+     ]
+    },
+    "keyword_rules": {
+     "estimate": 0.6979,
+     "ci95": [
+      0.6098,
+      0.8889
+     ],
+     "difference_vs_main": {
+      "estimate": -0.109,
+      "ci95": [
+       -0.244,
+       0.2043
+      ]
+     }
+    },
+    "tfidf_trained_on_development_labels": {
+     "estimate": 0.5698,
+     "ci95": [
+      0.4288,
+      0.8548
+     ],
+     "difference_vs_main": {
+      "estimate": -0.2371,
+      "ci95": [
+       -0.4214,
+       0.1828
+      ]
+     }
+    }
+   }
+  },
+  "value_accuracy": {
+   "templates_resampled": 6,
+   "B": 1000,
+   "seed": 2026,
+   "arms": {
+    "main": {
+     "estimate": 0.5748,
+     "ci95": [
+      0.3571,
+      0.8333
+     ]
+    },
+    "keyword_rules": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_main": {
+      "estimate": -0.5748,
+      "ci95": [
+       -0.8333,
+       -0.3571
+      ]
+     }
+    },
+    "tfidf_trained_on_development_labels": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "difference_vs_main": {
+      "estimate": -0.5748,
+      "ci95": [
+       -0.8333,
+       -0.3571
+      ]
+     }
+    }
+   }
+  }
+ },
+ "main_breakdown": {
+  "by_template": {
+   "T01": 0.8387,
+   "T03": 0.8218,
+   "T05": 0.3871,
+   "T08": 0.7097,
+   "T09": 0.75,
+   "T12": 0.9032
+  },
+  "by_read_mode": {
+   "digital": 0.7771,
+   "ocr": 0.7802
+  },
+  "by_party": {
+   "employee": 0.7196,
+   "employer": 0.8713
+  }
+ },
+ "rq3": {
+  "json_valid_rate": 0.9526,
+  "quote_verbatim_rate": 0.7958,
+  "quote_exact_rate": 0.7474,
+  "quote_in_other_unit": 0,
+  "quote_fuzzy": 13,
+  "quote_not_found": 46,
+  "review_rate": 0.1575,
+  "tokens": {
+   "input": 161429,
+   "output": 49574,
+   "thinking": 0
+  },
+  "evidence_overlap_with_gold": {
+   "rows": 315,
+   "cited_unit_in_gold_evidence": 0.7778
+  },
+  "accepted_vs_sent_to_review": {
+   "accepted_rows": 440,
+   "accepted_accuracy": 0.8,
+   "sent_to_review_rows": 58,
+   "sent_to_review_accuracy": 0.9483
+  },
+  "note": "'supports the answer' needs a person; the overlap with the gold evidence units is only a proxy"
+ },
+ "rq4": {
+  "template_scores": {
+   "model_weighted": {
+    "T01": {
+     "employee": 8.0,
+     "employer": 61.29
+    },
+    "T03": {
+     "employee": 62.41,
+     "employer": 14.15
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 89.47
+    },
+    "T08": {
+     "employee": 44.4,
+     "employer": 32.26
+    },
+    "T09": {
+     "employee": 5.8,
+     "employer": 62.35
+    },
+    "T12": {
+     "employee": 18.4,
+     "employer": 58.06
+    }
+   },
+   "model_unweighted": {
+    "T01": {
+     "employee": 10.53,
+     "employer": 58.33
+    },
+    "T03": {
+     "employee": 62.14,
+     "employer": 15.37
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 85.71
+    },
+    "T08": {
+     "employee": 47.89,
+     "employer": 25.0
+    },
+    "T09": {
+     "employee": 7.63,
+     "employer": 59.66
+    },
+    "T12": {
+     "employee": 20.0,
+     "employer": 50.0
+    }
+   },
+   "gold_weighted": {
+    "T01": {
+     "employee": 6.0,
+     "employer": 54.84
+    },
+    "T03": {
+     "employee": 52.77,
+     "employer": 20.17
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 61.29
+    },
+    "T08": {
+     "employee": 52.4,
+     "employer": 45.48
+    },
+    "T09": {
+     "employee": 25.7,
+     "employer": 48.39
+    },
+    "T12": {
+     "employee": 23.6,
+     "employer": 58.06
+    }
+   },
+   "gold_unweighted": {
+    "T01": {
+     "employee": 5.26,
+     "employer": 58.33
+    },
+    "T03": {
+     "employee": 51.34,
+     "employer": 22.74
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 58.33
+    },
+    "T08": {
+     "employee": 53.16,
+     "employer": 39.17
+    },
+    "T09": {
+     "employee": 28.16,
+     "employer": 50.0
+    },
+    "T12": {
+     "employee": 29.47,
+     "employer": 50.0
+    }
+   },
+   "model_weighted_soft": {
+    "T01": {
+     "employee": 8.0,
+     "employer": 61.29
+    },
+    "T03": {
+     "employee": 62.41,
+     "employer": 14.15
+    },
+    "T05": {
+     "employee": 0.0,
+     "employer": 89.47
+    },
+    "T08": {
+     "employee": 44.4,
+     "employer": 32.26
+    },
+    "T09": {
+     "employee": 5.8,
+     "employer": 62.35
+    },
+    "T12": {
+     "employee": 18.4,
+     "employer": 58.06
+    }
+   }
+  },
+  "template_rank_model_weighted": {
+   "employee": {
+    "T03": 1,
+    "T08": 2,
+    "T12": 3,
+    "T01": 4,
+    "T09": 5,
+    "T05": 6
+   },
+   "employer": {
+    "T05": 1,
+    "T09": 2,
+    "T01": 3,
+    "T12": 4,
+    "T08": 5,
+    "T03": 6
+   }
+  },
+  "letter_score_agreement_model_vs_gold_spearman": {
+   "employee": 0.7108710449888312,
+   "employer": 0.9234007662273472
+  },
+  "sensitivity_one_step_weight_changes": {
+   "employee": {
+    "variations": 33,
+    "changed_ranking": 0,
+    "min_spearman_vs_base": 1.0,
+    "mean_spearman_vs_base": 1.0
+   },
+   "employer": {
+    "variations": 21,
+    "changed_ranking": 0,
+    "min_spearman_vs_base": 1.0,
+    "mean_spearman_vs_base": 1.0
+   }
+  },
+  "expert_spearman": {
+   "model_weighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.7714285714285715
+   },
+   "model_unweighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.7714285714285715
+   },
+   "gold_weighted": {
+    "employee": 0.7714285714285715,
+    "employer": 1.0
+   },
+   "gold_unweighted": {
+    "employee": 0.9428571428571428,
+    "employer": 0.8533103351879245
+   }
+  },
+  "note": "n = number of test templates (6): indicative only, not a significance test"
+ },
+ "not_measured": [
+  "RQ1 (needs people: assisted versus manual drafting, blind rated)",
+  "whether quoted text supports the answer, beyond the overlap proxy (needs a person)",
+  "accuracy against human labels unless PROVISIONAL_LABELS is null"
+ ]
+}

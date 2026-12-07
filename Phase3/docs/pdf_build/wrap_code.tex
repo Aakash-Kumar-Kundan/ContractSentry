@@ -1,0 +1,12 @@
+% Wrap long code lines instead of letting them run off the page.
+\usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true,fontsize=\small}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,commandchars=\\\{\},fontsize=\small}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines,breakanywhere,fontsize=\small}
+% Let long words and paths in table cells and text break.
+\usepackage{xurl}
+\urlstyle{tt}
+\setlength{\emergencystretch}{3em}
+% Tables in a slightly smaller size so wide tables fit their columns.
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}

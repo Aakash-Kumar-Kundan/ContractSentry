@@ -1,0 +1,24 @@
+NON-COMPETE AGREEMENT
+This Non-Compete Agreement (the "Agreement") is entered into as of this _____ day of ________________, 20___, by and between
+(the
+"Company") and
+____________________________________ (the "Employee" or "Recipient").
+WHEREAS, the Company is engaged in the business of ____________________________________; and WHEREAS, the Employee provides services to the Company and, in the course of such services, will have access to the Company's proprietary information, trade secrets, and client relationships; and WHEREAS, to protect the Company's legitimate business interests, the parties agree to the restrictive covenants detailed below.
+Non-Compete Covenants
+During the term of the Employee's engagement with the Company and for a period of ________ months following the termination of employment for any reason (the "Restrictive Period"), the Employee shall not, directly or indirectly, engage in, perform services for, invest in, or assist any business entity that competes directly with the core business operations of the Company.
+Geographic Scope
+The geographic scope of the non-compete restriction shall be limited to areas where the Company actively conducts business, specifically defined as: ________________________________________________.
+Non-Solicitation
+During the Restrictive Period, the Employee shall not solicit, induce, or attempt to influence any employee, independent contractor, client, customer, or vendor of the Company to terminate or modify their business relationship with the Company.
+Confidentiality
+The Employee agrees to keep strictly confidential all trade secrets, proprietary technology, client lists, marketing strategies, and financial data obtained during employment. This obligation survives the termination of this Agreement indefinitely.
+Governing Law and Enforceability
+This Agreement shall be governed by and construed in accordance with the laws of _______________. The parties acknowledge that if any provision is found invalid or unenforceable by a court of competent jurisdiction (e.g., Section 27 of the Indian Contract Act, 1872, where post-employment restrictions are generally void), the remaining provisions shall continue in full force and effect.
+COMPANY:
+Authorized Signature
+Name: _______________________________
+Title: ________________________________
+EMPLOYEE:
+Employee Signature
+Name: _______________________________
+Date: ________________________________

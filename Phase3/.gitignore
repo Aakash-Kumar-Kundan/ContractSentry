@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+Phase3_M5/runs/
+.claude/settings.local.json

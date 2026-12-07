@@ -1,0 +1,535 @@
+{
+  "bank_id": "employer",
+  "party": "employer",
+  "version": "0.1-draft",
+  "description": "Risk questions asked from the EMPLOYER's side. For present_variant questions risky=true marks the answer that exposes the employer; for absent questions the risk is that no clause protects the employer.",
+  "review_status": "DRAFT: written by the project team; legal basis not yet checked by a law-qualified reviewer.",
+  "questions": [
+    {
+      "id": "R01",
+      "core": true,
+      "title": "Relies on a post-employment restraint",
+      "instructions": "Does this text restrict the employee, AFTER the employment has ended, from competing or from soliciting the employer's customers or staff?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the restriction continues after the employment ends",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, the restriction applies only while the employee is still employed",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address competing or soliciting",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.8,
+      "cuad_categories": [
+        "Non-Compete",
+        "No-Solicit Of Employees",
+        "No-Solicit Of Customers"
+      ],
+      "keywords": [
+        "compet",
+        "non-?compete",
+        "solicit",
+        "poach",
+        "entice",
+        "restraint of trade"
+      ],
+      "rules": {
+        "A": [
+          "after (the )?(termination|cessation|end|expiry|expiration|separation)",
+          "following (the )?(termination|cessation|end|expiry|separation|leaving)",
+          "post[- ]?(employment|termination)",
+          "(for|of) a period of .{0,40}(after|following)",
+          "(after|upon) (leaving|resignation|exit)",
+          "for (a|the) .{0,30}(after|following) (he|she|the employee|you)"
+        ],
+        "B": [
+          "during (the )?(term|tenure|continuance|period) of (this agreement|employment|his|her|the employment|service)",
+          "while (the employee )?(is |remains |shall remain )?(employed|in (the )?(service|employment))",
+          "during (his|her) employment",
+          "during the employment"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980).",
+        "effect": "The employer may be relying on a restraint a court is unlikely to enforce after employment; confidentiality and IP terms are safer protection.",
+        "factor": 0.8,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Employee shall not, for a period of 12 months after termination of employment, engage in any business competing with the Company.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee shall not, for 12 months after leaving, solicit any customer of the Company.",
+          "option": "A"
+        },
+        {
+          "text": "During the term of this Agreement the Employee shall not engage in any business that competes with the Company.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall be on probation for a period of six months.",
+          "option": "N"
+        }
+      ],
+      "intimation": "This restriction on what the employee may do after leaving is likely unenforceable in India (Section 27). Do not rely on it alone; strengthen confidentiality and IP terms."
+    },
+    {
+      "id": "R02",
+      "core": true,
+      "title": "Confidentiality duty is missing",
+      "instructions": "Does this text impose a duty of confidentiality on the employee?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the employee must keep information confidential",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address confidentiality",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "absent",
+      "weight": 0.8,
+      "cuad_categories": [],
+      "keywords": [
+        "confidential",
+        "non-?disclosure",
+        "proprietary information",
+        "trade secret"
+      ],
+      "rules": {
+        "A": [
+          "confidential",
+          "non-?disclosure",
+          "not disclose",
+          "trade secret",
+          "proprietary information"
+        ]
+      },
+      "legal": {
+        "type": "none",
+        "basis": "No dedicated trade-secret statute in India; protection of business information rests on contract and equity, so an express confidentiality clause matters.",
+        "effect": "Without an express clause the employer relies on weaker implied duties.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Employee shall not disclose any Confidential Information of the Company to any third party.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee shall be paid salary on the last working day of each month.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The contract has no confidentiality clause. Add one to protect business information.",
+      "protective_key": "A"
+    },
+    {
+      "id": "R03",
+      "core": true,
+      "title": "Intellectual property assignment is missing",
+      "instructions": "Does this text assign to the employer the intellectual property that the employee creates for the employer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, work the employee creates for the employer belongs to the employer",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address ownership of work or inventions",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "absent",
+      "weight": 0.8,
+      "cuad_categories": [],
+      "keywords": [
+        "intellectual property",
+        "invention",
+        "work product",
+        "copyright",
+        "patent",
+        "assign",
+        "ownership",
+        "proprietary rights"
+      ],
+      "rules": {
+        "A": [
+          "(assign|vest|belong|property of|owned by).{0,80}(company|employer)",
+          "(company|employer).{0,40}(shall (own|be the owner)|sole (and exclusive )?(property|owner))"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Copyright Act 1957, s.17(c) gives the employer first ownership of works made in the course of employment under a contract of service, but patents and works outside a contract of service need an express written assignment (s.19: writing, and period and territory default to five years and India if unstated).",
+        "effect": "Without an express assignment the employer may not own what a contractor or non-standard employee creates.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "All work product created by the Employee in the course of employment shall be the sole property of the Company.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee shall be on probation for a period of six months.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The contract does not say who owns what the employee creates. Add an express written IP assignment, stating period and territory.",
+      "protective_key": "A"
+    },
+    {
+      "id": "R04",
+      "core": true,
+      "title": "Employee can leave on very short notice",
+      "instructions": "Does this text let the employee leave on less than 30 days' notice, or without notice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, notice shorter than 30 days, or none",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, the notice is 30 days or longer",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address the employee's notice",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.6,
+      "cuad_categories": [
+        "Termination For Convenience"
+      ],
+      "keywords": [
+        "notice",
+        "resign",
+        "terminat",
+        "leave"
+      ],
+      "rules": {
+        "A": [
+          "(seven|7|fifteen|15|ten|10|fourteen|14) ?(\\(\\d+\\) )?days?",
+          "immediate",
+          "forthwith",
+          "without (any )?notice"
+        ],
+        "B": [
+          "(thirty|30|sixty|60|ninety|90|forty[- ]five|45) ?(\\(\\d+\\) )?days?",
+          "(one|two|three|1|2|3) ?(\\(\\d\\) )?months?"
+        ]
+      },
+      "legal": {
+        "type": "none",
+        "basis": "No statute sets the employee's notice period for most private-sector roles; the contract governs. The 30-day threshold in this question is a project parameter and can be changed.",
+        "effect": "Short notice leaves little time to hand over work or hire a replacement.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Employee may resign by giving 7 days written notice to the Company.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee shall give the Company not less than 60 days notice of resignation.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall report to the Head of Engineering.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The employee can leave on {employee_notice}. Short notice leaves little time for handover; consider a longer period."
+    },
+    {
+      "id": "R05",
+      "core": false,
+      "title": "Bond is missing its amount or period",
+      "instructions": "Does this text set a bond or liquidated-damages payment WITHOUT stating both the amount and the minimum service period?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the amount or the period is missing",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, it states both the amount and the period",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not set a bond or a payment for leaving early",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.5,
+      "cuad_categories": [
+        "Liquidated Damages"
+      ],
+      "keywords": [
+        "bond",
+        "liquidated damages",
+        "training cost",
+        "repay",
+        "reimburse",
+        "minimum (period|service)",
+        "lock-?in"
+      ],
+      "rules": {
+        "B": [
+          [
+            "(rs\\.?|inr|₹)\\s?[\\d,]+",
+            "\\d+\\s*(\\(\\w+\\))?\\s*(months?|years?)"
+          ]
+        ],
+        "A": [
+          "shall (pay|repay|reimburse|refund)",
+          "liquidated damages",
+          "bond",
+          "recover"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, s.74: a named sum is the ceiling on compensation and courts require it to be a reasonable pre-estimate; a bond that names no amount or period invites challenge.",
+        "effect": "A vague bond is harder to enforce.",
+        "factor": 0.7,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "If the Employee leaves early the Employee shall pay the Company the cost of training as determined by the Company.",
+          "option": "A"
+        },
+        {
+          "text": "If the Employee resigns within 24 months of joining, the Employee shall pay Rs. 2,00,000 as liquidated damages.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall be on probation for a period of six months.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The bond clause does not state both an amount and a period, which makes it hard to enforce. Fix it so you can rely on it."
+    },
+    {
+      "id": "R06",
+      "core": false,
+      "title": "Employer's right to end the job is restricted",
+      "instructions": "Does this text restrict the employer's right to end the employment, for example by allowing it only for cause, or only after long notice of 60 days or more?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, termination is only for cause or needs long notice",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, the employer can end it on short notice or without cause",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address ending the employment",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.4,
+      "cuad_categories": [],
+      "keywords": [
+        "terminat",
+        "notice",
+        "without cause",
+        "for cause"
+      ],
+      "rules": {
+        "A": [
+          "only (for|on) (cause|the ground)",
+          "for cause only",
+          "(sixty|60|ninety|90) ?(\\(\\d+\\) )?days"
+        ],
+        "B": [
+          "without (assigning |giving )?(any )?(reason|cause)",
+          "(thirty|30|fifteen|15|seven|7) ?(\\(\\d+\\) )?days"
+        ]
+      },
+      "legal": {
+        "type": "none",
+        "basis": "No statute is needed to restrict termination in a private contract; the term itself creates the restriction. Statutory protections for workmen under labour law are separate.",
+        "effect": "The employer may be unable to exit quickly if performance or business needs change.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Company may terminate the Employee's services only for misconduct proved in a domestic enquiry.",
+          "option": "A"
+        },
+        {
+          "text": "The Company may terminate this Agreement at any time by giving 30 days notice or salary in lieu.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall be paid salary on the last working day of each month.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The employer's ability to end the job is limited by this clause. Check that this fits how the business may need to change."
+    },
+    {
+      "id": "R07",
+      "core": false,
+      "title": "No governing law or dispute clause",
+      "instructions": "Does this text say which law governs the contract or how disputes are resolved (courts or arbitration)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, it names a governing law, a court or arbitration",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address governing law or disputes",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "absent",
+      "weight": 0.5,
+      "cuad_categories": [
+        "Governing Law"
+      ],
+      "keywords": [
+        "governed by",
+        "governing law",
+        "jurisdiction",
+        "arbitrat",
+        "courts? (at|of|in)"
+      ],
+      "rules": {
+        "A": [
+          "governed by",
+          "governing law",
+          "jurisdiction",
+          "arbitrat",
+          "courts? (at|of|in)"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, s.28 and the Arbitration and Conciliation Act 1996: an express forum or arbitration clause avoids uncertainty about where a dispute is heard.",
+        "effect": "Without a clause the usual rules on territorial jurisdiction decide, which is less predictable.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "This Agreement shall be governed by the laws of India and the courts at Bengaluru shall have exclusive jurisdiction.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee shall be on probation for a period of six months.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The contract does not say which law applies or where disputes are heard. Add a governing-law and forum clause.",
+      "protective_key": "A"
+    },
+    {
+      "id": "R08",
+      "core": false,
+      "title": "No return-of-property clause",
+      "instructions": "Does this text require the employee to return company property, data or documents when the employment ends?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the employee must return property, data or documents on exit",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address returning property or data",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "absent",
+      "weight": 0.4,
+      "cuad_categories": [],
+      "keywords": [
+        "return",
+        "property",
+        "laptop",
+        "documents",
+        "hand ?over",
+        "equipment",
+        "assets"
+      ],
+      "rules": {
+        "A": [
+          "return.{0,60}(property|documents|laptop|equipment|assets|data)",
+          "hand ?over"
+        ]
+      },
+      "legal": {
+        "type": "none",
+        "basis": "No statute is needed; an express clause makes the duty clear and supports a claim if property is kept.",
+        "effect": "Without an express clause the employer must rely on general law to recover property.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "On the last working day the Employee shall return the laptop, documents and all other property of the Company.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee shall be on probation for a period of six months.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The contract has no clause requiring the return of company property and data on exit. Add one.",
+      "protective_key": "A"
+    }
+  ]
+}

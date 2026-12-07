@@ -1,0 +1,201 @@
+{
+ "method": "word 5-gram containment between letters (overlap divided by the smaller letter's 5-grams); letters joined when containment >= 0.5, then grouped by connected components",
+ "threshold": 0.5,
+ "templates": [
+  {
+   "template_id": "T01",
+   "employers": [
+    "Zifo"
+   ],
+   "letters": [
+    "OL01"
+   ],
+   "min_pair_containment": null,
+   "it_sector": true
+  },
+  {
+   "template_id": "T02",
+   "employers": [
+    "PlanetSpark (Winspark Innovations Learning)"
+   ],
+   "letters": [
+    "OL02"
+   ],
+   "min_pair_containment": null,
+   "it_sector": false
+  },
+  {
+   "template_id": "T03",
+   "employers": [
+    "Wipro"
+   ],
+   "letters": [
+    "OL03",
+    "OL04",
+    "OL05",
+    "OL07",
+    "OL08",
+    "OL10",
+    "OL11",
+    "OL12",
+    "OL13"
+   ],
+   "min_pair_containment": 0.63,
+   "it_sector": true
+  },
+  {
+   "template_id": "T04",
+   "employers": [
+    "TCS"
+   ],
+   "letters": [
+    "OL14",
+    "OL15",
+    "OL23",
+    "OL34",
+    "OL37"
+   ],
+   "min_pair_containment": 0.55,
+   "it_sector": true
+  },
+  {
+   "template_id": "T05",
+   "employers": [
+    "NRI Fintech"
+   ],
+   "letters": [
+    "OL16"
+   ],
+   "min_pair_containment": null,
+   "it_sector": true
+  },
+  {
+   "template_id": "T06",
+   "employers": [
+    "Amdocs"
+   ],
+   "letters": [
+    "OL17"
+   ],
+   "min_pair_containment": null,
+   "it_sector": true
+  },
+  {
+   "template_id": "T07",
+   "employers": [
+    "Capgemini"
+   ],
+   "letters": [
+    "OL18",
+    "OL22"
+   ],
+   "min_pair_containment": 0.97,
+   "it_sector": true
+  },
+  {
+   "template_id": "T08",
+   "employers": [
+    "CBNITS",
+    "Hearing Plus"
+   ],
+   "letters": [
+    "OL21",
+    "OL40",
+    "OL41",
+    "OL43",
+    "OL44",
+    "OL45",
+    "OL46",
+    "OL47",
+    "OL48",
+    "OL50",
+    "OL51"
+   ],
+   "min_pair_containment": 0.54,
+   "it_sector": false
+  },
+  {
+   "template_id": "T09",
+   "employers": [
+    "Cognizant"
+   ],
+   "letters": [
+    "OL24",
+    "OL26",
+    "OL28",
+    "OL30",
+    "OL31"
+   ],
+   "min_pair_containment": 0.54,
+   "it_sector": true
+  },
+  {
+   "template_id": "T10",
+   "employers": [
+    "LTI"
+   ],
+   "letters": [
+    "OL27",
+    "OL29",
+    "OL33"
+   ],
+   "min_pair_containment": 0.73,
+   "it_sector": true
+  },
+  {
+   "template_id": "T11",
+   "employers": [
+    "DXC Technology"
+   ],
+   "letters": [
+    "OL36"
+   ],
+   "min_pair_containment": null,
+   "it_sector": true
+  },
+  {
+   "template_id": "T12",
+   "employers": [
+    "Sopra Steria"
+   ],
+   "letters": [
+    "OL38"
+   ],
+   "min_pair_containment": null,
+   "it_sector": true
+  },
+  {
+   "template_id": "T13",
+   "employers": [
+    "DTDC Express"
+   ],
+   "letters": [
+    "OL39"
+   ],
+   "min_pair_containment": null,
+   "it_sector": false
+  },
+  {
+   "template_id": "T14",
+   "employers": [
+    "Medtronic"
+   ],
+   "letters": [
+    "OL42"
+   ],
+   "min_pair_containment": null,
+   "it_sector": false
+  },
+  {
+   "template_id": "T15",
+   "employers": [
+    "Intel"
+   ],
+   "letters": [
+    "OL49"
+   ],
+   "min_pair_containment": null,
+   "it_sector": true
+  }
+ ]
+}

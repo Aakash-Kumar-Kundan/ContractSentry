@@ -1,0 +1,288 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+\begin{document}
+
+\title{ContractSentry: Question-Bank-Guided Reading of\\Indian Employment Offer Letters for Party-Specific Risk}
+
+\author{\IEEEauthorblockN{Khushi V, Mehak, Akash, and Sairaj Bhise}
+\IEEEauthorblockA{DATA802: Natural Language Processing and Law\\
+Phase 3 report, 21 November 2026}}
+
+\maketitle
+
+\begin{abstract}
+Employment offer letters bind fresh graduates to notice periods, service bonds, post-employment restraints and broad withdrawal grounds, yet the party who signs rarely reads them as a lawyer would. We present ContractSentry, a pipeline that reads a masked offer letter with a language model guided by a frozen bank of 31 party-specific questions, checks every answer against the letter's own words, and scores risk for the employee and the employer with a written weighting rule. On 17 held-out letters from 6 unseen templates, the bank-guided model agrees with the reference labels on 77.8\% of answers (95\% template-bootstrap interval 63.4--82.3\%), against 60.8\% for keyword rules and 49.3\% for a TF-IDF classifier, and separates risky from non-risky answers in 80.7\% of cases. Quotes are found verbatim in 79.6\% of evidence, but answer checks do not separate correct from incorrect answers. With six templates the lead over the baselines is not statistically established, and weighting changes no template ranking.
+\end{abstract}
+
+\begin{IEEEkeywords}
+legal NLP, contract review, employment law, India, large language models, question answering, evidence grounding
+\end{IEEEkeywords}
+
+\section{Introduction}
+Campus hiring in India issues thousands of near-identical offer letters each year. Their clauses decide whether a graduate can resign, what they owe if they leave early, and whether a former employer can restrain their next job. Clause-extraction benchmarks such as CUAD~\cite{cuad} hold commercial agreements and no employment contracts, and none is Indian, so a model tuned on them meets both a new genre and a new jurisdiction.
+
+Earlier phases of this project built negation-safe preprocessing and two party-specific question banks, and trained a TF-IDF classifier and a fine-tuned model on 18 questions. Review of that work found the bottleneck: writing and maintaining the question bank by hand. Phase 3 therefore treats the bank as a measured, assisted step of the pipeline, freezes it, and asks four questions:
+\begin{itemize}
+\item RQ1: does assisted drafting of the bank beat manual drafting?
+\item RQ2: does bank-guided reading answer the questions better than keyword rules and a trained classifier?
+\item RQ3: is the model's evidence real, and do cheap checks catch wrong answers?
+\item RQ4: do weighted party scores rank templates closer to an expert reading than unweighted ones?
+\end{itemize}
+This report covers RQ2 to RQ4; RQ1 needs a timed drafting study and is left to future work.
+
+\section{Related Work}
+CUAD~\cite{cuad} and LEDGAR~\cite{ledgar} established clause classification and extraction for contracts, and LexGLUE~\cite{lexglue} benchmarks legal language understanding. Reading a clause differently depending on whom it binds has precedents in agent-specific deontic modality~\cite{deontic} and party-aware obligation extraction. Indian contract law treats post-employment restraints as void under Section 27 of the Indian Contract Act, 1872, as applied in \emph{Superintendence Co. of India v. Krishan Murgai} (1980) and \emph{Percept D'Mark v. Zaheer Khan} (2006), while restraints during employment may be enforced (\emph{Niranjan Shankar Golikari}, 1967). These authorities ground several bank questions. Long-context language models can read a whole document in one call, which lets a question bank replace task-specific extraction models.
+
+\section{Data}
+The corpus is a public NAAC/DVV compilation of campus offer letters (289 pages, 51 documents), from which 27 complete letters were kept; four first-page-only letters were dropped. Letters from one employer share a template, so the effective sample is 12 templates. The split is by template, never by letter: 10 development letters (6 templates) and 17 test letters (6 templates). Four Wipro letters are OCR scans with about 20\% garbled units; their five digital Wipro twins allow the cost of OCR to be measured directly. Table~\ref{tab:data} lists the templates.
+
+\begin{table}[t]
+\caption{Templates and the split (letters with scanned pages in brackets)}
+\label{tab:data}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrr@{\hskip 10pt}llrr}
+\toprule
+\multicolumn{4}{c}{Development} & \multicolumn{4}{c}{Test}\\
+\cmidrule(r){1-4}\cmidrule(l){5-8}
+ID & Employer & L & Pg & ID & Employer & L & Pg\\
+\midrule
+T04 & TCS & 4 (4) & 75 & T01 & Zifo & 1 & 2\\
+T06 & Amdocs & 1 (1) & 11 & T03 & Wipro & 9 (4) & 100\\
+T07 & Capgemini & 2 & 6 & T05 & NRI Fintech & 1 & 2\\
+T10 & LTI & 1 & 5 & T08 & CBNITS & 1 (1) & 7\\
+T11 & DXC & 1 & 14 & T09 & Cognizant & 4 & 13\\
+T15 & Intel & 1 & 6 & T12 & Sopra Steria & 1 (1) & 1\\
+\midrule
+ & Total & 10 & 117 & & Total & 17 & 125\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Personal data were removed before any model saw the text. Regular expressions catch e-mail addresses, URLs, Indian mobile and landline numbers, PAN and Aadhaar numbers, dates of birth and college names; spaCy named-entity recognition (\texttt{en\_core\_web\_md}) adds person, place and organisation names, and address blocks are removed up to a configured stop phrase. Each item becomes a typed placeholder such as \texttt{[CANDIDATE]}, \texttt{[PHONE]} or \texttt{[ADDRESS]}, while employer names and money amounts, which carry the terms, are kept. Segmentation then splits each letter into numbered units (U001, U002, \ldots) that remember their section heading. Headings are found by layout rules (short title-case or upper-case lines followed by body text), page furniture such as running headers and page numbers is dropped, and fragments that continue a sentence are joined to it. The 27 letters yield 2,819 units under 863 headings, after 158 furniture lines were removed. Unit ids are what the model cites as evidence.
+
+\section{Method}
+\subsection{Pipeline}
+Fig.~\ref{fig:pipe} shows the seven stages. Stages 1--3 run once per corpus; stages 4--7 run per letter.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=3.2mm and 2.2mm, every node/.style={font=\scriptsize, align=center},
+ box/.style={draw, rounded corners=1.5pt, minimum width=17mm, minimum height=7mm, fill=gray!8},
+ arr/.style={-{Stealth[length=1.6mm]}}]
+\node[box] (r) {1 Read \&\\mask};
+\node[box, right=of r] (s) {2 Segment\\into units};
+\node[box, right=of s] (b) {3 Build bank\\(once, frozen)};
+\node[box, below=of b] (q) {4 Reason:\\all 31 questions};
+\node[box, left=of q] (c) {5 Check quotes\\and values};
+\node[box, left=of c] (sc) {6 Score\\per party};
+\node[box, below=of c] (v) {7 Review queue\\and report};
+\draw[arr] (r) -- (s); \draw[arr] (s) -- (b); \draw[arr] (b) -- (q); \draw[arr] (q) -- (c); \draw[arr] (c) -- (sc); \draw[arr] (c) -- (v);
+\end{tikzpicture}
+\caption{The ContractSentry pipeline.}
+\label{fig:pipe}
+\end{figure}
+
+\subsection{Clause inventory and question bank}
+The 1,048 units of the development letters reduce to 574 unique units, which were represented by TF-IDF (1--2 grams), reduced by SVD to 80 dimensions and grouped by average-linkage clustering on cosine distance into 45 clusters, then named into 13 clause types. From this inventory and the earlier banks, bank 0.1 holds 31 questions, 19 protecting the employee (E01--E19) and 12 the employer (R01--R12). Each question carries instructions, options with one marked risky (hidden from the model), values to extract, keyword rules, a legal basis with citations, and the law as of 20 November 2026, when India's four labour codes had come into force. The bank is validated against a JSON schema and frozen by hash (Table~\ref{tab:bank}). Questions for the employer are mostly framed as missing protections: silence on confidentiality, governing law or background checks is the risk.
+
+\begin{table}[t]
+\caption{Bank 0.1: questions by clause type and party}
+\label{tab:bank}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\toprule
+Clause type & Employee & Employer\\
+\midrule
+Non-solicitation and non-compete & E01, E02 & R01\\
+Bond and cost recovery & E03, E07 & R05\\
+Notice and termination & E04 & R04, R06\\
+Confidentiality and IP & E05, E09 & R02, R03\\
+General terms, governing law & E06, E08, E10 & R07\\
+Probation, training, confirmation & E11, E12 & --\\
+Relocation and transfer & E13 & R09\\
+Outside employment & E14 & R10\\
+Background verification & E15 & R11\\
+Conditions and offer withdrawal & E16 & --\\
+Data privacy consent & E17 & R12\\
+Code of conduct & E18 & --\\
+Acceptance and joining deadline & E19 & --\\
+Return of property & -- & R08\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Hierarchy and party score}
+Each question has a severity $S\in\{1,2,3\}$ (paperwork; unequal or costly terms with a limit; money at stake or freedom to work restricted) and a flag $E\in\{0,1\}$ for whether it binds after the job ends. Its weight is
+\begin{equation}
+w_q = \frac{S_q + E_q}{4} \in \{0.25, 0.5, 0.75, 1\},
+\end{equation}
+and an enforceability factor $L_q\in[0.4,1]$ from the legal check scales how far the law is likely to uphold the clause. For party $p$, with $P_q=1$ when the answer is the risky option,
+\begin{equation}
+R(p) = 100\,\frac{\sum_{q\in p} w_q P_q L_q}{\sum_{q\in p} w_q}.
+\end{equation}
+The unweighted score sets every $w_q=1$.
+
+\subsection{Reasoning and checks}
+The whole masked letter is placed first in the prompt, shown as numbered units under their headings, followed by all 31 questions in one call (batched). The model must choose one option, copy each supporting quote exactly from one cited unit, and copy values as written. Units belonging to an unfilled template annexed to one letter are marked and refused as evidence.
+
+The checker normalises case, whitespace, quotation marks, dashes and the rupee sign, and requires each quote to occur in the cited unit; a quote found in another unit has its id corrected and is flagged, and fuzzy matching (threshold 0.9) is only a flagged fallback. Value parsers convert Indian money expressions (``Rs.~3,36,877'', ``20 lakh'', ``75,000/-'') and durations (``one (1) year'', ``90 days'') to numbers, and each value must appear in its quote. A question-specific rule checks that the option agrees with the values. Any failed check routes the answer to human review. Algorithm~\ref{alg:quote} gives the quote check.
+
+\begin{algorithm}[t]
+\caption{Quote verification for one evidence item}
+\label{alg:quote}
+\begin{algorithmic}[1]
+\Require quote $q$, cited unit id $c$, units $U$ of the letter
+\State $q_1 \gets$ whitespace-normalised $q$; $q_2 \gets$ loose form (case, quotes, dashes, rupee sign)
+\If{$q_2$ is empty} \Return \textsc{not\_found} \EndIf
+\State order $\gets [c]$ followed by all other unit ids
+\For{level $\in$ \{exact on $q_1$, normalised on $q_2$\}}
+  \For{$u \in$ order}
+    \If{the level's form of $q$ occurs in the same form of $U[u]$}
+      \State \Return level if $u=c$, else level\,+\,\textsc{other\_unit} (id fixed, flagged)
+    \EndIf
+  \EndFor
+\EndFor
+\State $(s, u^\ast) \gets \max_u$ partial-ratio$(q_2, U[u])$
+\If{$s \ge 90$} \Return \textsc{fuzzy} at $u^\ast$ (flagged, not accepted silently) \EndIf
+\State \Return \textsc{not\_found}
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Reference labels}
+Reference labels for all 27 letters were produced with a model-assisted annotation protocol: one reference letter per template was labelled row by row, and labels were propagated to the other letters of the template only where the cited evidence recurs verbatim; all other rows were labelled individually. Propagation aligns the units of two letters exactly after normalising whitespace, then by a fuzzy ratio of at least 90; a row is sent back for individual labelling when a cited unit has no counterpart, when it matches only fuzzily and the question extracts values that may differ, or when the sibling letter contains a unit absent from the reference that matches the question's keywords. Of 27 letters, 13 were labelled in full (403 rows), 331 rows were propagated and 103 were sent back, 90 of them from the scanned Wipro letters. Four rows whose clause is illegible in the scan were excluded as unreadable. An independent second pass over the 7 test reference letters agreed on 94.5\% of rows (Cohen's $\kappa=0.90$), and the 14 disagreements were adjudicated. A blind re-annotation of a stratified 60-row sample of test rows agreed with the reference labels on 58 rows (96.7\%, Wilson 95\% interval 88.6--99.1\%, $\kappa=0.95$). A legal reviewer checked the legal basis of eight questions against primary sources and corrected their enforceability factors. The template ranking used for RQ4 was produced from the six representative letters, blind to the bank's weights and to the model's answers.
+
+\subsection{Baselines and evaluation}
+\emph{Keyword rules} apply each question's own rule patterns. \emph{TF-IDF} is a linear classifier trained on the development labels, which share no template with the test set. Accuracy and macro-F1 are reported over questions whose answer varies across test templates; all 31 do. Intervals come from 1,000 bootstrap resamples of the six test templates, the unit of independence, with paired differences against the main arm. The pipeline (model, prompt, code, bank, $k$, temperature) was frozen before the test run: a freeze record stores the hashes of the prompt text, the runner and checker code, and the bank. The test runner refuses test letters unless two separate switches are set and logs every access; the scoring code compares the test run's record with the freeze, refuses any difference, and writes a marker after the first scoring so that a second one needs a logged reason. No prompt, threshold or check was tuned on test letters.
+
+\subsection{Model and settings}
+The test run used Gemini~3.5~Flash-Lite through the API, one run per letter at temperature~0 with low thinking effort, 17 calls in all. A strict JSON response schema for 31 questions is rejected by the API, so replies use JSON mode and are validated by the checker.
+
+\section{Results}
+\subsection{RQ2: answers}
+Table~\ref{tab:rq2} gives the main result. The bank-guided model leads keyword rules by 17.0 points and TF-IDF by 28.5 points in accuracy, but both paired intervals (model minus baseline) include zero ($-15.1$ to $+29.7$ and $-17.2$ to $+47.5$ points), so with six templates the lead is not established. Only the bank-guided model extracts values (57.5\% correct).
+
+\begin{table}[t]
+\caption{RQ2 on the 17 test letters (523 rows; 95\% template-bootstrap intervals)}
+\label{tab:rq2}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccc}
+\toprule
+Arm & Accuracy & Risky vs not & Macro-F1\\
+\midrule
+Bank-guided model & \textbf{77.8} (63.4--82.3) & \textbf{80.7} (67.0--86.3) & 0.55\\
+Keyword rules & 60.8 (51.9--80.7) & 69.8 (61.0--88.9) & 0.50\\
+TF-IDF (dev labels) & 49.3 (33.8--80.7) & 57.0 (42.9--85.5) & 0.39\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Accuracy varies by template from 38.7\% to 90.3\%. The lowest, a single-letter template, reflects one reply in which 18 of 31 answers came back in a malformed JSON shape and were scored as wrong; it is a formatting failure rather than a reading failure. Employer-side questions reach 87.1\% and employee-side 72.0\%. The digital Wipro letters reach 86.5\% and their scanned twins 76.7\%, so OCR costs about ten points on identical clauses (Table~\ref{tab:tmpl}).
+
+\begin{table}[t]
+\caption{Accuracy of the bank-guided model by test template and read mode}
+\label{tab:tmpl}
+\centering
+\begin{tabular}{llrr}
+\toprule
+Template & Employer & Letters & Accuracy (\%)\\
+\midrule
+T12 & Sopra Steria (scanned) & 1 & 90.3\\
+T01 & Zifo & 1 & 83.9\\
+T03 & Wipro & 9 & 82.2\\
+ & \quad digital & 5 & 86.5\\
+ & \quad scanned & 4 & 76.7\\
+T09 & Cognizant & 4 & 75.0\\
+T08 & CBNITS (scanned) & 1 & 71.0\\
+T05 & NRI Fintech & 1 & 38.7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RQ3: evidence and checks}
+Of 527 answers, 95.3\% were valid JSON. Of 289 quotes, 79.6\% were found word for word in the cited unit (74.7\% character-exact); 13 matched only fuzzily and 46 were not found. The cited unit was among the reference evidence units in 77.8\% of 315 rows. The checks sent 58 answers to review, but those agreed with the reference labels more often (94.8\%) than the 440 accepted answers (80.0\%): most were correct answers whose quote joined two real passages with an ellipsis, which the checker does not match. The checks test the form of the evidence, not the answer.
+
+\subsection{RQ4: weighted scores}
+Table~\ref{tab:rq4} gives Spearman correlations between template rankings implied by each score and the reference ranking of the six templates. Weighted and unweighted scores from the model's answers give the same correlations, and none of the 54 one-step weight changes alters the ranking. Recomputing with the reviewer's corrected enforceability factors lowers employee scores slightly but changes no rank. With $n=6$ these results are indicative only. Fig.~\ref{fig:scores} shows the weighted scores themselves: the templates split cleanly into those that burden the employee (Wipro, CBNITS) and those that leave the employer unprotected (NRI Fintech, Cognizant, Zifo), and scores from the model's answers track those from the reference labels (Spearman over letters 0.71 for the employee, 0.92 for the employer).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar, width=\columnwidth, height=46mm, bar width=4.2pt, ymin=0, ymax=100,
+  symbolic x coords={T01,T03,T05,T08,T09,T12}, xtick=data, ylabel={Risk score $R(p)$},
+  ylabel style={font=\scriptsize}, tick label style={font=\scriptsize}, legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=2, draw=none},
+  enlarge x limits=0.12]
+\addplot[fill=black!75] coordinates {(T01,8.0) (T03,62.41) (T05,0.0) (T08,44.4) (T09,5.8) (T12,18.4)};
+\addplot[fill=black!25] coordinates {(T01,61.29) (T03,14.15) (T05,89.47) (T08,32.26) (T09,62.35) (T12,58.06)};
+\legend{Employee, Employer}
+\end{axis}
+\end{tikzpicture}
+\caption{Weighted party risk score by test template, from the model's answers.}
+\label{fig:scores}
+\end{figure}
+
+\begin{table}[t]
+\caption{RQ4: Spearman with the template ranking ($n=6$)}
+\label{tab:rq4}
+\centering
+\begin{tabular}{lcc}
+\toprule
+Score & Employee & Employer\\
+\midrule
+Weighted, model answers & 0.94 & 0.77\\
+Unweighted, model answers & 0.94 & 0.77\\
+Weighted, reference labels & 0.77 & 1.00\\
+Unweighted, reference labels & 0.94 & 0.85\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Worked example and error analysis}
+In the digital Wipro letter OL04, unit U037 reads: ``You confirm that \emph{for a period of six (6) months after separation} of your employment from the Company \ldots{} you will not accept any offer of employment from a customer or client with whom you have interacted''. The model answers E01 (post-employment non-compete) with the risky option, extracts a restraint of 6 months, and quotes the italicised words verbatim. The question's legal basis, Section 27 with \emph{Krishan Murgai} and \emph{Percept D'Mark}, gives an enforceability factor of 0.4: the clause is risky to sign but unlikely to be enforced. Across the letter, 13 of 19 employee questions point to a risk and the weighted employee score is 58 of 100.
+
+Three kinds of error dominate. First, formatting: without a response schema, one reply returned values as an object instead of a list for 18 questions, and 7 answers in another letter lacked an evidence list. Second, spliced evidence: 46 quotes were not found in the letter, and 45 of them join two real passages with an ellipsis; all 46 answers agree with the reference labels. Third, genuinely ambiguous questions: eight of the 14 adjudicated label disagreements turned on wording, for example whether a training period counts as probation (E11), which notice period is the standard case when notice differs during and after probation (E04), whether ``any other criteria specified by the Company'' is an open-ended withdrawal ground (E16), and whether an offer that ``shall stand withdrawn'' unless the employer extends it lapses automatically (E19). These questions are the candidates for bank 0.2.
+
+\section{Demonstrator}
+The results are presented in a single offline HTML page built from the saved answers (Fig.~\ref{fig:demo}). The masked letter is shown as a page with the quoted words highlighted and a red margin mark beside each cited clause; notes beside it give, for the chosen party, a plain-language message with the letter's own values. Each highlighted clause carries citation tags for the Acts and Supreme Court judgments its question cites, linking only to official or primary texts (India Code, the Supreme Court, Indian Kanoon). The page calls no model and needs no server.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_demo.png}
+\caption{The demonstrator on OL04 for the employee: verdict and score, the marked-up letter, and margin notes with citation tags.}
+\label{fig:demo}
+\end{figure}
+
+\section{Discussion}
+A frozen question bank lets a general model read an unseen template with no task-specific training and return answers a reader can verify: each answer carries the exact words it rests on and, in our demonstrator, links to the statute or judgment its question cites. The ten-point OCR gap and the single malformed reply show where engineering effort pays most: clean text and robust output parsing. The failure of the checks to flag wrong answers is the most useful negative result. Verbatim-quote and value checks guard against fabricated evidence, but a correct answer whose quote splices two passages is flagged while a confident wrong answer with a real quote passes. Agreement across repeated runs, the design's other review trigger, should be restored and its value measured.
+
+\section{Privacy and Ethics}
+The letters are public documents but name students and state their pay. Only masked text was read by any model, and the unmasked files were kept in a separate package outside the working tree. Answers are presented as a research measure, not legal advice: each risky clause shows the words it rests on and the authority behind the question, so a reader can check the reasoning rather than trust a score.
+
+\section{Limitations}
+The sample is 12 templates, 6 of them in the test set, so intervals are wide and the comparison with the baselines is underpowered. One model was evaluated with one run per letter, and the three-run arm and the ablations without the bank and without headings were not run. All questions were asked in one call, so answers may influence one another. The letters date from 2019 to 2022, before the labour codes took effect. Most legal bases in the bank have not been checked against retrieved sources.
+
+\section{Conclusion}
+ContractSentry reads Indian offer letters for party-specific risk with a frozen question bank with cited legal bases, verifiable quotes and a written scoring rule. On unseen templates it agrees with the reference labels on 77.8\% of answers and leads keyword and TF-IDF baselines, though six templates cannot confirm the lead. Future work: a timed study for RQ1, legal review of every legal basis, more templates and a second document type, repeated runs with agreement-based review, and a revised bank 0.2 for the questions found ambiguous in use.
+
+\begin{thebibliography}{9}
+\bibitem{cuad} D.~Hendrycks, C.~Burns, A.~Chen, and S.~Ball, ``CUAD: An expert-annotated NLP dataset for legal contract review,'' in \emph{Proc. NeurIPS Datasets and Benchmarks Track}, 2021.
+\bibitem{ledgar} D.~Tuggener, P.~von D\"aniken, T.~Peetz, and M.~Cieliebak, ``LEDGAR: A large-scale multi-label corpus for text classification of legal provisions in contracts,'' in \emph{Proc. LREC}, 2020.
+\bibitem{lexglue} I.~Chalkidis \emph{et al.}, ``LexGLUE: A benchmark dataset for legal language understanding in English,'' in \emph{Proc. ACL}, 2022.
+\bibitem{deontic} A.~Sancheti, A.~Garimella, B.~V.~Srinivasan, and R.~Rudinger, ``Agent-specific deontic modality detection in legal language,'' in \emph{Proc. EMNLP}, 2022.
+\end{thebibliography}
+
+\end{document}

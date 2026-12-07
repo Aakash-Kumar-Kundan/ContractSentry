@@ -1,0 +1,577 @@
+{
+ "method": "keyword cues plus amount and duration patterns over the cleaned text; candidates, not verified values. annual_pay_inr is the first amount after the strongest cost-to-company cue, null when no cue matched",
+ "known_misses": [
+  "annual pay not found for OL01 Zifo, OL17 Amdocs, OL18 and OL22 Capgemini, OL28 Cognizant, OL38 Sopra Steria, OL49 Intel",
+  "OL16 NRI Fintech: 180000 is a component, the annexure states 500010 per annum",
+  "OL38 Sopra Steria: 1080 days is the 36-month bond period, matched by the notice cue as well",
+  "durations are every duration within 120 characters of the cue, so a list can mix several periods (for example probation and its extension)"
+ ],
+ "letters": {
+  "OL01": {
+   "template_id": "T01",
+   "annual_pay_inr": null,
+   "notice_days": [],
+   "probation_days": [
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [
+    730
+   ],
+   "exit_payment_candidates_inr": []
+  },
+  "OL02": {
+   "template_id": "T02",
+   "annual_pay_inr": 650400,
+   "notice_days": [
+    7
+   ],
+   "probation_days": [
+    21
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL03": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [
+    90,
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL04": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [
+    90,
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL05": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [
+    90,
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL07": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [
+    90,
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL08": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [
+    90,
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL10": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [],
+   "probation_days": [
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL11": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [
+    90,
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL12": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [
+    90,
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL13": {
+   "template_id": "T03",
+   "annual_pay_inr": 350004,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [
+    90,
+    360
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": [
+    75000
+   ]
+  },
+  "OL14": {
+   "template_id": "T04",
+   "annual_pay_inr": 336877,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [],
+   "training_days": [
+    3,
+    360
+   ],
+   "service_commitment_days": [
+    360,
+    365
+   ],
+   "exit_payment_candidates_inr": [
+    50000
+   ]
+  },
+  "OL15": {
+   "template_id": "T04",
+   "annual_pay_inr": 336877,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [],
+   "training_days": [
+    3,
+    360
+   ],
+   "service_commitment_days": [
+    360,
+    365
+   ],
+   "exit_payment_candidates_inr": [
+    50000
+   ]
+  },
+  "OL16": {
+   "template_id": "T05",
+   "annual_pay_inr": 180000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL17": {
+   "template_id": "T06",
+   "annual_pay_inr": null,
+   "notice_days": [
+    30,
+    90
+   ],
+   "probation_days": [
+    30
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL18": {
+   "template_id": "T07",
+   "annual_pay_inr": null,
+   "notice_days": [],
+   "probation_days": [
+    180
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL21": {
+   "template_id": "T08",
+   "annual_pay_inr": 300000,
+   "notice_days": [
+    60
+   ],
+   "probation_days": [
+    90
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL22": {
+   "template_id": "T07",
+   "annual_pay_inr": null,
+   "notice_days": [],
+   "probation_days": [
+    180
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL23": {
+   "template_id": "T04",
+   "annual_pay_inr": 336877,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [],
+   "training_days": [
+    3,
+    360
+   ],
+   "service_commitment_days": [
+    360,
+    365
+   ],
+   "exit_payment_candidates_inr": [
+    50000
+   ]
+  },
+  "OL24": {
+   "template_id": "T09",
+   "annual_pay_inr": 359988,
+   "notice_days": [],
+   "probation_days": [
+    360
+   ],
+   "training_days": [
+    360
+   ],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL26": {
+   "template_id": "T09",
+   "annual_pay_inr": 355500,
+   "notice_days": [],
+   "probation_days": [
+    360
+   ],
+   "training_days": [
+    360
+   ],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL27": {
+   "template_id": "T10",
+   "annual_pay_inr": 350000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [
+    360
+   ],
+   "service_commitment_days": [
+    730
+   ],
+   "exit_payment_candidates_inr": []
+  },
+  "OL28": {
+   "template_id": "T09",
+   "annual_pay_inr": null,
+   "notice_days": [],
+   "probation_days": [
+    360
+   ],
+   "training_days": [
+    360
+   ],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL29": {
+   "template_id": "T10",
+   "annual_pay_inr": 350000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [
+    360
+   ],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL30": {
+   "template_id": "T09",
+   "annual_pay_inr": 355500,
+   "notice_days": [],
+   "probation_days": [
+    360
+   ],
+   "training_days": [
+    360
+   ],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL31": {
+   "template_id": "T09",
+   "annual_pay_inr": 355500,
+   "notice_days": [],
+   "probation_days": [
+    360
+   ],
+   "training_days": [
+    360
+   ],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL33": {
+   "template_id": "T10",
+   "annual_pay_inr": 350000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [
+    360
+   ],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL34": {
+   "template_id": "T04",
+   "annual_pay_inr": 336875,
+   "notice_days": [
+    90
+   ],
+   "probation_days": [],
+   "training_days": [
+    3,
+    360
+   ],
+   "service_commitment_days": [
+    360,
+    365
+   ],
+   "exit_payment_candidates_inr": [
+    50000
+   ]
+  },
+  "OL36": {
+   "template_id": "T11",
+   "annual_pay_inr": 342857,
+   "notice_days": [
+    30,
+    60
+   ],
+   "probation_days": [
+    30,
+    90,
+    180
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL37": {
+   "template_id": "T04",
+   "annual_pay_inr": null,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL38": {
+   "template_id": "T12",
+   "annual_pay_inr": null,
+   "notice_days": [
+    1080
+   ],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [
+    1080
+   ],
+   "exit_payment_candidates_inr": [
+    200000
+   ]
+  },
+  "OL39": {
+   "template_id": "T13",
+   "annual_pay_inr": null,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL40": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL41": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL42": {
+   "template_id": "T14",
+   "annual_pay_inr": 550000,
+   "notice_days": [
+    30,
+    60
+   ],
+   "probation_days": [
+    30,
+    180
+   ],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL43": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL44": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL45": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL46": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL47": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL48": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL49": {
+   "template_id": "T15",
+   "annual_pay_inr": null,
+   "notice_days": [
+    60
+   ],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL50": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  },
+  "OL51": {
+   "template_id": "T08",
+   "annual_pay_inr": 240000,
+   "notice_days": [],
+   "probation_days": [],
+   "training_days": [],
+   "service_commitment_days": [],
+   "exit_payment_candidates_inr": []
+  }
+ }
+}

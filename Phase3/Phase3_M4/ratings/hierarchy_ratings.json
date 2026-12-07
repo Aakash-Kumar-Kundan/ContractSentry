@@ -1,0 +1,839 @@
+{
+ "about": "Hierarchy ratings by three MODEL raters (Claude, different information and viewpoint per rater). They are not independent humans: they share one model, so the agreement below is an upper bound on what humans would show and is NOT evidence of reliability. Consensus = median severity, majority binds-after-exit; no discussion round with humans was held, so consensus reasons are the reason of the first rater who matches the consensus. Enforceability (L) comes from the legal check, variability (V) from labels at milestone 7.",
+ "raters": {
+  "A": {
+   "role": "HR practitioner (employee-side view)",
+   "saw": "question text only"
+  },
+  "B": {
+   "role": "employment lawyer",
+   "saw": "question text and legal basis"
+  },
+  "C": {
+   "role": "employer-side compliance officer",
+   "saw": "question text and development-letter examples"
+  }
+ },
+ "ratings": {
+  "A": {
+   "E01": {
+    "S": 3,
+    "E": 1,
+    "reason": "Bars working for others after leaving: freedom to work."
+   },
+   "E02": {
+    "S": 2,
+    "E": 1,
+    "reason": "Limits approaching clients or colleagues, not working; continues after exit."
+   },
+   "E03": {
+    "S": 3,
+    "E": 1,
+    "reason": "A named sum is due on leaving early."
+   },
+   "E04": {
+    "S": 2,
+    "E": 0,
+    "reason": "Unequal notice, but it acts at exit, not after."
+   },
+   "E05": {
+    "S": 2,
+    "E": 1,
+    "reason": "Employer owns the work and keeps owning it after exit."
+   },
+   "E06": {
+    "S": 2,
+    "E": 0,
+    "reason": "Terms can shift during the job; limited to the employment."
+   },
+   "E07": {
+    "S": 3,
+    "E": 1,
+    "reason": "Pay withheld or forfeited, including final settlement."
+   },
+   "E08": {
+    "S": 3,
+    "E": 1,
+    "reason": "Open-ended money liability that outlives the job."
+   },
+   "E09": {
+    "S": 2,
+    "E": 1,
+    "reason": "No end date, so the duty continues after exit."
+   },
+   "E10": {
+    "S": 2,
+    "E": 1,
+    "reason": "Foreign forum raises cost of any later dispute."
+   },
+   "E11": {
+    "S": 2,
+    "E": 0,
+    "reason": "Easier dismissal while on probation only."
+   },
+   "E12": {
+    "S": 2,
+    "E": 0,
+    "reason": "Job depends on an unstated standard."
+   },
+   "E13": {
+    "S": 2,
+    "E": 0,
+    "reason": "Can be moved without consent; ends with the job."
+   },
+   "E14": {
+    "S": 2,
+    "E": 0,
+    "reason": "Bars other work, but only while employed."
+   },
+   "E15": {
+    "S": 2,
+    "E": 0,
+    "reason": "Job at risk at any time after a failed check."
+   },
+   "E16": {
+    "S": 2,
+    "E": 0,
+    "reason": "Offer can vanish before joining."
+   },
+   "E17": {
+    "S": 2,
+    "E": 1,
+    "reason": "Data already shared stays shared after exit."
+   },
+   "E18": {
+    "S": 2,
+    "E": 0,
+    "reason": "Dismissal without notice for policy breach."
+   },
+   "E19": {
+    "S": 1,
+    "E": 0,
+    "reason": "A date to meet; paperwork-level."
+   },
+   "R01": {
+    "S": 2,
+    "E": 1,
+    "reason": "Employer relies on a clause that is likely void after exit."
+   },
+   "R02": {
+    "S": 3,
+    "E": 1,
+    "reason": "Business information unprotected, loss can be large."
+   },
+   "R03": {
+    "S": 3,
+    "E": 1,
+    "reason": "Employer may not own the employee's work."
+   },
+   "R04": {
+    "S": 2,
+    "E": 0,
+    "reason": "Employee can leave quickly; operational cost."
+   },
+   "R05": {
+    "S": 2,
+    "E": 1,
+    "reason": "Bond may not be recoverable once the employee has left."
+   },
+   "R06": {
+    "S": 2,
+    "E": 0,
+    "reason": "Employer's exit rights are restricted."
+   },
+   "R07": {
+    "S": 1,
+    "E": 1,
+    "reason": "Missing forum clause: administrative but matters after exit."
+   },
+   "R08": {
+    "S": 2,
+    "E": 1,
+    "reason": "Property may not be recoverable after exit."
+   },
+   "R09": {
+    "S": 1,
+    "E": 0,
+    "reason": "No transfer right; limited effect."
+   },
+   "R10": {
+    "S": 2,
+    "E": 0,
+    "reason": "Employee free to take other work while employed."
+   },
+   "R11": {
+    "S": 2,
+    "E": 0,
+    "reason": "No condition to act on a failed check."
+   },
+   "R12": {
+    "S": 2,
+    "E": 1,
+    "reason": "No notice or basis for processing data."
+   }
+  },
+  "B": {
+   "E01": {
+    "S": 3,
+    "E": 1,
+    "reason": "Restraint of trade; likely void after exit, but it restricts work."
+   },
+   "E02": {
+    "S": 2,
+    "E": 1,
+    "reason": "Narrower than a non-compete; enforceability unsettled."
+   },
+   "E03": {
+    "S": 3,
+    "E": 1,
+    "reason": "s.74 caps compensation at the named sum; money at stake."
+   },
+   "E04": {
+    "S": 2,
+    "E": 0,
+    "reason": "Asymmetry operates at termination, not after."
+   },
+   "E05": {
+    "S": 2,
+    "E": 1,
+    "reason": "Copyright Act s.17(c) ownership persists after the job."
+   },
+   "E06": {
+    "S": 2,
+    "E": 0,
+    "reason": "Contract alteration clause; effect during employment."
+   },
+   "E07": {
+    "S": 3,
+    "E": 1,
+    "reason": "Code on Wages limits deductions; final dues still at stake."
+   },
+   "E08": {
+    "S": 3,
+    "E": 1,
+    "reason": "Indemnity liability is open-ended and survives exit."
+   },
+   "E09": {
+    "S": 2,
+    "E": 1,
+    "reason": "No statutory limit; duty can run indefinitely."
+   },
+   "E10": {
+    "S": 2,
+    "E": 1,
+    "reason": "s.28 limits some forum clauses; cost and risk remain."
+   },
+   "E11": {
+    "S": 2,
+    "E": 0,
+    "reason": "Contractual probation, enforced as written."
+   },
+   "E12": {
+    "S": 2,
+    "E": 0,
+    "reason": "Discretion judged by employer; narrow challenge."
+   },
+   "E13": {
+    "S": 2,
+    "E": 0,
+    "reason": "Transfer is an incident of service; ends with it."
+   },
+   "E14": {
+    "S": 2,
+    "E": 0,
+    "reason": "Golikari: valid during employment, so it binds, but only while employed."
+   },
+   "E15": {
+    "S": 2,
+    "E": 0,
+    "reason": "Open-ended verification condition."
+   },
+   "E16": {
+    "S": 2,
+    "E": 0,
+    "reason": "s.5 allows revocation before acceptance; reliance may give a claim."
+   },
+   "E17": {
+    "S": 2,
+    "E": 1,
+    "reason": "DPDP consent and notice rules; shared data persists."
+   },
+   "E18": {
+    "S": 2,
+    "E": 0,
+    "reason": "Termination without notice; contractual or Code-governed."
+   },
+   "E19": {
+    "S": 1,
+    "E": 0,
+    "reason": "Acceptance window; contractual and minor."
+   },
+   "R01": {
+    "S": 2,
+    "E": 1,
+    "reason": "Relies on s.27-vulnerable covenant after exit."
+   },
+   "R02": {
+    "S": 3,
+    "E": 1,
+    "reason": "No express duty leaves only weak implied duties."
+   },
+   "R03": {
+    "S": 3,
+    "E": 1,
+    "reason": "s.17(c) gives first ownership but an express clause avoids doubt."
+   },
+   "R04": {
+    "S": 2,
+    "E": 0,
+    "reason": "Notice gap; acts at exit."
+   },
+   "R05": {
+    "S": 2,
+    "E": 1,
+    "reason": "s.74 needs a named sum; recovery after exit is at issue."
+   },
+   "R06": {
+    "S": 2,
+    "E": 0,
+    "reason": "Restriction on the employer's termination right."
+   },
+   "R07": {
+    "S": 2,
+    "E": 1,
+    "reason": "Forum uncertainty is costly in a later dispute."
+   },
+   "R08": {
+    "S": 1,
+    "E": 1,
+    "reason": "Return of property usually follows from ownership."
+   },
+   "R09": {
+    "S": 1,
+    "E": 0,
+    "reason": "Transfer rests on implied terms; low exposure."
+   },
+   "R10": {
+    "S": 2,
+    "E": 0,
+    "reason": "Express clause enforceable (Golikari); absence is a gap."
+   },
+   "R11": {
+    "S": 2,
+    "E": 0,
+    "reason": "Without a condition the employer's action may be disputed."
+   },
+   "R12": {
+    "S": 2,
+    "E": 1,
+    "reason": "DPDP penalties from May 2027 make absence matter."
+   }
+  },
+  "C": {
+   "E01": {
+    "S": 3,
+    "E": 1,
+    "reason": "Prevents working for a competitor after exit."
+   },
+   "E02": {
+    "S": 3,
+    "E": 1,
+    "reason": "Practically restricts where and with whom the employee works."
+   },
+   "E03": {
+    "S": 3,
+    "E": 1,
+    "reason": "Repayment on early exit."
+   },
+   "E04": {
+    "S": 2,
+    "E": 0,
+    "reason": "One-sided notice terms."
+   },
+   "E05": {
+    "S": 2,
+    "E": 1,
+    "reason": "Broad ownership claim continues after exit."
+   },
+   "E06": {
+    "S": 2,
+    "E": 0,
+    "reason": "Employer may rewrite terms."
+   },
+   "E07": {
+    "S": 3,
+    "E": 1,
+    "reason": "Forfeited pay is a direct loss."
+   },
+   "E08": {
+    "S": 3,
+    "E": 1,
+    "reason": "Unlimited liability."
+   },
+   "E09": {
+    "S": 1,
+    "E": 1,
+    "reason": "Confidentiality is routine; unlimited term is the only concern."
+   },
+   "E10": {
+    "S": 2,
+    "E": 1,
+    "reason": "Distant forum raises dispute cost."
+   },
+   "E11": {
+    "S": 1,
+    "E": 0,
+    "reason": "Probation is routine; mild effect."
+   },
+   "E12": {
+    "S": 2,
+    "E": 0,
+    "reason": "Opinion-based test."
+   },
+   "E13": {
+    "S": 1,
+    "E": 0,
+    "reason": "Routine mobility clause."
+   },
+   "E14": {
+    "S": 2,
+    "E": 0,
+    "reason": "Moonlighting ban is common, limited to employment."
+   },
+   "E15": {
+    "S": 2,
+    "E": 0,
+    "reason": "Long-tail verification risk."
+   },
+   "E16": {
+    "S": 2,
+    "E": 0,
+    "reason": "Offer can be cancelled."
+   },
+   "E17": {
+    "S": 2,
+    "E": 1,
+    "reason": "Broad consent lasts beyond the job."
+   },
+   "E18": {
+    "S": 2,
+    "E": 0,
+    "reason": "No-notice dismissal."
+   },
+   "E19": {
+    "S": 1,
+    "E": 0,
+    "reason": "Deadline only."
+   },
+   "R01": {
+    "S": 2,
+    "E": 1,
+    "reason": "Void clause gives false comfort."
+   },
+   "R02": {
+    "S": 3,
+    "E": 1,
+    "reason": "Trade secrets exposed."
+   },
+   "R03": {
+    "S": 3,
+    "E": 1,
+    "reason": "Employer may lose ownership of output."
+   },
+   "R04": {
+    "S": 2,
+    "E": 0,
+    "reason": "Short employee notice disrupts delivery."
+   },
+   "R05": {
+    "S": 2,
+    "E": 0,
+    "reason": "Bond terms incomplete; effect arises around exit."
+   },
+   "R06": {
+    "S": 2,
+    "E": 0,
+    "reason": "Hard to remove under-performers."
+   },
+   "R07": {
+    "S": 1,
+    "E": 1,
+    "reason": "Missing dispute clause; administrative."
+   },
+   "R08": {
+    "S": 2,
+    "E": 1,
+    "reason": "Laptops and data may not come back."
+   },
+   "R09": {
+    "S": 2,
+    "E": 0,
+    "reason": "Cannot redeploy staff without consent."
+   },
+   "R10": {
+    "S": 2,
+    "E": 0,
+    "reason": "Employee may serve competitors while employed."
+   },
+   "R11": {
+    "S": 2,
+    "E": 0,
+    "reason": "Cannot act on bad background checks."
+   },
+   "R12": {
+    "S": 3,
+    "E": 1,
+    "reason": "Penalties for processing data without a basis."
+   }
+  }
+ },
+ "agreement": {
+  "severity_quadratic_weighted_kappa": {
+   "pairs": {
+    "A-B": 0.8851851851851852,
+    "A-C": 0.719879518072289,
+    "B-C": 0.6265060240963856
+   },
+   "mean": 0.7438569091179533
+  },
+  "binds_after_exit_cohen_kappa": {
+   "pairs": {
+    "A-B": 1.0,
+    "A-C": 0.9355509355509355,
+    "B-C": 0.9355509355509355
+   },
+   "mean": 0.957033957033957
+  }
+ },
+ "consensus": {
+  "E01": {
+   "S": 3,
+   "E": 1,
+   "reason_S": "Bars working for others after leaving: freedom to work.",
+   "reason_E": "Bars working for others after leaving: freedom to work.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 1.0,
+   "raters_who_differed": []
+  },
+  "E02": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "Limits approaching clients or colleagues, not working; continues after exit.",
+   "reason_E": "Limits approaching clients or colleagues, not working; continues after exit.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": [
+    "C"
+   ]
+  },
+  "E03": {
+   "S": 3,
+   "E": 1,
+   "reason_S": "A named sum is due on leaving early.",
+   "reason_E": "A named sum is due on leaving early.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 1.0,
+   "raters_who_differed": []
+  },
+  "E04": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Unequal notice, but it acts at exit, not after.",
+   "reason_E": "Unequal notice, but it acts at exit, not after.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "E05": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "Employer owns the work and keeps owning it after exit.",
+   "reason_E": "Employer owns the work and keeps owning it after exit.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": []
+  },
+  "E06": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Terms can shift during the job; limited to the employment.",
+   "reason_E": "Terms can shift during the job; limited to the employment.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "E07": {
+   "S": 3,
+   "E": 1,
+   "reason_S": "Pay withheld or forfeited, including final settlement.",
+   "reason_E": "Pay withheld or forfeited, including final settlement.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 1.0,
+   "raters_who_differed": []
+  },
+  "E08": {
+   "S": 3,
+   "E": 1,
+   "reason_S": "Open-ended money liability that outlives the job.",
+   "reason_E": "Open-ended money liability that outlives the job.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 1.0,
+   "raters_who_differed": []
+  },
+  "E09": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "No end date, so the duty continues after exit.",
+   "reason_E": "No end date, so the duty continues after exit.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": [
+    "C"
+   ]
+  },
+  "E10": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "Foreign forum raises cost of any later dispute.",
+   "reason_E": "Foreign forum raises cost of any later dispute.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": []
+  },
+  "E11": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Easier dismissal while on probation only.",
+   "reason_E": "Easier dismissal while on probation only.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": [
+    "C"
+   ]
+  },
+  "E12": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Job depends on an unstated standard.",
+   "reason_E": "Job depends on an unstated standard.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "E13": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Can be moved without consent; ends with the job.",
+   "reason_E": "Can be moved without consent; ends with the job.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": [
+    "C"
+   ]
+  },
+  "E14": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Bars other work, but only while employed.",
+   "reason_E": "Bars other work, but only while employed.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "E15": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Job at risk at any time after a failed check.",
+   "reason_E": "Job at risk at any time after a failed check.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "E16": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Offer can vanish before joining.",
+   "reason_E": "Offer can vanish before joining.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "E17": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "Data already shared stays shared after exit.",
+   "reason_E": "Data already shared stays shared after exit.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": []
+  },
+  "E18": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Dismissal without notice for policy breach.",
+   "reason_E": "Dismissal without notice for policy breach.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "E19": {
+   "S": 1,
+   "E": 0,
+   "reason_S": "A date to meet; paperwork-level.",
+   "reason_E": "A date to meet; paperwork-level.",
+   "reason_from_rater": "A",
+   "tier": 3,
+   "weight": 0.25,
+   "raters_who_differed": []
+  },
+  "R01": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "Employer relies on a clause that is likely void after exit.",
+   "reason_E": "Employer relies on a clause that is likely void after exit.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": []
+  },
+  "R02": {
+   "S": 3,
+   "E": 1,
+   "reason_S": "Business information unprotected, loss can be large.",
+   "reason_E": "Business information unprotected, loss can be large.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 1.0,
+   "raters_who_differed": []
+  },
+  "R03": {
+   "S": 3,
+   "E": 1,
+   "reason_S": "Employer may not own the employee's work.",
+   "reason_E": "Employer may not own the employee's work.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 1.0,
+   "raters_who_differed": []
+  },
+  "R04": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Employee can leave quickly; operational cost.",
+   "reason_E": "Employee can leave quickly; operational cost.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "R05": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "Bond may not be recoverable once the employee has left.",
+   "reason_E": "Bond may not be recoverable once the employee has left.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": [
+    "C"
+   ]
+  },
+  "R06": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Employer's exit rights are restricted.",
+   "reason_E": "Employer's exit rights are restricted.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "R07": {
+   "S": 1,
+   "E": 1,
+   "reason_S": "Missing forum clause: administrative but matters after exit.",
+   "reason_E": "Missing forum clause: administrative but matters after exit.",
+   "reason_from_rater": "A",
+   "tier": 3,
+   "weight": 0.5,
+   "raters_who_differed": [
+    "B"
+   ]
+  },
+  "R08": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "Property may not be recoverable after exit.",
+   "reason_E": "Property may not be recoverable after exit.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": [
+    "B"
+   ]
+  },
+  "R09": {
+   "S": 1,
+   "E": 0,
+   "reason_S": "No transfer right; limited effect.",
+   "reason_E": "No transfer right; limited effect.",
+   "reason_from_rater": "A",
+   "tier": 3,
+   "weight": 0.25,
+   "raters_who_differed": [
+    "C"
+   ]
+  },
+  "R10": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "Employee free to take other work while employed.",
+   "reason_E": "Employee free to take other work while employed.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "R11": {
+   "S": 2,
+   "E": 0,
+   "reason_S": "No condition to act on a failed check.",
+   "reason_E": "No condition to act on a failed check.",
+   "reason_from_rater": "A",
+   "tier": 2,
+   "weight": 0.5,
+   "raters_who_differed": []
+  },
+  "R12": {
+   "S": 2,
+   "E": 1,
+   "reason_S": "No notice or basis for processing data.",
+   "reason_E": "No notice or basis for processing data.",
+   "reason_from_rater": "A",
+   "tier": 1,
+   "weight": 0.75,
+   "raters_who_differed": [
+    "C"
+   ]
+  }
+ },
+ "questions_with_a_disagreement": 9
+}

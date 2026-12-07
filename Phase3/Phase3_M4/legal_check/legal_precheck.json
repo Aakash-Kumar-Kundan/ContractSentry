@@ -1,0 +1,308 @@
+{
+ "about": "Legal pre-check by a model agent against the legal library. Verdicts: SUPPORTED (a source retrieved in milestone 4 supports the claim); SUPPORTED_WITH_CAVEAT; SUPPORTED_NOT_YET_IN_FORCE; UPDATED (the claim was changed because the law changed); CARRIED_OVER (matches Phase 2 only, no source re-retrieved); ABSENCE_CLAIM (says no statute exists, which retrieval cannot prove); AGENT_PROPOSED_UNVERIFIED (new, nothing retrieved). Every verdict still needs a person: the design rule is that nothing enters the bank without a person's check, and this pass does not replace it.",
+ "checker_is_same_model_family_as_drafter": true,
+ "verdict_counts": {
+  "SUPPORTED": 4,
+  "SUPPORTED_WITH_CAVEAT": 1,
+  "CARRIED_OVER": 8,
+  "UPDATED": 4,
+  "ABSENCE_CLAIM": 3,
+  "AGENT_PROPOSED_UNVERIFIED": 9,
+  "SUPPORTED_NOT_YET_IN_FORCE": 2
+ },
+ "checks": {
+  "E01": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "SUPPORTED",
+   "library_ids": [
+    "L01",
+    "L02",
+    "L03",
+    "L04"
+   ],
+   "finding": "Sources agree that a post-employment restraint is void under s.27 and a covenant during employment is not; factor 0.4 reflects likely unenforceability. One secondary summary of Krishan Murgai says the Court did not rule on s.27 itself, so the reviewer confirms the holding from the judgment (L03).",
+   "needs_human": true
+  },
+  "E02": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "SUPPORTED_WITH_CAVEAT",
+   "library_ids": [
+    "L01",
+    "L03",
+    "L04"
+   ],
+   "finding": "Several sources treat post-employment non-solicitation like a non-compete (void). Phase 2 rated it 'less settled' with factor 0.6. The reviewer decides whether 0.6 is right or lower.",
+   "needs_human": true
+  },
+  "E03": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "CARRIED_OVER",
+   "library_ids": [
+    "L15",
+    "L12"
+   ],
+   "finding": "s.74 and s.23 were not re-retrieved in milestone 4; the claim matches the Phase 2 sheet only.",
+   "needs_human": true
+  },
+  "E04": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "UPDATED",
+   "library_ids": [
+    "L08",
+    "L20"
+   ],
+   "finding": "Basis extended: the Industrial Relations Code replaced the Industrial Disputes Act 1947 and the Standing Orders Act 1946 on 21 Nov 2025, but applies to workers; whether IT staff are workers and which state Act applies are not established.",
+   "needs_human": true
+  },
+  "E05": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "CARRIED_OVER",
+   "library_ids": [
+    "L17"
+   ],
+   "finding": "Copyright Act s.17(c) not re-retrieved.",
+   "needs_human": true
+  },
+  "E06": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "CARRIED_OVER",
+   "library_ids": [
+    "L14"
+   ],
+   "finding": "Contract Act s.62 not re-retrieved.",
+   "needs_human": true
+  },
+  "E07": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "UPDATED",
+   "library_ids": [
+    "L05",
+    "L06",
+    "L07"
+   ],
+   "finding": "Basis rewritten: the Code on Wages ss.17 to 24 replaced the Payment of Wages Act 1936 on 21 Nov 2025. The cap on total deductions comes from a secondary source; the reviewer confirms it from the Code. Whether non-wage amounts can be forfeited is a separate point.",
+   "needs_human": true
+  },
+  "E08": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "CARRIED_OVER",
+   "library_ids": [
+    "L16"
+   ],
+   "finding": "Contract Act ss.124 to 125 not re-retrieved.",
+   "needs_human": true
+  },
+  "E09": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "ABSENCE_CLAIM",
+   "library_ids": [],
+   "finding": "The basis says no statute limits confidentiality duration. Retrieval cannot prove an absence; a person confirms.",
+   "needs_human": true
+  },
+  "E10": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "CARRIED_OVER",
+   "library_ids": [
+    "L13",
+    "L18"
+   ],
+   "finding": "Contract Act s.28 and the Arbitration Act not re-retrieved.",
+   "needs_human": true
+  },
+  "E11": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L20"
+   ],
+   "finding": "Drafted by the agent with no retrieved source; the state Shops and Establishments Act position is unknown.",
+   "needs_human": true
+  },
+  "E12": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L12",
+    "L20"
+   ],
+   "finding": "Drafted by the agent; s.23 is carried over, nothing retrieved for training-linked confirmation.",
+   "needs_human": true
+  },
+  "E13": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L20"
+   ],
+   "finding": "Drafted by the agent; no case law on transfer clauses was retrieved.",
+   "needs_human": true
+  },
+  "E14": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "SUPPORTED",
+   "library_ids": [
+    "L01",
+    "L02"
+   ],
+   "finding": "Golikari, as reported in several sources, supports enforcement of a covenant that operates during employment.",
+   "needs_human": true
+  },
+  "E15": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L12",
+    "L20"
+   ],
+   "finding": "Drafted by the agent; nothing retrieved on verification-linked termination.",
+   "needs_human": true
+  },
+  "E16": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L19"
+   ],
+   "finding": "Relies on Contract Act s.5, which was neither retrieved nor in the Phase 2 sheet; the factor 0.8 is the agent's judgment.",
+   "needs_human": true
+  },
+  "E17": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "SUPPORTED_NOT_YET_IN_FORCE",
+   "library_ids": [
+    "L10",
+    "L11"
+   ],
+   "finding": "DPDP ss.4, 5 and 7(i) are supported by retrieved sources, but the main obligations start on 13 May 2027, so the earlier regime governs on 20 Nov 2026 and was not retrieved.",
+   "needs_human": true
+  },
+  "E18": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L08",
+    "L20"
+   ],
+   "finding": "Drafted by the agent; worker status under the IR Code and the state Act are not established.",
+   "needs_human": true
+  },
+  "E19": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L20"
+   ],
+   "finding": "Drafted by the agent; a contractual term with nothing to retrieve.",
+   "needs_human": true
+  },
+  "R01": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "SUPPORTED",
+   "library_ids": [
+    "L01",
+    "L03"
+   ],
+   "finding": "Same authority as E01, seen from the employer's side.",
+   "needs_human": true
+  },
+  "R02": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "ABSENCE_CLAIM",
+   "library_ids": [],
+   "finding": "The basis says there is no dedicated trade-secret statute; a person confirms.",
+   "needs_human": true
+  },
+  "R03": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "CARRIED_OVER",
+   "library_ids": [
+    "L17"
+   ],
+   "finding": "Copyright Act s.17(c) not re-retrieved.",
+   "needs_human": true
+  },
+  "R04": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "UPDATED",
+   "library_ids": [
+    "L08",
+    "L20"
+   ],
+   "finding": "Same update as E04.",
+   "needs_human": true
+  },
+  "R05": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "CARRIED_OVER",
+   "library_ids": [
+    "L15"
+   ],
+   "finding": "Contract Act s.74 not re-retrieved.",
+   "needs_human": true
+  },
+  "R06": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "UPDATED",
+   "library_ids": [
+    "L08"
+   ],
+   "finding": "Same update as E04.",
+   "needs_human": true
+  },
+  "R07": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "CARRIED_OVER",
+   "library_ids": [
+    "L13",
+    "L18"
+   ],
+   "finding": "Contract Act s.28 and the Arbitration Act not re-retrieved.",
+   "needs_human": true
+  },
+  "R08": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "ABSENCE_CLAIM",
+   "library_ids": [],
+   "finding": "The basis says no statute is needed; a person confirms.",
+   "needs_human": true
+  },
+  "R09": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L20"
+   ],
+   "finding": "Drafted by the agent; no authority retrieved.",
+   "needs_human": true
+  },
+  "R10": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "SUPPORTED",
+   "library_ids": [
+    "L01",
+    "L02"
+   ],
+   "finding": "Same authority as E14, seen from the employer's side.",
+   "needs_human": true
+  },
+  "R11": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "AGENT_PROPOSED_UNVERIFIED",
+   "library_ids": [
+    "L20"
+   ],
+   "finding": "Drafted by the agent; nothing retrieved.",
+   "needs_human": true
+  },
+  "R12": {
+   "checker": "claude agent: legal pre-checker (model, 2026-11-20)",
+   "verdict": "SUPPORTED_NOT_YET_IN_FORCE",
+   "library_ids": [
+    "L10",
+    "L11"
+   ],
+   "finding": "Same as E17; penalties and notice duties start on 13 May 2027.",
+   "needs_human": true
+  }
+ }
+}

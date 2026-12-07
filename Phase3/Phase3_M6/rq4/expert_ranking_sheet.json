@@ -1,0 +1,138 @@
+{
+ "about": "Rank the six templates from 1 (most risky for that party) to 6 (least risky), using the whole letter. Do this once for the employee and once for the employer. Ties are not allowed. Give a one-line reason for each rank. Do not look at any model output or score.",
+ "expert": null,
+ "templates": [
+  {
+   "template_id": "T01",
+   "employer": "Zifo",
+   "representative_letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "letters_in_template": [
+    "OL01"
+   ]
+  },
+  {
+   "template_id": "T03",
+   "employer": "Wipro",
+   "representative_letter": "OL04",
+   "pdf_file": "letters/OL04_Wipro.pdf",
+   "letters_in_template": [
+    "OL03",
+    "OL04",
+    "OL05",
+    "OL07",
+    "OL08",
+    "OL10",
+    "OL11",
+    "OL12",
+    "OL13"
+   ]
+  },
+  {
+   "template_id": "T05",
+   "employer": "NRI Fintech",
+   "representative_letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "letters_in_template": [
+    "OL16"
+   ]
+  },
+  {
+   "template_id": "T08",
+   "employer": "CBNITS",
+   "representative_letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "letters_in_template": [
+    "OL21"
+   ]
+  },
+  {
+   "template_id": "T09",
+   "employer": "Cognizant",
+   "representative_letter": "OL24",
+   "pdf_file": "letters/OL24_Cognizant.pdf",
+   "letters_in_template": [
+    "OL24",
+    "OL26",
+    "OL30",
+    "OL31"
+   ]
+  },
+  {
+   "template_id": "T12",
+   "employer": "Sopra Steria",
+   "representative_letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "letters_in_template": [
+    "OL38"
+   ]
+  }
+ ],
+ "rankings": {
+  "employee": [
+   {
+    "template_id": "T01",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T03",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T05",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T08",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T09",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T12",
+    "rank": null,
+    "reason": ""
+   }
+  ],
+  "employer": [
+   {
+    "template_id": "T01",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T03",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T05",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T08",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T09",
+    "rank": null,
+    "reason": ""
+   },
+   {
+    "template_id": "T12",
+    "rank": null,
+    "reason": ""
+   }
+  ]
+ },
+ "note": "The Wipro template has nine letters; the digital representative is used so the expert is not reading garbled OCR text."
+}

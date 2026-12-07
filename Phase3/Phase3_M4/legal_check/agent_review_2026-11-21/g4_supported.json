@@ -1,0 +1,76 @@
+{
+ "reviewer": "Claude Opus 5.5 agent",
+ "human": false,
+ "date": "2026-11-21",
+ "group": "g4_supported",
+ "rows": [
+  {
+   "qid": "E01",
+   "decision": "changed",
+   "corrected_basis": "s.27 ICA voids agreements restraining a lawful profession, trade or business (only exception: sale of goodwill). Golikari (SC 1967) holds in-term negative covenants generally outside s.27. Superintendence v Krishan Murgai (SC 1980): majority decided on construction ('leave' = voluntary quitting) and expressly declined the s.27 question; only A.P. Sen J (concurring) held post-service covenants void. Percept D'Mark v Zaheer Khan (SC 2006, interlocutory, non-employment agency contract) held a restriction extending beyond the contract's tenure void under s.27.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {"citation": "Indian Contract Act 1872, s.27", "source_url": "https://indiankanoon.org/doc/1431516/", "verbatim_text": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.", "fetched": true},
+    {"citation": "Indian Contract Act 1872, s.27, Exception 1", "source_url": "https://indiankanoon.org/doc/1431516/", "verbatim_text": "One who sells the goodwill of a business may agree with the buyer to refrain from carrying on a similar business, within specified local limits, so long as the buyer, or any person deriving title to the goodwill from him, carries on a like business therein, provided that such limits appear to the Court reasonable, regard being had to the nature of the business.", "fetched": true},
+    {"citation": "Niranjan Shankar Golikari v Century Spinning & Mfg Co (1967) 2 SCR 378", "source_url": "https://indiankanoon.org/doc/452434/", "verbatim_text": "Negative covenants operative during the period of the contract of employment when the employee is bound to serve his employer exclusively are generally not regarded as restraint of trade and therefore do not fall under section 27 of the Contract Act.", "fetched": true},
+    {"citation": "Superintendence Co of India v Krishan Murgai (1980) 3 SCR 1278 / AIR 1980 SC 1717, majority (Tulzapurkar J, Untwalia J)", "source_url": "https://api.sci.gov.in/jonew/judis/4508.pdf", "verbatim_text": "Since in our view the appeal is capable of being disposed of on the second point we think it unnecessary to decide or express our opinion on the first question", "fetched": true},
+    {"citation": "Superintendence Co of India v Krishan Murgai (1980), concurring opinion of A.P. Sen J (not majority ratio)", "source_url": "https://api.sci.gov.in/jonew/judis/4508.pdf", "verbatim_text": "Under Section 27 of the Contract Act, a service covenant extended beyond the termination of the service is void.", "fetched": true},
+    {"citation": "Percept D'Mark (India) Pvt Ltd v Zaheer Khan, SC, 22 Mar 2006, (2006) 4 SCC 227 (H.K. Sema, A.R. Lakshmanan JJ)", "source_url": "https://indiankanoon.org/doc/571375/", "verbatim_text": "such a type of restriction extending beyond the tenure of the contract is clearly hit by Section 27 of the Contract Act and is void.", "fetched": true}
+   ],
+   "notes": "Factor 0.4 confirmed. Basis corrected: Krishan Murgai majority did not decide s.27; the 'void' statement is Sen J's concurrence (the headnote line reflects it). Percept is the SC authority but was a prima facie interlocutory finding on an agency contract. India Code page was unreachable (403); s.27 text taken from indiankanoon. Human should confirm s.27 against India Code and consider later HC employment cases."
+  },
+  {
+   "qid": "E02",
+   "decision": "changed",
+   "corrected_basis": "s.27 ICA voids agreements restraining a lawful profession, trade or business (only exception: sale of goodwill). Golikari (SC 1967) holds in-term negative covenants generally outside s.27. Superintendence v Krishan Murgai (SC 1980): majority decided on construction and expressly declined the s.27 question; only A.P. Sen J (concurring) held post-service covenants void. Percept D'Mark v Zaheer Khan (SC 2006, interlocutory) held a restriction extending beyond the contract's tenure void. No SC authority on post-employment non-solicitation was fetched; 'less settled' rests on unverified High Court case law.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {"citation": "Indian Contract Act 1872, s.27", "source_url": "https://indiankanoon.org/doc/1431516/", "verbatim_text": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.", "fetched": true},
+    {"citation": "Superintendence Co of India v Krishan Murgai (1980), majority (Tulzapurkar J, Untwalia J)", "source_url": "https://api.sci.gov.in/jonew/judis/4508.pdf", "verbatim_text": "Since in our view the appeal is capable of being disposed of on the second point we think it unnecessary to decide or express our opinion on the first question", "fetched": true},
+    {"citation": "Superintendence Co of India v Krishan Murgai (1980), concurring opinion of A.P. Sen J (not majority ratio)", "source_url": "https://api.sci.gov.in/jonew/judis/4508.pdf", "verbatim_text": "Under Section 27 of the Contract Act, a service covenant extended beyond the termination of the service is void.", "fetched": true},
+    {"citation": "Percept D'Mark (India) Pvt Ltd v Zaheer Khan, SC, 22 Mar 2006", "source_url": "https://indiankanoon.org/doc/571375/", "verbatim_text": "Clause 31(b) contains a restrictive covenant in restraint of trade as it clearly restricts respondent No.1 from his future liberty to deal with the persons he choses for his endorsements, promotions, advertising or other affiliation and such a type of restriction extending beyond the tenure of the contract is clearly hit by Section 27 of the Contract Act and is void.", "fetched": true}
+   ],
+   "notes": "Factor 0.6 kept but the non-solicit limb is unverified: no primary non-solicitation judgment fetched. Percept's reasoning (restricting 'future liberty to deal with the persons he choses') cuts against post-term non-dealing covenants, which may justify a lower factor. Same Krishan Murgai correction as E01. Human should check Delhi/Bombay HC non-solicitation decisions before relying on 0.6."
+  },
+  {
+   "qid": "E14",
+   "decision": "changed",
+   "corrected_basis": "Golikari (SC 1967): in-term negative covenants, while the employee is bound to serve exclusively, are generally not restraints of trade under s.27; but the passage is framed around employment by another master for 'similar or substantially similar duties' and is qualified by 'unless ... unconscionable or excessively harsh or unreasonable or one sided'. A ban on all other work goes beyond that core.",
+   "corrected_factor": 0.9,
+   "source_checked": true,
+   "provisions": [
+    {"citation": "Indian Contract Act 1872, s.27", "source_url": "https://indiankanoon.org/doc/1431516/", "verbatim_text": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.", "fetched": true},
+    {"citation": "Niranjan Shankar Golikari v Century Spinning & Mfg Co (1967) 2 SCR 378", "source_url": "https://indiankanoon.org/doc/452434/", "verbatim_text": "Negative covenants operative during the period of the contract of employment when the employee is bound to serve his employer exclusively are generally not regarded as restraint of trade and therefore do not fall under section 27 of the Contract Act. A negative covenant that the employee would not engage himself in a trade or business or would not get himself employed by any other master for whom he would perform similar or substantially similar duties is not therefore a restraint of trade unless the contract as aforesaid is unconscionable or excessively harsh or unreasonable or one sided", "fetched": true}
+   ],
+   "notes": "Golikari supports in-term exclusivity but with an express unconscionability/harshness caveat and a focus on similar duties; a blanket ban on unrelated outside work is broader, so 0.9 rather than 1.0. Human should check any double-employment restriction under the OSH Code 2020 (successor to Factories Act s.60) and standing orders under the IR Code 2020; not fetched here."
+  },
+  {
+   "qid": "R01",
+   "decision": "changed",
+   "corrected_basis": "s.27 ICA voids agreements restraining a lawful profession, trade or business (only exception: sale of goodwill). Superintendence v Krishan Murgai (SC 1980): majority decided on construction and expressly declined the s.27 question; only A.P. Sen J (concurring) held post-service covenants void. Percept D'Mark v Zaheer Khan (SC 2006, interlocutory) held a restriction extending beyond the contract's tenure void under s.27. The employer can place little reliance on a post-employment restraint; confidentiality and IP terms are safer.",
+   "corrected_factor": 0.4,
+   "source_checked": true,
+   "provisions": [
+    {"citation": "Indian Contract Act 1872, s.27", "source_url": "https://indiankanoon.org/doc/1431516/", "verbatim_text": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.", "fetched": true},
+    {"citation": "Superintendence Co of India v Krishan Murgai (1980), majority (Tulzapurkar J, Untwalia J)", "source_url": "https://api.sci.gov.in/jonew/judis/4508.pdf", "verbatim_text": "Since in our view the appeal is capable of being disposed of on the second point we think it unnecessary to decide or express our opinion on the first question", "fetched": true},
+    {"citation": "Superintendence Co of India v Krishan Murgai (1980), concurring opinion of A.P. Sen J (not majority ratio)", "source_url": "https://api.sci.gov.in/jonew/judis/4508.pdf", "verbatim_text": "Under Section 27 of the Contract Act, a service covenant extended beyond the termination of the service is void.", "fetched": true},
+    {"citation": "Percept D'Mark (India) Pvt Ltd v Zaheer Khan, SC, 22 Mar 2006", "source_url": "https://indiankanoon.org/doc/571375/", "verbatim_text": "such a type of restriction extending beyond the tenure of the contract is clearly hit by Section 27 of the Contract Act and is void.", "fetched": true}
+   ],
+   "notes": "Under the stated factor definition (how far the employer can rely on the clause) the same post-employment restraint scored 0.4 in E01 cannot be 0.8 here; 0.8 appears to have encoded risk to the employer rather than enforceability. Krishan Murgai basis corrected as in E01. Human should confirm the factor's intended direction for employer-side rows."
+  },
+  {
+   "qid": "R10",
+   "decision": "changed",
+   "corrected_basis": "Golikari (SC 1967): an in-term exclusivity covenant is generally outside s.27 and enforceable, unless 'unconscionable or excessively harsh or unreasonable or one sided'; the reasoning centres on work involving similar or substantially similar duties. An express, reasonably drawn clause is therefore worth having.",
+   "corrected_factor": 0.9,
+   "source_checked": true,
+   "provisions": [
+    {"citation": "Indian Contract Act 1872, s.27", "source_url": "https://indiankanoon.org/doc/1431516/", "verbatim_text": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.", "fetched": true},
+    {"citation": "Niranjan Shankar Golikari v Century Spinning & Mfg Co (1967) 2 SCR 378", "source_url": "https://indiankanoon.org/doc/452434/", "verbatim_text": "Negative covenants operative during the period of the contract of employment when the employee is bound to serve his employer exclusively are generally not regarded as restraint of trade and therefore do not fall under section 27 of the Contract Act.", "fetched": true}
+   ],
+   "notes": "Aligned with E14: an express in-term clause is largely enforceable, but a blanket all-work ban could be cut down under Golikari's harshness caveat, so 0.9. The 'weaker implied duty of fidelity' effect was not verified from a primary source. Human should check OSH Code 2020 double-employment rules and IR Code 2020 model standing orders."
+  }
+ ]
+}

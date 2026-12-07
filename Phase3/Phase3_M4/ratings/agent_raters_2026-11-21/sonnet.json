@@ -1,0 +1,194 @@
+{
+ "rater": "claude-sonnet agent",
+ "human": false,
+ "date": "2026-11-21",
+ "blind": "saw only qid, party, title, instructions and the scale; no files",
+ "rows": [
+  {
+   "qid": "E01",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Restricts future work or business after exit; freedom to work limited, though often unenforceable in India."
+  },
+  {
+   "qid": "E02",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Limits hiring or soliciting after exit; narrower than non-compete, usually time-limited."
+  },
+  {
+   "qid": "E03",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Money owed to employer on early exit; can be large and deters leaving."
+  },
+  {
+   "qid": "E04",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Unequal notice terms; employer can terminate faster, but loss is bounded."
+  },
+  {
+   "qid": "E05",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Employer claims all inventions, even unrelated or off-hours; ownership persists after employment."
+  },
+  {
+   "qid": "E06",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Employer can unilaterally cut pay or change role and location, putting salary at stake."
+  },
+  {
+   "qid": "E07",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Employer can withhold or forfeit earned pay or dues, often at exit."
+  },
+  {
+   "qid": "E08",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Unlimited financial exposure for losses, continuing after employment ends."
+  },
+  {
+   "qid": "E09",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Perpetual confidentiality burdens future work, but is common and tied to genuine secrets."
+  },
+  {
+   "qid": "E10",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Foreign forum makes disputes costly and hard to pursue; affects remedies after exit."
+  },
+  {
+   "qid": "E11",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Easier termination during probation; common, limited in duration."
+  },
+  {
+   "qid": "E12",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Confirmation depends on subjective employer opinion; job insecurity without a standard."
+  },
+  {
+   "qid": "E13",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Forced relocation or transfer without consent is disruptive but common and bounded."
+  },
+  {
+   "qid": "E14",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Bars all outside income or work, restricting freedom to work even non-competing."
+  },
+  {
+   "qid": "E15",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Job can be lost anytime after joining on verification grounds; income at stake."
+  },
+  {
+   "qid": "E16",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Offer withdrawal after employee may have resigned elsewhere; lost income, no liability."
+  },
+  {
+   "qid": "E17",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Broad data sharing consent; privacy risk that can persist after employment."
+  },
+  {
+   "qid": "E18",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Summary dismissal without notice or inquiry; unfair but typically tied to misconduct."
+  },
+  {
+   "qid": "E19",
+   "severity_S": 1,
+   "binds_after_exit_E": 0,
+   "reason": "Offer lapse by deadline is ordinary administrative term with little lasting harm."
+  },
+  {
+   "qid": "R01",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Relying on post-exit restraint risks unenforceability under Indian law; protection is illusory, loss moderate."
+  },
+  {
+   "qid": "R02",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "No confidentiality duty exposes trade secrets and client data, including after exit."
+  },
+  {
+   "qid": "R03",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Without IP assignment, employee may own work product; core business assets lost."
+  },
+  {
+   "qid": "R04",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Short or no notice leaves employer without handover; disruption but manageable."
+  },
+  {
+   "qid": "R05",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Bond lacking amount or period is likely unenforceable, losing recovery of training costs."
+  },
+  {
+   "qid": "R06",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Restricted termination rights make removal slow or costly, though limited."
+  },
+  {
+   "qid": "R07",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Missing governing law and forum creates uncertainty and cost in later disputes."
+  },
+  {
+   "qid": "R08",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "No return-of-property duty weakens recovery of assets and data after exit."
+  },
+  {
+   "qid": "R09",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "No transfer right limits staffing flexibility; operational cost, not direct money loss."
+  },
+  {
+   "qid": "R10",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "No outside-work restriction allows moonlighting and conflicts of interest during employment."
+  },
+  {
+   "qid": "R11",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "No verification condition means hiring unvetted staff with no easy exit."
+  },
+  {
+   "qid": "R12",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "No data clause risks privacy-law non-compliance and penalties for handling employee data."
+  }
+ ]
+}

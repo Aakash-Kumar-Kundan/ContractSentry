@@ -1,0 +1,541 @@
+doc_id,party,qid,title,p_risky,confidence,needs_review,predicted_option,evidence_unit,bound_agent,deontic,weight,legal_factor
+IN01,employee,E03,Bond or payment for leaving early,0.99,0.99,False,A,U015,employee,obligation,0.9,0.8
+IN01,employee,E10,Foreign law or foreign courts,0.996,0.996,False,A,U005,neither,none,0.4,1.0
+IN01,employee,E01,Post-employment non-compete,0.027,0.973,False,B,U011,employee,prohibition,0.8,0.4
+IN01,employee,E02,Post-employment non-solicitation,0.025,0.975,False,B,U012,employee,prohibition,0.5,0.6
+IN01,employee,E06,Employer can change terms unilaterally,0.011,0.989,False,B,U003,employer,permission,0.5,1.0
+IN01,employee,E05,Employer owns all the employee's work,0.005,0.995,False,B,U018,employer,entitlement,0.6,1.0
+IN01,employee,E07,Withholding or forfeiting pay,0.008,0.992,False,B,U008,employer,permission,0.6,0.7
+IN01,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,B,U013,employee,obligation,0.6,1.0
+IN01,employee,E09,Confidentiality with no end date,0.005,0.995,False,N,,,,0.4,1.0
+IN01,employee,E04,Employer can end the job more easily than the employee,0.003,0.997,False,B,U017,both,permission,0.7,1.0
+IN01,employer,R02,Confidentiality duty is missing,0.98,0.98,False,N,,,,0.8,1.0
+IN01,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U017,both,permission,0.4,1.0
+IN01,employer,R03,Intellectual property assignment is missing,0.047,0.953,False,A,U018,employer,entitlement,0.8,1.0
+IN01,employer,R01,Relies on a post-employment restraint,0.036,0.964,False,B,U011,employee,prohibition,0.8,0.8
+IN01,employer,R05,Bond is missing its amount or period,0.004,0.996,False,B,U015,employee,obligation,0.5,0.7
+IN01,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U005,neither,none,0.5,1.0
+IN01,employer,R08,No return-of-property clause,0.002,0.998,False,A,U009,employee,obligation,0.4,1.0
+IN01,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U017,both,permission,0.6,1.0
+IN02,employee,E03,Bond or payment for leaving early,0.991,0.991,False,A,U018,employee,obligation,0.9,0.8
+IN02,employee,E10,Foreign law or foreign courts,0.996,0.996,False,A,U019,neither,none,0.4,1.0
+IN02,employee,E01,Post-employment non-compete,0.99,0.99,False,A,U013,employee,prohibition,0.8,0.4
+IN02,employee,E02,Post-employment non-solicitation,0.048,0.952,False,N,,,,0.5,0.6
+IN02,employee,E05,Employer owns all the employee's work,0.008,0.992,False,B,U008,employer,entitlement,0.6,1.0
+IN02,employee,E06,Employer can change terms unilaterally,0.009,0.991,False,B,U004,employer,permission,0.5,1.0
+IN02,employee,E07,Withholding or forfeiting pay,0.007,0.993,False,B,U015,employer,permission,0.6,0.7
+IN02,employee,E09,Confidentiality with no end date,0.007,0.993,False,B,U010,employee,obligation,0.4,1.0
+IN02,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,N,,,,0.6,1.0
+IN02,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U014,both,permission,0.7,1.0
+IN02,employer,R01,Relies on a post-employment restraint,0.989,0.989,False,A,U013,employee,prohibition,0.8,0.8
+IN02,employer,R06,Employer's right to end the job is restricted,0.997,0.997,False,A,U014,both,permission,0.4,1.0
+IN02,employer,R03,Intellectual property assignment is missing,0.049,0.951,False,A,U008,employer,entitlement,0.8,1.0
+IN02,employer,R02,Confidentiality duty is missing,0.01,0.99,False,A,U010,employee,obligation,0.8,1.0
+IN02,employer,R08,No return-of-property clause,0.007,0.993,False,A,U003,employee,obligation,0.4,1.0
+IN02,employer,R05,Bond is missing its amount or period,0.005,0.995,False,B,U018,employee,obligation,0.5,0.7
+IN02,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U019,neither,none,0.5,1.0
+IN02,employer,R04,Employee can leave on very short notice,0.0,1.0,False,B,U014,both,permission,0.6,1.0
+IN03,employee,E03,Bond or payment for leaving early,0.986,0.986,False,A,U013,employee,obligation,0.9,0.8
+IN03,employee,E10,Foreign law or foreign courts,0.996,0.996,False,A,U008,neither,none,0.4,1.0
+IN03,employee,E01,Post-employment non-compete,0.928,0.928,False,A,U012,employee,prohibition,0.8,0.4
+IN03,employee,E02,Post-employment non-solicitation,0.984,0.984,False,A,U010,employee,prohibition,0.5,0.6
+IN03,employee,E05,Employer owns all the employee's work,0.006,0.994,False,N,,,,0.6,1.0
+IN03,employee,E09,Confidentiality with no end date,0.007,0.993,False,N,,,,0.4,1.0
+IN03,employee,E07,Withholding or forfeiting pay,0.007,0.993,False,B,U015,employer,permission,0.6,0.7
+IN03,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,B,U019,employee,obligation,0.6,1.0
+IN03,employee,E06,Employer can change terms unilaterally,0.005,0.995,False,N,,,,0.5,1.0
+IN03,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U016,both,permission,0.7,1.0
+IN03,employer,R03,Intellectual property assignment is missing,0.974,0.974,False,N,,,,0.8,1.0
+IN03,employer,R02,Confidentiality duty is missing,0.949,0.949,False,N,,,,0.8,1.0
+IN03,employer,R01,Relies on a post-employment restraint,0.983,0.983,False,A,U010,employee,prohibition,0.8,0.8
+IN03,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U016,both,permission,0.4,1.0
+IN03,employer,R05,Bond is missing its amount or period,0.005,0.995,False,B,U013,employee,obligation,0.5,0.7
+IN03,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U008,neither,none,0.5,1.0
+IN03,employer,R08,No return-of-property clause,0.002,0.998,False,A,U005,employee,obligation,0.4,1.0
+IN03,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U016,both,permission,0.6,1.0
+IN04,employee,E03,Bond or payment for leaving early,0.985,0.985,False,A,U012,employee,obligation,0.9,0.8
+IN04,employee,E07,Withholding or forfeiting pay,0.992,0.992,False,A,U015,employer,permission,0.6,0.7
+IN04,employee,E09,Confidentiality with no end date,0.997,0.997,False,A,U014,employee,obligation,0.4,1.0
+IN04,employee,E01,Post-employment non-compete,0.994,0.994,False,A,U006,employee,prohibition,0.8,0.4
+IN04,employee,E02,Post-employment non-solicitation,0.068,0.932,False,N,,,,0.5,0.6
+IN04,employee,E08,Uncapped liability or indemnity,0.005,0.995,False,N,,,,0.6,1.0
+IN04,employee,E05,Employer owns all the employee's work,0.005,0.995,False,N,,,,0.6,1.0
+IN04,employee,E06,Employer can change terms unilaterally,0.005,0.995,False,N,,,,0.5,1.0
+IN04,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U009,both,permission,0.7,1.0
+IN04,employee,E10,Foreign law or foreign courts,0.002,0.998,False,B,U007,neither,none,0.4,1.0
+IN04,employer,R03,Intellectual property assignment is missing,0.951,0.951,False,N,,,,0.8,1.0
+IN04,employer,R01,Relies on a post-employment restraint,0.989,0.989,False,A,U006,employee,prohibition,0.8,0.8
+IN04,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U009,both,permission,0.4,1.0
+IN04,employer,R08,No return-of-property clause,0.991,0.991,False,N,,,,0.4,1.0
+IN04,employer,R05,Bond is missing its amount or period,0.994,0.994,False,A,U012,employee,obligation,0.5,0.7
+IN04,employer,R07,No governing law or dispute clause,0.004,0.996,False,A,U007,neither,none,0.5,1.0
+IN04,employer,R02,Confidentiality duty is missing,0.002,0.998,False,A,U014,employee,obligation,0.8,1.0
+IN04,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U009,both,permission,0.6,1.0
+IN05,employee,E03,Bond or payment for leaving early,0.993,0.993,False,A,U009,employee,obligation,0.9,0.8
+IN05,employee,E08,Uncapped liability or indemnity,0.997,0.997,False,A,U008,employee,obligation,0.6,1.0
+IN05,employee,E05,Employer owns all the employee's work,0.994,0.994,False,A,U003,employer,entitlement,0.6,1.0
+IN05,employee,E06,Employer can change terms unilaterally,0.996,0.996,False,A,U015,employer,permission,0.5,1.0
+IN05,employee,E07,Withholding or forfeiting pay,0.994,0.994,False,A,U012,employer,permission,0.6,0.7
+IN05,employee,E01,Post-employment non-compete,0.993,0.993,False,A,U018,employee,prohibition,0.8,0.4
+IN05,employee,E02,Post-employment non-solicitation,0.132,0.868,False,B,U005,employee,prohibition,0.5,0.6
+IN05,employee,E04,Employer can end the job more easily than the employee,0.006,0.994,False,N,,,,0.7,1.0
+IN05,employee,E09,Confidentiality with no end date,0.006,0.994,False,B,U006,employee,obligation,0.4,1.0
+IN05,employee,E10,Foreign law or foreign courts,0.002,0.998,False,N,,,,0.4,1.0
+IN05,employer,R01,Relies on a post-employment restraint,0.991,0.991,False,A,U018,employee,prohibition,0.8,0.8
+IN05,employer,R07,No governing law or dispute clause,0.977,0.977,False,N,,,,0.5,1.0
+IN05,employer,R08,No return-of-property clause,0.99,0.99,False,N,,,,0.4,1.0
+IN05,employer,R03,Intellectual property assignment is missing,0.008,0.992,False,A,U003,employer,entitlement,0.8,1.0
+IN05,employer,R02,Confidentiality duty is missing,0.004,0.996,False,A,U006,employee,obligation,0.8,1.0
+IN05,employer,R05,Bond is missing its amount or period,0.005,0.995,False,B,U009,employee,obligation,0.5,0.7
+IN05,employer,R04,Employee can leave on very short notice,0.002,0.998,False,N,,,,0.6,1.0
+IN05,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,N,,,,0.4,1.0
+IN06,employee,E04,Employer can end the job more easily than the employee,0.997,0.997,False,A,U012,both,permission,0.7,1.0
+IN06,employee,E08,Uncapped liability or indemnity,0.997,0.997,False,A,U010,employee,obligation,0.6,1.0
+IN06,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U007,employer,entitlement,0.6,1.0
+IN06,employee,E07,Withholding or forfeiting pay,0.994,0.994,False,A,U013,employer,permission,0.6,0.7
+IN06,employee,E09,Confidentiality with no end date,0.998,0.998,False,A,U009,employee,obligation,0.4,1.0
+IN06,employee,E03,Bond or payment for leaving early,0.018,0.982,False,B,U003,employee,obligation,0.9,0.8
+IN06,employee,E06,Employer can change terms unilaterally,0.023,0.977,False,N,,,,0.5,1.0
+IN06,employee,E01,Post-employment non-compete,0.027,0.973,False,N,,,,0.8,0.4
+IN06,employee,E02,Post-employment non-solicitation,0.009,0.991,False,B,U006,employee,prohibition,0.5,0.6
+IN06,employee,E10,Foreign law or foreign courts,0.002,0.998,False,B,U019,neither,none,0.4,1.0
+IN06,employer,R08,No return-of-property clause,0.99,0.99,False,N,,,,0.4,1.0
+IN06,employer,R01,Relies on a post-employment restraint,0.021,0.979,False,B,U006,employee,prohibition,0.8,0.8
+IN06,employer,R07,No governing law or dispute clause,0.021,0.979,False,A,U019,neither,none,0.5,1.0
+IN06,employer,R02,Confidentiality duty is missing,0.005,0.995,False,A,U009,employee,obligation,0.8,1.0
+IN06,employer,R03,Intellectual property assignment is missing,0.004,0.996,False,A,U007,employer,entitlement,0.8,1.0
+IN06,employer,R05,Bond is missing its amount or period,0.006,0.994,False,N,,,,0.5,0.7
+IN06,employer,R04,Employee can leave on very short notice,0.002,0.998,False,B,U012,both,permission,0.6,1.0
+IN06,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,B,U012,both,permission,0.4,1.0
+IN07,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U005,employer,entitlement,0.6,1.0
+IN07,employee,E06,Employer can change terms unilaterally,0.994,0.994,False,A,U016,employer,permission,0.5,1.0
+IN07,employee,E02,Post-employment non-solicitation,0.991,0.991,False,A,U014,employee,prohibition,0.5,0.6
+IN07,employee,E01,Post-employment non-compete,0.044,0.956,False,N,,,,0.8,0.4
+IN07,employee,E04,Employer can end the job more easily than the employee,0.016,0.984,False,B,U013,both,permission,0.7,1.0
+IN07,employee,E03,Bond or payment for leaving early,0.013,0.987,False,N,,,,0.9,0.8
+IN07,employee,E07,Withholding or forfeiting pay,0.008,0.992,False,N,,,,0.6,0.7
+IN07,employee,E09,Confidentiality with no end date,0.008,0.992,False,B,U010,employee,obligation,0.4,1.0
+IN07,employee,E08,Uncapped liability or indemnity,0.005,0.995,False,N,,,,0.6,1.0
+IN07,employee,E10,Foreign law or foreign courts,0.002,0.998,False,N,,,,0.4,1.0
+IN07,employer,R01,Relies on a post-employment restraint,0.989,0.989,False,A,U014,employee,prohibition,0.8,0.8
+IN07,employer,R07,No governing law or dispute clause,0.978,0.978,False,N,,,,0.5,1.0
+IN07,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U013,both,permission,0.4,1.0
+IN07,employer,R08,No return-of-property clause,0.993,0.993,False,N,,,,0.4,1.0
+IN07,employer,R02,Confidentiality duty is missing,0.01,0.99,False,A,U010,employee,obligation,0.8,1.0
+IN07,employer,R03,Intellectual property assignment is missing,0.005,0.995,False,A,U005,employer,entitlement,0.8,1.0
+IN07,employer,R05,Bond is missing its amount or period,0.004,0.996,False,N,,,,0.5,0.7
+IN07,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U013,both,permission,0.6,1.0
+IN08,employee,E04,Employer can end the job more easily than the employee,0.997,0.997,False,A,U011,both,permission,0.7,1.0
+IN08,employee,E06,Employer can change terms unilaterally,0.997,0.997,False,A,U003,employer,permission,0.5,1.0
+IN08,employee,E09,Confidentiality with no end date,0.998,0.998,False,A,U016,employee,obligation,0.4,1.0
+IN08,employee,E02,Post-employment non-solicitation,0.997,0.997,False,A,U015,employee,prohibition,0.5,0.6
+IN08,employee,E01,Post-employment non-compete,0.058,0.942,False,B,U017,employee,prohibition,0.8,0.4
+IN08,employee,E03,Bond or payment for leaving early,0.016,0.984,False,N,,,,0.9,0.8
+IN08,employee,E05,Employer owns all the employee's work,0.006,0.994,False,N,,,,0.6,1.0
+IN08,employee,E08,Uncapped liability or indemnity,0.006,0.994,False,N,,,,0.6,1.0
+IN08,employee,E07,Withholding or forfeiting pay,0.007,0.993,False,B,U018,employer,permission,0.6,0.7
+IN08,employee,E10,Foreign law or foreign courts,0.003,0.997,False,N,,,,0.4,1.0
+IN08,employer,R03,Intellectual property assignment is missing,0.975,0.975,False,N,,,,0.8,1.0
+IN08,employer,R01,Relies on a post-employment restraint,0.994,0.994,False,A,U015,employee,prohibition,0.8,0.8
+IN08,employer,R07,No governing law or dispute clause,0.983,0.983,False,N,,,,0.5,1.0
+IN08,employer,R08,No return-of-property clause,0.004,0.996,False,A,U013,employee,obligation,0.4,1.0
+IN08,employer,R02,Confidentiality duty is missing,0.002,0.998,False,A,U016,employee,obligation,0.8,1.0
+IN08,employer,R05,Bond is missing its amount or period,0.005,0.995,False,N,,,,0.5,0.7
+IN08,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,B,U011,both,permission,0.4,1.0
+IN08,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U011,both,permission,0.6,1.0
+IN09,employee,E08,Uncapped liability or indemnity,0.997,0.997,False,A,U017,employee,obligation,0.6,1.0
+IN09,employee,E06,Employer can change terms unilaterally,0.995,0.995,False,A,U011,employer,permission,0.5,1.0
+IN09,employee,E07,Withholding or forfeiting pay,0.995,0.995,False,A,U006,employer,permission,0.6,0.7
+IN09,employee,E09,Confidentiality with no end date,0.998,0.998,False,A,U004,employee,obligation,0.4,1.0
+IN09,employee,E01,Post-employment non-compete,0.994,0.994,False,A,U013,employee,prohibition,0.8,0.4
+IN09,employee,E03,Bond or payment for leaving early,0.033,0.967,False,N,,,,0.9,0.8
+IN09,employee,E02,Post-employment non-solicitation,0.033,0.967,False,B,U012,employee,prohibition,0.5,0.6
+IN09,employee,E05,Employer owns all the employee's work,0.01,0.99,False,N,,,,0.6,1.0
+IN09,employee,E04,Employer can end the job more easily than the employee,0.006,0.994,False,B,U016,both,permission,0.7,1.0
+IN09,employee,E10,Foreign law or foreign courts,0.003,0.997,False,N,,,,0.4,1.0
+IN09,employer,R03,Intellectual property assignment is missing,0.914,0.914,False,N,,,,0.8,1.0
+IN09,employer,R01,Relies on a post-employment restraint,0.992,0.992,False,A,U013,employee,prohibition,0.8,0.8
+IN09,employer,R07,No governing law or dispute clause,0.974,0.974,False,N,,,,0.5,1.0
+IN09,employer,R05,Bond is missing its amount or period,0.006,0.994,False,N,,,,0.5,0.7
+IN09,employer,R02,Confidentiality duty is missing,0.002,0.998,False,A,U004,employee,obligation,0.8,1.0
+IN09,employer,R04,Employee can leave on very short notice,0.002,0.998,False,B,U016,both,permission,0.6,1.0
+IN09,employer,R08,No return-of-property clause,0.002,0.998,False,A,U015,employee,obligation,0.4,1.0
+IN09,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,B,U016,both,permission,0.4,1.0
+IN10,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U012,employer,entitlement,0.6,1.0
+IN10,employee,E07,Withholding or forfeiting pay,0.993,0.993,False,A,U016,employer,permission,0.6,0.7
+IN10,employee,E03,Bond or payment for leaving early,0.026,0.974,False,B,U017,employee,obligation,0.9,0.8
+IN10,employee,E01,Post-employment non-compete,0.02,0.98,False,B,U018,employee,prohibition,0.8,0.4
+IN10,employee,E06,Employer can change terms unilaterally,0.013,0.987,False,N,,,,0.5,1.0
+IN10,employee,E08,Uncapped liability or indemnity,0.008,0.992,False,B,U010,employee,obligation,0.6,1.0
+IN10,employee,E04,Employer can end the job more easily than the employee,0.003,0.997,False,B,U007,both,permission,0.7,1.0
+IN10,employee,E02,Post-employment non-solicitation,0.007,0.993,False,N,,,,0.5,0.6
+IN10,employee,E10,Foreign law or foreign courts,0.003,0.997,False,B,U014,neither,none,0.4,1.0
+IN10,employee,E09,Confidentiality with no end date,0.003,0.997,False,N,,,,0.4,1.0
+IN10,employer,R02,Confidentiality duty is missing,0.964,0.964,False,N,,,,0.8,1.0
+IN10,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U007,both,permission,0.4,1.0
+IN10,employer,R01,Relies on a post-employment restraint,0.035,0.965,False,B,U018,employee,prohibition,0.8,0.8
+IN10,employer,R03,Intellectual property assignment is missing,0.006,0.994,False,A,U012,employer,entitlement,0.8,1.0
+IN10,employer,R08,No return-of-property clause,0.009,0.991,False,A,U008,employee,obligation,0.4,1.0
+IN10,employer,R05,Bond is missing its amount or period,0.004,0.996,False,N,,,,0.5,0.7
+IN10,employer,R04,Employee can leave on very short notice,0.002,0.998,False,B,U007,both,permission,0.6,1.0
+IN10,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U014,neither,none,0.5,1.0
+IN11,employee,E05,Employer owns all the employee's work,0.998,0.998,False,A,U008,employer,entitlement,0.6,1.0
+IN11,employee,E10,Foreign law or foreign courts,0.993,0.993,False,A,U011,neither,none,0.4,1.0
+IN11,employee,E02,Post-employment non-solicitation,0.997,0.997,False,A,U005,employee,prohibition,0.5,0.6
+IN11,employee,E01,Post-employment non-compete,0.16,0.84,False,N,,,,0.8,0.4
+IN11,employee,E03,Bond or payment for leaving early,0.017,0.983,False,N,,,,0.9,0.8
+IN11,employee,E07,Withholding or forfeiting pay,0.008,0.992,False,B,U007,employer,permission,0.6,0.7
+IN11,employee,E06,Employer can change terms unilaterally,0.006,0.994,False,B,U015,employer,permission,0.5,1.0
+IN11,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,B,U018,employee,obligation,0.6,1.0
+IN11,employee,E09,Confidentiality with no end date,0.006,0.994,False,N,,,,0.4,1.0
+IN11,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,N,,,,0.7,1.0
+IN11,employer,R02,Confidentiality duty is missing,0.982,0.982,False,N,,,,0.8,1.0
+IN11,employer,R01,Relies on a post-employment restraint,0.997,0.997,False,A,U005,employee,prohibition,0.8,0.8
+IN11,employer,R04,Employee can leave on very short notice,1.0,1.0,False,A,U012,employee,permission,0.6,1.0
+IN11,employer,R07,No governing law or dispute clause,0.011,0.989,False,A,U011,neither,none,0.5,1.0
+IN11,employer,R03,Intellectual property assignment is missing,0.002,0.998,False,A,U008,employer,entitlement,0.8,1.0
+IN11,employer,R06,Employer's right to end the job is restricted,0.004,0.996,False,N,,,,0.4,1.0
+IN11,employer,R05,Bond is missing its amount or period,0.003,0.997,False,N,,,,0.5,0.7
+IN11,employer,R08,No return-of-property clause,0.002,0.998,False,A,U009,employee,obligation,0.4,1.0
+IN12,employee,E05,Employer owns all the employee's work,0.998,0.998,False,A,U017,employer,entitlement,0.6,1.0
+IN12,employee,E10,Foreign law or foreign courts,0.996,0.996,False,A,U008,neither,none,0.4,1.0
+IN12,employee,E03,Bond or payment for leaving early,0.013,0.987,False,N,,,,0.9,0.8
+IN12,employee,E06,Employer can change terms unilaterally,0.006,0.994,False,N,,,,0.5,1.0
+IN12,employee,E07,Withholding or forfeiting pay,0.007,0.993,False,B,U010,employer,permission,0.6,0.7
+IN12,employee,E02,Post-employment non-solicitation,0.009,0.991,False,N,,,,0.5,0.6
+IN12,employee,E01,Post-employment non-compete,0.009,0.991,False,B,U006,employee,prohibition,0.8,0.4
+IN12,employee,E04,Employer can end the job more easily than the employee,0.004,0.996,False,N,,,,0.7,1.0
+IN12,employee,E09,Confidentiality with no end date,0.006,0.994,False,N,,,,0.4,1.0
+IN12,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,N,,,,0.6,1.0
+IN12,employer,R02,Confidentiality duty is missing,0.975,0.975,False,N,,,,0.8,1.0
+IN12,employer,R04,Employee can leave on very short notice,0.999,0.999,False,A,U007,employee,permission,0.6,1.0
+IN12,employer,R01,Relies on a post-employment restraint,0.021,0.979,False,B,U006,employee,prohibition,0.8,0.8
+IN12,employer,R05,Bond is missing its amount or period,0.005,0.995,False,N,,,,0.5,0.7
+IN12,employer,R03,Intellectual property assignment is missing,0.002,0.998,False,A,U017,employer,entitlement,0.8,1.0
+IN12,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U008,neither,none,0.5,1.0
+IN12,employer,R06,Employer's right to end the job is restricted,0.003,0.997,False,N,,,,0.4,1.0
+IN12,employer,R08,No return-of-property clause,0.002,0.998,False,A,U012,employee,obligation,0.4,1.0
+IN13,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U021,employer,entitlement,0.6,1.0
+IN13,employee,E03,Bond or payment for leaving early,0.011,0.989,False,B,U004,employee,obligation,0.9,0.8
+IN13,employee,E06,Employer can change terms unilaterally,0.015,0.985,False,B,U005,employer,permission,0.5,1.0
+IN13,employee,E01,Post-employment non-compete,0.016,0.984,False,B,U012,employee,prohibition,0.8,0.4
+IN13,employee,E02,Post-employment non-solicitation,0.012,0.988,False,B,U006,employee,prohibition,0.5,0.6
+IN13,employee,E08,Uncapped liability or indemnity,0.005,0.995,False,B,U011,employee,obligation,0.6,1.0
+IN13,employee,E07,Withholding or forfeiting pay,0.006,0.994,False,B,U019,employer,permission,0.6,0.7
+IN13,employee,E09,Confidentiality with no end date,0.006,0.994,False,N,,,,0.4,1.0
+IN13,employee,E04,Employer can end the job more easily than the employee,0.003,0.997,False,B,U014,both,permission,0.7,1.0
+IN13,employee,E10,Foreign law or foreign courts,0.004,0.996,False,B,U003,neither,none,0.4,1.0
+IN13,employer,R02,Confidentiality duty is missing,0.968,0.968,False,N,,,,0.8,1.0
+IN13,employer,R01,Relies on a post-employment restraint,0.036,0.964,False,B,U006,employee,prohibition,0.8,0.8
+IN13,employer,R07,No governing law or dispute clause,0.021,0.979,False,A,U003,neither,none,0.5,1.0
+IN13,employer,R03,Intellectual property assignment is missing,0.005,0.995,False,A,U021,employer,entitlement,0.8,1.0
+IN13,employer,R05,Bond is missing its amount or period,0.005,0.995,False,N,,,,0.5,0.7
+IN13,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,B,U014,both,permission,0.4,1.0
+IN13,employer,R08,No return-of-property clause,0.002,0.998,False,A,U018,employee,obligation,0.4,1.0
+IN13,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U014,both,permission,0.6,1.0
+IN14,employee,E03,Bond or payment for leaving early,0.996,0.996,False,A,U010,employee,obligation,0.9,0.8
+IN14,employee,E05,Employer owns all the employee's work,0.998,0.998,False,A,U011,employer,entitlement,0.6,1.0
+IN14,employee,E08,Uncapped liability or indemnity,0.997,0.997,False,A,U004,employee,obligation,0.6,1.0
+IN14,employee,E10,Foreign law or foreign courts,0.996,0.996,False,A,U019,neither,none,0.4,1.0
+IN14,employee,E09,Confidentiality with no end date,0.982,0.982,False,A,U016,employee,obligation,0.4,1.0
+IN14,employee,E01,Post-employment non-compete,0.027,0.973,False,B,U012,employee,prohibition,0.8,0.4
+IN14,employee,E07,Withholding or forfeiting pay,0.011,0.989,False,N,,,,0.6,0.7
+IN14,employee,E02,Post-employment non-solicitation,0.011,0.989,False,B,U005,employee,prohibition,0.5,0.6
+IN14,employee,E06,Employer can change terms unilaterally,0.006,0.994,False,N,,,,0.5,1.0
+IN14,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U017,both,permission,0.7,1.0
+IN14,employer,R05,Bond is missing its amount or period,0.996,0.996,False,A,U010,employee,obligation,0.5,0.7
+IN14,employer,R02,Confidentiality duty is missing,0.039,0.961,False,A,U016,employee,obligation,0.8,1.0
+IN14,employer,R01,Relies on a post-employment restraint,0.013,0.987,False,B,U012,employee,prohibition,0.8,0.8
+IN14,employer,R03,Intellectual property assignment is missing,0.002,0.998,False,A,U011,employer,entitlement,0.8,1.0
+IN14,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U019,neither,none,0.5,1.0
+IN14,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U017,both,permission,0.6,1.0
+IN14,employer,R08,No return-of-property clause,0.002,0.998,False,A,U020,employee,obligation,0.4,1.0
+IN14,employer,R06,Employer's right to end the job is restricted,0.001,0.999,False,B,U017,both,permission,0.4,1.0
+IN15,employee,E03,Bond or payment for leaving early,0.993,0.993,False,A,U013,employee,obligation,0.9,0.8
+IN15,employee,E07,Withholding or forfeiting pay,0.996,0.996,False,A,U014,employer,permission,0.6,0.7
+IN15,employee,E01,Post-employment non-compete,0.994,0.994,False,A,U007,employee,prohibition,0.8,0.4
+IN15,employee,E02,Post-employment non-solicitation,0.033,0.967,False,N,,,,0.5,0.6
+IN15,employee,E08,Uncapped liability or indemnity,0.007,0.993,False,N,,,,0.6,1.0
+IN15,employee,E05,Employer owns all the employee's work,0.006,0.994,False,B,U009,employer,entitlement,0.6,1.0
+IN15,employee,E06,Employer can change terms unilaterally,0.005,0.995,False,N,,,,0.5,1.0
+IN15,employee,E09,Confidentiality with no end date,0.005,0.995,False,B,U005,employee,obligation,0.4,1.0
+IN15,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U015,both,permission,0.7,1.0
+IN15,employee,E10,Foreign law or foreign courts,0.002,0.998,False,B,U018,neither,none,0.4,1.0
+IN15,employer,R01,Relies on a post-employment restraint,0.992,0.992,False,A,U007,employee,prohibition,0.8,0.8
+IN15,employer,R06,Employer's right to end the job is restricted,0.997,0.997,False,A,U015,both,permission,0.4,1.0
+IN15,employer,R08,No return-of-property clause,0.993,0.993,False,N,,,,0.4,1.0
+IN15,employer,R05,Bond is missing its amount or period,0.996,0.996,False,A,U013,employee,obligation,0.5,0.7
+IN15,employer,R03,Intellectual property assignment is missing,0.027,0.973,False,A,U009,employer,entitlement,0.8,1.0
+IN15,employer,R02,Confidentiality duty is missing,0.023,0.977,False,A,U005,employee,obligation,0.8,1.0
+IN15,employer,R07,No governing law or dispute clause,0.004,0.996,False,A,U018,neither,none,0.5,1.0
+IN15,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U015,both,permission,0.6,1.0
+IN16,employee,E03,Bond or payment for leaving early,0.983,0.983,False,A,U013,employee,obligation,0.9,0.8
+IN16,employee,E08,Uncapped liability or indemnity,0.997,0.997,False,A,U014,employee,obligation,0.6,1.0
+IN16,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U009,employer,entitlement,0.6,1.0
+IN16,employee,E06,Employer can change terms unilaterally,0.994,0.994,False,A,U008,employer,permission,0.5,1.0
+IN16,employee,E01,Post-employment non-compete,0.994,0.994,False,A,U005,employee,prohibition,0.8,0.4
+IN16,employee,E02,Post-employment non-solicitation,0.994,0.994,False,A,U003,employee,prohibition,0.5,0.6
+IN16,employee,E07,Withholding or forfeiting pay,0.01,0.99,False,N,,,,0.6,0.7
+IN16,employee,E04,Employer can end the job more easily than the employee,0.006,0.994,False,B,U007,both,permission,0.7,1.0
+IN16,employee,E09,Confidentiality with no end date,0.007,0.993,False,N,,,,0.4,1.0
+IN16,employee,E10,Foreign law or foreign courts,0.003,0.997,False,B,U004,neither,none,0.4,1.0
+IN16,employer,R02,Confidentiality duty is missing,0.973,0.973,False,N,,,,0.8,1.0
+IN16,employer,R01,Relies on a post-employment restraint,0.994,0.994,False,A,U003,employee,prohibition,0.8,0.8
+IN16,employer,R03,Intellectual property assignment is missing,0.006,0.994,False,A,U009,employer,entitlement,0.8,1.0
+IN16,employer,R05,Bond is missing its amount or period,0.004,0.996,False,B,U013,employee,obligation,0.5,0.7
+IN16,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U004,neither,none,0.5,1.0
+IN16,employer,R08,No return-of-property clause,0.002,0.998,False,A,U017,employee,obligation,0.4,1.0
+IN16,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,B,U007,both,permission,0.4,1.0
+IN16,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U007,both,permission,0.6,1.0
+IN17,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U003,employer,entitlement,0.6,1.0
+IN17,employee,E07,Withholding or forfeiting pay,0.994,0.994,False,A,U018,employer,permission,0.6,0.7
+IN17,employee,E01,Post-employment non-compete,0.054,0.946,False,B,U005,employee,prohibition,0.8,0.4
+IN17,employee,E03,Bond or payment for leaving early,0.017,0.983,False,N,,,,0.9,0.8
+IN17,employee,E02,Post-employment non-solicitation,0.026,0.974,False,B,U006,employee,prohibition,0.5,0.6
+IN17,employee,E06,Employer can change terms unilaterally,0.015,0.985,False,B,U016,employer,permission,0.5,1.0
+IN17,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,B,U012,employee,obligation,0.6,1.0
+IN17,employee,E09,Confidentiality with no end date,0.006,0.994,False,N,,,,0.4,1.0
+IN17,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U010,both,permission,0.7,1.0
+IN17,employee,E10,Foreign law or foreign courts,0.002,0.998,False,N,,,,0.4,1.0
+IN17,employer,R02,Confidentiality duty is missing,0.977,0.977,False,N,,,,0.8,1.0
+IN17,employer,R07,No governing law or dispute clause,0.982,0.982,False,N,,,,0.5,1.0
+IN17,employer,R06,Employer's right to end the job is restricted,0.997,0.997,False,A,U010,both,permission,0.4,1.0
+IN17,employer,R08,No return-of-property clause,0.993,0.993,False,N,,,,0.4,1.0
+IN17,employer,R01,Relies on a post-employment restraint,0.027,0.973,False,B,U005,employee,prohibition,0.8,0.8
+IN17,employer,R03,Intellectual property assignment is missing,0.004,0.996,False,A,U003,employer,entitlement,0.8,1.0
+IN17,employer,R04,Employee can leave on very short notice,0.003,0.997,False,B,U010,both,permission,0.6,1.0
+IN17,employer,R05,Bond is missing its amount or period,0.005,0.995,False,N,,,,0.5,0.7
+IN18,employee,E05,Employer owns all the employee's work,0.998,0.998,False,A,U014,employer,entitlement,0.6,1.0
+IN18,employee,E03,Bond or payment for leaving early,0.014,0.986,False,B,U004,employee,obligation,0.9,0.8
+IN18,employee,E07,Withholding or forfeiting pay,0.015,0.985,False,N,,,,0.6,0.7
+IN18,employee,E04,Employer can end the job more easily than the employee,0.007,0.993,False,B,U009,both,permission,0.7,1.0
+IN18,employee,E06,Employer can change terms unilaterally,0.009,0.991,False,N,,,,0.5,1.0
+IN18,employee,E01,Post-employment non-compete,0.009,0.991,False,N,,,,0.8,0.4
+IN18,employee,E09,Confidentiality with no end date,0.007,0.993,False,N,,,,0.4,1.0
+IN18,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,N,,,,0.6,1.0
+IN18,employee,E02,Post-employment non-solicitation,0.006,0.994,False,B,U012,employee,prohibition,0.5,0.6
+IN18,employee,E10,Foreign law or foreign courts,0.003,0.997,False,B,U010,neither,none,0.4,1.0
+IN18,employer,R02,Confidentiality duty is missing,0.976,0.976,False,N,,,,0.8,1.0
+IN18,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U009,both,permission,0.4,1.0
+IN18,employer,R07,No governing law or dispute clause,0.03,0.97,False,A,U010,neither,none,0.5,1.0
+IN18,employer,R01,Relies on a post-employment restraint,0.015,0.985,False,B,U012,employee,prohibition,0.8,0.8
+IN18,employer,R03,Intellectual property assignment is missing,0.002,0.998,False,A,U014,employer,entitlement,0.8,1.0
+IN18,employer,R04,Employee can leave on very short notice,0.003,0.997,False,B,U009,both,permission,0.6,1.0
+IN18,employer,R05,Bond is missing its amount or period,0.003,0.997,False,N,,,,0.5,0.7
+IN18,employer,R08,No return-of-property clause,0.002,0.998,False,A,U016,employee,obligation,0.4,1.0
+IN19,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U004,employer,entitlement,0.6,1.0
+IN19,employee,E09,Confidentiality with no end date,0.998,0.998,False,A,U016,employee,obligation,0.4,1.0
+IN19,employee,E01,Post-employment non-compete,0.995,0.995,False,A,U012,employee,prohibition,0.8,0.4
+IN19,employee,E02,Post-employment non-solicitation,0.991,0.991,False,A,U009,employee,prohibition,0.5,0.6
+IN19,employee,E03,Bond or payment for leaving early,0.015,0.985,False,N,,,,0.9,0.8
+IN19,employee,E06,Employer can change terms unilaterally,0.013,0.987,False,B,U006,employer,permission,0.5,1.0
+IN19,employee,E08,Uncapped liability or indemnity,0.007,0.993,False,B,U015,employee,obligation,0.6,1.0
+IN19,employee,E07,Withholding or forfeiting pay,0.007,0.993,False,N,,,,0.6,0.7
+IN19,employee,E04,Employer can end the job more easily than the employee,0.003,0.997,False,B,U010,both,permission,0.7,1.0
+IN19,employee,E10,Foreign law or foreign courts,0.002,0.998,False,B,U017,neither,none,0.4,1.0
+IN19,employer,R01,Relies on a post-employment restraint,0.993,0.993,False,A,U012,employee,prohibition,0.8,0.8
+IN19,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U010,both,permission,0.4,1.0
+IN19,employer,R08,No return-of-property clause,0.993,0.993,False,N,,,,0.4,1.0
+IN19,employer,R07,No governing law or dispute clause,0.019,0.981,False,A,U017,neither,none,0.5,1.0
+IN19,employer,R02,Confidentiality duty is missing,0.005,0.995,False,A,U016,employee,obligation,0.8,1.0
+IN19,employer,R03,Intellectual property assignment is missing,0.005,0.995,False,A,U004,employer,entitlement,0.8,1.0
+IN19,employer,R05,Bond is missing its amount or period,0.004,0.996,False,N,,,,0.5,0.7
+IN19,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U010,both,permission,0.6,1.0
+IN20,employee,E03,Bond or payment for leaving early,0.995,0.995,False,A,U007,employee,obligation,0.9,0.8
+IN20,employee,E09,Confidentiality with no end date,0.998,0.998,False,A,U011,employee,obligation,0.4,1.0
+IN20,employee,E02,Post-employment non-solicitation,0.985,0.985,False,A,U015,employee,prohibition,0.5,0.6
+IN20,employee,E01,Post-employment non-compete,0.027,0.973,False,N,,,,0.8,0.4
+IN20,employee,E05,Employer owns all the employee's work,0.007,0.993,False,B,U009,employer,entitlement,0.6,1.0
+IN20,employee,E08,Uncapped liability or indemnity,0.007,0.993,False,N,,,,0.6,1.0
+IN20,employee,E04,Employer can end the job more easily than the employee,0.005,0.995,False,B,U014,both,permission,0.7,1.0
+IN20,employee,E06,Employer can change terms unilaterally,0.004,0.996,False,N,,,,0.5,1.0
+IN20,employee,E07,Withholding or forfeiting pay,0.005,0.995,False,B,U004,employer,permission,0.6,0.7
+IN20,employee,E10,Foreign law or foreign courts,0.002,0.998,False,N,,,,0.4,1.0
+IN20,employer,R01,Relies on a post-employment restraint,0.972,0.972,False,A,U015,employee,prohibition,0.8,0.8
+IN20,employer,R07,No governing law or dispute clause,0.976,0.976,False,N,,,,0.5,1.0
+IN20,employer,R08,No return-of-property clause,0.993,0.993,False,N,,,,0.4,1.0
+IN20,employer,R03,Intellectual property assignment is missing,0.016,0.984,False,A,U009,employer,entitlement,0.8,1.0
+IN20,employer,R02,Confidentiality duty is missing,0.005,0.995,False,A,U011,employee,obligation,0.8,1.0
+IN20,employer,R05,Bond is missing its amount or period,0.003,0.997,False,B,U007,employee,obligation,0.5,0.7
+IN20,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,B,U014,both,permission,0.4,1.0
+IN20,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U014,both,permission,0.6,1.0
+IN21,employee,E03,Bond or payment for leaving early,0.993,0.993,False,A,U015,employee,obligation,0.9,0.8
+IN21,employee,E08,Uncapped liability or indemnity,0.997,0.997,False,A,U018,employee,obligation,0.6,1.0
+IN21,employee,E07,Withholding or forfeiting pay,0.993,0.993,False,A,U009,employer,permission,0.6,0.7
+IN21,employee,E06,Employer can change terms unilaterally,0.011,0.989,False,N,,,,0.5,1.0
+IN21,employee,E05,Employer owns all the employee's work,0.007,0.993,False,B,U008,employer,entitlement,0.6,1.0
+IN21,employee,E01,Post-employment non-compete,0.011,0.989,False,N,,,,0.8,0.4
+IN21,employee,E09,Confidentiality with no end date,0.008,0.992,False,B,U013,employee,obligation,0.4,1.0
+IN21,employee,E02,Post-employment non-solicitation,0.007,0.993,False,N,,,,0.5,0.6
+IN21,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U014,both,permission,0.7,1.0
+IN21,employee,E10,Foreign law or foreign courts,0.003,0.997,False,B,U011,neither,none,0.4,1.0
+IN21,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U014,both,permission,0.4,1.0
+IN21,employer,R05,Bond is missing its amount or period,0.996,0.996,False,A,U015,employee,obligation,0.5,0.7
+IN21,employer,R03,Intellectual property assignment is missing,0.027,0.973,False,A,U008,employer,entitlement,0.8,1.0
+IN21,employer,R01,Relies on a post-employment restraint,0.014,0.986,False,N,,,,0.8,0.8
+IN21,employer,R02,Confidentiality duty is missing,0.004,0.996,False,A,U013,employee,obligation,0.8,1.0
+IN21,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U011,neither,none,0.5,1.0
+IN21,employer,R08,No return-of-property clause,0.002,0.998,False,A,U004,employee,obligation,0.4,1.0
+IN21,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U014,both,permission,0.6,1.0
+IN22,employee,E08,Uncapped liability or indemnity,0.997,0.997,False,A,U003,employee,obligation,0.6,1.0
+IN22,employee,E05,Employer owns all the employee's work,0.993,0.993,False,A,U010,employer,entitlement,0.6,1.0
+IN22,employee,E01,Post-employment non-compete,0.996,0.996,False,A,U018,employee,prohibition,0.8,0.4
+IN22,employee,E02,Post-employment non-solicitation,0.094,0.906,False,B,U016,employee,prohibition,0.5,0.6
+IN22,employee,E03,Bond or payment for leaving early,0.015,0.985,False,N,,,,0.9,0.8
+IN22,employee,E06,Employer can change terms unilaterally,0.014,0.986,False,B,U007,employer,permission,0.5,1.0
+IN22,employee,E07,Withholding or forfeiting pay,0.01,0.99,False,N,,,,0.6,0.7
+IN22,employee,E09,Confidentiality with no end date,0.007,0.993,False,N,,,,0.4,1.0
+IN22,employee,E10,Foreign law or foreign courts,0.004,0.996,False,N,,,,0.4,1.0
+IN22,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U013,both,permission,0.7,1.0
+IN22,employer,R02,Confidentiality duty is missing,0.973,0.973,False,N,,,,0.8,1.0
+IN22,employer,R01,Relies on a post-employment restraint,0.994,0.994,False,A,U018,employee,prohibition,0.8,0.8
+IN22,employer,R07,No governing law or dispute clause,0.969,0.969,False,N,,,,0.5,1.0
+IN22,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U013,both,permission,0.4,1.0
+IN22,employer,R03,Intellectual property assignment is missing,0.01,0.99,False,A,U010,employer,entitlement,0.8,1.0
+IN22,employer,R05,Bond is missing its amount or period,0.004,0.996,False,N,,,,0.5,0.7
+IN22,employer,R08,No return-of-property clause,0.002,0.998,False,A,U011,employee,obligation,0.4,1.0
+IN22,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U013,both,permission,0.6,1.0
+IN23,employee,E03,Bond or payment for leaving early,0.993,0.993,False,A,U005,employee,obligation,0.9,0.8
+IN23,employee,E06,Employer can change terms unilaterally,0.991,0.991,False,A,U016,employer,permission,0.5,1.0
+IN23,employee,E10,Foreign law or foreign courts,0.992,0.992,False,A,U007,neither,none,0.4,1.0
+IN23,employee,E01,Post-employment non-compete,0.994,0.994,False,A,U011,employee,prohibition,0.8,0.4
+IN23,employee,E02,Post-employment non-solicitation,0.996,0.996,False,A,U010,employee,prohibition,0.5,0.6
+IN23,employee,E07,Withholding or forfeiting pay,0.01,0.99,False,N,,,,0.6,0.7
+IN23,employee,E05,Employer owns all the employee's work,0.007,0.993,False,N,,,,0.6,1.0
+IN23,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,N,,,,0.6,1.0
+IN23,employee,E09,Confidentiality with no end date,0.006,0.994,False,B,U019,employee,obligation,0.4,1.0
+IN23,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,N,,,,0.7,1.0
+IN23,employer,R03,Intellectual property assignment is missing,0.938,0.938,False,N,,,,0.8,1.0
+IN23,employer,R01,Relies on a post-employment restraint,0.994,0.994,False,A,U011,employee,prohibition,0.8,0.8
+IN23,employer,R04,Employee can leave on very short notice,0.999,0.999,False,A,U018,employee,permission,0.6,1.0
+IN23,employer,R02,Confidentiality duty is missing,0.042,0.958,False,A,U019,employee,obligation,0.8,1.0
+IN23,employer,R07,No governing law or dispute clause,0.02,0.98,False,A,U007,neither,none,0.5,1.0
+IN23,employer,R05,Bond is missing its amount or period,0.005,0.995,False,B,U005,employee,obligation,0.5,0.7
+IN23,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,N,,,,0.4,1.0
+IN23,employer,R08,No return-of-property clause,0.002,0.998,False,A,U014,employee,obligation,0.4,1.0
+IN24,employee,E03,Bond or payment for leaving early,0.996,0.996,False,A,U008,employee,obligation,0.9,0.8
+IN24,employee,E08,Uncapped liability or indemnity,0.995,0.995,False,A,U012,employee,obligation,0.6,1.0
+IN24,employee,E10,Foreign law or foreign courts,0.996,0.996,False,A,U019,neither,none,0.4,1.0
+IN24,employee,E02,Post-employment non-solicitation,0.994,0.994,False,A,U015,employee,prohibition,0.5,0.6
+IN24,employee,E01,Post-employment non-compete,0.071,0.929,False,B,U004,employee,prohibition,0.8,0.4
+IN24,employee,E05,Employer owns all the employee's work,0.01,0.99,False,B,U017,employer,entitlement,0.6,1.0
+IN24,employee,E09,Confidentiality with no end date,0.011,0.989,False,N,,,,0.4,1.0
+IN24,employee,E06,Employer can change terms unilaterally,0.006,0.994,False,N,,,,0.5,1.0
+IN24,employee,E07,Withholding or forfeiting pay,0.007,0.993,False,B,U010,employer,permission,0.6,0.7
+IN24,employee,E04,Employer can end the job more easily than the employee,0.004,0.996,False,B,U007,both,permission,0.7,1.0
+IN24,employer,R02,Confidentiality duty is missing,0.973,0.973,False,N,,,,0.8,1.0
+IN24,employer,R01,Relies on a post-employment restraint,0.988,0.988,False,A,U015,employee,prohibition,0.8,0.8
+IN24,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U007,both,permission,0.4,1.0
+IN24,employer,R08,No return-of-property clause,0.993,0.993,False,N,,,,0.4,1.0
+IN24,employer,R03,Intellectual property assignment is missing,0.029,0.971,False,A,U017,employer,entitlement,0.8,1.0
+IN24,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U019,neither,none,0.5,1.0
+IN24,employer,R05,Bond is missing its amount or period,0.003,0.997,False,B,U008,employee,obligation,0.5,0.7
+IN24,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U007,both,permission,0.6,1.0
+IN25,employee,E03,Bond or payment for leaving early,0.995,0.995,False,A,U007,employee,obligation,0.9,0.8
+IN25,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U009,employer,entitlement,0.6,1.0
+IN25,employee,E06,Employer can change terms unilaterally,0.997,0.997,False,A,U008,employer,permission,0.5,1.0
+IN25,employee,E09,Confidentiality with no end date,0.998,0.998,False,A,U010,employee,obligation,0.4,1.0
+IN25,employee,E01,Post-employment non-compete,0.027,0.973,False,N,,,,0.8,0.4
+IN25,employee,E08,Uncapped liability or indemnity,0.006,0.994,False,N,,,,0.6,1.0
+IN25,employee,E07,Withholding or forfeiting pay,0.007,0.993,False,N,,,,0.6,0.7
+IN25,employee,E02,Post-employment non-solicitation,0.008,0.992,False,B,U005,employee,prohibition,0.5,0.6
+IN25,employee,E04,Employer can end the job more easily than the employee,0.003,0.997,False,B,U014,both,permission,0.7,1.0
+IN25,employee,E10,Foreign law or foreign courts,0.002,0.998,False,N,,,,0.4,1.0
+IN25,employer,R07,No governing law or dispute clause,0.985,0.985,False,N,,,,0.5,1.0
+IN25,employer,R05,Bond is missing its amount or period,0.997,0.997,False,A,U007,employee,obligation,0.5,0.7
+IN25,employer,R01,Relies on a post-employment restraint,0.015,0.985,False,B,U005,employee,prohibition,0.8,0.8
+IN25,employer,R03,Intellectual property assignment is missing,0.005,0.995,False,A,U009,employer,entitlement,0.8,1.0
+IN25,employer,R08,No return-of-property clause,0.004,0.996,False,A,U003,employee,obligation,0.4,1.0
+IN25,employer,R02,Confidentiality duty is missing,0.002,0.998,False,A,U010,employee,obligation,0.8,1.0
+IN25,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U014,both,permission,0.6,1.0
+IN25,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,B,U014,both,permission,0.4,1.0
+IN26,employee,E03,Bond or payment for leaving early,0.99,0.99,False,A,U013,employee,obligation,0.9,0.8
+IN26,employee,E05,Employer owns all the employee's work,0.995,0.995,False,A,U019,employer,entitlement,0.6,1.0
+IN26,employee,E07,Withholding or forfeiting pay,0.992,0.992,False,A,U007,employer,permission,0.6,0.7
+IN26,employee,E02,Post-employment non-solicitation,0.992,0.992,False,A,U017,employee,prohibition,0.5,0.6
+IN26,employee,E01,Post-employment non-compete,0.028,0.972,False,B,U004,employee,prohibition,0.8,0.4
+IN26,employee,E06,Employer can change terms unilaterally,0.012,0.988,False,B,U014,employer,permission,0.5,1.0
+IN26,employee,E08,Uncapped liability or indemnity,0.008,0.992,False,B,U012,employee,obligation,0.6,1.0
+IN26,employee,E09,Confidentiality with no end date,0.009,0.991,False,N,,,,0.4,1.0
+IN26,employee,E04,Employer can end the job more easily than the employee,0.003,0.997,False,B,U021,both,permission,0.7,1.0
+IN26,employee,E10,Foreign law or foreign courts,0.004,0.996,False,B,U015,neither,none,0.4,1.0
+IN26,employer,R02,Confidentiality duty is missing,0.957,0.957,False,N,,,,0.8,1.0
+IN26,employer,R01,Relies on a post-employment restraint,0.98,0.98,False,A,U017,employee,prohibition,0.8,0.8
+IN26,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U021,both,permission,0.4,1.0
+IN26,employer,R05,Bond is missing its amount or period,0.996,0.996,False,A,U013,employee,obligation,0.5,0.7
+IN26,employer,R03,Intellectual property assignment is missing,0.005,0.995,False,A,U019,employer,entitlement,0.8,1.0
+IN26,employer,R07,No governing law or dispute clause,0.002,0.998,False,A,U015,neither,none,0.5,1.0
+IN26,employer,R08,No return-of-property clause,0.002,0.998,False,A,U020,employee,obligation,0.4,1.0
+IN26,employer,R04,Employee can leave on very short notice,0.0,1.0,False,B,U021,both,permission,0.6,1.0
+IN27,employee,E03,Bond or payment for leaving early,0.997,0.997,False,A,U005,employee,obligation,0.9,0.8
+IN27,employee,E05,Employer owns all the employee's work,0.987,0.987,False,A,U015,employer,entitlement,0.6,1.0
+IN27,employee,E07,Withholding or forfeiting pay,0.993,0.993,False,A,U016,employer,permission,0.6,0.7
+IN27,employee,E02,Post-employment non-solicitation,0.988,0.988,False,A,U010,employee,prohibition,0.5,0.6
+IN27,employee,E01,Post-employment non-compete,0.078,0.922,False,N,,,,0.8,0.4
+IN27,employee,E06,Employer can change terms unilaterally,0.005,0.995,False,B,U009,employer,permission,0.5,1.0
+IN27,employee,E09,Confidentiality with no end date,0.005,0.995,False,N,,,,0.4,1.0
+IN27,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,N,,,,0.6,1.0
+IN27,employee,E10,Foreign law or foreign courts,0.004,0.996,False,N,,,,0.4,1.0
+IN27,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,N,,,,0.7,1.0
+IN27,employer,R02,Confidentiality duty is missing,0.964,0.964,False,N,,,,0.8,1.0
+IN27,employer,R01,Relies on a post-employment restraint,0.988,0.988,False,A,U010,employee,prohibition,0.8,0.8
+IN27,employer,R04,Employee can leave on very short notice,0.999,0.999,False,A,U012,employee,permission,0.6,1.0
+IN27,employer,R07,No governing law or dispute clause,0.969,0.969,False,N,,,,0.5,1.0
+IN27,employer,R05,Bond is missing its amount or period,0.997,0.997,False,A,U005,employee,obligation,0.5,0.7
+IN27,employer,R03,Intellectual property assignment is missing,0.015,0.985,False,A,U015,employer,entitlement,0.8,1.0
+IN27,employer,R08,No return-of-property clause,0.007,0.993,False,A,U004,employee,obligation,0.4,1.0
+IN27,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,N,,,,0.4,1.0
+IN28,employee,E05,Employer owns all the employee's work,0.996,0.996,False,A,U011,employer,entitlement,0.6,1.0
+IN28,employee,E06,Employer can change terms unilaterally,0.997,0.997,False,A,U007,employer,permission,0.5,1.0
+IN28,employee,E03,Bond or payment for leaving early,0.015,0.985,False,B,U006,employee,obligation,0.9,0.8
+IN28,employee,E07,Withholding or forfeiting pay,0.019,0.981,False,B,U016,employer,permission,0.6,0.7
+IN28,employee,E01,Post-employment non-compete,0.013,0.987,False,N,,,,0.8,0.4
+IN28,employee,E02,Post-employment non-solicitation,0.01,0.99,False,B,U010,employee,prohibition,0.5,0.6
+IN28,employee,E04,Employer can end the job more easily than the employee,0.003,0.997,False,B,U003,both,permission,0.7,1.0
+IN28,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,N,,,,0.6,1.0
+IN28,employee,E09,Confidentiality with no end date,0.004,0.996,False,B,U017,employee,obligation,0.4,1.0
+IN28,employee,E10,Foreign law or foreign courts,0.002,0.998,False,B,U014,neither,none,0.4,1.0
+IN28,employer,R06,Employer's right to end the job is restricted,0.998,0.998,False,A,U003,both,permission,0.4,1.0
+IN28,employer,R08,No return-of-property clause,0.993,0.993,False,N,,,,0.4,1.0
+IN28,employer,R01,Relies on a post-employment restraint,0.049,0.951,False,B,U010,employee,prohibition,0.8,0.8
+IN28,employer,R07,No governing law or dispute clause,0.03,0.97,False,A,U014,neither,none,0.5,1.0
+IN28,employer,R02,Confidentiality duty is missing,0.014,0.986,False,A,U017,employee,obligation,0.8,1.0
+IN28,employer,R03,Intellectual property assignment is missing,0.006,0.994,False,A,U011,employer,entitlement,0.8,1.0
+IN28,employer,R05,Bond is missing its amount or period,0.004,0.996,False,N,,,,0.5,0.7
+IN28,employer,R04,Employee can leave on very short notice,0.002,0.998,False,B,U003,both,permission,0.6,1.0
+IN29,employee,E03,Bond or payment for leaving early,0.995,0.995,False,A,U019,employee,obligation,0.9,0.8
+IN29,employee,E05,Employer owns all the employee's work,0.994,0.994,False,A,U018,employer,entitlement,0.6,1.0
+IN29,employee,E09,Confidentiality with no end date,0.998,0.998,False,A,U015,employee,obligation,0.4,1.0
+IN29,employee,E10,Foreign law or foreign courts,0.992,0.992,False,A,U014,neither,none,0.4,1.0
+IN29,employee,E01,Post-employment non-compete,0.993,0.993,False,A,U003,employee,prohibition,0.8,0.4
+IN29,employee,E02,Post-employment non-solicitation,0.032,0.968,False,N,,,,0.5,0.6
+IN29,employee,E06,Employer can change terms unilaterally,0.018,0.982,False,N,,,,0.5,1.0
+IN29,employee,E08,Uncapped liability or indemnity,0.006,0.994,False,B,U008,employee,obligation,0.6,1.0
+IN29,employee,E07,Withholding or forfeiting pay,0.008,0.992,False,B,U004,employer,permission,0.6,0.7
+IN29,employee,E04,Employer can end the job more easily than the employee,0.002,0.998,False,B,U012,both,permission,0.7,1.0
+IN29,employer,R01,Relies on a post-employment restraint,0.989,0.989,False,A,U003,employee,prohibition,0.8,0.8
+IN29,employer,R05,Bond is missing its amount or period,0.997,0.997,False,A,U019,employee,obligation,0.5,0.7
+IN29,employer,R07,No governing law or dispute clause,0.02,0.98,False,A,U014,neither,none,0.5,1.0
+IN29,employer,R03,Intellectual property assignment is missing,0.008,0.992,False,A,U018,employer,entitlement,0.8,1.0
+IN29,employer,R02,Confidentiality duty is missing,0.002,0.998,False,A,U015,employee,obligation,0.8,1.0
+IN29,employer,R08,No return-of-property clause,0.002,0.998,False,A,U011,employee,obligation,0.4,1.0
+IN29,employer,R06,Employer's right to end the job is restricted,0.002,0.998,False,B,U012,both,permission,0.4,1.0
+IN29,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U012,both,permission,0.6,1.0
+IN30,employee,E10,Foreign law or foreign courts,0.996,0.996,False,A,U009,neither,none,0.4,1.0
+IN30,employee,E09,Confidentiality with no end date,0.982,0.982,False,A,U006,employee,obligation,0.4,1.0
+IN30,employee,E02,Post-employment non-solicitation,0.994,0.994,False,A,U013,employee,prohibition,0.5,0.6
+IN30,employee,E01,Post-employment non-compete,0.071,0.929,False,N,,,,0.8,0.4
+IN30,employee,E03,Bond or payment for leaving early,0.015,0.985,False,B,U008,employee,obligation,0.9,0.8
+IN30,employee,E05,Employer owns all the employee's work,0.005,0.995,False,N,,,,0.6,1.0
+IN30,employee,E07,Withholding or forfeiting pay,0.007,0.993,False,B,U014,employer,permission,0.6,0.7
+IN30,employee,E06,Employer can change terms unilaterally,0.006,0.994,False,B,U017,employer,permission,0.5,1.0
+IN30,employee,E08,Uncapped liability or indemnity,0.004,0.996,False,B,U015,employee,obligation,0.6,1.0
+IN30,employee,E04,Employer can end the job more easily than the employee,0.003,0.997,False,B,U016,both,permission,0.7,1.0
+IN30,employer,R03,Intellectual property assignment is missing,0.926,0.926,False,N,,,,0.8,1.0
+IN30,employer,R01,Relies on a post-employment restraint,0.988,0.988,False,A,U013,employee,prohibition,0.8,0.8
+IN30,employer,R06,Employer's right to end the job is restricted,0.995,0.995,False,A,U016,both,permission,0.4,1.0
+IN30,employer,R02,Confidentiality duty is missing,0.039,0.961,False,A,U006,employee,obligation,0.8,1.0
+IN30,employer,R07,No governing law or dispute clause,0.005,0.995,False,A,U009,neither,none,0.5,1.0
+IN30,employer,R05,Bond is missing its amount or period,0.005,0.995,False,N,,,,0.5,0.7
+IN30,employer,R08,No return-of-property clause,0.002,0.998,False,A,U019,employee,obligation,0.4,1.0
+IN30,employer,R04,Employee can leave on very short notice,0.001,0.999,False,B,U016,both,permission,0.6,1.0

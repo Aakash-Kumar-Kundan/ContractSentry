@@ -1,0 +1,3 @@
+Build the PDF of PHASE3_DETAILED_REPORT.md (from the project root):
+  pandoc PHASE3_DETAILED_REPORT.md -o PHASE3_DETAILED_REPORT.pdf --pdf-engine=xelatex --lua-filter=docs/pdf_build/drop_mermaid.lua -H docs/pdf_build/wrap_code.tex --toc --toc-depth=2 -V geometry:margin=2cm -V fontsize=10pt -V mainfont="Cambria" -V sansfont="Segoe UI" -V monofont="Consolas" -V colorlinks=true -V linkcolor=blue -V title="ContractSentry Phase 3: detailed technical report" -V author="Khushi V, Mehak, Akash, Sairaj Bhise" -V date="21 November 2026" --syntax-highlighting=tango
+Needs pandoc and MiKTeX (xelatex). The filter drops the Mermaid block (the plain-text diagram stays) and lets long paths break; wrap_code.tex wraps code lines.

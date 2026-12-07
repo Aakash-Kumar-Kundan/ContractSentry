@@ -1,0 +1,210 @@
+[U001] Offer: Computer Consultancy Ref: [REF] Date: 03/10/2019
+[U002] Mr. [CANDIDATE] [ADDRESS] [ADDRESS] [ADDRESS]
+[U003] [ADDRESS] [ADDRESS] Dear [CANDIDATE], Thank you for exploring career opportunities with TATA Consultancy Services Limited (TCSL).
+== Sub: Letter of Offer ==
+[U004] You have successfully completed our initial selection process and we are pleased to make you an offer.
+[U005] This offer is based on your profile and performance in the selection process. You have been selected for the position of Assistant System Engineer-Trainee in Grade Y. You will be a part of the application development and maintenance projects across any of the business units of TCSL.
+[U006] Your gross salary including all benefits will be `3,36,875/- per annum, as per the terms and conditions set out herein. Over and above this, you will also be eligible for Learning Incentives (Readiness Incentive and/or Competency Incentive) basis your performance in TCS Xplore Program which gives you an additional earning potential of upto Rs.60,000 during the first year.Annexure-1 provides the break-up of the compensation package.
+[U007] Kindly confirm your acceptance of this offer online through the option 'Accept Offer letter'. If not accepted within 7 Days, it will be construed that you are not interested in this employment and this offer will be automatically withdrawn.
+[U008] After you accept this offer, you will be given a joining letter indicating the details of your joining date and initial place of posting. The Joining letter will be issued to you only upon successful completion of your academic course, you meeting the TCS eligibility criteria & you completing the mandatory pre-joining learning curriculum named TCS Xplore (detailed under Terms &
+[U009] Conditions). You will also be issued a letter of appointment at the time of your joining after completing joining formalities as per company policy. Your offer is subject to a positive background check.
+== BASIC SALARY ==
+[U010] You will be eligible for a basic salary of `10,200/- per month.
+== BOUQUET OF BENEFITS (BoB) ==
+[U011] Bouquet of Benefits offers you the flexibility to design this part of your compensation within the defined framework, twice in a financial year. All the components will be disbursed on a monthly basis.
+[U012] The components under Bouquet of Benefits are listed below. The amounts given here for each of the components below are as per pre-defined structure. However you may want to re-distribute the BoB amount between the components as per your tax plan, once you join TCSL. To design your Bouquet of Benefits, you may access the link to BoB in the "Employee Self Service" link on "Ultimatix", the internal portal of TCSL. Taxation will be governed by the Income Tax rules. TCSL will be deducting tax at source as per income tax guidelines.
+== House Rent Allowance (HRA) ==
+[U013] Your HRA will be `4,080/- per month. While restructuring your BoB amount to various components, it is mandatory that at least 5% of monthly basic pay be allocated towards HRA.
+== Leave Travel Allowance ==
+[U014] You will be eligible for annual Leave Travel Allowance which is equivalent to one month's basic salary or a pro-rata amount in case you join during the financial year. This will be disbursed on a monthly basis along with the monthly salary. To avail income tax benefits, you need to apply for a minimum of three days of leave and submit supporting travel documents.
+== Personal Allowance ==
+[U015] You will be eligible for a monthly personal allowance of of `7,570/- per month. This component is subject to review and may change as per TCSL's compensation policy.
+== Food Card ==
+[U016] You will be eligible for a Food Card. It can be used to purchase food items at all domestic VISA enabled restaurants and fast food restaurants including TCS cafeterias.As per the Pre-Defined structure you will be eligible for a Food Card with an amount of `500/- being credited to this card per month. However you may want to re-distribute the BoB
+[U017] amount between the components as per your tax plan, once you join TCSL.
+== Monthly Performance Pay ==
+[U018] You will receive a monthly performance pay of `1,700/-. The same will be reviewed on completion of your first Anniversary with the company and will undergo a change basis your own ongoing individual performance.
+== Quarterly Variable Allowance ==
+[U019] Your variable allowance will be `600/- per month, and will be paid at the closure of each quarter based on the performance of the company and your unit and to the extent of your allocation to the business unit.
+[U020] Quarterly Variable Allowance is subject to review on your first anniversary and may undergo a change based on the actual performance of the Company, your business unit and your own ongoing individual performance. The payment is subject to your being active on the company rolls on the date of announcement of Quarterly Variable Allowance.
+[U021] This Pay/Allowance shall be treated as productivity bonus in lieu of statutory profit bonus.
+[U022] Performance Pay will be effective upon successful completion of the TCS Xplore Programme.
+== CITY ALLOWANCE ==
+[U023] You will be eligible for a City Allowance of `200/- per month. This is specific to India and is linked to your base branch. In the event of a change in your base branch this amount may undergo a change. It will stand to be discontinued while on international assignments. This allowance is fully taxable and subject to review.
+== XPLORE/ LEARNING INCENTIVES ==
+[U024] You will be eligible for Readiness Incentive AND/ OR Competency Incentive, basis your performance in TCS Xplore Program. The incentives gives you an additional earning potential of upto Rs.60,000 over and above your CTC during the first year.
+== Health Insurance Scheme ==
+[U025] TCSL brings the benefit of health insurance cover to you and your dependants under the company's Health Insurance Scheme(HIS).
+== Basic Cover ==
+[U026] Entitlement - Includes domiciliary expenses up to `6,000/- per insured person per annum and basic hospitalization expenses up to `2,00,000/- per insured person per annum.
+[U027] Premium - Basic premium for self, spouse and three children is entirely borne by TCSL, provided these members are explicitly enrolled by you under the scheme. Additionally, if you wish to cover dependent parents/parents-in-law or remaining children, the applicable premium per insured person is to be borne by you.
+== Higher Hospitalisation ==
+[U028] Coverage under Higher Hospitalisation is mandatory. Under this scheme, you and your enrolled dependents will be automatically covered under Higher Hospitalisation benefits.
+[U029] Entitlement - You and your enrolled dependants will be entitled for `12, 00,000/- as a family floater coverage towards hospitalisation expenses, over and above the individual basic coverage.
+[U030] Premium - For Higher Hospitalisation, a part of the premium will be recovered from your salary and the differential premium will be borne by TCSL.
+== Maternity Leave ==
+[U031] Women employees are eligible to avail maternity leave of twenty six weeks. Adopting or commissioning mother,may avail maternity leave for twelve weeks. For more details on the benefits and eligibility, once you join, please refer TCS India Policy - Maternity Leave.
+== Tata Sons and Consultancy Services Employees' Welfare Trust (TWT) ==
+[U032] You will become a member of the TWT, on completion of continuous association of one year from the date of joining TCSL. A nominal annual membership fee of `250/- will be recovered from you for the same. The Trust provides financial assistance by way of grants/ loans in accordance with the rules framed by the Trust from time to time for medical and educational purposes and in case of death of members while in service.
+== Loans ==
+[U033] You will be eligible for loans, as per TCSL's loan policy.
+== Professional Memberships ==
+[U034] You will be eligible for reimbursement of expenses towards professional membership as per TCSL's policy.
+== Provident Fund ==
+[U035] You will be a member of the Provident Fund as per the provisions of "The Employees Provident Fund and Miscellaneous Provisions Act, 1952", and TCSL will contribute 12% of your basic salary every month as per the provisions of the said Act.
+== Gratuity ==
+[U036] You will be entitled to gratuity as per the provisions of the Gratuity Act, 1972.
+== Aggregate Percentage Requirements ==
+[U037] Your appointment will be subject to your scoring minimum aggregate (aggregate of all subjects in all semesters) marks of 60% or above (or equivalent CGPA as per the conversion formula prescribed by the Board / University) in the first attempt in each of your Standard Xth, Standard XIIth, Diploma (if applicable) and highest qualification (Graduation/ Post Graduation as applicable) which includes successful completion of your final semester/year without any pending arrears/backlogs. As per the TCSL eligibility criteria, marks/CGPA obtained during the normal duration of the course only will be considered to decide on the eligibility.
+[U038] As communicated to you through various forums during the recruitment process, your appointment is subject to completion of your course within the stipulated time as specified by your University/Institute and as per TCSL selection guidelines.
+[U039] It is mandatory to declare the gaps/arrears/backlogs, if any, during your academics and work experience. The management reserves the right to withdraw/revoke the offer/appointment at any time at its sole discretion in case any discrepancy or false information is found in the details submitted by you.
+== Pre requisites for Joining ==
+[U040] To enable your readiness to work on assignments upon joining, we have put together a comprehensive learning program named TCS Xplore which is made available to you digitally. This foundation program will include Online learning content, Webinars, practice sessions & proctored assessments. Further to accepting this Offer letter, you are required to enroll for the TCS Xplore Program and start your learning journey with TCSL. TCSL will make Xplore program available for you upon your offer acceptance. Please note that your joining is subject to successful completion of your TCS Xplore program including the proctored assessment. We encourage you to complete your pre-learning, through TCS Xplore, well before your expected date of joining to avoid delays in onboarding.
+== Training Period ==
+[U041] You will be required to undergo class room and on the job training in the first twelve months (including the TCS Xperience Programme as set out herein below), during which period you will be appraised for satisfactory performance during/after which TCSL would normally confirm you.
+[U042] This confirmation will be communicated to you in writing. If your performance is found unsatisfactory during the training period, the company may afford you opportunities to assist you and enable you to improve your performance. If your performance is still found unsatisfactory, TCSL may terminate your traineeship forthwith.
+[U043] However, TCSL may even otherwise at its sole discretion terminate the traineeship any time if your performance is not found satisfactory. The terms and conditions of the training will be governed by TCSL's training policy. TCSL reserves the right to modify or amend the training policy.
+[U044] If you remain unauthorizedly absent for a consecutive period of 3 days during the training programme, you shall be deemed to have abandoned your traineeship and your name will automatically stand discontinued from the list of TCS Xperience trainees without any further intimation/separate communication to you.
+== Working Hours ==
+[U045] Your working hours are governed by applicable law. You may be required to work in shifts and/or over time depending upon the business exigencies as permitted by law.
+== Mobility ==
+[U046] TCSL reserves the right to transfer you at any of its offices, work sites, or associated or affiliated companies in India or outside India, on the terms and conditions as applicable to you at the time of transfer.
+== Compensation Structure / Salary components ==
+[U047] The compensation structure/salary components are subject to change as per TCSL's compensation policy from time to time at its sole discretion.
+== Increments and Promotions ==
+[U048] Your performance and contribution to TCSL will be an important consideration for salary increments and promotions. Salary increments and promotions will be based on TCSL's Compensation and Promotion policy.
+== Alternative Occupation / Employment ==
+[U049] Either during the period of your traineeship or during the period of your employment as a confirmed employee of TCSL, you are not permitted to undertake any other employment, business, assume any public or private office, honorary or remunerative, without the prior written permission of TCSL.
+== Confidentiality Agreement ==
+[U050] As part of your acceptance of this appointment as an employee with TCS you are required to maintain strict confidentiality of the intellectual property rights protected information and other business information of TCS and its clients which may be revealed to you by TCS or which may in the course of your engagement with TCS come your possession or knowledge unless specifically authorized to do so in writing by TCS. This Confidentiality Clause shall survive the termination or earlier determination of this Appointment. The detailed Confidentiality related terms and conditions are set out in Annexure 3.
+== Service Agreement ==
+[U051] As TCSL will be incurring considerable expenditure on your training, you will be required to execute an agreement, to serve TCSL for a minimum period of 1 year after joining, failing which, you (and your surety) will be liable to pay TCSL `50,000/-towards the training expenditure. Service agreement duration of one year refers to continuous service of 12 months from date of joining TCSL and excludes the duration of Leave without pay (LWP) and/or unauthorized absence, if any.
+== Overseas International Assignment Agreement ==
+[U052] If you are on international assignment, you will be covered by the TCS India Policy-International Assignments (from India to other Countries) from the date of placement for an international assignment. Accordingly, you will be required to sign the Overseas International Assignment Agreement/s and any other applicable related documents pertaining to the international assignment for which you are being placed In case of every international assignment that exceeds 30 days, you will be required to serve TCSL as per the Notice Period clause mentioned below.
+[U053] This is to ensure that the knowledge and information gained by you during your assignment is shared and available to TCSL and its associates. This transfer of knowledge and information is essential for TCSL to continue to serve its clients and customers better. If you are deputed internationally for training, you will be required to sign an agreement to serve TCSL for a minimum period of 6 months on completion of training.
+== Terms and Conditions ==
+[U054] The above terms and conditions are specific to India and there can be changes to the
+[U055] said terms and conditions in case of deputation on international assignments.
+== TATA Code of Conduct ==
+[U056] You are required to sign the TATA Code of Conduct and follow the same in your day-to-day conduct as an associate of TCSL.
+== Notice Period ==
+[U057] During your tenure with TCSL, either you or TCSL may terminate your traineeship / employment under this Agreement by providing 90 days written notice. The company reserves the right, to ask you to complete the notice period or adjust the earned vacation in lieu of entire or partial notice period. If your services, behaviour and/ or performance are not found satisfactory, TCSL may terminate your services by giving notice as mentioned herein above. No notice or payment in lieu thereof shall be applicable if your services are discontinued/terminated on account of any misconduct either during your traineeship period or upon completion of the traineeship period.
+[U058] You will be liable to pay TCSL `50,000/- in case you fail to serve TCSL for a minimum period of 1 year after joining in accordance with the Service Agreement clause.
+[U059] If you are covered under International Assignment Agreement, either you or TCSL can terminate the traineeship/appointment by giving 90 calendar days written notice as set out in the Separation Policy of TCSL. TCSL reserves the right if it is in the interest of the business and current assignment, to ask you to complete your notice period.
+== Retirement ==
+[U060] You will retire from the services of TCSL on reaching your 60th birthday as per the proof of age submitted by you at the time of joining.
+== Pre-employment Medical Certificate ==
+[U061] You are required to submit a Medical Certificate of Fitness (in the format prescribed by TCSL) which needs to be verified by a registered medical practitioner having a minimum qualification of MBBS to the Induction Coordinator.
+== Employment of Non Indian Citizens ==
+[U062] In case, you are not a citizen of India, this offer is subject to your obtaining a work permit and / or any other permissions and / or documentation as prescribed by the Government of India.
+== Background Check ==
+[U063] Your association with TCSL will be subject to a background check in line with TCSL's background check policy. A specially appointed agency will conduct internal and external
+[U064] background checks. Normally, such checks are completed within one month of joining.If the background check reveals unfavourable results, you will be liable to disciplinary action including termination of traineeship/service without notice.
+== Submission of Documents ==
+[U065] Please note that you should initiate and complete the upload of mandatory documents on the nextstep portal as soon as the offer letter is accepted (subject to availability of the documents)
+[U066] Please carry the below listed Original Documents for verification on your joining day.
+[U067] - Permanent Account Number (PAN) Card - You are required to submit a copy of your PAN card along with other joining forms, immediately on joining. As per Indian Income Tax rules, the PAN number is a mandatory requirement for processing salary
+[U068] - Aadhaar Card - Standard X and XII/Diploma mark sheets & Certificate
+[U069] - Degree certificate/Provisional Degree Certificate and mark sheets for all semesters of Graduation
+[U070] - Degree certificate and mark sheets for all semesters of your Post Graduation(if you are a Postgraduate)
+[U071] - Overseas Citizenship of India (applicable if you are not an Indian Nationality). For Srilankan Refugee, a Refugee Identity card along with Work Permit is required - Birth Affidavit on Rs100 stamp paper, if Birth Certificate not in English - Any other affidavits on Rs100 stamp paper if applicable (name affidavit for multiple names, signature affidavits, address affidavits etc.)
+[U072] - Passport / Acknowledgement letter of passport application
+[U073] - Gap/Break in career affidavit on Rs100 stamp paper, if gap is more than 6 months - 4 passport sized photographs
+[U074] - Medical Certificate (Should be made on the format provided by TCS along with the Joining letter)
+[U075] - An affidavit/notarized undertaking (Non-Criminal Affidavit, should be made on the format provided by TCSL) stating :
+[U076] *There is no criminal offence registered/pending against you
+[U077] *There is no disciplinary case pending against you in the university
+[U078] - If you were employed, a formal Relieving letter & Experience letter from your previous employer
+[U079] The original documents will be returned to you after verification.
+[U080] In addition to the above original documents, Please carry Xerox copies of the below
+[U081] documents *PAN Card (Permanent Account Number)
+[U082] *Aadhaar Card (Not applicable for Nepal & Bhutan Citizenship)
+[U083] *Passport *NSR E-Card On joining TCSL, you will be given the benefit of formal training (TCS Xperience Program) at our offices, as identified, for such period as TCSL may decide.
+== TCS Xperience Program ==
+[U084] The said training forms a critical part of your employment with TCSL and is an ongoing process. TCSL continues to make investment on training and continuing education of its professionals. This will be of immense value to you as a professional and a large part of the ownership and commitment has to come from you.
+[U085] As TCSL progresses with these initiatives, monitoring performance will be an ongoing process and a formal evaluation will be carried out during the training. If you are requested to join TCSL inspite of you not completing the Xplore proctored assessment, you will be provided Xplore training on premise and the above said evaluation process will stand good. The evaluation criteria which will be very transparent will be used as a basis for allocating people to projects/roles. We would request that the training be taken very seriously to enable you to add maximum value to your professional and personal growth.
+== Letter of Appointment ==
+[U086] You will be issued a letter of appointment at the time of your joining and after completing joining formalities as per TCSL policy.
+[U087] Rules and Regulations of the Company Your appointment will be governed by the policies, rules, regulations, practices, processes and procedures of TCSL as applicable to you and the changes therein from time to time.The changes in the Policies will automatically be binding on you and no separate individual communication or notice will be served to this effect. However, the same shall be communicated on internal portal/Ultimatix.
+[U088] Compliance to all clauses You should fulfill all the terms and conditions mentioned in this letter of offer. Failure to fulfill one or more of the terms and conditions and/or failure to clear one or more tests successfully would entitle TCSL to withdraw this offer letter anytime at its sole discretion.
+== Withdrawal of Offer ==
+[U089] If you fail to accept the offer from TCSL within 7 days, it will be construed that you are not interested in this employment and this offer will be automatically withdrawn.
+[U090] Post acceptance of TCSL Offer letter if you fail to join on the date provided in the TCSL Joining letter, the offer will stand automatically terminated at the discretion of TCSL.
+[U091] We look forward to having you in our global team
+[U092] Yours Sincerely, For TATA Consultancy Services Limited
+[U093] [PERSON] Global Head Talent Acquisition & AIP
+[U094] Click here or use a QR code scanner from your mobile to validate the offer letter
+[U095] Encl: Annexure 1: Benefits and Gross Salary
+== Annexure 1 ==
+[U096] Name [CANDIDATE] [COLLEGE] [COLLEGE] 1: Compensation Details (All Components in INR)
+[U097] Component Category Monthly Annual Fixed Compensation
+[U098] Basic Salary 10,200 1,22,400 Bouquet Of Benefits #
+[U099] 13,000 1,56,000 Performance Pay** Monthly Performance Pay
+[U100] 1,700 20,400 Quarterly Variable Allowance*
+[U101] 7,200 City Allowance 2,400 Annual Components/Retirals
+[U102] Health Insurance*** NA 7,900 Provident Fund
+[U103] 1,224 14,688 Gratuity 5,887 Total of Annual Components & Retirals
+[U104] 1,715 28,475 Retention Incentive NA TOTAL GROSS
+[U105] 27,415 3,36,875 Xplore/ Learning Incentive****
+[U106] Upto 60,000 # Refer to Table 2 for TCSL defined Structure. In case, you wish not to restructure your BoB, TCSL defined Structure as given in Table 2 will be applicable.
+[U107] * Amount depicted will be paid-out on a quarterly basis upon successful completion of the TCS Xplore Programme.
+[U108] **The Performance Pay is applicable upon successful completion of the TCS Xplore Programme.
+[U109] *** For HIS - Note that Rs. 7900 if the employee is Single. If the employee is married or married with Children then Rs. 3,900/- per beneficiary needs to be added to the above mentioned amount.
+[U110] **** Xplore/ Learning Incentive is paid over and above the CTC during first year, based on your performance in TCS Xplore Program. Table 2: TCSL defined structure for BoB (All Components in INR) Component Category
+[U111] Monthly Annual House Rent Allowance 4,080
+[U112] 48,960 Leave Travel Assistance 10,200 Food Card
+[U113] 6,000 Personal Allowance 7,570 90,840 GROSS BOUQUET OF BENEFITS
+[U114] 13,000 1,56,000 Garima Park,IT/ITES SEZ,Plot # 41, Gate 1, No 42, Think campus, Electronic City phase II, Gandhinagar - 382007 Bangalore - 560100,Karnataka
+== BUBANESHWAR Chennai ==
+[U115] Training Lab Venue:-Barabati, IRC Block, Ground Floor, 415/21-24, Kumaran Nagar, Old Mahabalipuram Rd, Tata Consultancy Services Limited, (UNIT-II) - BARBATI TNHB, Sholinganallur, Chennai, Tamil Nadu 600119 SEZ, IT/ITES SPECIAL ECONOMIC ZONE (SEZ),PLOT NO.
+== 35, CHANDAKA INDUSTRIAL ESTATE, PATIA, ==
+[U116] Bhubaneswar - 751024 Block C, Kings Canyon, ASF Insignia, Gurgaon - Plot No. A-44 & A-45,Ground, 1st to 5th Floor & 10th Faridabad Road, Gawal Pahari, Gurgaon - 122003, floor, Glaxy Business Park, Block - C & D, Sector - 62, Haryana Noida - 201 309,UP
+== Guwahati Hyderabad ==
+[U117] 5th Floor, NEDFi House,G.S. Road, Dispur,Guwahati - Q City, Nanakramguda, Hyderabad 781006,Assam
+== Tata Consultancy Services, Tata Consultancy Services Limited, ==
+[U118] IT/ITES SEZ, Scheme No. 151 & 169-B, Super Corridor, Ecospace 1B building, 2nd Floor, Plot - IIF/12 ,New Village Tigariya Badshah & Bada Bangarda, Tehsil Town, Rajarhat, Kolkata - 700160,West Bengal OR Hatod, Indore - 452018, Auditorium,2nd Floor, Wanderers Building,Delta Park - Madhya Pradesh Lords
+== KOCHI MUMBAI ==
+[U119] TCS centre, Infopark Road Infopark Campus, Infopark, Yantra Park, Pokharan Road Number 2, TCS Approach Kakkanad, Kerala 682042 Rd, Thane, West, Thane, Maharashtra 400606
+== Tata Consultancy Services Limited, Tata Consultancy Services, ==
+[U120] Mihan-Sez, Nagpur, Telhara, Maharashtra 441108, Plot No. 2 & 3, MIDC-SEZ, Rajiv Gandhi Infotech Park, Hinjewadi Phase III, Pune - 411057,Maharashtra
+[U121] Trivandrum TCS XP HR Lead Peepul Park, Technopark Campus ,Kariyavattom P.O.
+== Tata Consultancy Serives, ==
+[U122] Trivandrum - 695581, India Building 1A. EcoSpace. Plot - IIF/12, New Town, Rajarhat, Kolkata-700156, West Bengal, India Tel: 91 33 6688 1000 Faxc 91 33 6636 6001 Website: [URL]
+== Tata Consultancy Services Limited ==
+[U123] Registered Office Nirmal Buildling, 9th Floor, Nariman Point, Mumbai 400 021 TCS Careers Serviceline: 1800 209 3111 Email: [EMAIL]
+== Annexure 3 ==
+[U124] Confidentiality and IP Terms and Conditions
+== Confidential Information ==
+[U125] "Confidential Information" shall mean all Inventions and Know-how, information and material of TCS (including for avoidance of doubt any Confidential Information of its Clients) that comes into the possession or know of the Associate and shall include the following:
+[U126] (a) Any and all information processing programs, software, properties, items, information, data, material or any nature whatsoever or any parts thereof, additions thereto and materials related thereto, produced or created at any time by TCS or the Associate in the course of or in connection with or arising out of the Associate's association with TCS.
+[U127] Program/Software shall mean source code and/or machine instructions wherever resident and on whatever media and all related documentation and software,
+[U128] (b) All other information and material of TCS relating to design, method of construction, manufacture, operation, specifications, use and services of the TCS equipment and components, including, but not limited to, engineering and laboratory notebooks, reports, process data, test data, performance data, inventions, trade secrets, systems, software, object codes, source codes, copyrighted matters, methods, drawings, computations, calculations, computer programs, narrations, flow charts and all documentation therefore and all copies thereof (including for avoidance of doubt any such material belonging to the Clients of TCS).
+[U129] (c) Corporate strategies and other confidential and proprietary material and information, which could cause competitive harm to TCS if disclosed,
+[U130] (d) Customer and prospective customer lists, and
+[U131] (e) All other information and material, which may be created, developed, conceived, gathered or collected or obtained by the Associate in the course of or arising out of the association with TCS or while in or in connection with or for the purposes of his/her association with TCS or any of the operations and entrusted by TCS to the Associate.
+== Associate's Obligations ==
+[U132] Associate agrees to treat the Confidential Information as strictly confidential and a trade secret of TCS. Associate agrees not to use, or cause to be used, or disclose or divulge or part with either directly or indirectly the Confidential Information for the benefit of or to any third parties except for or on behalf of or as directed or authorized by TCS or to a person having a valid contract with or need under TCS, any Confidential Information. Upon termination of employment, the Associate agrees to surrender to TCS all Confidential Information that he or she may then possess or have under his or her control.
+== Intellectual Property Rights ==
+[U133] Associate agrees and confirms that all intellectual property rights in the Confidential Information shall at all times vest in and remain with or belong to TCS and Associate shall have no right title or claim of any nature whatsoever in the Confidential Information.
+[U134] Associate shall promptly disclose to an authorized officer of TCS all inventions, ideas, innovations, discoveries, improvements, suggestions, or reports and enhancements made, created, developed, conceived or devised by him or her arising out of his or her engagement with TCS, including in the course of provision of services to the Clients of TCS and Associate hereby agrees and confirms that all such intellectual property rights shall at all times vest in and remain vested in TCS and agrees to transfer and assign to TCS any interests Associate may have in such intellectual property rights including any interest in and to any domestic or foreign patent rights, trademarks, trade names copyrights and trade secret rights therein and any renewals thereof.
+[U135] On request of TCS, Associate shall execute from time to time, during or after the termination of his or her employment, such further instruments, including without limitations, applications for letters of patent, trademarks, trade names and copyrights or assignments thereof, as may be deemed necessary or desirable by TCS to perfect the title of TCS in the intellectual property rights and to effectuate the provisions hereof. All expenses of filling or prosecuting any application for patents, trademarks, trade names, or copyrights shall be borne solely by TCS, but Associate shall co-ordinate in filing and / or prosecuting any such applications. Associate hereby expressly waives any "artist's rights" or "moral rights", which Associate might otherwise have in such intellectual property rights.
+== Prior knowledge ==
+[U136] Associate acknowledges that prior to his or her appointment by TCS, he or she had no knowledge of the Confidential Information of TCS and that such Confidential Information is of a confidential and secret character and is vital to the continued success of TCS's business. Associate further acknowledges that he or she is associated with TCS in a capacity in which he or she will become acquainted with all or part of such Confidential Information. In order to safeguard the legitimate interests of TCS in such Confidential Information, it is necessary for TCS to protect such Confidential Information by holding it secret and confidential.
+[U137] Use of third party material Associate expressly agrees that it shall not in the course of his or her association with TCS and while working on the premises or facilities of TCS or its Clients or in connection with the development of any intellectual property rights or work for or on behalf of TCS, use any third party material or intellectual property rights except those intellectual property rights provided by TCS or expressly authorised by TCS or without having proper authorisation or license or approval of the respective owner of such intellectual property rights.
+[U138] Security policies and Guidelines.
+[U139] Associate agrees to abide by and be bound by any and all policies, documents, guidelines and processes including IP, Security and Confidentiality of TCS in force from time to time whether expressly endorsed or not.
+== Restriction on Associate's Rights ==
+[U140] Associate agrees that he or she shall not make, have made, replicate, reproduce, use, sell, incorporate or otherwise exploit, for his or her own use or for any other purpose, any of the Confidential Information including intellectual properties of TCS that is or may be revealed to him or her by TCS or which may in the course of his or her employment with TCS come into his or her possession or knowledge unless specifically authorized to do so in writing by TCS.
+== No License ==
+[U141] TCS and Associate agree that no license under any patent or copyright now existing or hereafter obtained by TCS is granted, agreed to be granted, or implied by the terms of this Agreement, or by the disclosure to Associate of the Confidential Information.
+== Equitable Rights ==
+[U142] Associate acknowledges that any Confidential Information that comes into the possession and / or knowledge of Associate is of a unique, highly confidential and proprietary nature.
+[U143] It is further acknowledged by Associate that the disclosure, distribution, dissemination and / or release by Associate of the Confidential Information without the prior written consent of TCS or any breach of this Agreement by Associate will cause TCS to suffer severe, immediate and irreparable damage and that upon any such breach or any threat thereof, TCS shall without prejudice to any other remedies available to it, be entitled to appropriate equitable relief including the relief of specific performance and injunctive relief, in addition to whatever remedies it might have at law.
+== General ==
+[U144] (a) The provisions hereof shall be interpreted, determined and enforced in accordance with the laws of India.
+[U145] (b) In the event of any dispute or disagreement over the interpretation of any of the terms herein contained or may claim or liability of any party including that of surety, the same shall be referred to a person to be nominated by TCS, whose decision shall be final and binding upon the parties hereto. Subject to the above, the arbitration shall be governed by the Arbitration and Conciliation Act, 1999 or any modifications or re-enactment thereof.
+[U146] Associate confirms that the fact that the arbitrator shall be a nominee of TCS shall not be a ground for objecting to such arbitration or challenging the decision of the arbitrator. The venue of arbitration shall be Mumbai. Subject to the above arbitration clause, the Parties agreed to the binding jurisdiction of the Courts at Mumbai under the laws of India.
+[U147] (c) If any provision hereof shall be found by a judicial tribunal to be contrary to governing law, it shall be deemed null and void without annulling or rendering invalid the remainder of the Agreement and if the invalid portion is such that the remainder cannot be sustained without it, the Parties herein shall find a suitable replacement to the invalid portion that shall be legally valid.
+[U148] (d) This Confidentiality clause along with other documents executed by Associate or referenced in any such documents constitutes the entire understanding between the parties and supersedes all prior agreements and understandings pertaining to the subject matter thereof. No delay of omission of either Party in exercising or enforcing any of their rights or remedies hereunder shall constitute a waiver thereof.
+[U149] (e) This Confidentiality clause may not be amended except in writing signed by authorized representatives of both parties.
+[U150] (f) The obligations of Associate in terms of this Confidentiality clause shall continue during the term of or in the course of the employment of the Associate with TCS and shall continue thereafter in perpetuity.

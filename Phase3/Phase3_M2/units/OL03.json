@@ -1,0 +1,1567 @@
+{
+ "letter_id": "OL03",
+ "employer": "Wipro",
+ "template_id": "T03",
+ "masked_text_sha256": "e2928268fb099d03",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "APPOINTMENT LETTER",
+   "start": 29,
+   "end": 47
+  },
+  {
+   "text": "Appointment Details",
+   "start": 367,
+   "end": 387
+  },
+  {
+   "text": "Other Benefits",
+   "start": 2679,
+   "end": 2694
+  },
+  {
+   "text": "Responsibilities",
+   "start": 3239,
+   "end": 3256
+  },
+  {
+   "text": "Conflict of Interest",
+   "start": 4548,
+   "end": 4569
+  },
+  {
+   "text": "Confidentiality",
+   "start": 5821,
+   "end": 5837
+  },
+  {
+   "text": "Assignment of Intellectual Property",
+   "start": 6646,
+   "end": 6681
+  },
+  {
+   "text": "General",
+   "start": 7893,
+   "end": 7901
+  },
+  {
+   "text": "Training Agreement",
+   "start": 9998,
+   "end": 10017
+  },
+  {
+   "text": "Notice Period & Termination",
+   "start": 11237,
+   "end": 11265
+  },
+  {
+   "text": "Pre Joining Program (PJP)",
+   "start": 12282,
+   "end": 12308
+  },
+  {
+   "text": "ANNEXUREI",
+   "start": 13115,
+   "end": 13124
+  },
+  {
+   "text": "DECLARATION ON CONFLICT OF INTEREST",
+   "start": 13125,
+   "end": 13160
+  },
+  {
+   "text": "Report Trading (Code) by Insiders",
+   "start": 14647,
+   "end": 14680
+  },
+  {
+   "text": "ANNEXURE II",
+   "start": 16817,
+   "end": 16828
+  },
+  {
+   "text": "PERSONAL INFORMATION AS REQUIRED UNDER INFORMATION TECHNOLOGY ACT, 2000",
+   "start": 16829,
+   "end": 16900
+  },
+  {
+   "text": "ANNEXURE III",
+   "start": 17753,
+   "end": 17765
+  },
+  {
+   "text": "SALARY OFFER SHEET",
+   "start": 17766,
+   "end": 17784
+  },
+  {
+   "text": "ANNEXURE -IV",
+   "start": 18893,
+   "end": 18905
+  },
+  {
+   "text": "Bonus Details",
+   "start": 18906,
+   "end": 18919
+  },
+  {
+   "text": "ANNEXURE - V",
+   "start": 20531,
+   "end": 20543
+  },
+  {
+   "text": "ANNEXURE -VI",
+   "start": 21058,
+   "end": 21070
+  },
+  {
+   "text": "Variable Pay Policy Summary & Computation",
+   "start": 21103,
+   "end": 21145
+  },
+  {
+   "text": "SOME ADDITIONAL INFORMATION ON THE SALARY OFFER",
+   "start": 22227,
+   "end": 22274
+  },
+  {
+   "text": "Basic, Additional Allowance and Bonus",
+   "start": 22275,
+   "end": 22312
+  },
+  {
+   "text": "House Rental Allowance",
+   "start": 22448,
+   "end": 22471
+  },
+  {
+   "text": "Wipro Benefit Plan (WBP)",
+   "start": 22597,
+   "end": 22622
+  },
+  {
+   "text": "Leave Travel Allowance",
+   "start": 23552,
+   "end": 23575
+  },
+  {
+   "text": "Telephone/Mobile Phone Allowances",
+   "start": 23804,
+   "end": 23838
+  },
+  {
+   "text": "Non-transferable Meal card",
+   "start": 24223,
+   "end": 24250
+  },
+  {
+   "text": "Education Allowance",
+   "start": 24378,
+   "end": 24398
+  },
+  {
+   "text": "New Pension System",
+   "start": 24553,
+   "end": 24572
+  },
+  {
+   "text": "Retirement Benefits",
+   "start": 24714,
+   "end": 24734
+  },
+  {
+   "text": "SUMMARY SOCIAL SECURITY & OTHER BENEFITS*",
+   "start": 26652,
+   "end": 26693
+  },
+  {
+   "text": "Medical",
+   "start": 26694,
+   "end": 26701
+  },
+  {
+   "text": "Survivor Benefit Pension Program**",
+   "start": 27923,
+   "end": 27958
+  },
+  {
+   "text": "Loans",
+   "start": 28801,
+   "end": 28807
+  },
+  {
+   "text": "Voluntary Superannuation Policy (VSS)",
+   "start": 30416,
+   "end": 30453
+  },
+  {
+   "text": "Registered Office",
+   "start": 32294,
+   "end": 32312
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "wipro January 21, 2022 Dear [CANDIDATE],",
+   "start": 23,
+   "end": 82,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": "APPOINTMENT LETTER",
+   "text": "Welcome to Wipro Limited (Company/Wipro) and congratulations on your appointment as Project Engineer. The terms of your employment with the Company is listed below. Please be informed that the terms may be modified pursuant to changes in the Company policy updated from time to time.",
+   "start": 83,
+   "end": 366,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": "Appointment Details",
+   "text": "The date of appointment is effective from the date of joining, unless otherwise communicated in writing by the Company.",
+   "start": 388,
+   "end": 507,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": "Appointment Details",
+   "text": "You will be on probation for a period of 12 months from the date of your appointment. On completion of the probation period, your appointment shall be confirmed at the discretion of the Company based on your performance and other criteria as applicable to your band and stream. Unless confirmation is communicated in writing, your probation period shall be deemed to have been extended.",
+   "start": 508,
+   "end": 894,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U005",
+   "heading": "Appointment Details",
+   "text": "The retirement age is 58 years.",
+   "start": 895,
+   "end": 926,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": "Appointment Details",
+   "text": "do. on o o n n o o subsidiary, associate or affiliate company ,in such capacity as the Company may from time to time determine. In sue e o o s e se n i yens including compensation, working hours, holidays, leave, people policies, etc.",
+   "start": 927,
+   "end": 1161,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": "Appointment Details",
+   "text": "We provide support to our global customers through various Company locations in India to suit customer requirements by operating 24x7. You would be operating from any of these locations and in any of the shifts, including night shift, as may be decided by the Company, keeping in mind the business needs and deliverables to customers.",
+   "start": 1162,
+   "end": 1496,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U008",
+   "heading": "Appointment Details",
+   "text": "This offer of appointment is subject to your successful completion of all curricular requirements as laid down by the University/Institution for award of the degree/diploma and the requirements, including aggregate, specified by the comn n o so e n o ds n r e r o ons on/before the date of appointment.",
+   "start": 1497,
+   "end": 1799,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": "Appointment Details",
+   "text": "The copy of this letter duly signed by you, has to be mandatorily submitted on the date of joining, Compensation:",
+   "start": 1800,
+   "end": 1913,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": "Appointment Details",
+   "text": "You will be eligible for: Compensation and benefits in accordance with Annexure III - Salary Offer Sheet.",
+   "start": 1914,
+   "end": 2019,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": "Appointment Details",
+   "text": "Variable Pay - The details of this component are listed in Annexure VI. The Variable Pay program may be changed or modified in part or full thereof from time to time, at the sole discretion of the Company.",
+   "start": 2020,
+   "end": 2225,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": "Appointment Details",
+   "text": "Other compensation and benefits in accordance with Company policy as modified and intimated to you from time to time.",
+   "start": 2226,
+   "end": 2343,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": "Appointment Details",
+   "text": "Your salary will be reviewed periodically as per Company policy.",
+   "start": 2344,
+   "end": 2408,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": "Appointment Details",
+   "text": "Changes in your compensation are at the Company's discretion and will be subject to and on the basis of your effective performance and the performance results of the Company during your period of employment and other",
+   "start": 2409,
+   "end": 2625,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "Appointment Details",
+   "text": "relevant criteria.",
+   "start": 2660,
+   "end": 2678,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "Other Benefits",
+   "text": "You will also be eligible for: Leave, holidays and working hours as applicable to your stream and location of posting.",
+   "start": 2695,
+   "end": 2813,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U017",
+   "heading": "Other Benefits",
+   "text": "br n rs n e by the Company.",
+   "start": 2814,
+   "end": 2841,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "Other Benefits",
+   "text": "cPrs dd ind d s ( ons n amm .",
+   "start": 2842,
+   "end": 2871,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "Other Benefits",
+   "text": "Leave Travel Assistance (LTA) as per the Company's policy.",
+   "start": 2872,
+   "end": 2930,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "Other Benefits",
+   "text": "o nd l l e d ( l c e Employee Benefits Program sponsored and administered by the Company for management employees, comprising of pension plan or gratuity plan, survivor benefit plan and industrial injury benefits.",
+   "start": 2931,
+   "end": 3144,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "Other Benefits",
+   "text": "Please refer to the detailed policies in the Company's intranet portal i.e. mywipro.wipro.com",
+   "start": 3145,
+   "end": 3238,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "Responsibilities",
+   "text": "ao il sei oi d d w l od y i t the best of your ability and ensure results. There may be times when you will be expected to work extra hours to achieve the above when the job so requires. At all times, you are required not to engage in activities that have or will have an adverse impact on the reputation / image and business of the Company, whether directly or indirectly.",
+   "start": 3257,
+   "end": 3630,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "Responsibilities",
+   "text": "yo u o e e uy nd w ro ys oe travel expenses as per the Company policy applicable to you.",
+   "start": 3631,
+   "end": 3719,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "Responsibilities",
+   "text": "We are committed to ensure 'Integrity' in all aspects of the Company's functioning. You are expected to comply with all the applicable policies of the Company including the Code of Business Conduct and Ethics (Policies') as they for r n wor yo s, t r r hs scope and intent behind these policies and to comply with the same. These Policies are updated / modified on a periodic basis and new policies may be introduced and notified to employees from time to time and you will be required to comply with the same.",
+   "start": 3720,
+   "end": 4230,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "Responsibilities",
+   "text": "Consistent with (c) above, any matter or situation or incident that may arise that could potentially result, or has resulted, in any violation of the Policies or the terms of your employment, shall immediately be brought to the notice of your Business Unit Head and appropriate disciplinary action will be initiated.",
+   "start": 4231,
+   "end": 4547,
+   "clause_labels": []
+  },
+  {
+   "id": "U026",
+   "heading": "Conflict of Interest",
+   "text": "e n o r ee ye e y independent or individual assignments (whether part time or full time, in an advisory capacity or otherwise) directly orrs ns ur s us us rs s ss ye ad bur r st a r ttt e r es t re ess n orm any services for any person who is involved in activities, which are or shall be in conflict with the interests of Wipro.",
+   "start": 4570,
+   "end": 4899,
+   "clause_labels": []
+  },
+  {
+   "id": "U027",
+   "heading": "Conflict of Interest",
+   "text": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one year from the cessation of your employment with the Company (irrespective of the circumstances of, or the reasons for, the cessation) not to solicit, induce or encourage:",
+   "start": 4900,
+   "end": 5187,
+   "clause_labels": [
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U028",
+   "heading": "Conflict of Interest",
+   "text": "Any employee of the Company to terminate their employment with the Company or to accept emt vt o wumpn n unn u o un un u n uion pursuant to your employment with the Company.",
+   "start": 5188,
+   "end": 5361,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U029",
+   "heading": "Conflict of Interest",
+   "text": "Any customer or vendor of the Company to move his existing business with the Company to a third party or to terminate his business relationship with the Company.",
+   "start": 5362,
+   "end": 5523,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U030",
+   "heading": "Conflict of Interest",
+   "text": "Any existing employee to become associated with, or perform services of any type for any third party.",
+   "start": 5524,
+   "end": 5625,
+   "clause_labels": []
+  },
+  {
+   "id": "U031",
+   "heading": "Conflict of Interest",
+   "text": "In case of any conflict or doubt, please discuss the matter with your Business Unit Head, to understand the Company's position on this and resolve the conflict.",
+   "start": 5626,
+   "end": 5786,
+   "clause_labels": []
+  },
+  {
+   "id": "U032",
+   "heading": "Confidentiality",
+   "text": "In consideration of the opportunities, training and access to new techniques and know-how that will be made avlid yo o yoliy o ot i oei y y o ase maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use or disclose any such Confidential Information except as may be required us oe n r o n o r r r or i covenant shall endure during your employment and beyond the cessation of your employment with the Company (irrespective of the circumstances of, or the reasons for, the cessation).",
+   "start": 5838,
+   "end": 6418,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U033",
+   "heading": "Confidentiality",
+   "text": "In your work for Wipro, you will be expected not to use or disclose any confidential information, including trade Sei n yn on on n n n in r ef n on sng bel ud nw s s - o sn onn o r o working without limitation for the Company.",
+   "start": 6419,
+   "end": 6645,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U034",
+   "heading": "Assignment of Intellectual Property",
+   "text": "In connection with your employment and during the term of your employment, upon conception or creation, you shall disclose and assign to Wipro as its exclusive property, all inventions, ideas, concepts, discoveries, techniques, and isn o n n n oi i i tte as s (so son u soto i i s o o (seal comply with the Policies of Wipro in relation to Intellectual Property.",
+   "start": 6682,
+   "end": 7044,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U035",
+   "heading": "Assignment of Intellectual Property",
+   "text": "Non-Compete omn s r orn of ns r s n n s s ne on t ny during which process you will be handling sensitive information including but not limited to key customers of the Company, competitor information, customer sensitive information (Confidential Information'). You acknowledge and recognize that Confidential Information available to you, if leaked, would cause irreparable harm to the Company and its protection is of utmost importance to the Company. You confirm that for a period of six (6) months after separation of your employment from the Company (irrespective of the circumstances of or the reason for the separation), you will not accept any offer of employment from a customer or client with whom you have interacted or worked in a professional capacity representing the Company during the six (6) months preceding the date of separation.",
+   "start": 7045,
+   "end": 7892,
+   "clause_labels": [
+    "confidentiality",
+    "non_compete",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U036",
+   "heading": "General",
+   "text": "This offer of appointment is subject to the precondition that you have not provided us with any false declaration and/or dnoy o n r s it ud r t o ns isi oon hnae o ns ii o mo o mo os on shall be liable to be removed from service with immediate effect and the Company reserves its right to initiate appropriate action as per applicable policy and /or enforce remedies available to us under law.",
+   "start": 7902,
+   "end": 8295,
+   "clause_labels": []
+  },
+  {
+   "id": "U037",
+   "heading": "General",
+   "text": "Please note that you are required to inform us if there are any agreements, oral or written, which you have entered into and which may relate to or affect your commitments under this employment contract.",
+   "start": 8296,
+   "end": 8499,
+   "clause_labels": []
+  },
+  {
+   "id": "U038",
+   "heading": "General",
+   "text": "at t e e t e e s s t he sp e e s s is connection, if any of the provisions of this letter of appointment are declared or found to be void or unenforceable due to any reason whatsoever, the remaining provisions of this letter shall continue in full force and effect.",
+   "start": 8500,
+   "end": 8765,
+   "clause_labels": []
+  },
+  {
+   "id": "U039",
+   "heading": "General",
+   "text": "These employment terms supersede and replace any existing agreement or understanding, if any, between the Company and you on the same subject matter.",
+   "start": 8766,
+   "end": 8915,
+   "clause_labels": []
+  },
+  {
+   "id": "U040",
+   "heading": "General",
+   "text": "You warrant that you are not prevented by any court or by any other administrative or judicial authority or order from providing the services required under this employment contract. In the event that you are not a citizen of the country of posting, you should have a valid work permit to work in the country of posting.",
+   "start": 8916,
+   "end": 9236,
+   "clause_labels": []
+  },
+  {
+   "id": "U041",
+   "heading": "General",
+   "text": "Your appointment shall be treated as withdrawn in case:",
+   "start": 9237,
+   "end": 9292,
+   "clause_labels": []
+  },
+  {
+   "id": "U042",
+   "heading": "General",
+   "text": "You have not scored minimum aggregate marks of 60% in your 10 th Standard or equivalent education.",
+   "start": 9293,
+   "end": 9391,
+   "clause_labels": []
+  },
+  {
+   "id": "U043",
+   "heading": "General",
+   "text": "You have not scored minimum aggregate marks of 60% in your 12 th Standard or equivalent education.",
+   "start": 9392,
+   "end": 9490,
+   "clause_labels": []
+  },
+  {
+   "id": "U044",
+   "heading": "General",
+   "text": "For Graduates: You have not scored minimum aggregate marks of 60% in your graduation.",
+   "start": 9491,
+   "end": 9576,
+   "clause_labels": []
+  },
+  {
+   "id": "U045",
+   "heading": "General",
+   "text": "For Post Graduates: You have not scored minimum aggregate marks of 60% in your graduation",
+   "start": 9577,
+   "end": 9666,
+   "clause_labels": []
+  },
+  {
+   "id": "U046",
+   "heading": "General",
+   "text": "and 60% in post-graduation.",
+   "start": 9701,
+   "end": 9728,
+   "clause_labels": []
+  },
+  {
+   "id": "U047",
+   "heading": "General",
+   "text": "You have any pending backlogs/ arrears on the date of appointment.",
+   "start": 9729,
+   "end": 9795,
+   "clause_labels": []
+  },
+  {
+   "id": "U048",
+   "heading": "General",
+   "text": "Ple dn s n ss he Go i s s e our online assessment, the Company shall withdraw or revoke the offer with immediate effect and we reserve our rights to take suitable action against you as we may deem fit.",
+   "start": 9796,
+   "end": 9997,
+   "clause_labels": []
+  },
+  {
+   "id": "U049",
+   "heading": "Training Agreement",
+   "text": "As part of your smooth transition from campus to corporate, the Company shall be providing you extensive training through learning interventions from the time of your selection to on-boarding. You shall be provided an opportunity to learn in Pre-Joining programs, Self-directed learning modules, MOOCs, in-classroom learning, on-the-job training, Top Gear modules, aos gs n s ss n s ds n ant",
+   "start": 10018,
+   "end": 10409,
+   "clause_labels": [
+    "bond_service"
+   ]
+  },
+  {
+   "id": "U050",
+   "heading": "Training Agreement",
+   "text": "Snvss n o ovos sr s sns sov or r ro ing confidence in you and providing you with the opportunity to undergo the training as detailed above and in consideration of the company bearing all the costs in connection with the training besides paying you normal salary and benefits, you solemnly agree to complete the training and continue your employment with the company for a period of at least 12 months commencing from the date of your joining. In case you choose to leave the Company before the expiration of the said period or if your services are terminated before the expiration of the said period, for any reason whatsoever, you shall be liable to pay to the Company liquidated damages of up to Rs. 75,000/-(Rupees Seventy Five Thousand only) in the manner defined in the training agreement, signed by you with the Company.",
+   "start": 10410,
+   "end": 11236,
+   "clause_labels": [
+    "bond_service",
+    "termination"
+   ]
+  },
+  {
+   "id": "U051",
+   "heading": "Notice Period & Termination",
+   "text": "Your employment with the Company shall be terminable, without reasons, by either party giving one-month notice during probationary period and three months' notice on confirmation. The Company reserves the right to pay or recover salary in lieu of notice period. Further, the Company may at its discretion relieve you from such date as it may deem fit even prior to the expiry of the notice period. However, if the Company desires you to continue the employment during the notice period you shall do so. Notice period and termination of employment contract shall be governed by the applicable internal policies of the Company as updated from time to time.",
+   "start": 11266,
+   "end": 11920,
+   "clause_labels": [
+    "probation",
+    "notice_period",
+    "recovery_clawback",
+    "termination"
+   ]
+  },
+  {
+   "id": "U052",
+   "heading": "Notice Period & Termination",
+   "text": "On acceptance of separation notice, you will immediately hand over to the Company before you are relieved, all correspondence, specifications, formulae, books, documents, cost data, market data, literature, drawings, effects and comply with all the relieving formalities required by the Company. Further, you shall not make or retain any copies of these items.",
+   "start": 11921,
+   "end": 12281,
+   "clause_labels": [
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U053",
+   "heading": "Pre Joining Program (PJP)",
+   "text": "During the time period between your offer and onboarding, the Company will provide you an online, self-directed learning opportunity through a Pre Joining Program(PJP). You will be given a specific technology track to learn and we urge you to utilize this opportunity to gain hands-on experience so as to enable you to obtain a suitable project.",
+   "start": 12309,
+   "end": 12654,
+   "clause_labels": []
+  },
+  {
+   "id": "U054",
+   "heading": "Pre Joining Program (PJP)",
+   "text": "Please confirm that the above terms and conditions are acceptable to you and that you accept the appointment by submitting a signed copy of this letter of appointment with your original signature on the date of joining.",
+   "start": 12655,
+   "end": 12874,
+   "clause_labels": []
+  },
+  {
+   "id": "U055",
+   "heading": "Pre Joining Program (PJP)",
+   "text": "Yours sincerely, For Wipro Limited, [PERSON]",
+   "start": 12875,
+   "end": 12919,
+   "clause_labels": []
+  },
+  {
+   "id": "U056",
+   "heading": "Pre Joining Program (PJP)",
+   "text": "General Manager - Human Resources I have read, understood and agree to accept the employment on the terms and conditions herein.",
+   "start": 12920,
+   "end": 13048,
+   "clause_labels": []
+  },
+  {
+   "id": "U057",
+   "heading": "Pre Joining Program (PJP)",
+   "text": "I shall be reporting for duty on Wipro Limited has adopted a conflict of interest policy in respect of its employees. This policy is intended to avoid conflict between the personal interest of an employee and the interest of the company in dealings with suppliers, customers and all other organizations or individuals doing or seeking to do business with the company.",
+   "start": 13049,
+   "end": 13495,
+   "clause_labels": []
+  },
+  {
+   "id": "U058",
+   "heading": "DECLARATION ON CONFLICT OF INTEREST",
+   "text": "Noted below are a few examples of conflict of interest:",
+   "start": 13496,
+   "end": 13551,
+   "clause_labels": []
+  },
+  {
+   "id": "U059",
+   "heading": "DECLARATION ON CONFLICT OF INTEREST",
+   "text": "an s e ae ue r n erd s y rn t n sw wosse except where such an interest comprises of securities in widely held corporations which are quoted and sold in the open market or the interest is not material.",
+   "start": 13552,
+   "end": 13752,
+   "clause_labels": []
+  },
+  {
+   "id": "U060",
+   "heading": "DECLARATION ON CONFLICT OF INTEREST",
+   "text": "o i e es n f e o un s s on o u n ro e ro n e o u uo bec o t t e t t t t ns nt nt",
+   "start": 13753,
+   "end": 13833,
+   "clause_labels": []
+  },
+  {
+   "id": "U061",
+   "heading": "DECLARATION ON CONFLICT OF INTEREST",
+   "text": "For an employee to serve as an officer, director or in any other management capacity or as a consultant of another ceo n i o ng es n s o ns on n on o h knowledge and consent of top management.",
+   "start": 13834,
+   "end": 14026,
+   "clause_labels": []
+  },
+  {
+   "id": "U062",
+   "heading": "DECLARATION ON CONFLICT OF INTEREST",
+   "text": "For an employee to use or release to a third party any data on decisions, plans, competitive bids or any other nron o h rnd n n on?",
+   "start": 14027,
+   "end": 14158,
+   "clause_labels": []
+  },
+  {
+   "id": "U063",
+   "heading": "DECLARATION ON CONFLICT OF INTEREST",
+   "text": "e o sr s s o f r r n e o er payments, loans (other than with established banking or financial institutions), services excessive entertainment and travel or gifts of more than nominal value from any individual or organization doing or seeking to do business with the company.",
+   "start": 14159,
+   "end": 14433,
+   "clause_labels": []
+  },
+  {
+   "id": "U064",
+   "heading": "DECLARATION ON CONFLICT OF INTEREST",
+   "text": "I have read the above mentioned 'Conflict of Interest' policy and I declare that there is no 'Conflict of Interest' in my em t u ons it w u uf nt..",
+   "start": 14434,
+   "end": 14581,
+   "clause_labels": []
+  },
+  {
+   "id": "U065",
+   "heading": "DECLARATION ON CONFLICT OF INTEREST",
+   "text": "Compliance to Company's Code of Conduct to Regulate, Monitor and",
+   "start": 14582,
+   "end": 14646,
+   "clause_labels": []
+  },
+  {
+   "id": "U066",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Insider Trading is prohibited by both Law as well as by Wipro Limited's (hereinafter to as the \"Company\") internal policy.",
+   "start": 14681,
+   "end": 14803,
+   "clause_labels": []
+  },
+  {
+   "id": "U067",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Insider trading generally involves the act of subscribing/buying/ selling or dealing in the Company's Securities, while in possession of any Unpublished Price Sensitive Information (hereinafter referred to as \"UPSl\") about the Company. It also involves disclosing or procuring any UPSl about the Company to/from others who could subscribe or buy or sell or deal in the Company's Securities.",
+   "start": 14804,
+   "end": 15194,
+   "clause_labels": []
+  },
+  {
+   "id": "U068",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "As an employee of the Company you are considered as an Insider and accordingly advised as below:",
+   "start": 15195,
+   "end": 15291,
+   "clause_labels": []
+  },
+  {
+   "id": "U069",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Trading when in possession of UPSI: Employees are strictly prohibited from trading in the Securities of the Company when in possession of UPSI concerning the Company. Trading in securities of the Company is also prohibited for certain desiod oo od o o s os s s om",
+   "start": 15292,
+   "end": 15555,
+   "clause_labels": []
+  },
+  {
+   "id": "U070",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Communication or procurement of Unpublished Price Sensitive Information (UPSI): Employee shall seek, communicate, provide or allow access to \"UPSl of the Company to others only for legitimate purposes, performance of duties and discharge of legal obligations and strictly on a need to know basis. Employees are strictly prohibited from the following:",
+   "start": 15556,
+   "end": 15906,
+   "clause_labels": []
+  },
+  {
+   "id": "U071",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "a rg ng r sds og g o unng ong og og onn g need to know basis.",
+   "start": 15907,
+   "end": 15968,
+   "clause_labels": []
+  },
+  {
+   "id": "U072",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Counseling as well as expressing opinions or making any recommendations to any person on the Securities of the Company when in possession of any UPSI.",
+   "start": 15969,
+   "end": 16119,
+   "clause_labels": []
+  },
+  {
+   "id": "U073",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Unauthorized disclosure or communication of UPSI.",
+   "start": 16120,
+   "end": 16169,
+   "clause_labels": []
+  },
+  {
+   "id": "U074",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Procuring any UPSI from others l e e n d y nl ne e.",
+   "start": 16170,
+   "end": 16221,
+   "clause_labels": []
+  },
+  {
+   "id": "U075",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "sii rs s n n rs s s s o u o os cil and criminal penalties not only on the Insider but also on the Company in certain circumstances. The penalties levied on the employee will not be borne by the Company and the employee individually is responsible.",
+   "start": 16222,
+   "end": 16503,
+   "clause_labels": []
+  },
+  {
+   "id": "U076",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Esan as enr e n e a sr sn an the number of securities acquired or disposed of within two trading days of the transaction if the value of the securities tr o se r ra r s ses o r r nn ex s s s s s r s s r s s s rhe",
+   "start": 16504,
+   "end": 16716,
+   "clause_labels": []
+  },
+  {
+   "id": "U077",
+   "heading": "Report Trading (Code) by Insiders",
+   "text": "Company's Code of Conduct to Regulate, Monitor and Report Trading by Insiders. Or write to [EMAIL].",
+   "start": 16717,
+   "end": 16816,
+   "clause_labels": []
+  },
+  {
+   "id": "U078",
+   "heading": "PERSONAL INFORMATION AS REQUIRED UNDER INFORMATION TECHNOLOGY ACT, 2000",
+   "text": "I [CANDIDATE], confirm that I am voluntarily sharing my Personal Information including documents with Wipro Limited ('Wipro') for the following purposes:",
+   "start": 16901,
+   "end": 17054,
+   "clause_labels": []
+  },
+  {
+   "id": "U079",
+   "heading": "PERSONAL INFORMATION AS REQUIRED UNDER INFORMATION TECHNOLOGY ACT, 2000",
+   "text": "validating my Curriculum Vitae and retaining records on the same for any future reference/verification;",
+   "start": 17055,
+   "end": 17158,
+   "clause_labels": []
+  },
+  {
+   "id": "U080",
+   "heading": "PERSONAL INFORMATION AS REQUIRED UNDER INFORMATION TECHNOLOGY ACT, 2000",
+   "text": "processing my job application including background verification checks;",
+   "start": 17159,
+   "end": 17230,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U081",
+   "heading": "PERSONAL INFORMATION AS REQUIRED UNDER INFORMATION TECHNOLOGY ACT, 2000",
+   "text": "employment-related actions including record keeping, processing compensation and benefits and any action required in the context of my employment with Wipro.",
+   "start": 17231,
+   "end": 17388,
+   "clause_labels": []
+  },
+  {
+   "id": "U082",
+   "heading": "PERSONAL INFORMATION AS REQUIRED UNDER INFORMATION TECHNOLOGY ACT, 2000",
+   "text": "In this context, I also agree to the retention of such Personal Information including documents by Wipro for any future reference/verification and authorize Wipro to transfer the same to a third party.",
+   "start": 17389,
+   "end": 17590,
+   "clause_labels": []
+  },
+  {
+   "id": "U083",
+   "heading": "PERSONAL INFORMATION AS REQUIRED UNDER INFORMATION TECHNOLOGY ACT, 2000",
+   "text": "I understand that Personal Information' means any information including documents, relating to me that is available with Wipro and is capable of identifying me.\"",
+   "start": 17591,
+   "end": 17752,
+   "clause_labels": []
+  },
+  {
+   "id": "U084",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Name: [CANDIDATE] Position: Project Engineer Career Group: TRB - II",
+   "start": 17785,
+   "end": 17852,
+   "clause_labels": []
+  },
+  {
+   "id": "U085",
+   "heading": "SALARY OFFER SHEET",
+   "text": "You shall receive salary as detailed below.",
+   "start": 17853,
+   "end": 17896,
+   "clause_labels": []
+  },
+  {
+   "id": "U086",
+   "heading": "SALARY OFFER SHEET",
+   "text": "COMPONENT AMOUNT (INR) Basic 11,670 HRA 5,835",
+   "start": 17897,
+   "end": 17942,
+   "clause_labels": []
+  },
+  {
+   "id": "U087",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Bonus 2,334 Wipro Benefits Plan (WBP) 4,849",
+   "start": 17943,
+   "end": 17986,
+   "clause_labels": []
+  },
+  {
+   "id": "U088",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Total Fixed Cash 24,688 PF (Employer Contribution) 1,800",
+   "start": 17987,
+   "end": 18043,
+   "clause_labels": []
+  },
+  {
+   "id": "U089",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Gratuity (5.31% of Basic) 620 Total Fixed Compensation 27,108",
+   "start": 18044,
+   "end": 18105,
+   "clause_labels": []
+  },
+  {
+   "id": "U090",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Other Compensation Benefits Health benefit (Medical) 600",
+   "start": 18106,
+   "end": 18162,
+   "clause_labels": []
+  },
+  {
+   "id": "U091",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Variable Pay Target Variable Pay 1,459 Target Cost to Company per month 29,167",
+   "start": 18163,
+   "end": 18275,
+   "clause_labels": []
+  },
+  {
+   "id": "U092",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Total Cost to Company per annum ₹3,50,004 o i e yii o od o ns oo payment of gratuity as per the Wipro Policy for the same.",
+   "start": 18276,
+   "end": 18398,
+   "clause_labels": []
+  },
+  {
+   "id": "U093",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Apaan nn o so trd s rs o oany Benefits to help you manage during exigency.",
+   "start": 18399,
+   "end": 18473,
+   "clause_labels": []
+  },
+  {
+   "id": "U094",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Onetime Interest free loan of Rs. 20,000/- towards housing deposits or towards purchase of a two wheeler Onetime Interest free contingency loan of lesser of Rs. 50,000/- and 2 months gross towards housing deposits or illness, death in immediate family or self-marriage",
+   "start": 18474,
+   "end": 18742,
+   "clause_labels": []
+  },
+  {
+   "id": "U095",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Medical assistance of Rs.15,000 per annum for employees who are not covered under the ESI scheme.",
+   "start": 18743,
+   "end": 18840,
+   "clause_labels": []
+  },
+  {
+   "id": "U096",
+   "heading": "SALARY OFFER SHEET",
+   "text": "Medical Insurance Coverage up to Rs 2lac per annum.",
+   "start": 18841,
+   "end": 18892,
+   "clause_labels": []
+  },
+  {
+   "id": "U097",
+   "heading": "Bonus Details",
+   "text": "In addition to the above-mentioned salary, you will be eligible for a special bonus in the first three years. This bonus is pe i d nu s ( e ee paid as per the details below and will be subject to applicable payroll taxes and withholdings:",
+   "start": 18920,
+   "end": 19158,
+   "clause_labels": []
+  },
+  {
+   "id": "U098",
+   "heading": "Bonus Details",
+   "text": "Year Bonus End of 6 25000 months End of 18 25000 - months 75000",
+   "start": 19159,
+   "end": 19222,
+   "clause_labels": []
+  },
+  {
+   "id": "U099",
+   "heading": "Bonus Details",
+   "text": "End of Year 50,000 - 2 ₹1,00,000 End of Year ₹2,00,0003 ₹2,50,000",
+   "start": 19223,
+   "end": 19288,
+   "clause_labels": []
+  },
+  {
+   "id": "U100",
+   "heading": "Bonus Details",
+   "text": "Please note the terms and conditions: I. The special bonus is subject to:",
+   "start": 19289,
+   "end": 19362,
+   "clause_labels": []
+  },
+  {
+   "id": "U101",
+   "heading": "Bonus Details",
+   "text": "you being \"active\" in the services of the company through to retention date as applicable b or rod n r n od r ro s n a ae you have not resigned voluntarily or abandoned your job as of the retention date",
+   "start": 19363,
+   "end": 19565,
+   "clause_labels": []
+  },
+  {
+   "id": "U102",
+   "heading": "Bonus Details",
+   "text": "Il. Please note that this is subject to you meeting satisfactory performance levels. If the performance criteria is not fulfilled, you will not be eligible to receive the bonus. The same is understood and accepted by you.",
+   "start": 19566,
+   "end": 19787,
+   "clause_labels": []
+  },
+  {
+   "id": "U103",
+   "heading": "Bonus Details",
+   "text": "IlI. The gross bonus amount paid will be recovered in case you leave the organization before 24 months of bonus payout. This will be applicable to all 4 tranches of bonus payouts",
+   "start": 19788,
+   "end": 19966,
+   "clause_labels": []
+  },
+  {
+   "id": "U104",
+   "heading": "Bonus Details",
+   "text": "IV. In the event of your deputation to a location outside your base location, at the time of bonus processing, you will be eligible to receive the bonus amount in applicable local currency in accordance with applicable exchange rate, as per company policy",
+   "start": 19967,
+   "end": 20222,
+   "clause_labels": []
+  },
+  {
+   "id": "U105",
+   "heading": "Bonus Details",
+   "text": "V. The management team reserves the right to make changes to the program at any time during the year. In the event of an exceptional circumstance the management team's decision on the payout would be final and binding.",
+   "start": 20223,
+   "end": 20441,
+   "clause_labels": []
+  },
+  {
+   "id": "U106",
+   "heading": "Bonus Details",
+   "text": "/22, 3:45 PM [URL] VI. You shall keep the contents of this letter confidential",
+   "start": 20442,
+   "end": 20530,
+   "clause_labels": []
+  },
+  {
+   "id": "U107",
+   "heading": "ANNEXURE - V",
+   "text": "I hereby confirm that I shall submit the required academic certificates including but not limited to mark sheet and Provisional or Convocation Degree Certificate within 3 months from my date of joining. I understand that my employment is subject to my aggregate meeting the Company's eligibility criteria and submission of the above mentioned documents.",
+   "start": 20544,
+   "end": 20897,
+   "clause_labels": []
+  },
+  {
+   "id": "U108",
+   "heading": "ANNEXURE - V",
+   "text": "Ih e e srd o submit the above mentioned documents or in case of any discrepancy, I shall be liable for immediate termination of my employment with the Company.",
+   "start": 20898,
+   "end": 21057,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U109",
+   "heading": "ANNEXURE -VI",
+   "text": "Variable Pay - A BRIEF OVERVIEW Variable Pay is a variable component in your salary stack which would be paid out on a quarterly basis. It would be linked to the following parameters:",
+   "start": 21071,
+   "end": 21297,
+   "clause_labels": []
+  },
+  {
+   "id": "U110",
+   "heading": "Variable Pay Policy Summary & Computation",
+   "text": "For employees joining in billable roles, variable pay will be linked to Individual billability, i.e. the number of days employee is billed in a quarter. This factor is applicable only for employees joining in billable roles in Bands Team Rainbow, A1, A2, A3, B1, B2 and B3 and who have variable pay as part of their salary stack.",
+   "start": 21298,
+   "end": 21627,
+   "clause_labels": []
+  },
+  {
+   "id": "U111",
+   "heading": "Variable Pay Policy Summary & Computation",
+   "text": "an o a s d s s s a s s s g s ir salary stack, variable pay will be linked to company's financial parameters. Financial metrics is linked based on specific roa r a rk se roah oe e ae yae ro ir",
+   "start": 21628,
+   "end": 21819,
+   "clause_labels": []
+  },
+  {
+   "id": "U112",
+   "heading": "Variable Pay Policy Summary & Computation",
+   "text": "Th d e d sole discretion of the management. It is mandatory for you to complete the quarter for which the Variable Pay applies i.e. you should be on the rolls of the Company on the last working day of the quarter to be eligible for payout under the program.",
+   "start": 21820,
+   "end": 22077,
+   "clause_labels": []
+  },
+  {
+   "id": "U113",
+   "heading": "Variable Pay Policy Summary & Computation",
+   "text": "The detailed policy will be made available on myWipro->myPolicies->Common Policies Across Countries->my Financials- >Variable Pay Policy FY 2022-23.",
+   "start": 22078,
+   "end": 22226,
+   "clause_labels": []
+  },
+  {
+   "id": "U114",
+   "heading": "Basic, Additional Allowance and Bonus",
+   "text": "This are fixed monthly components of your salary and are taxable. They do not vary every month, and are fixed for a particular period.",
+   "start": 22313,
+   "end": 22447,
+   "clause_labels": []
+  },
+  {
+   "id": "U115",
+   "heading": "House Rental Allowance",
+   "text": "HRA is given to the extent of 50% of your Basic. HRA exemption is applicable as per IT rules on submission of rent receipts.",
+   "start": 22472,
+   "end": 22596,
+   "clause_labels": []
+  },
+  {
+   "id": "U116",
+   "heading": "Wipro Benefit Plan (WBP)",
+   "text": "Wipro Benefits Plan (WBP) is basket of various allowances/ expenses considered for Income Tax exemption. Under WBP, you will be granted Leave Travel Allowance and Education Allowance. Benefits regarding the use of Telephone/Mobile phone, Non-transferable Meal card can also be availed under the Plan. The actual expenses incurred towards these components are eligible for exemption as per the prescribed Income Tax rules applicable. Thus, you will be subjected to tax for the portion of the allowances that is not exempt. The Income Tax exemption for benefits availed are subject to submission of proofs or other conditions as may be prescribed in this policy. Wipro will grant a Group Allowance, which will be computed after reducing the aggregate cost of allowances/benefits availed under WBP and related recovery of Perquisite Tax and associated charges. Following are your WBP Entitlements:",
+   "start": 22623,
+   "end": 23517,
+   "clause_labels": []
+  },
+  {
+   "id": "U117",
+   "heading": "Leave Travel Allowance",
+   "text": "New employees are eligible for LTA provided leave is taken as per the rules of Wipro. For details on Income Tax exemption please refer to myWipro on joining. The maximum LTA that can be considered for IT exemption is Rs 50,000.",
+   "start": 23576,
+   "end": 23803,
+   "clause_labels": []
+  },
+  {
+   "id": "U118",
+   "heading": "Telephone/Mobile Phone Allowances",
+   "text": "The amounts paid by you towards telephone rentals (both landline and mobile) rentals are also towards broadband/ modem hub/ routers/ GPRS etc. for internet usage plans are eligible for IT exception up to Rs. 19,800 per annum under WBP as per prescribed limit in the policy. No expenses in respect of rentals or other charges for pre-paid connections will be eligible under this head.",
+   "start": 23839,
+   "end": 24222,
+   "clause_labels": []
+  },
+  {
+   "id": "U119",
+   "heading": "Non-transferable Meal card",
+   "text": "An amount of Rs. 1100 / 2,750 per month towards purchase of Non-Transferable Meal card is eligible for IT exemption under WBP.",
+   "start": 24251,
+   "end": 24377,
+   "clause_labels": []
+  },
+  {
+   "id": "U120",
+   "heading": "Education Allowance",
+   "text": "An amount of Rs.100 (additional 300 in case of child in hostel) per child per month up to a maximum of 2 children is eligible for IT exemption under WBP.",
+   "start": 24399,
+   "end": 24552,
+   "clause_labels": []
+  },
+  {
+   "id": "U121",
+   "heading": "New Pension System",
+   "text": "You can contribute between 5% up to 10% of your Basic towards NPS and declare it under WBP. This will be over and above Sec 80C investments.",
+   "start": 24573,
+   "end": 24713,
+   "clause_labels": []
+  },
+  {
+   "id": "U122",
+   "heading": "Retirement Benefits",
+   "text": "It consists of: ao e - - e where basic is lower than INR 15,000- Minimum of 12% of (Basic + WBP + Additional (Where applicable) or INR 1800 pm",
+   "start": 24735,
+   "end": 24877,
+   "clause_labels": []
+  },
+  {
+   "id": "U123",
+   "heading": "Retirement Benefits",
+   "text": "Notional sum indicating contribution of 5.31 % of your basic towards provision for gratuity.",
+   "start": 24878,
+   "end": 24970,
+   "clause_labels": []
+  },
+  {
+   "id": "U124",
+   "heading": "Retirement Benefits",
+   "text": "Employees will be eligible for payment of gratuity as per the Wipro policy on the same.",
+   "start": 24971,
+   "end": 25058,
+   "clause_labels": []
+  },
+  {
+   "id": "U125",
+   "heading": "Retirement Benefits",
+   "text": "Travel, Accommodation, Food & Other Miscellaneous Expenses",
+   "start": 25059,
+   "end": 25117,
+   "clause_labels": []
+  },
+  {
+   "id": "U126",
+   "heading": "Retirement Benefits",
+   "text": "Travel ad i s o d th yos i s o t s i i yus s d usage of this amount.",
+   "start": 25118,
+   "end": 25186,
+   "clause_labels": []
+  },
+  {
+   "id": "U127",
+   "heading": "Retirement Benefits",
+   "text": "There is no provision for reimbursement/allowance towards any expenses incurred in lieu of attending training or classes at different locations in the same city.",
+   "start": 25187,
+   "end": 25348,
+   "clause_labels": []
+  },
+  {
+   "id": "U128",
+   "heading": "Retirement Benefits",
+   "text": "Accommodation, Food & other Miscellaneous Expenses a o (o o n o d n o o a utilize this amount towards accommodation, food & other miscellaneous expenses. This would be paid as a lump sum amount that will be credited with your first month salary and you would not need to submit bills towards usage of this amount.",
+   "start": 25349,
+   "end": 25662,
+   "clause_labels": []
+  },
+  {
+   "id": "U129",
+   "heading": "Retirement Benefits",
+   "text": "If your posting location (the location where you would be based out of after training) is different from the training location (location where you undergo initial training), you would be entitled for the following:",
+   "start": 25663,
+   "end": 25877,
+   "clause_labels": []
+  },
+  {
+   "id": "U130",
+   "heading": "Retirement Benefits",
+   "text": "Settlement and Miscellaneous Expenses: Rs.1200 per day for 7 days (total amount of Rs. 8,400) from the date of reporting to the posting location. You may utilize this amount towards boarding, lodging, conveyance",
+   "start": 25878,
+   "end": 26089,
+   "clause_labels": []
+  },
+  {
+   "id": "U131",
+   "heading": "Retirement Benefits",
+   "text": "& other miscellaneous expenses.",
+   "start": 26123,
+   "end": 26154,
+   "clause_labels": []
+  },
+  {
+   "id": "U132",
+   "heading": "Retirement Benefits",
+   "text": "Any location change after reporting to posting location will be treated as relocation/transfer and will be covered under the Transfer policy for Team Rainbow. For details you can refer the policy at myWipro-> My Policies -> India- >My Travel>Transfer Policy-Team Rainbow.",
+   "start": 26155,
+   "end": 26426,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U133",
+   "heading": "Retirement Benefits",
+   "text": "Campus joiners would not be eligible for accommodation at the Wipro guest houses.",
+   "start": 26427,
+   "end": 26508,
+   "clause_labels": []
+  },
+  {
+   "id": "U134",
+   "heading": "Retirement Benefits",
+   "text": "Please note in the event that the employee leaves the organization within 6 months from the date of joining, all par ns g ng ng rn d nor exit.",
+   "start": 26509,
+   "end": 26651,
+   "clause_labels": []
+  },
+  {
+   "id": "U135",
+   "heading": "Medical",
+   "text": "Medical Assistance Program (MAS)**: This is a medical scheme covering you, your spouse and your children to the ex o o ye",
+   "start": 26702,
+   "end": 26823,
+   "clause_labels": []
+  },
+  {
+   "id": "U136",
+   "heading": "Medical",
+   "text": "State Insurance Act (Esl). This limit will be prorated based on your joining and exiting months in a financial year.",
+   "start": 26824,
+   "end": 26940,
+   "clause_labels": []
+  },
+  {
+   "id": "U137",
+   "heading": "Medical",
+   "text": "The amount mentioned as Medical allowance in your salary stack is a notional figure and it indicates average outflow per month and per employee towards MAS. Medical is a reimbursable amount, i.e., it will be paid at actuals on making a claim.",
+   "start": 26941,
+   "end": 27183,
+   "clause_labels": []
+  },
+  {
+   "id": "U138",
+   "heading": "Medical",
+   "text": "Mediclaim: You are eligible for a floater coverage of Rs 2,00,000 per annum for family (self, spouse & children) sois d y i o i oo tns towards the base sum insured premium,10% of the claim amount has to be borne by you.",
+   "start": 27184,
+   "end": 27403,
+   "clause_labels": []
+  },
+  {
+   "id": "U139",
+   "heading": "Medical",
+   "text": "If you wish to enhance the coverage, Top up cover options are also available for a highly negotiated premium. More details on the policy are available on My Policies Section in myWipro which is accessible on joining.",
+   "start": 27404,
+   "end": 27620,
+   "clause_labels": []
+  },
+  {
+   "id": "U140",
+   "heading": "Medical",
+   "text": "Ba e a ee s e e e s anal monthly charge. Top-Up cover is voluntary and charged as applicable during renewal timelines.",
+   "start": 27621,
+   "end": 27739,
+   "clause_labels": []
+  },
+  {
+   "id": "U141",
+   "heading": "Medical",
+   "text": ". e e rd -h i e o age.",
+   "start": 27740,
+   "end": 27762,
+   "clause_labels": []
+  },
+  {
+   "id": "U142",
+   "heading": "Medical",
+   "text": "Gratuity Benefit**: Up to Rs. 20,00,000 This provides you a lump sum benefit up to a maximum of INR 20 LPA to be calculated and payable as per applicable laws.",
+   "start": 27763,
+   "end": 27922,
+   "clause_labels": []
+  },
+  {
+   "id": "U143",
+   "heading": "Survivor Benefit Pension Program**",
+   "text": "The Survivor Benefit Plan's objective is to provide a monthly income to the surviving spouse and children of an employee, in the unfortunate event of death while in service. The pension payable is based on last drawn basic salary at the time of death, number of years till retirement, number and age of surviving members.",
+   "start": 27959,
+   "end": 28280,
+   "clause_labels": []
+  },
+  {
+   "id": "U144",
+   "heading": "Survivor Benefit Pension Program**",
+   "text": "E.g. If an employee is in Grade B3 with basic of Rs. 15,000 per month and the remaining period before retirement at time of his death is 20 years and he has a surviving spouse and two eligible children, the supplementary Pension payable per month would be as follows: Basic * No of years to Retirement * Grade Factor * % based on number and age of surviving members.",
+   "start": 28281,
+   "end": 28647,
+   "clause_labels": []
+  },
+  {
+   "id": "U145",
+   "heading": "Survivor Benefit Pension Program**",
+   "text": "I.e. 15,000 x 20 x 2.7%* x 80% = Rs. 6,480 per month as supplementary pension payable. *Grade Factor is a band specific predefined pension Accrual rate.",
+   "start": 28648,
+   "end": 28800,
+   "clause_labels": []
+  },
+  {
+   "id": "U146",
+   "heading": "Loans",
+   "text": "Interest Free Loan: An interest free loan of Rs. 20,000 as per policy is available to facilitate your settling down. The amount is primarily intended to cover housing deposit/assistance towards purchase of two wheeler. This is recovered in 10 equal installments.",
+   "start": 28808,
+   "end": 29070,
+   "clause_labels": []
+  },
+  {
+   "id": "U147",
+   "heading": "Loans",
+   "text": "Contingency Loan: An Interest free contingency loan of Rs. 50,000 or two months monthly gross whichever is lower as per on n n o o os",
+   "start": 29071,
+   "end": 29204,
+   "clause_labels": []
+  },
+  {
+   "id": "U148",
+   "heading": "Loans",
+   "text": "20,000 will be liable to tax on the notional interest cost as per CBDT rules.",
+   "start": 29205,
+   "end": 29282,
+   "clause_labels": []
+  },
+  {
+   "id": "U149",
+   "heading": "Loans",
+   "text": "/22, 3:45 PM [URL] ** These benefits are subject to the terms and conditions of the company policy and cannot be converted to fixed cash.",
+   "start": 29283,
+   "end": 29430,
+   "clause_labels": []
+  },
+  {
+   "id": "U150",
+   "heading": "Loans",
+   "text": "Your Life and Accident Cover : . d onl l n nl nl ol om (n n on round-the-clock risk coverage against any accidents occurring while at work or outside of work resulting in partial or to o oe o ted premium.",
+   "start": 29431,
+   "end": 29635,
+   "clause_labels": []
+  },
+  {
+   "id": "U151",
+   "heading": "Loans",
+   "text": "Group Term Life Insurance: Rs. 14, 00,000 in the unfortunate event of death on account of either accidents or natural causes, your surviving family members would be eligible for an insurance cover under this policy. This sum insured is inclusive of cover as per EDLI (Employee Deposit Linked Insurance). Employees can also get an extra coverage for a nominal and highly negotiated premium.",
+   "start": 29636,
+   "end": 30025,
+   "clause_labels": []
+  },
+  {
+   "id": "U152",
+   "heading": "Loans",
+   "text": "Please note: More details on the above mentioned policies are available on My Policies Section in My Wipro accessible on joining. Access through My Wipro -> My Policies ->India > My Financials -> Group Life Insurance/ Personal Accident",
+   "start": 30026,
+   "end": 30261,
+   "clause_labels": []
+  },
+  {
+   "id": "U153",
+   "heading": "Loans",
+   "text": "The policies mentioned here are policies of the Company as on date, this is subject to change in future as per policies of the Company from time to time.",
+   "start": 30262,
+   "end": 30415,
+   "clause_labels": []
+  },
+  {
+   "id": "U154",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "Wipro Voluntary Superannuation Plan offers an easy and convenient way to help you lead a happy and tension free life by planning your retirement. Starting contribution to pension plan at an early age gives you enough time to contribute towards yuis og ng rng syng n y ru n syn r lg have to choose the scheme that suits your investment horizon and risk tolerance.",
+   "start": 30454,
+   "end": 30816,
+   "clause_labels": []
+  },
+  {
+   "id": "U155",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "A voluntary defined contribution Plan wherein you will have an option to enroll and choose your Pension Service Provider (PSP) within 30 days from the date of joining the company.",
+   "start": 30817,
+   "end": 30996,
+   "clause_labels": []
+  },
+  {
+   "id": "U156",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "We currently have tie-ups with two leading PSPs to manage the superannuation funds. LIC & ICICI offer a superannuation schs i n u i u ion scheme which offers you a market linked return, range of fund options to suit your risk appetite & transparent fund management.",
+   "start": 30997,
+   "end": 31262,
+   "clause_labels": []
+  },
+  {
+   "id": "U157",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "The enrollment option can be exercised only once in the service with the organization and cannot be reversed once made.",
+   "start": 31263,
+   "end": 31382,
+   "clause_labels": []
+  },
+  {
+   "id": "U158",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "VSS enrollment window period will, also, be available once every financial year. The Company, on behalf of the member e s s o s sie s o o o d oo oe annum to avoid perquisite tax (perquisite tax is applicable on contributions exceeding Rs.1,50,000 every year).",
+   "start": 31383,
+   "end": 31642,
+   "clause_labels": []
+  },
+  {
+   "id": "U159",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "Annual pension contribution amount is re-adjusted from fixed cash component and will reflect under Pension' component in the salary stack of the enrolled member. The accumulated contribution amount and the interest earned (or the corpus) can be utilized to avail the retirement benefits.",
+   "start": 31643,
+   "end": 31930,
+   "clause_labels": []
+  },
+  {
+   "id": "U160",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "oue c re < ees or o y oe r reo Benefits-> Voluntary Superannuation Scheme. After reviewing the related documents if you wish to enroll into VSS, please lon i i n d nn n n io l cae d s s s s l o val employees once every financial year.",
+   "start": 31931,
+   "end": 32165,
+   "clause_labels": []
+  },
+  {
+   "id": "U161",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "Accept □ Decline Signature [CANDIDATE] 21/1/2022 3:45 PM",
+   "start": 32166,
+   "end": 32222,
+   "clause_labels": []
+  },
+  {
+   "id": "U162",
+   "heading": "Voluntary Superannuation Policy (VSS)",
+   "text": "(checking the checkbox above is equivalent to a handwritten signature)",
+   "start": 32223,
+   "end": 32293,
+   "clause_labels": []
+  },
+  {
+   "id": "U163",
+   "heading": "Registered Office",
+   "text": "Wipro Limited T :[PHONE] Doddakannelli F :[PHONE]",
+   "start": 32313,
+   "end": 32362,
+   "clause_labels": []
+  },
+  {
+   "id": "U164",
+   "heading": "Registered Office",
+   "text": "Road Sarjapur E :[EMAIL] /22, 3:45 PM [URL]",
+   "start": 32363,
+   "end": 32406,
+   "clause_labels": []
+  },
+  {
+   "id": "U165",
+   "heading": "Registered Office",
+   "text": "Bengaluru W:wipro.com 560 035 India C:L32102KA1945PLC020800",
+   "start": 32417,
+   "end": 32476,
+   "clause_labels": []
+  }
+ ]
+}

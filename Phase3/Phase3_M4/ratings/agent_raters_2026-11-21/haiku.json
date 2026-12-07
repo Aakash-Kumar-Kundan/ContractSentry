@@ -1,0 +1,194 @@
+{
+ "rater": "claude-haiku agent",
+ "human": false,
+ "date": "2026-11-21",
+ "blind": "saw only qid, party, title, instructions and the scale; no files",
+ "rows": [
+  {
+   "qid": "E01",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Post-exit competition ban restricts the employee's livelihood and freedom to work."
+  },
+  {
+   "qid": "E02",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Post-exit non-solicit is narrower than a full ban but still limits future dealings."
+  },
+  {
+   "qid": "E03",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Leaving-early payment is money at stake, and the repayment obligation survives exit."
+  },
+  {
+   "qid": "E04",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Unequal notice periods are costly for the employee but bite during termination, not after."
+  },
+  {
+   "qid": "E05",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Owning off-hours and unrelated work takes the employee's own creations, and ownership persists after exit."
+  },
+  {
+   "qid": "E06",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Unilateral changes to role or pay are unequal terms, with some limit in practice, and bite during employment."
+  },
+  {
+   "qid": "E07",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Withholding pay or dues is direct money loss, often triggered on resignation, i.e. at exit."
+  },
+  {
+   "qid": "E08",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Uncapped indemnity exposes the employee to unlimited financial liability that can outlast employment."
+  },
+  {
+   "qid": "E09",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Open-ended confidentiality limits future work and survives exit, though mainly on information."
+  },
+  {
+   "qid": "E10",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Foreign law or courts raise the cost of any dispute, which usually arises after exit."
+  },
+  {
+   "qid": "E11",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Probation with easy termination is unequal and costly but operates during employment."
+  },
+  {
+   "qid": "E12",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Confirmation tied to the employer's unstated opinion is unfair but limited in effect and during employment."
+  },
+  {
+   "qid": "E13",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Discretionary transfer creates relocation costs and disruption while employed."
+  },
+  {
+   "qid": "E14",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Barring all other paid work restricts freedom to earn during employment, even without competition."
+  },
+  {
+   "qid": "E15",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Unlimited verification-based termination puts the job and income at risk, during employment."
+  },
+  {
+   "qid": "E16",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Pre-joining withdrawal on broad grounds costs the candidate time and plans, without liability to them."
+  },
+  {
+   "qid": "E17",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Broad data-sharing consent extends to third parties and abroad, and processing continues after exit."
+  },
+  {
+   "qid": "E18",
+   "severity_S": 3,
+   "binds_after_exit_E": 0,
+   "reason": "Termination without notice or inquiry for a policy breach threatens livelihood, during employment."
+  },
+  {
+   "qid": "E19",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Automatic lapse on a date can cancel the job with little time to respond, before joining."
+  },
+  {
+   "qid": "R01",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Missing post-exit restraint leaves the employer exposed to competition and solicitation after exit."
+  },
+  {
+   "qid": "R02",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Missing confidentiality duty risks leakage of information that persists after exit."
+  },
+  {
+   "qid": "R03",
+   "severity_S": 3,
+   "binds_after_exit_E": 1,
+   "reason": "Missing IP assignment can leave the employer without rights to work it paid for, after exit."
+  },
+  {
+   "qid": "R04",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Short-notice resignation disrupts continuity and handover costs, operating during the exit period."
+  },
+  {
+   "qid": "R05",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "A bond without amount or period is likely unenforceable, so the employer loses recovery, costly but limited."
+  },
+  {
+   "qid": "R06",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "Restricting the employer's termination right limits flexibility, applying during employment."
+  },
+  {
+   "qid": "R07",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Without governing law or dispute clause, disputes that arise after exit become costly and uncertain."
+  },
+  {
+   "qid": "R08",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "No return-of-property duty lets company assets and data leave with the employee at exit."
+  },
+  {
+   "qid": "R09",
+   "severity_S": 1,
+   "binds_after_exit_E": 0,
+   "reason": "No transfer right is an operational inconvenience, with paperwork-level impact."
+  },
+  {
+   "qid": "R10",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "No bar on outside work risks conflicts of interest and divided attention during employment."
+  },
+  {
+   "qid": "R11",
+   "severity_S": 2,
+   "binds_after_exit_E": 0,
+   "reason": "No verification condition means hiring a candidate with unchecked documents or background, during employment."
+  },
+  {
+   "qid": "R12",
+   "severity_S": 2,
+   "binds_after_exit_E": 1,
+   "reason": "Missing personal-data clause risks DPDP non-compliance, and data handling continues after exit."
+  }
+ ]
+}

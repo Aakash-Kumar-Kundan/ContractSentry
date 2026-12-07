@@ -1,0 +1,1172 @@
+{
+ "letter_id": "OL17",
+ "employer": "Amdocs",
+ "template_id": "T06",
+ "masked_text_sha256": "b5118b8382280218",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "EMPLOYMENT",
+   "start": 8,
+   "end": 18
+  },
+  {
+   "text": "AGREEMENT",
+   "start": 19,
+   "end": 28
+  },
+  {
+   "text": "(d) Statutory Bonus",
+   "start": 1378,
+   "end": 1397
+  },
+  {
+   "text": "(e) Gratuity",
+   "start": 1480,
+   "end": 1492
+  },
+  {
+   "text": "Annual Bonus",
+   "start": 1656,
+   "end": 1668
+  },
+  {
+   "text": "(g) Annual Vacation",
+   "start": 2111,
+   "end": 2130
+  },
+  {
+   "text": "(h) Annual Sick Leave",
+   "start": 2338,
+   "end": 2359
+  },
+  {
+   "text": "Employment Terms; Compensation; Benefits",
+   "start": 2446,
+   "end": 2486
+  },
+  {
+   "text": "Maternity Benefits",
+   "start": 6238,
+   "end": 6256
+  },
+  {
+   "text": "Benefits Plans",
+   "start": 6343,
+   "end": 6357
+  },
+  {
+   "text": "Employee Undertakings",
+   "start": 6737,
+   "end": 6758
+  },
+  {
+   "text": "Miscellaneous and Additional Conditions",
+   "start": 14061,
+   "end": 14100
+  },
+  {
+   "text": "SIGN",
+   "start": 15280,
+   "end": 15284
+  },
+  {
+   "text": "Exhibit A",
+   "start": 15285,
+   "end": 15294
+  },
+  {
+   "text": "Consideration",
+   "start": 19615,
+   "end": 19628
+  },
+  {
+   "text": "Intellectual Property Rights",
+   "start": 19672,
+   "end": 19700
+  },
+  {
+   "text": "Non-Solicitation",
+   "start": 23776,
+   "end": 23792
+  },
+  {
+   "text": "Rights and Remedies Upon Breach by Employee",
+   "start": 27501,
+   "end": 27544
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "aamdocs Received And Accepted [CANDIDATE]",
+   "start": 0,
+   "end": 62,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": "AGREEMENT",
+   "text": "Dear [CANDIDATE], Congratulations on your offer and welcome to Amdocs!",
+   "start": 63,
+   "end": 133,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": "AGREEMENT",
+   "text": "We are very excited to have you on board.",
+   "start": 134,
+   "end": 175,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": "AGREEMENT",
+   "text": "You will be joining an organization that continuously reinvents itself, creating a culture of innovation, and thus you will have many opportunities to grow and develop.",
+   "start": 176,
+   "end": 344,
+   "clause_labels": []
+  },
+  {
+   "id": "U005",
+   "heading": "AGREEMENT",
+   "text": "We are hopeful you will find your time with us to be challenging and fulfilling!",
+   "start": 345,
+   "end": 425,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": "AGREEMENT",
+   "text": "Please feel free to reach out to us with any questions.",
+   "start": 426,
+   "end": 481,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": "AGREEMENT",
+   "text": "In the following you will find an overview of your employment terms:",
+   "start": 482,
+   "end": 550,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": "AGREEMENT",
+   "text": "▪ Employment Terms; Compensation; Benefits",
+   "start": 551,
+   "end": 593,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": "AGREEMENT",
+   "text": "▪ Working Hours ▪ Employee Undertakings ▪ End of Employment",
+   "start": 594,
+   "end": 653,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": "AGREEMENT",
+   "text": "▪ Miscellaneous and Additional Conditions",
+   "start": 654,
+   "end": 695,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": "AGREEMENT",
+   "text": "▪ Exhibit A – Confidentiality, IP Assignment, Non-Competition and Non-Solicitation Agreement",
+   "start": 696,
+   "end": 788,
+   "clause_labels": [
+    "non_compete",
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U012",
+   "heading": "AGREEMENT",
+   "text": "Date: January 25, 2021 Mr. [CANDIDATE] [ADDRESS]",
+   "start": 789,
+   "end": 837,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": "AGREEMENT",
+   "text": "[ADDRESS] [ADDRESS] [ADDRESS] [ADDRESS] [ADDRESS]",
+   "start": 838,
+   "end": 887,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": "AGREEMENT",
+   "text": "[ADDRESS] [ADDRESS] [ADDRESS] [ADDRESS] Remuneration (on a",
+   "start": 888,
+   "end": 946,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "AGREEMENT",
+   "text": "Cost to Company basis) gross INR 400,000.00 (Four Lakh Rupees Only) gross, divided into the following annual components:",
+   "start": 947,
+   "end": 1067,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "AGREEMENT",
+   "text": "Basic salary - INR 180000.00 House Rent Allowance - INR 180000.00",
+   "start": 1068,
+   "end": 1133,
+   "clause_labels": []
+  },
+  {
+   "id": "U017",
+   "heading": "AGREEMENT",
+   "text": "Provident Fund (employer contribution) - INR 21600.00",
+   "start": 1134,
+   "end": 1187,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "AGREEMENT",
+   "text": "Leave Travel Allowance - INR 18400.00 Payable on a monthly basis, in accordance with Amdocs' payroll practices.",
+   "start": 1188,
+   "end": 1299,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "AGREEMENT",
+   "text": "Annual discretionary salary review, as of July 2022 and each year thereafter.",
+   "start": 1300,
+   "end": 1377,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "(d) Statutory Bonus",
+   "text": "Eligibility and payment subject to The Payment of Bonus Act, 1965, if applicable.",
+   "start": 1398,
+   "end": 1479,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "(e) Gratuity",
+   "text": "Eligibility and payment subject to The Payment of Gratuity Act, 1972, upon end of employment after completion of at least five years of continuous employment.",
+   "start": 1493,
+   "end": 1651,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "(e) Gratuity",
+   "text": "(f) Eligibility for an annual bonus, subject to: (i) the terms and conditions of the applicable [Annual Incentive Plan (AIP)] OR [India Discretionary Bonus Plan",
+   "start": 1652,
+   "end": 1825,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "Annual Bonus",
+   "text": "(IDB)]; (ii) your and Amdocs' performance; and (iii) you being employed by",
+   "start": 1826,
+   "end": 1900,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "Annual Bonus",
+   "text": "Amdocs for at least six months prior to payment of the bonus.",
+   "start": 1901,
+   "end": 1962,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "Annual Bonus",
+   "text": "Payment of such annual bonus (if any) shall be in [January][November], and the amount thereof will be determined by Amdocs, in its sole discretion.",
+   "start": 1963,
+   "end": 2110,
+   "clause_labels": []
+  },
+  {
+   "id": "U026",
+   "heading": "(g) Annual Vacation",
+   "text": "To be granted, accrued and used in accordance with Amdocs' policy and applicable law.",
+   "start": 2131,
+   "end": 2216,
+   "clause_labels": []
+  },
+  {
+   "id": "U027",
+   "heading": "(g) Annual Vacation",
+   "text": "You shall also be entitled to additional absence days and holidays, in accordance with Amdocs policy and applicable law.",
+   "start": 2217,
+   "end": 2337,
+   "clause_labels": []
+  },
+  {
+   "id": "U028",
+   "heading": "(h) Annual Sick Leave",
+   "text": "To be granted, accrued and used in accordance with Amdocs' policy and applicable law.",
+   "start": 2360,
+   "end": 2445,
+   "clause_labels": []
+  },
+  {
+   "id": "U029",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "Working hours are generally 9 hours a day, 5 days a week. Your position may require that you work additional hours including night hours, as may be necessary for effective performance of your duties. It is acknowledged and agreed that part of the remuneration paid to you is in consideration for your agreement to these terms, and you shall not be entitled to receive additional remuneration for work performed during such hours.",
+   "start": 2487,
+   "end": 2916,
+   "clause_labels": []
+  },
+  {
+   "id": "U030",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "(a) Performance and Duties. You shall diligently, skillfully and faithfully perform your position with Amdocs.",
+   "start": 2917,
+   "end": 3027,
+   "clause_labels": []
+  },
+  {
+   "id": "U031",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "You shall devote your full time and attention to the performance of all duties consistent with your position, and such other duties, as may be assigned to you from time to time, according to Amdocs' business needs. Amdocs may vary your position in accordance with its organizational needs, and may transfer or assign you to any affiliates, departments or subsidiaries of Amdocs, in any other location in India, or to any third parties. Such assignment will be subject to Amdocs policies, as in effect at such time.",
+   "start": 3028,
+   "end": 3542,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U032",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "(b) Restrictive covenants. As a condition to your employment, you shall execute and comply with the terms of the Confidentiality, IP Assignment, Non-Competition and Non-Solicitation Agreement, attached as Exhibit A. The provisions of such undertaking shall survive the termination of this agreement for any reason.",
+   "start": 3543,
+   "end": 3857,
+   "clause_labels": [
+    "non_compete",
+    "non_solicit",
+    "termination"
+   ]
+  },
+  {
+   "id": "U033",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "(c) Amdocs Policies. You shall abide by Amdocs global and local policies, as in effect from time to time, including Amdocs Code of Ethics and Business Conduct, Data Privacy Policy and Information Security policies. You further acknowledge that it is Amdocs' policy to provide an environment that is free of unlawful harassment and discrimination of any kind. As such, you shall not engage in any such unlawful behavior, and shall notify Amdocs of any facts that constitute such unlawful behavior.",
+   "start": 3858,
+   "end": 4354,
+   "clause_labels": []
+  },
+  {
+   "id": "U034",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "(d) Data Protection. You confirm that you have read and understood Amdocs' Data Protection Policy, a copy of which is available on Amdocs portal. By signing this agreement you expressly consent to the fact that Amdocs (and as required, any of its affiliated entities or their duly authorized agents and employees) may hold and process, both electronically and manually, the data (including personal sensitive data and information contained in e-mail and attachments to email) they collect, store and/or process which relates to you for the purpose of the administration of their employees and business and compliance with applicable laws, procedures and regulations.",
+   "start": 4355,
+   "end": 5021,
+   "clause_labels": []
+  },
+  {
+   "id": "U035",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "You understand that it may also be necessary, and expressly agree that Amdocs and/or any of its affiliated entities will share personal data to competent authorities (including tax authorities), third party service providers, future employers and potential buyers of Amdocs or businesses, accounting, auditors, lawyers and other external advisors or vendors, whether they are located in your country of employment or in other countries, to other offices it may have or to another affiliated entity outside your country of employment where such a company has offices for storage and processing.",
+   "start": 5022,
+   "end": 5615,
+   "clause_labels": []
+  },
+  {
+   "id": "U036",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "(e) Additional Engagement. You shall not engage in any other employment or business activities in any capacity (with or without compensation), unless you receive applicable approvals according to Amdocs Code of Ethics and Business Conduct, and subject to the terms of such approvals.",
+   "start": 5616,
+   "end": 5899,
+   "clause_labels": [
+    "moonlighting_outside_work"
+   ]
+  },
+  {
+   "id": "U037",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "(f) Representations. You shall not make any representations or undertake commitments on behalf of Amdocs, except as expressly authorized to do so.",
+   "start": 5900,
+   "end": 6046,
+   "clause_labels": []
+  },
+  {
+   "id": "U038",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "(g) Non-Disparagement. During and after the term of your employment, you will not make any false, defamatory or disparaging statements about Amdocs, its employees, officers or directors.",
+   "start": 6047,
+   "end": 6233,
+   "clause_labels": []
+  },
+  {
+   "id": "U039",
+   "heading": "Employment Terms; Compensation; Benefits",
+   "text": "(i) Shall be provided subject to the Maternity Benefit Act, 1961 and Amdocs policies.",
+   "start": 6234,
+   "end": 6338,
+   "clause_labels": []
+  },
+  {
+   "id": "U040",
+   "heading": "Maternity Benefits",
+   "text": "(j) Entitlement to insurance schemes, if and as applicable under Amdocs' policy and subject to applicable terms of insurance policies and Amdocs policies.",
+   "start": 6339,
+   "end": 6508,
+   "clause_labels": []
+  },
+  {
+   "id": "U041",
+   "heading": "Benefits Plans",
+   "text": "Any payments and benefits herein are (i) gross amounts, and subject to applicable taxes and withholdings;",
+   "start": 6509,
+   "end": 6614,
+   "clause_labels": []
+  },
+  {
+   "id": "U042",
+   "heading": "Benefits Plans",
+   "text": "(ii) subject to applicable Amdocs' policies, procedures and practices, as may be amended from time to time.",
+   "start": 6615,
+   "end": 6722,
+   "clause_labels": []
+  },
+  {
+   "id": "U043",
+   "heading": "Benefits Plans",
+   "text": "Working Hours (h) No Restrictions. You acknowledge that (i) there are no undertakings preventing or restricting you from entering into this agreement and performing your duties and obligations hereunder; and (ii) you are not violating any right of former employers, or in breach of any of your obligations towards former employers.",
+   "start": 6723,
+   "end": 7076,
+   "clause_labels": []
+  },
+  {
+   "id": "U044",
+   "heading": "Employee Undertakings",
+   "text": "(i) Supporting Documents. You undertake to submit the following documents to Amdocs along with the acceptance of this agreement: (i) Four passport size photographs; (ii) Copy of Passport; (iii) Copy of PAN Card (if applicable); (iv) Copy of Aadhaar Card; (v) Copies of education qualifications certificates; (vi) Copies of previous employers' relieving letter and experience letter.",
+   "start": 7077,
+   "end": 7459,
+   "clause_labels": []
+  },
+  {
+   "id": "U045",
+   "heading": "Employee Undertakings",
+   "text": "(j) Confidentiality of this Agreement. You shall treat this agreement as strictly confidential and not disclose its content to any person without Amdocs' prior written approval.",
+   "start": 7460,
+   "end": 7637,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U046",
+   "heading": "Employee Undertakings",
+   "text": "(a) The first one year of your employment are considered a probation period. Amdocs reserves the right to extend your probation period beyond this initial term. During the probation period, Amdocs may terminate your employment upon 30 days' prior notice.",
+   "start": 7638,
+   "end": 7892,
+   "clause_labels": [
+    "probation",
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U047",
+   "heading": "Employee Undertakings",
+   "text": "(b) Each party may terminate this agreement at any time by giving the other party a 90 days' prior written notice. During the notice period, you shall continue to perform your position and attend work, and perform any additional handover and other duties, as instructed.",
+   "start": 7893,
+   "end": 8163,
+   "clause_labels": [
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U048",
+   "heading": "Employee Undertakings",
+   "text": "(c) If you resign and wish to leave your employment prior to the completion of your notice period, you must ask for Amdocs' approval, considering it may negatively impact Amdocs' work continuity and/or cause damage to Amdocs and/r its customer relationships. If you leave early without seeking such approval, or despite the fact that an approval was not granted, you shall reimburse to Amdocs an amount equivalent to your salary for the unexpired portion of the notice period, and by signing herein you irrevocably authorize Amdocs to offset or deduct such amount against any amounts owed to you by Amdocs.",
+   "start": 8164,
+   "end": 8770,
+   "clause_labels": [
+    "notice_period",
+    "recovery_clawback"
+   ]
+  },
+  {
+   "id": "U049",
+   "heading": "Employee Undertakings",
+   "text": "(d) Amdocs reserves the right to (i) terminate your employment by paying you the equivalent of all or part of the prior notice period in lieu thereof; or (ii) instruct you not to attend work during the prior notice period or any part thereof.",
+   "start": 8771,
+   "end": 9013,
+   "clause_labels": [
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U050",
+   "heading": "Employee Undertakings",
+   "text": "(e) Notwithstanding the above, Amdocs may terminate your employment with immediate effect, without notice or salary in lieu thereof, for any misconduct in your part, including but not limited to the following:",
+   "start": 9014,
+   "end": 9223,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U051",
+   "heading": "Employee Undertakings",
+   "text": "Disloyalty, dishonesty, misrepresentation or breach of integrity;",
+   "start": 9224,
+   "end": 9289,
+   "clause_labels": []
+  },
+  {
+   "id": "U052",
+   "heading": "Employee Undertakings",
+   "text": "Embezzlement, misappropriation, misuse or causing damage to Amdocs property;",
+   "start": 9290,
+   "end": 9366,
+   "clause_labels": []
+  },
+  {
+   "id": "U053",
+   "heading": "Employee Undertakings",
+   "text": "Indiscipline, disobedience, irregular attendance, absconding;",
+   "start": 9367,
+   "end": 9428,
+   "clause_labels": []
+  },
+  {
+   "id": "U054",
+   "heading": "Employee Undertakings",
+   "text": "Negligence of duty;",
+   "start": 9429,
+   "end": 9448,
+   "clause_labels": []
+  },
+  {
+   "id": "U055",
+   "heading": "Employee Undertakings",
+   "text": "Breach of confidentiality;",
+   "start": 9449,
+   "end": 9475,
+   "clause_labels": []
+  },
+  {
+   "id": "U056",
+   "heading": "Employee Undertakings",
+   "text": "Conviction of criminal offence;",
+   "start": 9476,
+   "end": 9507,
+   "clause_labels": []
+  },
+  {
+   "id": "U057",
+   "heading": "Employee Undertakings",
+   "text": "Any act constituting misconduct per Amdocs policies, including the Code of Ethics and Business Conduct, and any other act upon which dismissal due to misconduct may be justified.",
+   "start": 9508,
+   "end": 9686,
+   "clause_labels": []
+  },
+  {
+   "id": "U058",
+   "heading": "Employee Undertakings",
+   "text": "(f) Amdocs may suspend your employment at any point, including while investigating an alleged misconduct.",
+   "start": 9687,
+   "end": 9792,
+   "clause_labels": []
+  },
+  {
+   "id": "U059",
+   "heading": "Employee Undertakings",
+   "text": "(g) Upon termination of your employment for any reason whatsoever, or at Amdocs' request, you shall immediately return to Amdocs any documents, materials, credit cards, equipment, laptop, computer hardware and software, keys, access codes, access badges, and any other Amdocs' property or its clients' which may be in your possession, including any Confidential Information (as defined in Exhibit A).",
+   "start": 9793,
+   "end": 10193,
+   "clause_labels": [
+    "confidentiality",
+    "termination"
+   ]
+  },
+  {
+   "id": "U060",
+   "heading": "Employee Undertakings",
+   "text": "(h) Acknowledging that Amdocs covers the relocation costs of you and your immediate family, in the event you resign, or your employment is terminated due to your misconduct, prior to the end of one year of employment as of your Start Date, you shall reimburse Amdocs for the proportional amount of the End of Employment",
+   "start": 10194,
+   "end": 10513,
+   "clause_labels": [
+    "relocation_transfer",
+    "recovery_clawback",
+    "termination"
+   ]
+  },
+  {
+   "id": "U061",
+   "heading": "Employee Undertakings",
+   "text": "relocation costs. Further, Amdocs may offset such amount against any amounts due to you upon termination of your employment.",
+   "start": 10514,
+   "end": 10638,
+   "clause_labels": [
+    "relocation_transfer",
+    "termination"
+   ]
+  },
+  {
+   "id": "U062",
+   "heading": "Employee Undertakings",
+   "text": "(i) You will automatically retire from Amdocs upon reaching the age of 60 years. An extension may be given at Amdocs' discretion.",
+   "start": 10639,
+   "end": 10768,
+   "clause_labels": []
+  },
+  {
+   "id": "U063",
+   "heading": "Employee Undertakings",
+   "text": "(a) Work Permit. Your employment with Amdocs is conditioned upon (i) you being granted or are already holding applicable work permit/visa, and (ii) such work permit / visa remaining valid throughout the Term.",
+   "start": 10769,
+   "end": 10977,
+   "clause_labels": []
+  },
+  {
+   "id": "U064",
+   "heading": "Employee Undertakings",
+   "text": "In the event such work permit/visa is expired, your employment shall automatically terminate effective such expiration. You are required to immediately inform Amdocs upon any change/anticipated change in your work permit/visa. You agree to coordinate with Amdocs before approaching or providing information to any governmental immigration authority in connection with your employment with Amdocs. You shall be solely responsible for all work permits/visa and any immigration related compliance, for you and your family members (if relevant) and hereby guarantee that you and your family shall immediately leave India prior to the expiry of your permits/visas.",
+   "start": 10978,
+   "end": 11637,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U065",
+   "heading": "Employee Undertakings",
+   "text": "(b) Monitoring. To ensure regulatory compliance and for the protection of its employees, customers and business, Amdocs reserves the right to monitor, intercept, review and access your telephone log, internet usage, voicemail, e-mail, and other communication facilities provided by Amdocs, which you may use during your employment. Amdocs shall use this right of access reasonably, and in accordance with applicable laws; as such, all communications and activities on Amdocs equipment or premises cannot be presumed private.",
+   "start": 11638,
+   "end": 12162,
+   "clause_labels": []
+  },
+  {
+   "id": "U066",
+   "heading": "Employee Undertakings",
+   "text": "(c) Background Checks. Your employment is conditioned upon receipt by Amdocs of satisfactory references, applicable background checks and information and documents provided by you to Amdocs. Amdocs reserves the right to retract or terminate your employment even after its commencement, in the event that your references or background checks do not prove to be satisfactory, or if it is discovered that the information you provided to Amdocs was false or inaccurate.",
+   "start": 12163,
+   "end": 12628,
+   "clause_labels": [
+    "background_check",
+    "termination"
+   ]
+  },
+  {
+   "id": "U067",
+   "heading": "Employee Undertakings",
+   "text": "(d) Entire Agreement. The terms and conditions of your employment as provided herein supersede all prior written or verbal agreements or understandings between you and Amdocs. No provision of this agreement may be modified, unless agreed in writing by both parties. This agreement is an individual employment agreement, and no collective bargaining agreement shall apply with respect to the relationship between the parties.",
+   "start": 12629,
+   "end": 13053,
+   "clause_labels": []
+  },
+  {
+   "id": "U068",
+   "heading": "Employee Undertakings",
+   "text": "(e) Offset. Amdocs reserves the right to offset any amount you owe Amdocs against any amounts owed to you by Amdocs. Upon termination of your employment, all such amounts shall be due immediately. Your signature herein is an irrevocably authorization for such offset.",
+   "start": 13054,
+   "end": 13321,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U069",
+   "heading": "Employee Undertakings",
+   "text": "(f) Severability. If any of the restrictions or obligations herein are deemed by a court of competent jurisdiction to be invalid or unenforceable, then the scope of such restriction or obligation shall be limited to the maximum limit permitted by law, and such restrictions or obligations shall be severable, and shall not affect the validity or enforceability of other terms and conditions entered into.",
+   "start": 13322,
+   "end": 13726,
+   "clause_labels": []
+  },
+  {
+   "id": "U070",
+   "heading": "Employee Undertakings",
+   "text": "(g) Governing Law and Jurisdiction. This agreement shall be governed, construed, interpreted, and enforced in accordance with the laws of Pune. You and Amdocs hereby irrevocably submit to the exclusive jurisdiction of the competent courts in Pune and waive any objection to such proceedings on grounds of venue or inconvenient forum.",
+   "start": 13727,
+   "end": 14060,
+   "clause_labels": []
+  },
+  {
+   "id": "U071",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "Please indicate your acceptance of this offer by signing below and returning the original letter to the HR Department within 15 days of the date of this offer. If you will not do so within the prescribed time, this offer shall be withdrawn.",
+   "start": 14101,
+   "end": 14341,
+   "clause_labels": []
+  },
+  {
+   "id": "U072",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "If you have any questions or would like to discuss the terms and conditions of this offer, please feel free to get in touch with Shefali Rishab.",
+   "start": 14342,
+   "end": 14486,
+   "clause_labels": []
+  },
+  {
+   "id": "U073",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "We take this opportunity to wish you success during your employment with Amdocs.",
+   "start": 14487,
+   "end": 14567,
+   "clause_labels": []
+  },
+  {
+   "id": "U074",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "Sincerely, ___________________________________",
+   "start": 14568,
+   "end": 14614,
+   "clause_labels": []
+  },
+  {
+   "id": "U075",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "Authorized Signatory Amdocs Development Centre India LLP.",
+   "start": 14615,
+   "end": 14672,
+   "clause_labels": []
+  },
+  {
+   "id": "U076",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "Date: 1/25/2021 I, the undersigned, [CANDIDATE], acknowledge that I have been provided with a copy of this agreement before signing it, and have been allowed sufficient time to review it and seek clarifications.",
+   "start": 14673,
+   "end": 14884,
+   "clause_labels": []
+  },
+  {
+   "id": "U077",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "I have read this agreement carefully and confirm my understating of, and my full compliance with, its terms.",
+   "start": 14885,
+   "end": 14993,
+   "clause_labels": []
+  },
+  {
+   "id": "U078",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "I confirm that I was not subject to duress or undue influence of any kind, while executing this agreement.",
+   "start": 14994,
+   "end": 15100,
+   "clause_labels": []
+  },
+  {
+   "id": "U079",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "I confirm that I voluntarily, and on my own free will, accept the terms of this agreement and commit to comply with them.",
+   "start": 15101,
+   "end": 15222,
+   "clause_labels": []
+  },
+  {
+   "id": "U080",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "____________________ ____________________",
+   "start": 15223,
+   "end": 15264,
+   "clause_labels": []
+  },
+  {
+   "id": "U081",
+   "heading": "Miscellaneous and Additional Conditions",
+   "text": "Signature Date This Confidentiality, IP Assignment, Non-Competition and Non-Solicitation Agreement (\"Agreement\") is entered into between Amdocs Development Centre India LLP. (\"Amdocs\"), and you, as a condition to your employment with Amdocs, and shall come into effect as of your start date. For purposes of this Agreement, the term Amdocs shall also include its subsidiaries, affiliates, successors and assigns (as in effect from time to time).",
+   "start": 15265,
+   "end": 15725,
+   "clause_labels": [
+    "non_compete",
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U082",
+   "heading": "Exhibit A",
+   "text": "Amdocs and you wish to protect Amdocs' property, confidential information, customers, and employees.",
+   "start": 15726,
+   "end": 15826,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U083",
+   "heading": "Exhibit A",
+   "text": "Accordingly, Amdocs requests that you agree to certain promises specified herein. In this respect, you acknowledge and agree that in addition to the above, the compensation and benefits provided to you by Amdocs as well as any equity compensation that may be provided to you and/or any special consideration that may be provided, constitute full and adequate consideration also in connection with your undertakings under this Agreement.",
+   "start": 15827,
+   "end": 16263,
+   "clause_labels": []
+  },
+  {
+   "id": "U084",
+   "heading": "Exhibit A",
+   "text": "You are employed under a relationship of trust and confidence, and in the course of your employment with Amdocs, you will have access to, come into possession of, become familiar with, or participate in the development or marketing of -- Amdocs' products or certain inventions, trade secrets and other confidential information, that are valuable and unique, and constitute proprietary assets of Amdocs. Among these trade secrets and confidential information are Amdocs' proprietary technology and know-how; computer files;",
+   "start": 16264,
+   "end": 16786,
+   "clause_labels": [
+    "confidentiality",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U085",
+   "heading": "Exhibit A",
+   "text": "programs and software; marketing and sales plans; strategies and plans; research processes; customer lists and customer information; financial information and plans; data; pricing; business plans and processes;",
+   "start": 16787,
+   "end": 16997,
+   "clause_labels": []
+  },
+  {
+   "id": "U086",
+   "heading": "Exhibit A",
+   "text": "knowledge of business relationships; personnel-related information (including compensation); lines of business; markets; profitability and other information belonging to Amdocs, its subsidiaries, affiliates, employees, customers, and any other third party -- whether in writing, verbal, digital format or otherwise (collectively, \"Confidential Information\"). All Confidential Information and any rights therewith shall be the sole and exclusive property of Amdocs.",
+   "start": 16998,
+   "end": 17462,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U087",
+   "heading": "Exhibit A",
+   "text": "Accordingly, you expressly promise that you will not at any time during your employment with Amdocs and after termination thereof for any reason, disclose, use or make public (directly or indirectly), any Confidential Information or any part thereof to any person or entity, for any reason or purpose whatsoever, except as may otherwise be required by applicable law and notified to Amdocs prior to the disclosure; or in case you can provide evidence this information is already in the public domain through no fault of your own. You also promise that you will use all means available to prevent any disclosure of Confidential Information by any other person, and will ensure that any Confidential Information is safely and securely stored.",
+   "start": 17463,
+   "end": 18203,
+   "clause_labels": [
+    "confidentiality",
+    "termination"
+   ]
+  },
+  {
+   "id": "U088",
+   "heading": "Exhibit A",
+   "text": "Finally, you specifically acknowledge that this provision shall also apply to confidential and proprietary information of Amdocs' customers and other third parties.",
+   "start": 18204,
+   "end": 18368,
+   "clause_labels": []
+  },
+  {
+   "id": "U089",
+   "heading": "Exhibit A",
+   "text": "At any time during your employment with Amdocs, you hereby irrevocably, absolutely and perpetually assign and shall assign to Amdocs all rights, titles and interests in all Inventions (defined below), copyrights, trademarks or any other intellectual property rights (collectively, \"Intellectual Property Rights\"). You herby waive any right or claim for ownership in relation to any Invention, and any right or claim to receive any monetary consideration or any other consideration with respect to any Inventions, other than compensation and benefits provided to you under your employment with Amdocs.",
+   "start": 18369,
+   "end": 18969,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U090",
+   "heading": "Exhibit A",
+   "text": "Without limitation of the foregoing, you irrevocably confirm that the consideration set forth in the employment agreement is in lieu of any rights for compensation that may arise in connection with the Intellectual Property Rights under applicable law and waive any right to claim royalties or any other consideration with respect to any such right. The term \"Inventions\" means and includes, improvements, discoveries, concepts and ideas, whether patentable or not, including but not limited to, processes, methods, formulas, know - how, data, and techniques, which Confidentiality, IP Assignment, Non-Competition and Non-Solicitation Agreement",
+   "start": 18970,
+   "end": 19614,
+   "clause_labels": [
+    "non_compete",
+    "non_solicit",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U091",
+   "heading": "Consideration",
+   "text": "Non-Disclosure of Confidential Information",
+   "start": 19629,
+   "end": 19671,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U092",
+   "heading": "Intellectual Property Rights",
+   "text": "you may have made, discovered, conceived, or assisted in making, discovering or conceiving, whether alone or jointly with others, and all works of authorship, during your employment with Amdocs.",
+   "start": 19701,
+   "end": 19895,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U093",
+   "heading": "Intellectual Property Rights",
+   "text": "You hereby agree that any assignment in so far as it relates to copyrightable material shall not lapse nor the rights transferred therein revert to you, even if Amdocs does not exercise the rights under the assignment within a period of one year from the date of assignment.",
+   "start": 19896,
+   "end": 20170,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U094",
+   "heading": "Intellectual Property Rights",
+   "text": "You shall keep Amdocs promptly informed in writing of any and all such Intellectual Property Rights, and provide Amdocs with all copies and records thereof. You agree and undertake that all Intellectual Property Rights (including its copies and records or any part thereof) will be the sole and exclusive property of Amdocs.",
+   "start": 20171,
+   "end": 20495,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U095",
+   "heading": "Intellectual Property Rights",
+   "text": "Furthermore, you shall not incorporate any data, improvement, knowledge, development, discovery, or other proprietary information owned in whole or in part by any third party into any Invention, without prior written consent of Amdocs.",
+   "start": 20496,
+   "end": 20731,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U096",
+   "heading": "Intellectual Property Rights",
+   "text": "You hereby agree to assist Amdocs or its nominees, at Amdocs' expense, to obtain protection for such Intellectual Property Rights in any country throughout the world by giving testimony, signing documents, providing information, attending proceedings and performing such other acts, as Amdocs may reasonably request, at all times during your employment with Amdocs and thereafter.",
+   "start": 20732,
+   "end": 21112,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U097",
+   "heading": "Intellectual Property Rights",
+   "text": "Due to the competitive nature of Amdocs' business, and your position and responsibilities within Amdocs, you agree that for the duration of your employment with Amdocs and for a period of six months after termination of your employment for any reason, you will not, without Amdocs' written consent:",
+   "start": 21113,
+   "end": 21411,
+   "clause_labels": [
+    "termination",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U098",
+   "heading": "Intellectual Property Rights",
+   "text": "(a) Work for, be engaged by, or be employed by any person, company, trust or other entity who is or was a customer of Amdocs, any competitor of Amdocs, or any company affiliated with any such customer or competitor, in a capacity where you provide service, advice or assistance, in competition with Amdocs, in a similar domain or line of business with which you ever worked while employed by Amdocs; and/or (b) Own, manage, operate, control, be employed by, participate in, advise, finance, or otherwise be engaged (directly or indirectly), in any Amdocs Business Activities; PROVIDED Amdocs Business Activities are similar to those services which you provided during your employment with Amdocs. \"Amdocs Business Activities\" means any line of business or industry segment engaged in by Amdocs, including but not limited to: Business Support System (BSS);",
+   "start": 21412,
+   "end": 22267,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U099",
+   "heading": "Intellectual Property Rights",
+   "text": "Digital (including Customer Relationship Management (CRM), Digital Channels, Ecommerce, and Order Management); Open Network (including, Operation Support Systems (OSS) and Network Function Virtualization (NFV)); and customer care and billing systems for telecommunications companies.",
+   "start": 22268,
+   "end": 22551,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U100",
+   "heading": "Intellectual Property Rights",
+   "text": "For the duration of your employment with Amdocs and for a period of six months after termination of your employment for any reason, you will not (directly or indirectly), either on your own account or in the service of others, in any way:",
+   "start": 22552,
+   "end": 22790,
+   "clause_labels": [
+    "termination",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U101",
+   "heading": "Intellectual Property Rights",
+   "text": "(a) Solicit, entice away, or endeavor or attempt to induce, solicit or entice away, interfere with the relationship, or sell products or provide services of a kind or nature sold or provided by Amdocs during your employment with Amdocs to, any Customer (defined below), or affiliated party of such Customer – in any location. \"Customer\" means any person or entity that you or any of your subordinates sold products or provided services or actively solicited to sell products or provide services during the twelve (12) month period prior to your termination from Amdocs; and/or",
+   "start": 22791,
+   "end": 23367,
+   "clause_labels": [
+    "relocation_transfer",
+    "termination",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U102",
+   "heading": "Intellectual Property Rights",
+   "text": "(b) Solicit, recruit, entice away, or endeavor or attempt to induce, solicit, recruit, or entice away, or hire or engage with, in any capacity whatsoever, any employee, consultant, officer, agent, subcontractor or service provider of Amdocs, that is employed or engaged by Amdocs on the date of your termination - to convince any of them to terminate or limit their relationship with Amdocs.",
+   "start": 23368,
+   "end": 23759,
+   "clause_labels": [
+    "termination",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U103",
+   "heading": "Intellectual Property Rights",
+   "text": "Non-Competition You acknowledge and agree that (i) in consideration of this Agreement, during your employment with Amdocs, you will become familiar with a range of Confidential Information and relationships, and (ii) your employment is of a particular and special value to Amdocs. Accordingly, you acknowledge that Amdocs may suffer extensive loss or damage, and would be irreparably harmed and impaired, if you breach (directly or indirectly) any of the restrictive covenants under this Agreement for which Amdocs would have no adequate remedy at law. You therefore acknowledge that the foregoing restrictions on your future employment and business activities are fair and reasonable, and are necessary to protect Amdocs' legitimate business interests.",
+   "start": 23760,
+   "end": 24513,
+   "clause_labels": [
+    "confidentiality",
+    "non_compete",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U104",
+   "heading": "Intellectual Property Rights",
+   "text": "You also specifically acknowledge that the foregoing geographic and temporal restrictions on competition are fair and reasonable, given the nature and geographic scope of Amdocs' operations and Amdocs Business Activities.",
+   "start": 24514,
+   "end": 24735,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U105",
+   "heading": "Non-Solicitation",
+   "text": "This Agreement and all rights of Amdocs hereunder shall inure to the benefit of, and be enforceable by, Amdocs and its successors and assigns, and shall be assignable, in whole or in part, by Amdocs in its sole discretion.",
+   "start": 24753,
+   "end": 24975,
+   "clause_labels": [
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U106",
+   "heading": "Non-Solicitation",
+   "text": "(a) No provisions of this Agreement may be modified, waived or discharged unless such waiver, modification or discharge is agreed to in writing by the parties hereto. No waiver by any party of any condition or provision of this Agreement shall be deemed a waiver of similar or dissimilar provisions or conditions. Your obligations hereunder are not cancelled or limited by (and remain enforceable notwithstanding) any change in position, compensation, location, business performance or other terms of employment.",
+   "start": 24976,
+   "end": 25488,
+   "clause_labels": [
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U107",
+   "heading": "Non-Solicitation",
+   "text": "(b) This Agreement constitutes the full and entire understandings and agreements between the parties with regard to the subject matter hereof, and is an integral and essential part of your employment with Amdocs.",
+   "start": 25489,
+   "end": 25701,
+   "clause_labels": [
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U108",
+   "heading": "Non-Solicitation",
+   "text": "(c) You will not, in connection with your employment (and are instructed not to) use or disclose any information that then constituted a trade secret of a prior employer or a third party or keep or retain any document containing of the same.",
+   "start": 25702,
+   "end": 25943,
+   "clause_labels": [
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U109",
+   "heading": "Non-Solicitation",
+   "text": "If you breach, or threaten to commit a breach of, any of the provisions under this Agreement, Amdocs shall have the following rights and remedies, each of which shall be independent of the others and severally enforceable, and shall be in addition to, and not in lieu of, any other rights or remedies available at law or in equity.",
+   "start": 25944,
+   "end": 26275,
+   "clause_labels": [
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U110",
+   "heading": "Non-Solicitation",
+   "text": "(a) Specific Performance. Amdocs shall have the right and remedy to have each and every one of the restrictive covenants in this Agreement specifically enforced, including by way of injunctive or other equitable relief.",
+   "start": 26276,
+   "end": 26495,
+   "clause_labels": [
+    "non_compete",
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U111",
+   "heading": "Non-Solicitation",
+   "text": "(b) Indemnification. In the event you breach any provision of paragraphs 2-5 of this Agreement, you agree to indemnify and hold Amdocs harmless from and against any and all damages, losses or expenses, including attorneys' fees, relating to any breach or threatened breach of this Agreement by you.",
+   "start": 26496,
+   "end": 26794,
+   "clause_labels": [
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U112",
+   "heading": "Non-Solicitation",
+   "text": "(c) Severability. You further acknowledge and agree that the restrictive covenants in this Agreement are reasonable and valid in geographic and temporal scope and in all other respects. If, however, any court subsequently determines that any of the restrictive covenants, other clauses of this Agreement or any part thereof, is invalid or unenforceable in any respect or to any extent, such restrictive covenant shall not be void but instead automatically shall be amended to such lesser degree, time, respect, or extent as will grant Amdocs the maximum restriction on your activities permitted by applicable law in such circumstances.",
+   "start": 26795,
+   "end": 27430,
+   "clause_labels": [
+    "non_compete",
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U113",
+   "heading": "Non-Solicitation",
+   "text": "Acknowledgments Successors; Assignment Modification; Entire Agreement",
+   "start": 27431,
+   "end": 27500,
+   "clause_labels": [
+    "non_solicit"
+   ]
+  },
+  {
+   "id": "U114",
+   "heading": "Rights and Remedies Upon Breach by Employee",
+   "text": "This Agreement is accepted and entered into in India, and the validity, interpretation, construction and performance of this Agreement shall be governed by, and interpreted according to, the laws of India, without regard to the principles of conflicts of laws thereof or any decision, rule or principle that would result in the application of the laws of another country. It is irrevocably agreed that the courts located in Pune, shall be the exclusive forum and jurisdiction to hear, litigate or settle any dispute or claim arising out of or in connection with this Agreement or its subject matter or formation (or to enforce any term of this Agreement).",
+   "start": 27545,
+   "end": 28200,
+   "clause_labels": []
+  },
+  {
+   "id": "U115",
+   "heading": "Rights and Remedies Upon Breach by Employee",
+   "text": "IN WITNESS WHEREOF, the parties hereto have executed this Agreement on the date set forth below.",
+   "start": 28201,
+   "end": 28297,
+   "clause_labels": []
+  },
+  {
+   "id": "U116",
+   "heading": "Rights and Remedies Upon Breach by Employee",
+   "text": "Amdocs Development Centre India LLP.",
+   "start": 28298,
+   "end": 28334,
+   "clause_labels": []
+  },
+  {
+   "id": "U117",
+   "heading": "Rights and Remedies Upon Breach by Employee",
+   "text": "___________________________________ Talent Acquisition Manager",
+   "start": 28335,
+   "end": 28397,
+   "clause_labels": []
+  },
+  {
+   "id": "U118",
+   "heading": "Rights and Remedies Upon Breach by Employee",
+   "text": "Mr. [CANDIDATE] [ADDRESS] [ADDRESS] [ADDRESS]",
+   "start": 28398,
+   "end": 28443,
+   "clause_labels": []
+  },
+  {
+   "id": "U119",
+   "heading": "Rights and Remedies Upon Breach by Employee",
+   "text": "[ADDRESS]",
+   "start": 28444,
+   "end": 28453,
+   "clause_labels": []
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "provisional": true,
+ "reason": "Every label was made by model agents (no human annotator). Scoring against these labels measures agreement with the agents, not accuracy, until a human audit says how often they are right.",
+ "human_audit": "see reports/audit_report.json if one exists"
+}

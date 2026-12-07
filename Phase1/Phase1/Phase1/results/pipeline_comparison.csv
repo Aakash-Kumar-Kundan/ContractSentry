@@ -1,0 +1,10 @@
+Measure,Pipeline A,Pipeline B,Final Pipeline
+Token Count,169381,289999,178091
+Vocabulary Size,13813,15035,15388
+Meaningful N-Grams,38869,21394,36043
+Domain Terms Preserved,10/14,14/14,14/14
+Negations Preserved,2/3,3/3,3/3
+Preprocessing Time (s),8.08,108.81,35758.34
+Precision,0.945,0.964,0.974
+Recall,0.969,0.962,0.969
+F1,0.95,0.957,0.967

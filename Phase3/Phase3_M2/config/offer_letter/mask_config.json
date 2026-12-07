@@ -1,0 +1,13 @@
+{
+  "_about": "Stage 1 masking settings for offer letters. Edit this file, not the code, to adapt masking to another document type.",
+  "honorifics": ["mr", "ms", "mrs", "miss", "shri", "smt", "dr", "prof"],
+  "not_a_name": ["team", "candidate", "sir", "madam", "all", "associate", "employee", "student", "applicant", "sir/madam", "colleague", "trainee", "intern"],
+  "ner_never_mask": ["wipro", "tcs", "cognizant", "capgemini", "intel", "amdocs", "zifo", "cbnits", "ltimindtree", "lti", "dxc", "steria", "sopra", "company", "associate", "employee", "annexure", "probation", "confidential", "limited", "india", "private"],
+  "designation_words": ["director", "manager", "officer", "vice president", "head", "human resources", "hr ", "authorised signatory", "authorized signatory", "executive", "lead", "recruiter", "specialist", "talent acquisition"],
+  "address_block_stop": "^(dear|sub|subject|letter|offer|congrat|re:|ref)",
+  "address_block_max_lines": 10,
+  "college_words": "institute|college|university|engineering|polytechnic",
+  "college_header_lines": 16,
+  "id_labels": "candidate|superset|employee|emp|application|registration|roll|reference|offer",
+  "placeholders": {"candidate": "[CANDIDATE]", "person": "[PERSON]", "email": "[EMAIL]", "url": "[URL]", "phone": "[PHONE]", "address": "[ADDRESS]", "college": "[COLLEGE]", "id": "[ID]", "ref": "[REF]", "pan": "[PAN]", "aadhaar": "[AADHAAR]", "dob": "[DOB]"}
+}

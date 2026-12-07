@@ -1,0 +1,42 @@
+[U001] Rl'qd. Office: 115/535, Old Mahabalipuram Road, Okkiam Thoraipakkam, Chennai - 600 097
+[U002] 16-Dec-2019 Dear [CANDIDATE], [COLLEGE] [COLLEGE]
+[U003] Candidate ID – [ID] In continuation to our discussions, we are pleased to offer you the role of Programmer Analyst Trainee in Cognizant Technology Solutions India Private Limited ("Cognizant").
+[U004] During your probation period of 12 months, which includes your training program, you are entitled to an Annual Total Remuneration (ATR) of Rs.401,986/-. This includes an annual incentive indication of Rs.22,500/- as well as Cognizant's contribution of Rs.23,986/- towards benefits such as Medical, Accident, Life Insurance and Gratuity. The break up is presented in Annexure A.
+[U005] On successful completion of the probation period, clearing the required training assessments and subject to you being part of a delivery project, your annual Total Remuneration (ATR) would stand revised to Rs.455,880/-. This includes an annual incentive indication of Rs.22,500/- as well as Cognizant's contribution of Rs. 24,880/- towards benefits such as Medical, Accident, Life Insurance and Gratuity.
+[U006] Your appointment will be governed by the terms and conditions of employment presented in Annexure B. You will also be governed by the other rules, regulations and practices in vogue and those that may change from time to time. Your compensation is highly confidential and if the need arises, you may discuss it only with your Manager.
+[U007] Cognizant is keen that there is a secure environment for clients and internally too. You are required to be registered with the National Skills Registry (NSR) and provide the ITPIN while joining the organization. Please refer Annexure B for more details.
+[U008] Please note •This appointment is subject to satisfactory professional reference checks and you securing a minimum of 60% aggregate (all subjects taken into consideration) with no standing arrears in your Graduation/Post-Graduation.
+[U009] •Prior to commencing employment with Cognizant you must provide Cognizant with evidence of your right to work in India and other such documents as Cognizant may request.
+[U010] We look forward to you joining us. Should you have any further questions or clarifications, please log into [URL]
+[U011] Yours sincerely, For Cognizant Technology Solutions India Pvt. Ltd.,
+[U012] [PERSON] Global Head-Talent Acquisition I have read the offer, understood and accept the above mentioned terms and conditions.
+[U013] Signature : Date: Rl'qd. Office: 115/535, Old Mahabalipuram Road, Okkiam Thoraipakkam, Chennai - 600 097
+== Annexure A ==
+[U014] Name: [CANDIDATE] [PERSON]: Programmer Analyst Trainee
+[U015] Sl. No.
+[U016] Description Monthly Yearly Basic 124,500
+[U017] HRA @60% of basic* 74,700 Conveyance Allowance*
+[U018] 9,600 Medical Allowance* 15,000 Company's contribution of PF #
+[U019] 21,600 Advance Statutory Bonus*** 24,000
+[U020] Special Allowance* 86,100 Annual Gross Compensation
+[U021] 355,500 Incentive Indication (per annum)**
+[U022] 22,500 Annual Total Compensation 378,000
+[U023] Company's contribution towards benefits (Medical, Accident and Life Insurance)
+[U024] 18,000 Gratuity 5,986 Annual Total Remuneration
+[U025] 401,986 As an associate you are also entitled to the following additional benefits:
+[U026] • Floating Medical Insurance Coverage • Round the Clock Group personal accident Insurance coverage
+[U027] • Group Term Life Insurance Coverage • Employees' compensation insurance benefit as per the Employees' Compensation Act, 2010
+[U028] • Gratuity, on separation after 4 years and 240 calendar days of continuous service, payable as per Payment of Gratuity Act
+[U029] • Women associates joining Cognizant will be entitled to Maternity leave as per the Maternity Benefit (Amendment) Act, 2017
+[U030] # Provident Fund Wages: For the purpose of computing contribution to Provident Fund, Pension Fund & EDLI Scheme, "Monthly Gross Salary as per Annexure A of this letter excluding "Advance Statutory Bonus" & "House Rent Allowance" will be considered. This does not include payments made through "Special Payout". Determination of PF Wages for the purpose of contribution: PF contribution shall be payable on the earned PF wages or PF wages as per this letter, whichever is lesser. ESI Eligible Wages Eligibility to ESI shall be decided by deducting the Advanced Statutory Bonus, Employer PF & ESI contribution from the monthly Gross Compensation (AGC/12) as per Annexure A of this letter. Earned ESI Wages: Monthly ESI contribution will be computed on total remuneration paid to an Associate in a particular month which includes any recurring (or) adhoc special payouts during the month.
+[U031] ESI Contribution shall be continued till end of the contribution period (Apr to Sep & Oct to Mar), if the Associate contributes even for one month in the said contribution period
+[U032] * Flexible Benefit Plan: Your Compensation has been structured to ensure that you are adequately empowered to apportion components of your salary in a manner that suits you the best. This plan will enable you to
+[U033] Choose from a bouquet of allowance or benefits
+[U034] Redefine your salary structure within prescribed guidelines
+[U035] Optimize your earnings ** Incentive Indication: Incentive amount may be higher, lower or nil as per the terms described herein. The incentive program is discretionary, subject to change, and based on individual and company performance. It is pro-rated to the duration spent with Cognizant India for a calendar year and will be paid to you only if you are active on Cognizant's payroll on the day the incentive is paid.
+[U036] *** Language Premium: This allowance is applicable only for Japanese, German & French language. It will be paid along with the Apr, July, Oct and Jan payroll for the previous quarter and will be subject to tax deductions as applicable in India. The amount will be pro-rated to the duration spent with Cognizant India and will be
+[U037] Rl'qd. Office: 115/535, Old Mahabalipuram Road, Okkiam Thoraipakkam, Chennai - 600 097 paid out on the condition that you continue to use the foreign language skill as required by your role/project/account.
+[U038] **** Advance Statutory Bonus is in line with the provisions of Payment of Bonus Act, 1965.
+[U039] Note: Any statutory revision of Provident Fund/ESI Contribution or any other similar statutory benefits will result in a change in the Net take home salary and the Annual Gross Compensation will remain the same.
+[U040] Cognizant has made this offer in good faith after expending significant time and resources in the hiring process. We hope you will join us, but appreciate your right to pursue another path. Your formal commitment to joining us forms the basis of further planning and client communication at Cognizant. If you renege on the commitment and decide not to join us after signing the offer letter, Cognizant reserves the right to not consider you for future career opportunities in the company. We look forward to welcoming you to Cognizant.
+[U041] Login to https:\\onecognizant.cognizant.com->Total Rewards App for more details

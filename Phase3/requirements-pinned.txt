@@ -1,0 +1,11 @@
+# exact versions used to produce the shipped results (Python 3.12 on Linux). Use these to reproduce exactly.
+# en_core_web_md installs with: python -m spacy download en_core_web_md
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+spacy==3.8.18
+rapidfuzz==3.14.6
+jsonschema==4.26.0
+pymupdf==2.1
+rapidocr==3.10.0
+pillow==13.0.0.post1

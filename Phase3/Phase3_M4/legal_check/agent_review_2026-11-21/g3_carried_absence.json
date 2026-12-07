@@ -1,0 +1,424 @@
+{
+ "reviewer": "Claude Opus 5.5 agent",
+ "human": false,
+ "date": "2026-11-21",
+ "group": "g3_carried_absence",
+ "rows": [
+  {
+   "qid": "E03",
+   "decision": "changed",
+   "corrected_basis": "Indian Contract Act 1872 s.74 (named sum is a ceiling; only reasonable compensation; loss is a sine qua non - Kailash Nath 2015) and s.23 (public policy, Brojo Nath). Vijaya Bank v Narnaware (SC 2025): a minimum-service bond operating during employment is not a restraint under s.27 and was upheld at Rs 2 lakh on pleaded recruitment loss; onus of showing it is not against public policy is on the employer. Code on Wages 2019 s.18(1) bars recovering it by unauthorised wage deduction.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872, s.74 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1941714/",
+     "verbatim_text": "When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+     "fetched": true
+    },
+    {
+     "citation": "Kailash Nath Associates v DDA (2015) 4 SCC 136, para 43 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/70828540/",
+     "verbatim_text": "Since Section 74 awards reasonable compensation for damage or loss caused by a breach of contract, damage or loss caused is a sine qua non for the applicability of the Section. ... In both cases, the liquidated amount or penalty is the upper limit beyond which the Court cannot grant reasonable compensation.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.23 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1625889/",
+     "verbatim_text": "The consideration or object of an agreement is lawful, unless— it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies, injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy. In each of these cases, the consideration or object of an agreement is said to be unlawful. Every agreement of which the object or consideration is unlawful is void.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.27 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1431516/",
+     "verbatim_text": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.",
+     "fetched": true
+    },
+    {
+     "citation": "Vijaya Bank v Prashant B Narnaware, 2025 INSC 691 (SC, 14 May 2025), paras 15-16, 21(iii), 31 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/42763766/",
+     "verbatim_text": "A plain reading of clause 11 (k) shows restraint was imposed on the respondent to work for a minimum term i.e. three years and in default to pay liquidated damages of Rs. 2 Lakhs. ... The object of the restrictive covenant was in furtherance of the employment contract and not to restrain future employment. Hence, it cannot be said to be violative of Section 27 of the Contract Act. ... (iii) The onus to prove that a restrictive covenant in an employment contract is not in restraint of lawful employment or is not opposed to public policy, is on the covenantee",
+     "fetched": true
+    },
+    {
+     "citation": "Central Inland Water Transport Corp v Brojo Nath Ganguly (1986) 3 SCC 156, para 91, as quoted in Vijaya Bank 2025 INSC 691 para 19 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/42763766/",
+     "verbatim_text": "Such contracts which affect a large number of persons or a group or groups of persons, if they are unconscionable, unfair and unreasonable, are injurious to the public interest. ... Such a contract or such a clause in a contract ought, therefore, to be adjudged void.",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.18(1), (2)(c), (3) (predecessor Payment of Wages Act 1936 s.7) [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/13443723/",
+     "verbatim_text": "(1) Notwithstanding anything contained in any other law for the time being in force, there shall be no deductions from the wages of the employee, except those as are authorised under this Code. ... (2) ... (c) deductions for damage to or loss of goods expressly entrusted to the employee for custody; or for loss of money for which he is required to account, where such damage or loss is directly attributable to his neglect or default; ... (3) ... the total amount of deductions which may be made under sub-section (2) in any wage period from the wages of an employee shall not exceed fifty per cent. of such wages.",
+     "fetched": true
+    }
+   ],
+   "notes": "Factor 0.8 kept: Vijaya Bank (2025) upholds reasonable bonds; penal or disproportionate sums are cut down to reasonable compensation. Statute text from Indian Kanoon mirror only (India Code unreachable); judgment text fetched. Human should check: whether the bond also restrains post-employment work (then s.27 voids that part), and whether the Code on Wages deduction bar applies to the employee category."
+  },
+  {
+   "qid": "E05",
+   "decision": "changed",
+   "corrected_basis": "Copyright Act 1957 s.17 proviso (c): employer is first owner only of works made in the course of employment under a contract of service, absent contrary agreement. Works outside that scope pass only by a written assignment (s.18(1), future works vest when created; s.19(1)), which defaults to five years and India if period/territory are unstated (s.19(5)-(6)) and may lapse if unexercised for one year (s.19(4)). Patents need a written, duly executed assignment (Patents Act s.68).",
+   "corrected_factor": 0.9,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Copyright Act 1957, s.17 proviso (c) (official Copyright Office text)",
+     "source_url": "https://copyright.gov.in/Documents/CopyrightRules1957.pdf",
+     "verbatim_text": "(c) in the case of a work made in the course of the author's employment under a contract of service or apprenticeship, to which clause (a) or clause (b) does not apply, the employer shall, in the absence of any agreement to the contrary, be the first owner of the copyright therein;",
+     "fetched": true
+    },
+    {
+     "citation": "Copyright Act 1957, s.18(1) (official Copyright Office text)",
+     "source_url": "https://copyright.gov.in/Documents/CopyrightRules1957.pdf",
+     "verbatim_text": "The owner of the copyright in an existing work or the prospective owner of the copyright in a future work may assign to any person the copyright either wholly or partially and either generally or subject to limitations and either for the whole term of the copyright or any part thereof: Provided that in the case of the assignment of copyright in any future work, the assignment shall take effect only when the work comes into existence.",
+     "fetched": true
+    },
+    {
+     "citation": "Copyright Act 1957, s.19(1), (4)-(6) (official Copyright Office text)",
+     "source_url": "https://copyright.gov.in/Documents/CopyrightRules1957.pdf",
+     "verbatim_text": "No assignment of the copyright in any work shall be valid unless it is in writing signed by the assignor or by his duly authorised agent. ... (4) Where the assignee does not exercise the rights assigned to him under any of the other sub-sections of this section within a period of one year from the date of assignment, the assignment in respect of such rights shall be deemed to have lapsed after the expiry of the said period unless otherwise specified in the assignment. (5) If the period of assignment is not stated, it shall be deemed to be five years from the date of assignment. (6) If the territorial extent of assignment of the rights is not specified, it shall be presumed to extend within India.",
+     "fetched": true
+    },
+    {
+     "citation": "Patents Act 1970, s.68 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1027357/",
+     "verbatim_text": "An assignment of a patent or of a share in a patent, a mortgage, licence or the creation of any other interest in a patent shall not be valid unless the same were in writing and the agreement between the parties concerned is reduced to the form of a document embodying all the terms and conditions governing their rights and obligations and duly executed.",
+     "fetched": true
+    }
+   ],
+   "notes": "Copyright text fetched from the official Copyright Office PDF. Factor lowered to 0.9 because the claim's own effect says reach beyond the course of employment can be contested, and s.19(4)-(6) cut back an unspecific assignment. A clause claiming personal-time work may also face s.23/s.27 challenge (untested here). Patents s.68 from mirror only. Human to confirm the 0.9 calibration."
+  },
+  {
+   "qid": "E06",
+   "decision": "changed",
+   "corrected_basis": "Indian Contract Act s.62 covers only alteration by agreement and is silent on unilateral variation. A one-sided variation power in a standard-form offer letter can be void under s.23 if unconscionable (Brojo Nath, SC 1986, reaffirmed in Vijaya Bank 2025). For 'workers', Industrial Relations Code 2020 s.40 requires 21 days' notice before changing Third Schedule conditions (predecessor ID Act 1947 s.9A).",
+   "corrected_factor": 0.8,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872, s.62 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/595325/",
+     "verbatim_text": "If the parties to a contract agree to substitute a new contract for it, or to rescind or alter it, the original contract need not be performed.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.23 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1625889/",
+     "verbatim_text": "The consideration or object of an agreement is lawful, unless— it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies, injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy. In each of these cases, the consideration or object of an agreement is said to be unlawful. Every agreement of which the object or consideration is unlawful is void.",
+     "fetched": true
+    },
+    {
+     "citation": "Central Inland Water Transport Corp v Brojo Nath Ganguly (1986) 3 SCC 156, para 91, as quoted in Vijaya Bank 2025 INSC 691 para 19 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/42763766/",
+     "verbatim_text": "Such contracts which affect a large number of persons or a group or groups of persons, if they are unconscionable, unfair and unreasonable, are injurious to the public interest. ... Such a contract or such a clause in a contract ought, therefore, to be adjudged void.",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020, s.40 (predecessor Industrial Disputes Act 1947 s.9A) [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/173094708/",
+     "verbatim_text": "No employer, who proposes to effect any change in the conditions of service applicable to any worker in respect of any matter specified in the Third Schedule, shall effect such change, - (i) without giving to the workers likely to be affected by such change a notice in such manner as may be prescribed of the nature of the change proposed to be effected; or (ii) within twenty-one days of giving such notice:",
+     "fetched": true
+    }
+   ],
+   "notes": "Brojo Nath text fetched as quoted in Vijaya Bank; statutes from Indian Kanoon mirror. s.62 as cited does not support the claimed limit by itself. IRC s.40 reaches only 'workers', not most managerial hires. Factor 0.8 is uncertain: no binding case found striking a unilateral-variation clause in a private offer letter. Human must check the Third Schedule contents and the 'worker' definition."
+  },
+  {
+   "qid": "E08",
+   "decision": "changed",
+   "corrected_basis": "Indian Contract Act ss.124-125 define indemnity and the indemnity-holder's rights when sued. An unlimited indemnity in a standard-form employment contract is open to s.23 challenge as unconscionable (Brojo Nath). Damages remain subject to s.73 remoteness. Recovery by wage deduction is limited by Code on Wages 2019 s.18(2)(c) (loss directly attributable to neglect or default) and s.18(3) (50% cap) (predecessor Payment of Wages Act s.7).",
+   "corrected_factor": 0.8,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872, s.124 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1810320/",
+     "verbatim_text": "A contract by which one party promises to save the other from loss caused to him by the conduct of the promisor himself, or by the conduct of any other person, is called a \"contract of indemnity.\"",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.125 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/301393/",
+     "verbatim_text": "The promisee in a contract of indemnity, acting within the scope of his authority, is entitled to recover from the promisor— (1) all damages which he may be compelled to pay in any suit in respect of any matter to which the promise to indemnify applies;",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.73 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/339747/",
+     "verbatim_text": "When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.23 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1625889/",
+     "verbatim_text": "The consideration or object of an agreement is lawful, unless— it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies, injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy. In each of these cases, the consideration or object of an agreement is said to be unlawful. Every agreement of which the object or consideration is unlawful is void.",
+     "fetched": true
+    },
+    {
+     "citation": "Central Inland Water Transport Corp v Brojo Nath Ganguly (1986) 3 SCC 156, para 91, as quoted in Vijaya Bank 2025 INSC 691 para 19 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/42763766/",
+     "verbatim_text": "Such contracts which affect a large number of persons or a group or groups of persons, if they are unconscionable, unfair and unreasonable, are injurious to the public interest. ... Such a contract or such a clause in a contract ought, therefore, to be adjudged void.",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.18(1), (2)(c), (3) (predecessor Payment of Wages Act 1936 s.7) [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/13443723/",
+     "verbatim_text": "(1) Notwithstanding anything contained in any other law for the time being in force, there shall be no deductions from the wages of the employee, except those as are authorised under this Code. ... (2) ... (c) deductions for damage to or loss of goods expressly entrusted to the employee for custody; or for loss of money for which he is required to account, where such damage or loss is directly attributable to his neglect or default; ... (3) ... the total amount of deductions which may be made under sub-section (2) in any wage period from the wages of an employee shall not exceed fifty per cent. of such wages.",
+     "fetched": true
+    }
+   ],
+   "notes": "Factor 1.0 conflicted with the claim's own 'read narrowly / fact-dependent' effect; lowered to 0.8. ss.124-125 do not themselves limit the amount, so the cut-down rests on s.23/Brojo Nath (uncertain) and the wage-deduction limits. Statute text from mirror only; Brojo Nath fetched via Vijaya Bank. Human to verify calibration and whether s.18 applies to this employee's wage level."
+  },
+  {
+   "qid": "E09",
+   "decision": "confirmed",
+   "corrected_basis": null,
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "John Richard Brady v Chemical Process Equipments, AIR 1987 Del 372, para 22 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/1739601/",
+     "verbatim_text": "This is just the situation in which the Courts must enforce the general rules of equity and restrain breach of confidence as recommended in the leading Saltman's case",
+     "fetched": true
+    },
+    {
+     "citation": "John Richard Brady v Chemical Process Equipments, AIR 1987 Del 372, para 24 (quoting Hearn; judgment text)",
+     "source_url": "https://indiankanoon.org/doc/1739601/",
+     "verbatim_text": "If two parties make a contract under, which one of them obtains for the purpose of the contract, or in connection with it, some confidential matter then, even though the contract is silent on the matter of confidence, the law will imply an obligation to treat such confidential matter in a confidential way as one of the implied terms of the contract",
+     "fetched": true
+    },
+    {
+     "citation": "Information Technology Act 2000, s.72A [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/69360334/",
+     "verbatim_text": "any person including an intermediary who, while providing services under the terms of lawful contract, has secured access to any material containing personal information about another person, with the intent to cause or knowing that he is likely to cause wrongful loss or wrongful gain discloses, without the consent of the person concerned, or in breach of a lawful contract, such material to any other person, shall be punished",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.27 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1431516/",
+     "verbatim_text": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.",
+     "fetched": true
+    },
+    {
+     "citation": "Protection of Trade Secrets Bill 2024 (Law Commission 289th Report draft) - not enacted per secondary sources only",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Absence claim holds: no statute caps confidentiality duration and no trade-secret Act exists; the 2024 Bill appears unenacted (secondary sources only, to 20 Oct 2026; human must check Parliament trackers). Binding doctrine does govern: equitable breach of confidence (Brady, Del HC 1987), which protects only information not public knowledge. IT Act s.72A is narrow (personal information). If an overbroad definition operates as a post-employment restraint, s.27 may bite; 0.9 is arguable."
+  },
+  {
+   "qid": "E10",
+   "decision": "changed",
+   "corrected_basis": "Indian Contract Act s.28 voids absolute restraints on legal proceedings (arbitration excepted). Parties may choose a foreign 'neutral court' with exclusive or non-exclusive jurisdiction (Modi Entertainment, SC 2003). But statutory claims go to forums a contract cannot oust, e.g. Code on Wages 2019 s.45 claims authority (and Industrial Relations Code forums for workers), and mandatory Indian labour law applies to work in India regardless of chosen law.",
+   "corrected_factor": 0.9,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872, s.28 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1224074/",
+     "verbatim_text": "Every agreement,— (a) by which any party thereto is restricted absolutely from enforcing his rights under or in respect of any contract, by the usual legal proceedings in the ordinary tribunals, or which limits the time within which he may thus enforce his rights; or (b) which extinguishes the rights of any party thereto, or discharges any party thereto, from any liability,. under or in respect of any contract on the expiry of a specified period so as to restrict any party from enforcing his rights, is void to that extent. Exception 1.—Saving of contract to refer to arbitration dispute that may arise.— This section shall not render illegal a contract, by which two or more persons agree that any dispute which may arise between them in respect of any subject or class of subjects shall be referred to arbitration, and that only the amount awarded in such arbitration shall be recoverable in respect of the dispute so referred.",
+     "fetched": true
+    },
+    {
+     "citation": "Modi Entertainment Network v WSG Cricket Pte Ltd (2003) 4 SCC 341 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/1857811/",
+     "verbatim_text": "Thus, it is clear that the parties to a contract may agree to have their disputes resolved by a Foreign Court termed as a 'neutral court' or 'court of choice' creating exclusive or non-exclusive jurisdiction in it.",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.45(1) (claims authority) [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/13443723/",
+     "verbatim_text": "(1) The appropriate Government may, by notification, appoint one or more authorities, not below the rank of a Gazetted Officer, to hear and determine the claims which arises under the provisions of this Code.",
+     "fetched": true
+    }
+   ],
+   "notes": "Modi Entertainment fetched; s.28 and Code on Wages from mirror. Lowered to 0.9 because statutory wage/industrial claims cannot be moved to a foreign forum by contract; this is a model inference, no case fetched directly on foreign-forum clauses in Indian employment letters. Human to check that inference and IR Code dispute provisions."
+  },
+  {
+   "qid": "R02",
+   "decision": "confirmed",
+   "corrected_basis": null,
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "John Richard Brady v Chemical Process Equipments, AIR 1987 Del 372, para 22 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/1739601/",
+     "verbatim_text": "This is just the situation in which the Courts must enforce the general rules of equity and restrain breach of confidence as recommended in the leading Saltman's case",
+     "fetched": true
+    },
+    {
+     "citation": "John Richard Brady v Chemical Process Equipments, AIR 1987 Del 372, para 24 (quoting Hearn; judgment text)",
+     "source_url": "https://indiankanoon.org/doc/1739601/",
+     "verbatim_text": "If two parties make a contract under, which one of them obtains for the purpose of the contract, or in connection with it, some confidential matter then, even though the contract is silent on the matter of confidence, the law will imply an obligation to treat such confidential matter in a confidential way as one of the implied terms of the contract",
+     "fetched": true
+    },
+    {
+     "citation": "Information Technology Act 2000, s.72A [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/69360334/",
+     "verbatim_text": "any person including an intermediary who, while providing services under the terms of lawful contract, has secured access to any material containing personal information about another person, with the intent to cause or knowing that he is likely to cause wrongful loss or wrongful gain discloses, without the consent of the person concerned, or in breach of a lawful contract, such material to any other person, shall be punished",
+     "fetched": true
+    },
+    {
+     "citation": "Protection of Trade Secrets Bill 2024 (Law Commission 289th Report draft) - not enacted per secondary sources only",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Absence of a dedicated trade-secret statute confirmed (Bill unenacted per secondary sources; check Parliament trackers). But 'weaker implied duties' understates: Brady (Del HC 1987) holds equity restrains breach of confidence and the law implies a confidentiality term even where the contract is silent. An express clause still helps define scope and post-employment duration. IT Act s.72A covers personal information only; DPDP duties start 13 May 2027."
+  },
+  {
+   "qid": "R03",
+   "decision": "confirmed",
+   "corrected_basis": null,
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Copyright Act 1957, s.17 proviso (c) (official Copyright Office text)",
+     "source_url": "https://copyright.gov.in/Documents/CopyrightRules1957.pdf",
+     "verbatim_text": "(c) in the case of a work made in the course of the author's employment under a contract of service or apprenticeship, to which clause (a) or clause (b) does not apply, the employer shall, in the absence of any agreement to the contrary, be the first owner of the copyright therein;",
+     "fetched": true
+    },
+    {
+     "citation": "Copyright Act 1957, s.18(1) (official Copyright Office text)",
+     "source_url": "https://copyright.gov.in/Documents/CopyrightRules1957.pdf",
+     "verbatim_text": "The owner of the copyright in an existing work or the prospective owner of the copyright in a future work may assign to any person the copyright either wholly or partially and either generally or subject to limitations and either for the whole term of the copyright or any part thereof: Provided that in the case of the assignment of copyright in any future work, the assignment shall take effect only when the work comes into existence.",
+     "fetched": true
+    },
+    {
+     "citation": "Copyright Act 1957, s.19(1), (4)-(6) (official Copyright Office text)",
+     "source_url": "https://copyright.gov.in/Documents/CopyrightRules1957.pdf",
+     "verbatim_text": "No assignment of the copyright in any work shall be valid unless it is in writing signed by the assignor or by his duly authorised agent. ... (4) Where the assignee does not exercise the rights assigned to him under any of the other sub-sections of this section within a period of one year from the date of assignment, the assignment in respect of such rights shall be deemed to have lapsed after the expiry of the said period unless otherwise specified in the assignment. (5) If the period of assignment is not stated, it shall be deemed to be five years from the date of assignment. (6) If the territorial extent of assignment of the rights is not specified, it shall be presumed to extend within India.",
+     "fetched": true
+    },
+    {
+     "citation": "Patents Act 1970, s.68 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1027357/",
+     "verbatim_text": "An assignment of a patent or of a share in a patent, a mortgage, licence or the creation of any other interest in a patent shall not be valid unless the same were in writing and the agreement between the parties concerned is reduced to the form of a document embodying all the terms and conditions governing their rights and obligations and duly executed.",
+     "fetched": true
+    }
+   ],
+   "notes": "Copyright s.17(c), s.18, s.19 text fetched from official Copyright Office PDF and matches the basis. Patents Act has no employer-ownership default; s.68 requires written, duly executed assignment (mirror only). Note s.19(4) one-year lapse for unexercised assigned rights. Human may add whether contractors fall outside 'contract of service'."
+  },
+  {
+   "qid": "R05",
+   "decision": "changed",
+   "corrected_basis": "Indian Contract Act s.74 applies only where a sum is named; it caps compensation at that sum and still requires loss (Kailash Nath 2015). If no amount is named, the employer must prove loss under s.73. A bond whose period cannot be made certain risks being void for uncertainty under s.29.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Indian Contract Act 1872, s.74 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1941714/",
+     "verbatim_text": "When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+     "fetched": true
+    },
+    {
+     "citation": "Kailash Nath Associates v DDA (2015) 4 SCC 136, para 43 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/70828540/",
+     "verbatim_text": "Since Section 74 awards reasonable compensation for damage or loss caused by a breach of contract, damage or loss caused is a sine qua non for the applicability of the Section. ... In both cases, the liquidated amount or penalty is the upper limit beyond which the Court cannot grant reasonable compensation.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.73 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/339747/",
+     "verbatim_text": "When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.29 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1818467/",
+     "verbatim_text": "Agreements, the meaning of which is not certain, or capable of being made certain, are void.",
+     "fetched": true
+    }
+   ],
+   "notes": "Factor 0.7 kept. Original basis implied s.74 governs a bond with no amount; corrected: without a named sum s.74 does not apply and s.73 governs. Kailash Nath para 43 fetched; statute text from mirror only. s.29 application to a missing bond period is a model inference; human to check case law."
+  },
+  {
+   "qid": "R07",
+   "decision": "changed",
+   "corrected_basis": "Without a clause, Code of Civil Procedure 1908 s.20 decides venue (defendant's residence/business/work or where the cause of action arises). Indian Contract Act s.28 permits choosing among competent forums and arbitration (Exception 1); the Arbitration and Conciliation Act 1996 governs any arbitration clause.",
+   "corrected_factor": null,
+   "source_checked": false,
+   "provisions": [
+    {
+     "citation": "Code of Civil Procedure 1908, s.20 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/86911060/",
+     "verbatim_text": "Subject to the limitations aforesaid, every suit shall be instituted in a Court within the local limits of whose jurisdiction- (a) the defendant, or each of the defendants where there are more than one, at the time of the commencement of the suit, actually and voluntarily resides, or carries on business, or personally works for gain; or ... (c) the cause of action, wholly or in part, arises.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.28 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1224074/",
+     "verbatim_text": "Every agreement,— (a) by which any party thereto is restricted absolutely from enforcing his rights under or in respect of any contract, by the usual legal proceedings in the ordinary tribunals, or which limits the time within which he may thus enforce his rights; or (b) which extinguishes the rights of any party thereto, or discharges any party thereto, from any liability,. under or in respect of any contract on the expiry of a specified period so as to restrict any party from enforcing his rights, is void to that extent. Exception 1.—Saving of contract to refer to arbitration dispute that may arise.— This section shall not render illegal a contract, by which two or more persons agree that any dispute which may arise between them in respect of any subject or class of subjects shall be referred to arbitration, and that only the amount awarded in such arbitration shall be recoverable in respect of the dispute so referred.",
+     "fetched": true
+    },
+    {
+     "citation": "Modi Entertainment Network v WSG Cricket Pte Ltd (2003) 4 SCC 341 (judgment text)",
+     "source_url": "https://indiankanoon.org/doc/1857811/",
+     "verbatim_text": "Thus, it is clear that the parties to a contract may agree to have their disputes resolved by a Foreign Court termed as a 'neutral court' or 'court of choice' creating exclusive or non-exclusive jurisdiction in it.",
+     "fetched": true
+    },
+    {
+     "citation": "Arbitration and Conciliation Act 1996 (general)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Effect and factor 1.0 confirmed; basis changed only to name CPC s.20 as the default rule. CPC and Contract Act text from Indian Kanoon mirror only, Arbitration Act not fetched, so source_checked is false. Statutory labour claims have their own forums regardless of any clause."
+  },
+  {
+   "qid": "R08",
+   "decision": "changed",
+   "corrected_basis": "The absence claim is wrong: statutes govern recovery. Specific Relief Act 1963 ss.7-8 (recovery of specific movable property; s.8(a) property held as agent or trustee); Indian Contract Act ss.148, 160 (bailee must return goods without demand when the purpose ends); Bharatiya Nyaya Sanhita 2023 s.316 criminal breach of trust (predecessor IPC ss.405-406). Code on Wages 2019 s.18(2)(c), (3) limits recovery by wage deduction to loss of goods expressly entrusted, capped at 50%.",
+   "corrected_factor": null,
+   "source_checked": false,
+   "provisions": [
+    {
+     "citation": "Specific Relief Act 1963, s.7 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/515526/",
+     "verbatim_text": "A person entitled to the possession of specific movable property may recover it in the manner provided by the Code of Civil Procedure, 1908.",
+     "fetched": true
+    },
+    {
+     "citation": "Specific Relief Act 1963, s.8 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1822068/",
+     "verbatim_text": "Any person having the possession or control of a particular article of movable property, of which he is not the owner, may be compelled specifically to deliver it to the person entitled to its immediate possession, in any of the following cases:— (a) when the thing claimed is held by the defendant as the agent or trustee of the plaintiff; (b) when compensation in money would not afford the plaintiff adequate relief for the loss of the thing claimed;",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.148 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1240329/",
+     "verbatim_text": "A 'bailment' is the delivery of goods by one person to another for some purpose, upon a contract that they shall, when the purpose is accomplished, be returned or otherwise disposed of according to the directions of the person delivering them.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.160 [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/1115580/",
+     "verbatim_text": "It is the duty of the bailee to return, or deliver according to the bailor's directions, the goods bailed, without demand, as soon as the time for which they were bailed has expired, or the purpose for which they were bailed has been accomplished.",
+     "fetched": true
+    },
+    {
+     "citation": "Bharatiya Nyaya Sanhita 2023, s.316 (criminal breach of trust; predecessor IPC ss.405-406) - only heading retrieved",
+     "source_url": "https://indiankanoon.org/doc/90373646/",
+     "verbatim_text": null,
+     "fetched": false
+    },
+    {
+     "citation": "Code on Wages 2019, s.18(1), (2)(c), (3) (predecessor Payment of Wages Act 1936 s.7) [Indian Kanoon mirror of statute; India Code (now indiacode.gov.in, JS-only) not fetchable - verify against India Code]",
+     "source_url": "https://indiankanoon.org/doc/13443723/",
+     "verbatim_text": "(1) Notwithstanding anything contained in any other law for the time being in force, there shall be no deductions from the wages of the employee, except those as are authorised under this Code. ... (2) ... (c) deductions for damage to or loss of goods expressly entrusted to the employee for custody; or for loss of money for which he is required to account, where such damage or loss is directly attributable to his neglect or default; ... (3) ... the total amount of deductions which may be made under sub-section (2) in any wage period from the wages of an employee shall not exceed fifty per cent. of such wages.",
+     "fetched": true
+    }
+   ],
+   "notes": "Factor 1.0 kept: the employer has default remedies without a clause, but an express clause still clarifies duty and timing. All statute text from Indian Kanoon mirror (India Code unreachable); BNS s.316 body not retrieved. Human to check whether an employer laptop/device is a 'bailment' under s.148 and the employee's wage-level coverage under the Code on Wages."
+  }
+ ]
+}

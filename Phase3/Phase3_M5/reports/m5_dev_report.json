@@ -1,0 +1,71 @@
+{
+ "WARNING": null,
+ "run_id": "20261121_134243",
+ "backend": "gemini",
+ "model": "gemini-3.7-flash",
+ "split": "custom",
+ "letters": [
+  "OL14",
+  "OL17"
+ ],
+ "questions": 4,
+ "k": 3,
+ "calls": 6,
+ "json_valid_rate": 1.0,
+ "evidence_items": 7,
+ "quote_verbatim_rate": 1.0,
+ "quote_exact_rate": 1.0,
+ "quote_in_other_unit": 0,
+ "quote_fuzzy": 0,
+ "quote_not_found": 0,
+ "values_extracted": 9,
+ "value_parse_rate": 1.0,
+ "value_in_quote_rate": 1.0,
+ "value_in_cited_unit_rate": 1.0,
+ "answers": 8,
+ "agreement_distribution": {
+  "0.67": 1,
+  "1.0": 7
+ },
+ "review_rate": 0.0,
+ "review_reasons": {},
+ "check_failures": {},
+ "single_run_matches_modal_rate": null,
+ "review_by_read_mode": {
+  "digital": {
+   "answers": 8,
+   "review": 0
+  }
+ },
+ "per_question": {
+  "E03": {
+   "answers": 2,
+   "review": 0,
+   "failures": {}
+  },
+  "E04": {
+   "answers": 2,
+   "review": 0,
+   "failures": {}
+  },
+  "E07": {
+   "answers": 2,
+   "review": 0,
+   "failures": {}
+  },
+  "E11": {
+   "answers": 2,
+   "review": 0,
+   "failures": {}
+  }
+ },
+ "tokens": {
+  "input": 51834,
+  "output": 3992,
+  "thinking": 40516
+ },
+ "latency_seconds_total": 643.5,
+ "cost_usd": null,
+ "cost_note": "set prices_per_million_tokens_usd in config/m5_config.json to get a cost figure",
+ "not_measured": "accuracy: there are no labels until milestone 6"
+}

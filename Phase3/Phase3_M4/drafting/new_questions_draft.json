@@ -1,0 +1,916 @@
+{
+ "about": "New questions for the nine clause types without a Phase 2 question, drafted by the drafting agent (Claude) from the milestone 3 clusters and the legal library. Hierarchy and checks are added by later steps.",
+ "drafted_by": "claude agent: drafter (assisted run, 2026-11-20)",
+ "questions": [
+  {
+   "id": "E11",
+   "title": "Probation with easier termination",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "probation_training_and_confirmation",
+   "instructions": "Does this letter put the employee on probation and let the employer end the employment during probation on shorter notice, without notice, or without giving a reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, there is probation and the employer can end it more easily than after confirmation",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "probation exists but the same notice and reasons apply as after confirmation",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter has no probation period",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [
+    {
+     "name": "probation_months",
+     "type": "duration",
+     "unit": "months",
+     "description": "length of the probation period"
+    },
+    {
+     "name": "notice_during_probation_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "notice the employer must give during probation, 0 if none"
+    }
+   ],
+   "risk_rule": "risky if option A. A probation above 6 months (the longest in the development letters is 180 days) is reported as a flag, not scored.",
+   "legal": {
+    "type": "none",
+    "basis": "No general statute fixes probation terms for most private-sector office employees; the contract and any applicable state Shops and Establishments Act govern, and probation terms are generally enforced as written.",
+    "effect": "The employer can usually rely on the clause as written.",
+    "factor": 1.0,
+    "citations": [
+     "L20"
+    ]
+   },
+   "keywords": [
+    "probation",
+    "probationary",
+    "confirmation of (your )?(service|employment)"
+   ],
+   "rules": {
+    "A": [
+     "probation.{0,250}(without (any )?(prior )?notice|shorter notice|at any time|without assigning)",
+     "during (the )?probation.{0,150}terminat"
+    ],
+    "B": [
+     "probation.{0,250}(same notice|notice period of|notice as per)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "During your probation of 6 months the Company may terminate your employment at any time without notice.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "This letter puts you on probation for {probation_months} months and lets the employer end your job with {notice_during_probation_days} days' notice or less during that time. Check what protection you get after confirmation.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "E12",
+   "title": "Continuance depends on the employer's opinion of training",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "probation_training_and_confirmation",
+   "instructions": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it depends on the employer's opinion or on a standard that is not stated",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "yes, but against stated objective criteria such as a minimum assessment score",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not make continuance or confirmation depend on training",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [
+    {
+     "name": "training_months",
+     "type": "duration",
+     "unit": "months",
+     "description": "length of the training period"
+    },
+    {
+     "name": "standard_stated",
+     "type": "boolean",
+     "description": "true if an objective standard is given"
+    }
+   ],
+   "risk_rule": "risky if option A.",
+   "legal": {
+    "type": "none",
+    "basis": "A contractual condition; no statute regulates training-linked confirmation for most private-sector office employees. Terms that are grossly one-sided can be challenged as against public policy (Indian Contract Act s.23, carried over from Phase 2).",
+    "effect": "Enforceable as written in most cases; an arbitrary decision can be challenged only on narrow grounds.",
+    "factor": 1.0,
+    "citations": [
+     "L12",
+     "L20"
+    ]
+   },
+   "keywords": [
+    "training",
+    "assess(ment)?",
+    "continuance",
+    "confirmation",
+    "performance"
+   ],
+   "rules": {
+    "A": [
+     "(continuance|confirmation).{0,200}(in its opinion|sole discretion|its discretion)",
+     "(depending|subject(ed)?) (on|to) your performance.{0,80}(opinion|discretion)"
+    ],
+    "B": [
+     "minimum (score|marks|percentage).{0,120}(assessment|training)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "Capgemini reserves the right to decide the continuance of your training and employment depending on your performance in its opinion.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "Your job after training depends on the employer's own view of your performance, and no standard is stated. Ask what score or result counts as passing.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "E13",
+   "title": "Transfer or relocation at the employer's discretion",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "relocation_and_transfer",
+   "instructions": "Can the employer transfer or relocate the employee to another location, department or group company at its own discretion, without the employee's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at the employer's discretion, to any location, without the employee's consent",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "only with the employee's consent, or only to named locations",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [
+    {
+     "name": "notice_before_transfer_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "notice given before a transfer, null if not stated"
+    }
+   ],
+   "risk_rule": "risky if option A.",
+   "legal": {
+    "type": "doctrine",
+    "basis": "Transfer clauses in service contracts are generally enforced as an incident of the job; no statute limits them for most private-sector office employees. The supporting case law has not been retrieved; a reviewer confirms authority and any state Act.",
+    "effect": "The employer can usually transfer the employee; refusing may count as breach.",
+    "factor": 1.0,
+    "citations": [
+     "L20"
+    ]
+   },
+   "keywords": [
+    "transfer(red)?",
+    "relocat",
+    "any (other )?(location|office|branch)",
+    "place of (work|posting)"
+   ],
+   "rules": {
+    "A": [
+     "(transfer|relocate|post).{0,120}(any (other )?(location|office|branch)|at its (sole )?discretion|without (your )?consent)"
+    ],
+    "B": [
+     "(with|subject to) (your )?(prior )?consent"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company may transfer you to any of its offices or group companies in India or abroad at its discretion.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The employer can move you to any location without your consent. Ask about relocation support and what happens if you decline.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "E14",
+   "title": "Ban on all other work during employment",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "outside_employment",
+   "instructions": "Does this letter bar the employee from any other paid work, business or public office during the employment, even work that does not compete with the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, all other work is barred, including work that does not compete",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "only work that conflicts with the employer's interests is barred, or other work is allowed with written permission",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address other work during employment",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [],
+   "risk_rule": "risky if option A.",
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.27 does not strike down a covenant that operates only during the employment (Niranjan Shankar Golikari v Century Spinning, SC 1967), so a ban during employment is generally enforceable.",
+    "effect": "The employee is bound for as long as the employment lasts.",
+    "factor": 1.0,
+    "citations": [
+     "L01",
+     "L02"
+    ]
+   },
+   "keywords": [
+    "other (employment|occupation|business)",
+    "alternative (employment|occupation)",
+    "moonlight",
+    "outside (employment|work)",
+    "part[- ]time"
+   ],
+   "rules": {
+    "A": [
+     "not (be )?(permitted|allowed|engage).{0,80}(any )?other (employment|business|occupation|office)"
+    ],
+    "B": [
+     "(without|except with) (the )?(prior )?(written )?(consent|permission|approval)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "You shall not undertake any other employment, business or honorary office during your service.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "You cannot take any other paid work or business while employed here, even unrelated work. Ask whether written permission is possible.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "E15",
+   "title": "Verification can end the job at any time",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "background_verification_and_documents",
+   "instructions": "Can the employer withdraw the offer or end the employment if background, reference, education or medical verification is unsatisfactory, including after the employee has joined and with no time limit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at any time, including after joining, with no time limit or stated standard",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "only before joining, or within a stated period after joining",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [
+    {
+     "name": "verification_period_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "period after joining within which verification must finish, null if none"
+    }
+   ],
+   "risk_rule": "risky if option A.",
+   "legal": {
+    "type": "none",
+    "basis": "A contractual condition; no statute regulates verification-linked termination for most private-sector office employees. Unreasonable open-ended terms can be challenged as against public policy (Indian Contract Act s.23, carried over).",
+    "effect": "The employer can usually rely on the clause as written.",
+    "factor": 1.0,
+    "citations": [
+     "L12",
+     "L20"
+    ]
+   },
+   "keywords": [
+    "background (check|verification|screening)",
+    "reference check",
+    "verification",
+    "medical (examination|fitness)"
+   ],
+   "rules": {
+    "A": [
+     "(verification|background check|reference check).{0,200}(at any time|after (you )?join|any stage)"
+    ],
+    "B": [
+     "(verification|background check).{0,120}(prior to|before) (you )?join"
+    ]
+   },
+   "examples": [
+    {
+     "text": "This appointment is subject to satisfactory verification, and the Company may terminate your employment at any stage if it is not.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "Your job can be ended at any time if a background check turns up a problem, even long after you join. Ask when verification will finish.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "E16",
+   "title": "Offer can be withdrawn before joining",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "conditions_precedent_and_offer_withdrawal",
+   "instructions": "Can the employer withdraw or cancel the offer before joining at its own discretion or on broad grounds (business needs, documents, marks), without any liability to the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at its discretion or on broad grounds, with no liability",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "only on stated objective conditions such as a minimum academic score or a clean verification",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address withdrawal of the offer",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [],
+   "risk_rule": "risky if option A.",
+   "legal": {
+    "type": "doctrine",
+    "basis": "An offer may be revoked before acceptance is communicated (Indian Contract Act s.5; not retrieved, a person confirms it). After acceptance and reliance, the employee may have a claim in damages, so the employer's freedom is narrower than the clause suggests.",
+    "effect": "Withdrawal is easy before acceptance and riskier for the employer after it.",
+    "factor": 0.8,
+    "citations": [
+     "L19"
+    ]
+   },
+   "keywords": [
+    "withdraw",
+    "cancel(l)?ed",
+    "revoke",
+    "right to (withdraw|cancel)",
+    "offer (stands|shall be) (void|withdrawn)"
+   ],
+   "rules": {
+    "A": [
+     "(right to|may) (withdraw|cancel|revoke).{0,150}(offer|appointment).{0,120}(any (time|reason)|discretion|without)"
+    ],
+    "B": [
+     "(provided|subject to|conditional (up)?on).{0,120}(marks|percentage|aggregate|verification)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company reserves the right to withdraw this offer at any time prior to your joining without assigning any reason.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The employer can cancel this offer before you join without giving a reason. Avoid resigning from another job until the offer is unconditional.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "E17",
+   "title": "Broad consent to use and share personal data",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "data_privacy_consent",
+   "instructions": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, broadly: any purpose, third parties or other countries, not limited to the employment",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "limited to employment purposes and stated recipients",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [],
+   "risk_rule": "risky if option A.",
+   "legal": {
+    "type": "statute",
+    "basis": "Digital Personal Data Protection Act 2023, ss.4, 5 and 7(i): processing needs consent with notice or a legitimate use, and processing for the purposes of employment is a legitimate use that is not a blanket licence. The main obligations start on 13 May 2027, so on 20 Nov 2026 the earlier regime still applies.",
+    "effect": "A blanket consent may give the employer less than it appears to once the Act is in force.",
+    "factor": 0.8,
+    "citations": [
+     "L10",
+     "L11"
+    ],
+    "predecessor_note": "Until the DPDP provisions start, the IT Act and the SPDI Rules 2011 are understood to apply; not retrieved here."
+   },
+   "keywords": [
+    "personal data",
+    "personal information",
+    "data privacy",
+    "consent.{0,40}(data|information)",
+    "process(ing)? of (your )?(personal )?data"
+   ],
+   "rules": {
+    "A": [
+     "(consent|agree).{0,120}(personal (data|information)).{0,200}(third part(y|ies)|affiliates|group compan|outside india|overseas|any purpose)"
+    ],
+    "B": [
+     "(solely|only|exclusively).{0,60}(employment|recruitment).{0,40}purposes?"
+    ]
+   },
+   "examples": [
+    {
+     "text": "You consent to the collection, use and transfer of your personal data to group companies and third parties in any country for business purposes.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "You are agreeing to broad use and sharing of your personal data. Ask which purposes and which recipients are covered.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "E18",
+   "title": "Policy breach can end the job without notice",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "code_of_conduct",
+   "instructions": "Does this letter say that breaching a code of conduct or a company policy can lead to termination without notice, or without an inquiry?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, termination without notice or without an inquiry",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "termination only after notice, an inquiry or a stated procedure",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address breach of conduct or policy",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [],
+   "risk_rule": "risky if option A.",
+   "legal": {
+    "type": "doctrine",
+    "basis": "Summary dismissal for misconduct is a matter of contract and, for some employees, the labour codes or a state Act. Whether the Industrial Relations Code applies depends on whether the employee is a worker, which is not established here; a reviewer confirms.",
+    "effect": "The employer can usually rely on the clause for serious misconduct; other breaches are open to challenge.",
+    "factor": 0.8,
+    "citations": [
+     "L08",
+     "L20"
+    ]
+   },
+   "keywords": [
+    "code of conduct",
+    "misconduct",
+    "violation of (any )?(policy|policies)",
+    "breach of (any )?(policy|policies|code)",
+    "summar(y|ily) (dismiss|terminat)"
+   ],
+   "rules": {
+    "A": [
+     "(breach|violation|misconduct).{0,200}(terminat|dismiss).{0,120}(without (any )?(prior )?(notice|inquiry|enquiry|compensation))"
+    ],
+    "B": [
+     "(after|following).{0,60}(inquiry|enquiry|notice|opportunity)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "Any violation of the Code of Conduct may result in immediate termination of your services without notice.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "A breach of company policy can end your job without notice. Ask for the code of conduct before you accept.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "E19",
+   "title": "Offer lapses if not accepted or joined by a date",
+   "party": "employee",
+   "doc_type": "offer_letter",
+   "clause_type": "acceptance_and_joining_deadline",
+   "instructions": "Does this letter say the offer lapses or is cancelled automatically if the employee does not accept, register or join by a stated date?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the offer lapses automatically if the date is missed",
+     "risky": true
+    },
+    {
+     "key": "B",
+     "text": "a date is stated but the employer must give notice or may extend it",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter states no such date",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "present_variant",
+   "extract": [
+    {
+     "name": "deadline_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "days allowed, counted from the letter"
+    }
+   ],
+   "risk_rule": "risky if option A. A deadline under 7 days is reported as a flag, not scored.",
+   "legal": {
+    "type": "none",
+    "basis": "A contractual term. An offer ordinarily lapses on its stated conditions; no statute regulates the length of the acceptance window.",
+    "effect": "Missing the date ends the offer.",
+    "factor": 1.0,
+    "citations": [
+     "L20"
+    ]
+   },
+   "keywords": [
+    "within .{0,20}days",
+    "stands (cancelled|withdrawn)",
+    "automatically",
+    "register your credentials",
+    "last date",
+    "accept this offer"
+   ],
+   "rules": {
+    "A": [
+     "(within|before|on or before).{0,60}(days|date).{0,200}(stands (automatically )?(cancel|withdraw)|lapse|void)"
+    ],
+    "B": [
+     "(may|will).{0,40}(extend|grant).{0,40}(time|period)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "If you do not register your credentials within seven days of this letter, the offer automatically stands cancelled.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "You must act by {deadline_days} days from this letter or the offer is cancelled. Note the date now.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "R09",
+   "title": "Employer has no right to transfer the employee",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "relocation_and_transfer",
+   "instructions": "Does this letter give the employer the right to transfer or relocate the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may transfer or relocate the employee",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "extract": [],
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "legal": {
+    "type": "doctrine",
+    "basis": "Transfer is generally treated as an incident of service only when the contract allows it or the post is transferable; without an express clause the employer may have to rely on implied terms. Authority not retrieved; a reviewer confirms.",
+    "effect": "Without a clause, transferring the employee may need the employee's agreement.",
+    "factor": 1.0,
+    "citations": [
+     "L20"
+    ]
+   },
+   "keywords": [
+    "transfer(red)?",
+    "relocat",
+    "any (other )?(location|office|branch)"
+   ],
+   "rules": {
+    "A": [
+     "(may|right to|shall be liable to).{0,60}(transfer|relocate)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "The Company may transfer you to any of its offices.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The contract does not say the employee can be transferred. Add a transfer clause if the role may move between sites.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "R10",
+   "title": "Employer has no restriction on other work",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "outside_employment",
+   "instructions": "Does this letter restrict the employee from other employment or business during the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, other work is restricted or needs permission",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address other work",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "extract": [],
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "legal": {
+    "type": "statute",
+    "basis": "Indian Contract Act 1872, s.27 does not strike down a covenant operating only during the employment (Golikari, SC 1967), so an express clause is enforceable and worth having.",
+    "effect": "Without a clause the employer relies on weaker implied duties of fidelity.",
+    "factor": 1.0,
+    "citations": [
+     "L01",
+     "L02"
+    ]
+   },
+   "keywords": [
+    "other (employment|occupation|business)",
+    "alternative (employment|occupation)",
+    "moonlight"
+   ],
+   "rules": {
+    "A": [
+     "not (be )?(permitted|allowed|engage).{0,80}other (employment|business|occupation)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "You shall not take up any other employment during your service.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The contract does not stop the employee taking other work. Add a clause on outside employment.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "R11",
+   "title": "Employer has no verification or withdrawal conditions",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "background_verification_and_documents",
+   "instructions": "Does this letter make the offer or the employment conditional on verification of documents, background or references?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it is conditional on verification",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "extract": [],
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "legal": {
+    "type": "none",
+    "basis": "A contractual protection; without an express condition the employer has no clear right to withdraw or terminate on a failed check.",
+    "effect": "Without the clause, ending the job after a failed check may be disputed.",
+    "factor": 1.0,
+    "citations": [
+     "L20"
+    ]
+   },
+   "keywords": [
+    "verification",
+    "background (check|screening)",
+    "reference check"
+   ],
+   "rules": {
+    "A": [
+     "subject to.{0,60}(verification|background|reference)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "This offer is subject to satisfactory verification of your documents and references.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The contract has no verification condition. Add one so the employer can act if a check fails.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  },
+  {
+   "id": "R12",
+   "title": "Employer has no personal data clause",
+   "party": "employer",
+   "doc_type": "offer_letter",
+   "clause_type": "data_privacy_consent",
+   "instructions": "Does this letter say how the employee's personal data may be used, or give the employee notice of it or ask for consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it explains or asks consent for the use of personal data",
+     "risky": false
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data",
+     "risky": false
+    }
+   ],
+   "none_key": "N",
+   "risk_mode": "absent",
+   "extract": [],
+   "risk_rule": "risky if the answer is N (no clause protects the employer).",
+   "legal": {
+    "type": "statute",
+    "basis": "Digital Personal Data Protection Act 2023, ss.4, 5 and 7(i): notice and a lawful basis are needed. The main obligations and penalties start on 13 May 2027, so an employer drafting letters now needs a notice or clause ready for that date.",
+    "effect": "After the main provisions start, processing without notice or a lawful basis exposes the employer to penalties.",
+    "factor": 1.0,
+    "citations": [
+     "L10",
+     "L11"
+    ]
+   },
+   "keywords": [
+    "personal data",
+    "personal information",
+    "data privacy"
+   ],
+   "rules": {
+    "A": [
+     "(personal (data|information)).{0,200}(process|use|collect|consent)"
+    ]
+   },
+   "examples": [
+    {
+     "text": "Your personal data will be processed in accordance with the Company's Data Privacy Policy.",
+     "option": "A",
+     "source": "synthetic"
+    },
+    {
+     "text": "The Employee shall be paid salary on the last working day of each month.",
+     "option": "N",
+     "source": "synthetic"
+    }
+   ],
+   "intimation": "The contract has no personal data clause. Add a notice or clause before the data protection rules start in May 2027.",
+   "core": false,
+   "cuad_categories": [],
+   "origin": "phase3_new"
+  }
+ ]
+}

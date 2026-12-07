@@ -1,0 +1,298 @@
+{
+ "decided": "2026-11-19",
+ "rule": "split by template, never by letter: every letter of a template goes to the same set. Test holds half the templates (6 of 12). Among all such splits, only those where every clause type found in 2 to 11 templates (keyword screen) appears in both sets, and test holds 12 to 19 letters, were kept; one was drawn at random with the seed.",
+ "seed": 2026,
+ "valid_splits_considered": 230,
+ "unit_of_analysis": "template (12 in the running example); intervals resample templates, not letters",
+ "sets": {
+  "development": {
+   "templates": [
+    {
+     "template_id": "T04",
+     "employer": "TCS",
+     "letters": [
+      "OL14",
+      "OL15",
+      "OL23",
+      "OL34"
+     ]
+    },
+    {
+     "template_id": "T06",
+     "employer": "Amdocs",
+     "letters": [
+      "OL17"
+     ]
+    },
+    {
+     "template_id": "T07",
+     "employer": "Capgemini",
+     "letters": [
+      "OL18",
+      "OL22"
+     ]
+    },
+    {
+     "template_id": "T10",
+     "employer": "LTI",
+     "letters": [
+      "OL27"
+     ]
+    },
+    {
+     "template_id": "T11",
+     "employer": "DXC Technology",
+     "letters": [
+      "OL36"
+     ]
+    },
+    {
+     "template_id": "T15",
+     "employer": "Intel",
+     "letters": [
+      "OL49"
+     ]
+    }
+   ],
+   "n_templates": 6,
+   "n_letters": 10
+  },
+  "test": {
+   "templates": [
+    {
+     "template_id": "T01",
+     "employer": "Zifo",
+     "letters": [
+      "OL01"
+     ]
+    },
+    {
+     "template_id": "T03",
+     "employer": "Wipro",
+     "letters": [
+      "OL03",
+      "OL04",
+      "OL05",
+      "OL07",
+      "OL08",
+      "OL10",
+      "OL11",
+      "OL12",
+      "OL13"
+     ]
+    },
+    {
+     "template_id": "T05",
+     "employer": "NRI Fintech",
+     "letters": [
+      "OL16"
+     ]
+    },
+    {
+     "template_id": "T08",
+     "employer": "CBNITS",
+     "letters": [
+      "OL21"
+     ]
+    },
+    {
+     "template_id": "T09",
+     "employer": "Cognizant",
+     "letters": [
+      "OL24",
+      "OL26",
+      "OL30",
+      "OL31"
+     ]
+    },
+    {
+     "template_id": "T12",
+     "employer": "Sopra Steria",
+     "letters": [
+      "OL38"
+     ]
+    }
+   ],
+   "n_templates": 6,
+   "n_letters": 17
+  }
+ },
+ "clause_coverage": {
+  "confidentiality": {
+   "development": [
+    "T04",
+    "T06",
+    "T11"
+   ],
+   "test": [
+    "T01",
+    "T03",
+    "T08"
+   ]
+  },
+  "probation": {
+   "development": [
+    "T06",
+    "T07",
+    "T11"
+   ],
+   "test": [
+    "T01",
+    "T03",
+    "T08",
+    "T09"
+   ]
+  },
+  "background_check": {
+   "development": [
+    "T04",
+    "T06",
+    "T10",
+    "T11",
+    "T15"
+   ],
+   "test": [
+    "T01",
+    "T03",
+    "T05",
+    "T08",
+    "T09",
+    "T12"
+   ]
+  },
+  "notice_period": {
+   "development": [
+    "T04",
+    "T06",
+    "T11",
+    "T15"
+   ],
+   "test": [
+    "T03",
+    "T08",
+    "T12"
+   ]
+  },
+  "relocation_transfer": {
+   "development": [
+    "T04",
+    "T06",
+    "T07",
+    "T11",
+    "T15"
+   ],
+   "test": [
+    "T03",
+    "T08",
+    "T12"
+   ]
+  },
+  "bond_service": {
+   "development": [
+    "T04",
+    "T10"
+   ],
+   "test": [
+    "T01",
+    "T03",
+    "T12"
+   ]
+  },
+  "non_compete": {
+   "development": [
+    "T06"
+   ],
+   "test": [
+    "T03"
+   ]
+  },
+  "non_solicit": {
+   "development": [
+    "T06"
+   ],
+   "test": [
+    "T03",
+    "T08"
+   ]
+  },
+  "recovery_clawback": {
+   "development": [
+    "T06"
+   ],
+   "test": [
+    "T03"
+   ]
+  },
+  "ip_ownership": {
+   "development": [
+    "T04",
+    "T06",
+    "T11",
+    "T15"
+   ],
+   "test": [
+    "T03"
+   ]
+  },
+  "moonlighting_outside_work": {
+   "development": [
+    "T04",
+    "T06",
+    "T11"
+   ],
+   "test": [
+    "T08"
+   ]
+  },
+  "termination": {
+   "development": [
+    "T04",
+    "T06",
+    "T10",
+    "T11",
+    "T15"
+   ],
+   "test": [
+    "T03",
+    "T08",
+    "T12"
+   ]
+  }
+ },
+ "excluded_letters": [
+  "OL02",
+  "OL06",
+  "OL09",
+  "OL19",
+  "OL20",
+  "OL25",
+  "OL28",
+  "OL29",
+  "OL32",
+  "OL33",
+  "OL35",
+  "OL37",
+  "OL39",
+  "OL40",
+  "OL41",
+  "OL42",
+  "OL43",
+  "OL44",
+  "OL45",
+  "OL46",
+  "OL47",
+  "OL48",
+  "OL50",
+  "OL51"
+ ],
+ "updated": "2026-11-19: four first-page-only letters dropped (OL28, OL29, OL33, OL37); no template lost, so the template assignment is unchanged",
+ "dropped_letters": {
+  "ids": [
+   "OL28",
+   "OL29",
+   "OL33",
+   "OL37"
+  ],
+  "reason": "only the first page of each letter is in the source file"
+ }
+}

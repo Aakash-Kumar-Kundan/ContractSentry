@@ -1,0 +1,99 @@
+[U001] Date: August 21, 2019 Ref: [REF] Name: [CANDIDATE]
+[U002] [COLLEGE] Dear [CANDIDATE], Welcome to LTI (hereinafter referred as the "Company"). Congratulations on successfully completing our initial selection process and being selected as Graduate Engineer Trainee.
+== OFFER OF EMPLOYMENT ==
+[U003] During the initial training period of 12 months, your CTC including all benefits will be Rs.3,50,000/- as per the details mentioned in ͚ Annexure-1͛͘
+[U004] You will also be issued a detailed ͚ Letter of Appointment͛ at the time of your joining LTI subject to you meeting the eligibility criteria as mentioned in ͚ Annexure-2͛͘
+[U005] The date of commencement of training and venue for reporting will be intimated to you in advance.
+[U006] Upon joining and during the training period, you will be continuously appraised and your confirmation is subjected to your performance during this period.
+[U007] As a part of your transition from campus to corporate world, you may be engaged in various learning and development programs prior to your joining LTI. You are therefore requested to complete the LTI training which will be communicated to you separately. LTI has made significant investments into these learning and development programs for your professional development and therefore would urge you to actively participate in the trainings and complete them with at least the minimum score required. The evaluations of your performance in these trainings will be used to allocate you on various projects and the results would also impact your date of joining. If you do not get the minimum score required, you will be asked to reappear for the training assessments prior to your date of joining.
+== Increments and Promotions ==
+[U008] Your performance and contribution to LTI will be an important consideration for your salary increments, promotions and your career progressions which is subject to Company͛ s policy and guidelines in force.
+== Overseas Deputation/International Assignment ==
+[U009] It would be to your advantage to possess a valid passport and driving license. In case you do not already have one, you are required to apply for the same at your own expense.
+[U010] Based on the business requirements and your performance, you may be given an International Assignment subjected to the guidelines defined by the Company.
+== Documents ==
+[U011] Your offer is subject to you submitting all the mandatory documents at the time of joining, the details of which will be intimated to you prior to your joining LTI. You may also need to submit other such documents as Company deems fit from time to time.
+== Background Verification ==
+[U012] As a part of background verification, we need your acknowledgement and authorization to undertake necessary background verification through internal or external agencies. These are including but not limited to your current / previous employment history (if applicable), educational / professional credentials/medical background and other background checks. If any discrepancy is discovered after you have joined the Company or during background verification, you are liable to be terminated, apart from other legal action being initiated against you.
+== Service Agreement ==
+[U013] You will be required to execute a service agreement at the time of joining to serve LTI for a minimum period of 2 years, failing which, you (and your surety) jointly or severally will be liable to pay LTI an amount of Rs.2,00,000.
+== Letter Acceptance ==
+[U014] If the above stated terms and conditions are acceptable to you, kindly upload an acknowledged scanned soft copy of this ͚ Offer of Employment͛ on the CampBuzz Portal
+[U015] (https:\\campbuzz.lntinfotech.com) and register your credentials therein within seven(7) days from the date of this letter. If you do not register your credentials within the above period, the aforesaid offer automatically stands cancelled.
+[U016] Post registration on the CampBuzz portal, if you do not join on the date intimated to you, the aforesaid offer will be cancelled at the discretion of LTI.
+[U017] Your employment will be governed by the rules, regulations and policies of the Company in effect.
+[U018] The terms and conditions mentioned above are subject to changes at any time at sole discretion of the Company and as per business demands without prior notice.
+[U019] According to the standard practice of our Company, you will treat the above terms of this letter as strictly confidential.
+[U020] We welcome you to the LTI family and look forward to a long and fruitful association with you.
+[U021] Yours faithfully, For Larsen & Toubro Infotech Ltd.
+[U022] _________________ [PERSON] Sr. Manager 2Campus
+== Recruitment ==
+[U023] I have read the letter and accept the same.
+[U024] ______________________ Signature and Date
+== ANNEXURE-1 ==
+[U025] Name : [CANDIDATE] Date : August 21, 2019
+[U026] Salary Grade : GET(I) Components Rs. p.a.
+[U027] Rs. p.m.
+[U028] Basic 15,000 Bouquet of Benefits 11,300 A. Base Salary (PA)
+[U029] 315,602 26,300 Annual Incentive C. Total Target Cash (A+B)
+== B. Total Variable (PA) ==
+[U030] 315,602 Provident Fund (PF) 21,600 1,800
+[U031] Gratuity 8,664 Mediclaim Premium 4,140 D. Retirals & Other Benefits
+[U032] 34,398 Cost to Company (CTC) C+D 350,000
+== Medical Insurance Premium ==
+[U033] The Group Mediclaim Policy of Company covers Employee, Spouse & upto 2 dependent children (below 25 yrs of age) for maximum amount of Rs. 3,00,000/- p.a.
+[U034] Employees will not be eligible for any other assistance towards domiciliary treatment other than the medical allowances.
+== Notes ==
+[U035] 1.Basic will be reckoned for PF, Gratuity (If applicable) and Leave Encashment as per rules.
+[U036] 2.H.R.A. will be deducted for accommodation (if any) provided by the Company.
+[U037] 3.You are covered under the ESIC Act and there will be statutory deductions as per the ESI Policy.
+[U038] 4.The Company can set off or make appropriate adjustment from Adhoc Allowance towards bonus payable, if any, subsequent to the amendments of payment of Bonus Act.
+[U039] 5.The PF amount shown is the Employer's contribution. An equal amount will be deducted as Employee's contribution
+[U040] 6.The eligibility for payment of Gratuity is a minimum of five years of service in the Company.
+[U041] 7.Any or all of the above allowances may be altered / withdrawn at the sole discretion of the management and the payment of allowances will be governed by the rules and regulations of the Company as may be applicable from time to time. For all salary components refer to the respective policy documents.
+[U042] - Following are the components applicable to you under Bouquet of Benefits (BOB).
+[U043] Components Limits Remarks House Rent Allowance (PM)
+[U044] 10% - 50% of basic Mandatory Medical Allowance (PM)
+[U045] Rs. 1,250/- Conveyance Allowance (PM) Rs. 1,600/-
+[U046] Meal Allowance (PM) Rs. 1,100/- OR Rs. 2,200/-
+[U047] *Balance amount under BoB will be paid as Adhoc Allowance per month and will be fully taxable.
+[U048] -You are required to declare your options under BoB in the SSC Portal.The guidelines relating to BoB are available under HR Policies.
+[U049] - Income Tax will be deducted at source wherever applicable as per Income Tax Rules.
+[U050] - Any or all of the above allowances may be altered / withdrawn at the sole discretion of the management and the payment of allowances will be governed by the rules and regulations of the Company as may be applicable from time to time.
+== Self Declaration ==
+[U051] I hereby declare that I meet ALL the eligibility criteria exactly as stated above.
+[U052] I am aware that I may be subjected to immediate action by the company at any time during or after the Interview/Selection/Joining if found hiding any information/producing incorrect information or not meeting all the criteria mentioned above.
+[U053] I am flexible to work at any LTI Development Center/ Customer Site/ Partner premise as per business requirement.
+[U054] I am flexible to work in any technology/domain/workshift assigned to me based on the business requirement.
+[U055] I confirm that I have NOT appeared for any LTI interview process anywhere in the past 6 months.
+[U056] (If found so, LTI may take immediate action and cancel the candidature at ANY stage) Signature: ________________________________________________________________________ Name: ________________________________________________________________________ Mobile No: ________________________________________________________________________ College Name : ________________________________________________________________________ Today's Date: _________________________________
+== ANNEXURE-2 ==
+[U057] Eligibility Criteria for Engineering & MCA Candidates- 2020 Batch
+[U058] Qualification B.E./B.Tech.
+[U059] MCA All Branches Computer Application Age Criteria: As on 1st July of
+== Branches ==
+[U060] Passing year (2020) Less than 24 years Less than 26 years
+== Academic Gap ==
+[U061] Academic gap allowed only after the completion of the entire course i.e after SSC/after HSC or Diploma/after Graduation.
+[U062] No Year drop allowed.
+== 3 years ==
+[U063] SSC, HSC , Diploma (if applicable) 60% & Above OR Equivalent CGPA
+== NOTE ==
+[U064] ͻSSC /HSC should have cleared in FIRST ATTEMPT only.
+[U065] ͻRe-exam (Supplementary or Improvement exams) given soon after the Main exam will NOT be considered.
+[U066] ͻFor Diploma Holders, final semester should have cleared in FIRST ATTEMPT only.
+[U067] ͻFor candidates pursuing HSC and Diploma(both),marks scored in the Diploma course will be taken into consideration.
+[U068] Graduation,Post-Graduation Aggregate of all semesters AND all appeared subjects(irrespective of the University rule) Provisional/Passing Certificate(of all courses) must state First class
+== Aggregate of 60% & Above OR Equivalent CGPA ==
+[U069] Re-attempts/ATKTs Graduation) ͻNo active/live backlogs allowed at the time of the interview process.
+== (Diploma, Graduation,Post ==
+[U070] ͻBacklogs includes Reattempts/ATKTs/Arrears in all appeared subjects irrespective of the exemption rules implemented by the College/University.
+[U071] ͻThis also includes Internal,External, Oral/Verbal/Practical Re-attempt/ATKTs/Backlogs/Arrears and re-attempts due to Absenteeism.
+[U072] ͻRe-exam(Supplementary or Additional exams) given soon after the main exam is also considered as Re-attempt/ATKT/Backlog/Arrear.
+[U073] ͻNo Re-attempts/ATKTs/Backlogs/Arrears allowed in the final semester of any course.
+[U074] ͻAny pending Re-attempts/ATKTs/Backlogs/Arrears in the current course (obtained after the interview process) must be attempted and cleard with the final semester examinations Nature of Course:
+[U075] All Full Time courses Only Resident [COLLEGE]/Institution MUST be:
+== Citizenship ==
+[U076] UGC / AICTE Approved ONLY Not been involved in any court proceedings and/or convicted for any offence
+== Pre-Employment Verification ==
+[U077] Pre-Employment Medical Submitting a Medical Certificate of Fitness(in the format prescribed by LTI) at time of joining, which needs to be verified by a registered medical practitioner having a minimum qualification of MBBS

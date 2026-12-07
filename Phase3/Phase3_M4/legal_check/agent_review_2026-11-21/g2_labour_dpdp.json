@@ -1,0 +1,296 @@
+{
+ "reviewer": "Claude Opus 5.5 agent",
+ "human": false,
+ "date": "2026-11-21",
+ "group": "g2_labour_dpdp",
+ "rows": [
+  {
+   "qid": "E04",
+   "decision": "changed",
+   "corrected_basis": "Contract governs notice; asymmetry alone is not void (Contract Act s.23 public-policy challenge is weak). IR Code 2020 (in force 21 Nov 2025, S.O. 5320(E); successor to ID Act 1947 and Standing Orders Act 1946): s.2(zr) 'worker' expressly includes technical work and excludes only mainly managerial/administrative staff and supervisors above Rs 18,000/month, so non-supervisory graduate engineers may be workers. For them, s.70 (one month's notice or pay plus 15 days' average pay per year after one year's service) may apply, but s.2(zh)(iii) excludes termination under a contractual stipulation. Standing orders (s.28, 300+ workers, First Schedule item 8) and state Shops and Establishments Acts may also set termination notice.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Industrial Relations Code 2020, s.2(zr) ('worker')",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "\"worker\" means any person (except an apprentice as defined under clause (aa) of section 2 of the Apprentices Act, 1961) employed in any industry to do any manual, unskilled, skilled, technical, operational, clerical or supervisory work for hire or reward [...] but does not include any such person-- [...] (iii) who is employed mainly in a managerial or administrative capacity; or (iv) who is employed in a supervisory capacity drawing wages exceeding eighteen thousand rupees per month or an amount as may be notified by the Central Government from time to time",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020, s.2(zh)(iii) ('retrenchment')",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "\"retrenchment\" means the termination by the employer of the service of a worker for any reason whatsoever, otherwise than as a punishment inflicted by way of disciplinary action, but does not include-- [...] (iii) termination of the service of the worker as a result of the non-renewal of the contract of employment between the employer and the worker concerned on its expiry or of such contract being terminated under a stipulation in that behalf contained therein",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020, s.70(a)-(b) (predecessor: Industrial Disputes Act 1947 s.25F)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "No worker employed in any industry who has been in continuous service for not less than one year under an employer shall be retrenched by that employer until-- (a) the worker has been given one month's notice in writing indicating the reasons for retrenchment and the period of notice has expired, or the worker has been paid in lieu of such notice, wages for the period of the notice; (b) the worker has been paid, at the time of retrenchment, compensation which shall be equivalent to fifteen days' average pay, or average pay of such days as may be notified by the appropriate Government, for every completed year of continuous service or any part thereof in excess of six months;",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020, s.28(1) and First Schedule item 8 (standing orders; predecessor: Industrial Employment (Standing Orders) Act 1946)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "s.28(1): The provisions of this Chapter shall apply to every industrial establishment wherein three hundred or more than three hundred workers, are employed, or were employed on any day of the preceding twelve months. | First Schedule item 8: Termination of employment, and the notice thereof to be given by employer and workers.",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020, s.104(1) (repeal)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "In the notification issued under sub-section (3) of section 1 for the commencement of any provision of this Code, the Central Government may specify that the provisions of-- (a) the Trade Unions Act, 1926; (b) the Industrial Employment (Standing Orders) Act, 1946; and (c) the Industrial Disputes Act, 1947, shall stand repealed with effect from the date appointed in the notification in this behalf",
+     "fetched": true
+    },
+    {
+     "citation": "S.O. 5320(E), 21 Nov 2025 (IR Code commencement)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2025/267883.pdf",
+     "verbatim_text": "the Central Government hereby appoints the 21st day of November, 2025 as the date on which the provisions of the said Code, shall come into force.",
+     "fetched": true
+    },
+    {
+     "citation": "Indian Contract Act 1872, s.23",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    },
+    {
+     "citation": "State Shops and Establishments Acts (e.g. Karnataka, Maharashtra, Telangana, Tamil Nadu, West Bengal)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Factor 1.0 kept but uncertain: s.2(zh)(iii) copies ID Act s.2(oo)(bb), which courts read narrowly when used to evade retrenchment rules; a human must check that case law. If s.70 applies to a 1-year+ worker, ~0.8-0.9 is fairer. L08's 'most IT staff outside worker' is not supported by s.2(zr) text. S.O. 5320(E) only appoints the date; s.104(1) repeal needs a notification specifying it, which I did not locate. Contract Act s.23 and state S&E Acts not fetched."
+  },
+  {
+   "qid": "E07",
+   "decision": "changed",
+   "corrected_basis": "Code on Wages 2019, Chapter III (in force 21 Nov 2025 under S.O. 5322(E); s.69 repeals the Payment of Wages Act 1936). Chapter III protects every 'employee' (s.2(k), which includes managerial, administrative and technical staff, with no wage ceiling); only Government establishments are excluded (s.25). s.17(1) and (2): monthly wages by the 7th of the next month, and final wages within two working days of resignation or removal. s.18(1): no deductions except those the Code authorises; payments by the employee to the employer count as deductions (Expl. (a)). s.18(2)(a)-(o) is the exhaustive list; s.18(3) caps the total at 50%; s.19(4) caps fines at 3%. Bonus outside the terms of employment, and other s.2(y) exclusions, are not 'wages'.",
+   "corrected_factor": 0.6,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Code on Wages 2019, s.2(k) ('employee')",
+     "source_url": "https://egazette.gov.in/WriteReadData/2019/210356.pdf",
+     "verbatim_text": "\"employee\" means, any person (other than an apprentice engaged under the Apprentices Act, 1961), employed on wages by an establishment to do any skilled, semi-skilled or unskilled, manual, operational, supervisory, managerial, administrative, technical or clerical work for hire or reward",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.2(y)(a) ('wages' exclusion for bonus)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2019/210356.pdf",
+     "verbatim_text": "but does not include-- (a) any bonus payable under any law for the time being in force, which does not form part of the remuneration payable under the terms of employment;",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.17(1)(iv) and s.17(2) (predecessor: Payment of Wages Act 1936 s.5)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2019/210356.pdf",
+     "verbatim_text": "(iv) monthly basis, before the expiry of the seventh day of the succeeding month. | (2) Where an employee has been-- (i) removed or dismissed from service; or (ii) retrenched or has resigned from service, or became unemployed due to closure of the establishment, the wages payable to him shall be paid within two working days of his removal, dismissal, retrenchment or, as the case may be, his resignation.",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.18(1), Explanation (a), s.18(2) and s.18(3) (predecessor: Payment of Wages Act 1936 s.7)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2019/210356.pdf",
+     "verbatim_text": "18. (1) Notwithstanding anything contained in any other law for the time being in force, there shall be no deductions from the wages of the employee, except those as are authorised under this Code. [...] (a) any payment made by an employee to the employer or his agent shall be deemed to be a deduction from his wages; [...] (2) Deductions from the wages of an employee shall be made in accordance with the provisions of this Code, and may be made only for the following purposes [clauses (a) to (o)] [...] (3) [...] the total amount of deductions which may be made under sub-section (2) in any wage period from the wages of an employee shall not exceed fifty per cent. of such wages.",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.19(4) (fines cap)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2019/210356.pdf",
+     "verbatim_text": "The total amount of fine which may be imposed in any one wage-period on any employee shall not exceed an amount equal to three per cent. of the wages payable to him in respect of that wage-period.",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.69(1) (repeal)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2019/210356.pdf",
+     "verbatim_text": "The Payment of Wages Act, 1936, the Minimum Wages Act, 1948, the Payment of Bonus Act, 1965 and the Equal Remuneration Act, 1976 are hereby repealed.",
+     "fetched": true
+    },
+    {
+     "citation": "S.O. 5322(E), 21 Nov 2025 (Code on Wages commencement)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2025/267885.pdf",
+     "verbatim_text": "the Central Government hereby appoints the 21st day of November, 2025 as the date on which the following provisions of the said Code, shall come into force, namely: - [...] 1. sections 1 to 41; [...] 6. section 69, except the provisions of the Code mentioned at serial number 3 of S.O. 4604 (E), dated the 18th December, 2020.",
+     "fetched": true
+    }
+   ],
+   "notes": "Provision numbers: the deduction list is s.18(2)(a)-(o), not just ss.19-24; the 50% cap is s.18(3), now confirmed from the gazette. The Payment of Wages Act ceiling excluded most IT staff; the Code does not, so forfeiting earned salary is largely unenforceable. Factor lowered to 0.6, not further, because variable bonus, PF contributions and other s.2(y) exclusions are not 'wages'. Notice-pay recovery remains contestable. A human should check state time limits under s.17(3)."
+  },
+  {
+   "qid": "E17",
+   "decision": "changed",
+   "corrected_basis": "On 2026-11-20 the regime in force is IT Act s.43A with the SPDI Rules 2011. DPDP s.44(2) (omission of s.43A) is deferred by G.S.R. 843(E). The SPDI Rules require consent only for sensitive personal data, so a broad consent is largely effective today. From 13 May 2027 (G.S.R. 843(E)(c); DPDP Rules r.1(4)), DPDP s.6(1) limits consent to data necessary for a specified purpose, and s.6(2) invalidates consent to the extent it infringes the Act. Under s.7(i), employment-purpose processing needs no consent anyway. Rule 3(a) requires a notice understandable on its own.",
+   "corrected_factor": 0.9,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "DPDP Act 2023, s.4(1)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose,-- (a) for which the Data Principal has given her consent; or (b) for certain legitimate uses.",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Act 2023, s.5(1) (opening words)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "Every request made to a Data Principal under section 6 for consent shall be accompanied or preceded by a notice given by the Data Fiduciary to the Data Principal",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Act 2023, s.6(1) and s.6(2)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "(1) The consent given by the Data Principal shall be free, specific, informed, unconditional and unambiguous with a clear affirmative action, and shall signify an agreement to the processing of her personal data for the specified purpose and be limited to such personal data as is necessary for such specified purpose. | (2) Any part of consent referred in sub-section (1) which constitutes an infringement of the provisions of this Act or the rules made thereunder or any other law for the time being in force shall be invalid to the extent of such infringement.",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Act 2023, s.7(i)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "A Data Fiduciary may process personal data of a Data Principal for any of following uses, namely:-- [...] (i) for the purposes of employment or those related to safeguarding the employer from loss or liability, such as prevention of corporate espionage, maintenance of confidentiality of trade secrets, intellectual property, classified information or provision of any service or benefit sought by a Data Principal who is an employee.",
+     "fetched": true
+    },
+    {
+     "citation": "G.S.R. 843(E), Gazette dated 13 Nov 2025 (DPDP Act commencement)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2025/267647.pdf",
+     "verbatim_text": "(c) eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5, sub-sections (1) to (8) and (10) of section 6,sections 7 to 10, sections 11 to 17, section 27 except clause (d) of sub-section (1) of the said section, sections 28 to 34, 36, 37 and sub-section (2) of section 44 of the said Act shall come into force.",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Rules 2025 (G.S.R. 846(E), 13 Nov 2025), rule 1(4) and rule 3(a)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf",
+     "verbatim_text": "1(4): Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the date of publication of this Gazette. | 3: The notice given by the Data Fiduciary to the Data Principal shall-- (a) be presented and be understandable independently of any other information that has been, is or may be made available by such Data Fiduciary;",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Act 2023, s.44(2)(a) (omits IT Act s.43A)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "The Information Technology Act, 2000 shall be amended in the following manner, namely:-- (a) section 43A shall be omitted;",
+     "fetched": true
+    },
+    {
+     "citation": "IT Act 2000 s.43A and IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules 2011, rules 4-5 (regime in force on 2026-11-20)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Factor scores the law in force on 2026-11-20 (SPDI regime): 0.9. From 13 May 2027, s.6(1)-(2) cut a blanket consent back, and about 0.7 would fit. Commencement date: the gazette is dated 13 Nov 2025 but its ID reads 14112025, so the start could be 13 or 14 May 2027. The SPDI Rules and IT Act s.43A text were not fetched (MeitY/egazette blocked). A human should confirm the SPDI consent rules (rule 5)."
+  },
+  {
+   "qid": "R04",
+   "decision": "confirmed",
+   "corrected_basis": null,
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "Industrial Relations Code 2020, s.28(1) and First Schedule item 8 (standing orders; predecessor: Industrial Employment (Standing Orders) Act 1946)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "s.28(1): The provisions of this Chapter shall apply to every industrial establishment wherein three hundred or more than three hundred workers, are employed, or were employed on any day of the preceding twelve months. | First Schedule item 8: Termination of employment, and the notice thereof to be given by employer and workers.",
+     "fetched": true
+    },
+    {
+     "citation": "Code on Wages 2019, s.17(1)(iv) and s.17(2) (predecessor: Payment of Wages Act 1936 s.5)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2019/210356.pdf",
+     "verbatim_text": "(iv) monthly basis, before the expiry of the seventh day of the succeeding month. | (2) Where an employee has been-- (i) removed or dismissed from service; or (ii) retrenched or has resigned from service, or became unemployed due to closure of the establishment, the wages payable to him shall be paid within two working days of his removal, dismissal, retrenchment or, as the case may be, his resignation.",
+     "fetched": true
+    },
+    {
+     "citation": "S.O. 5320(E), 21 Nov 2025 (IR Code commencement)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2025/267883.pdf",
+     "verbatim_text": "the Central Government hereby appoints the 21st day of November, 2025 as the date on which the provisions of the said Code, shall come into force.",
+     "fetched": true
+    },
+    {
+     "citation": "State Shops and Establishments Acts (e.g. Karnataka, Maharashtra, Telangana, Tamil Nadu, West Bengal)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "No central statute fixes an employee's resignation notice. The IR Code leaves it to standing orders (First Schedule item 8, establishments with 300+ workers), and model or certified orders may set it. Code on Wages s.17(2) requires final wages within two working days of resignation, which limits withholding as leverage. The 'same as E04' update inherits the unsupported 'IT staff not workers' wording, so use E04's corrected basis. State S&E Acts were not fetched. Factor 1.0 is fine."
+  },
+  {
+   "qid": "R06",
+   "decision": "confirmed",
+   "corrected_basis": null,
+   "corrected_factor": null,
+   "source_checked": false,
+   "provisions": [
+    {
+     "citation": "Industrial Relations Code 2020, s.2(zr) ('worker')",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "\"worker\" means any person (except an apprentice as defined under clause (aa) of section 2 of the Apprentices Act, 1961) employed in any industry to do any manual, unskilled, skilled, technical, operational, clerical or supervisory work for hire or reward [...] but does not include any such person-- [...] (iii) who is employed mainly in a managerial or administrative capacity; or (iv) who is employed in a supervisory capacity drawing wages exceeding eighteen thousand rupees per month or an amount as may be notified by the Central Government from time to time",
+     "fetched": true
+    },
+    {
+     "citation": "Industrial Relations Code 2020, s.70(a)-(b) (predecessor: Industrial Disputes Act 1947 s.25F)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+     "verbatim_text": "No worker employed in any industry who has been in continuous service for not less than one year under an employer shall be retrenched by that employer until-- (a) the worker has been given one month's notice in writing indicating the reasons for retrenchment and the period of notice has expired, or the worker has been paid in lieu of such notice, wages for the period of the notice; (b) the worker has been paid, at the time of retrenchment, compensation which shall be equivalent to fifteen days' average pay, or average pay of such days as may be notified by the appropriate Government, for every completed year of continuous service or any part thereof in excess of six months;",
+     "fetched": true
+    },
+    {
+     "citation": "Specific Relief Act 1963, s.14 (contracts not specifically enforceable)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "Basis is a contract-law point, and no statute is needed. A contractual restriction binds the employer, but the usual remedy is damages. Specific performance or reinstatement of a private employment contract is generally unavailable (Specific Relief Act s.14, not fetched). Separately, for 'workers' (IR Code s.2(zr)), s.70 restricts retrenchment anyway, so the clause adds less for them. Factor 1.0 is acceptable. The 'same as E04' update should use E04's corrected worker analysis."
+  },
+  {
+   "qid": "R12",
+   "decision": "changed",
+   "corrected_basis": "DPDP Act 2023 s.4(1): processing needs consent or a legitimate use. s.5(1) notice attaches only to consent requests. s.7(i) lets an employer process employee data for employment purposes, or to protect itself from loss or liability, without consent or notice. A missing clause therefore exposes the employer mainly for processing beyond s.7(i). Penalties (s.33 and Schedule) and these duties start 13 May 2027 (G.S.R. 843(E)(c)). Until then, IT Act s.43A and the SPDI Rules 2011 apply: consent is needed for sensitive personal data, and a privacy policy is required.",
+   "corrected_factor": null,
+   "source_checked": true,
+   "provisions": [
+    {
+     "citation": "DPDP Act 2023, s.4(1)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose,-- (a) for which the Data Principal has given her consent; or (b) for certain legitimate uses.",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Act 2023, s.5(1) (opening words)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "Every request made to a Data Principal under section 6 for consent shall be accompanied or preceded by a notice given by the Data Fiduciary to the Data Principal",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Act 2023, s.7(i)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "A Data Fiduciary may process personal data of a Data Principal for any of following uses, namely:-- [...] (i) for the purposes of employment or those related to safeguarding the employer from loss or liability, such as prevention of corporate espionage, maintenance of confidentiality of trade secrets, intellectual property, classified information or provision of any service or benefit sought by a Data Principal who is an employee.",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Act 2023, s.33(1)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "If the Board determines on conclusion of an inquiry that breach of the provisions of this Act or the rules made thereunder by a person is significant, it may, after giving the person an opportunity of being heard, impose such monetary penalty specified in the Schedule.",
+     "fetched": true
+    },
+    {
+     "citation": "G.S.R. 843(E), Gazette dated 13 Nov 2025 (DPDP Act commencement)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2025/267647.pdf",
+     "verbatim_text": "(c) eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5, sub-sections (1) to (8) and (10) of section 6,sections 7 to 10, sections 11 to 17, section 27 except clause (d) of sub-section (1) of the said section, sections 28 to 34, 36, 37 and sub-section (2) of section 44 of the said Act shall come into force.",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Rules 2025 (G.S.R. 846(E), 13 Nov 2025), rule 1(4) and rule 3(a)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf",
+     "verbatim_text": "1(4): Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the date of publication of this Gazette. | 3: The notice given by the Data Fiduciary to the Data Principal shall-- (a) be presented and be understandable independently of any other information that has been, is or may be made available by such Data Fiduciary;",
+     "fetched": true
+    },
+    {
+     "citation": "DPDP Act 2023, s.44(2)(a) (omits IT Act s.43A)",
+     "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+     "verbatim_text": "The Information Technology Act, 2000 shall be amended in the following manner, namely:-- (a) section 43A shall be omitted;",
+     "fetched": true
+    },
+    {
+     "citation": "IT Act 2000 s.43A and IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules 2011, rules 4-5 (regime in force on 2026-11-20)",
+     "source_url": null,
+     "verbatim_text": null,
+     "fetched": false
+    }
+   ],
+   "notes": "The original 'notice and a lawful basis are needed' overstates the case. Under s.7(i), employment processing needs no notice. The risk now lies mainly in non-employment uses, such as marketing or sharing with third parties, and in current SPDI duties. Factor 1.0 is kept, since an absent clause is not cut down by law; the risk magnitude is lower. The SPDI Rules text was not fetched. A human should confirm the commencement date (13 or 14 May 2027)."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "_about": "Settings for stages 4 and 5. 'model' is left empty on purpose: list the models available to your key (python code/run_stage45.py --list-models), pick one stable non-preview model, and write its exact name here.",
+ "model": "gemini-3.5-flash-lite",
+ "temperature": 0.0,
+ "k": 1,
+ "workers": 1,
+ "max_output_tokens": 16384,
+ "prices_per_million_tokens_usd": {
+  "input": null,
+  "output": null
+ },
+ "unfilled_template_policy": "exclude_evidence",
+ "quote_max_words": 40,
+ "fuzzy_threshold": 90,
+ "agreement_threshold": 0.66,
+ "_mode": "combined=true: one call per letter per run answers all questions (user's choice 2026-11-21, so each letter is sent k times). temperature0_run=false: no separate temperature-0 run (single-run ablation dropped by the user).",
+ "combined": true,
+ "temperature0_run": false,
+ "thinking_level": "LOW",
+ "_thinking": "thinking_level LOW caps the model's hidden reasoning so replies are fast (user's choice 2026-11-21, instead of raising max_output_tokens). Pilot 20261121_134243 ran WITHOUT this cap.",
+ "backup_models": [
+  "gemini-3.5-flash-lite",
+  "gemini-3.8-flash"
+ ],
+ "_model": "2026-11-21: switched from gemini-3.7-flash (an alias: its quota bucket is gemini-3.8-flash, whose free-tier 20 requests/day were used up) to gemini-3.6-flash (served as itself; smoke test OK with LOW thinking and JSON). Backups, probed OK the same day, each with its own daily quota: gemini-3.5-flash-lite; gemini-3.8-flash after its reset. gemini-3.5-flash is an alias served by gemini-3.6-flash (same model, likely same quota). gemini-2.5-flash returned 400. Use ONE model for every arm of a run: never mix models within a run or between main and ablations.",
+ "combined_response_schema": false,
+ "_schema": "2026-11-21: the 31-question combined JSON schema is rejected by Gemini (400 'schema produces a constraint that has too many states'). Combined calls use JSON mode without a schema; the prompt gives the format and check.py validates every answer (invalid ones go to review).",
+ "_k1": "2026-11-21, user's choice (option 1, results today): k = 1 at temperature 0 instead of k = 3 at 0.7, so the test run fits one day's free quota (17 calls). With one run, agreement is always 1.0 and review routing rests on the checks alone; temperature 0 puts the main run on the same footing as the ablations.",
+ "_model_final": "2026-11-21 19:30: evaluated model gemini-3.5-flash-lite (user wanted results today; the gemini-3.6-flash daily quota was used up before any test answer came back; the 3.6-flash freeze was superseded with 0 test results seen)."
+}

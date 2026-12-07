@@ -1,0 +1,776 @@
+{
+ "OL15": {
+  "reference": "OL14",
+  "rows": 31,
+  "propagated": 31,
+  "needs_manual": 0,
+  "flagged": [],
+  "unmatched_units": 0,
+  "units": 153
+ },
+ "OL23": {
+  "reference": "OL14",
+  "rows": 31,
+  "propagated": 31,
+  "needs_manual": 0,
+  "flagged": [],
+  "unmatched_units": 0,
+  "units": 153
+ },
+ "OL34": {
+  "reference": "OL14",
+  "rows": 31,
+  "propagated": 22,
+  "needs_manual": 9,
+  "flagged": [
+   {
+    "qid": "E01",
+    "reasons": [
+     "evidence U047 not found in sibling",
+     "evidence U048 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E08",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U064"
+    ]
+   },
+   {
+    "qid": "E14",
+    "reasons": [
+     "evidence U047 not found in sibling",
+     "evidence U048 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E15",
+    "reasons": [
+     "evidence U061 not found in sibling",
+     "evidence U062 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E17",
+    "reasons": [
+     "evidence U087 not found in sibling",
+     "evidence U089 not found in sibling",
+     "evidence U090 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R01",
+    "reasons": [
+     "evidence U047 not found in sibling",
+     "evidence U048 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R10",
+    "reasons": [
+     "evidence U048 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R11",
+    "reasons": [
+     "evidence U061 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R12",
+    "reasons": [
+     "evidence U086 not found in sibling"
+    ]
+   }
+  ],
+  "unmatched_units": 15,
+  "units": 150
+ },
+ "OL22": {
+  "reference": "OL18",
+  "rows": 31,
+  "propagated": 31,
+  "needs_manual": 0,
+  "flagged": [],
+  "unmatched_units": 0,
+  "units": 28
+ },
+ "OL07": {
+  "reference": "OL04",
+  "rows": 31,
+  "propagated": 31,
+  "needs_manual": 0,
+  "flagged": [],
+  "unmatched_units": 0,
+  "units": 166
+ },
+ "OL11": {
+  "reference": "OL04",
+  "rows": 31,
+  "propagated": 31,
+  "needs_manual": 0,
+  "flagged": [],
+  "unmatched_units": 1,
+  "units": 166
+ },
+ "OL12": {
+  "reference": "OL04",
+  "rows": 31,
+  "propagated": 31,
+  "needs_manual": 0,
+  "flagged": [],
+  "unmatched_units": 0,
+  "units": 166
+ },
+ "OL13": {
+  "reference": "OL04",
+  "rows": 31,
+  "propagated": 27,
+  "needs_manual": 4,
+  "flagged": [
+   {
+    "qid": "E09",
+    "reasons": [
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E12",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U032,U039"
+    ]
+   },
+   {
+    "qid": "R02",
+    "reasons": [
+     "evidence U032 not found in sibling",
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R08",
+    "reasons": [
+     "evidence U053 not found in sibling"
+    ]
+   }
+  ],
+  "unmatched_units": 20,
+  "units": 166
+ },
+ "OL03": {
+  "reference": "OL04",
+  "rows": 31,
+  "propagated": 10,
+  "needs_manual": 21,
+  "flagged": [
+   {
+    "qid": "E01",
+    "reasons": [
+     "evidence U037 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E02",
+    "reasons": [
+     "evidence U028 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E03",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E05",
+    "reasons": [
+     "evidence U035 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E06",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E07",
+    "reasons": [
+     "evidence U104 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E08",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E09",
+    "reasons": [
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E12",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U032,U048,U049"
+    ]
+   },
+   {
+    "qid": "E13",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E14",
+    "reasons": [
+     "evidence U025 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E15",
+    "reasons": [
+     "evidence U038 not found in sibling",
+     "evidence U109 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E16",
+    "reasons": [
+     "evidence U049 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E19",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U076"
+    ]
+   },
+   {
+    "qid": "R01",
+    "reasons": [
+     "evidence U037 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R02",
+    "reasons": [
+     "evidence U032 not found in sibling",
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R03",
+    "reasons": [
+     "evidence U035 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R05",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "R09",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R10",
+    "reasons": [
+     "evidence U025 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R11",
+    "reasons": [
+     "evidence U038 not found in sibling"
+    ]
+   }
+  ],
+  "unmatched_units": 71,
+  "units": 165
+ },
+ "OL05": {
+  "reference": "OL04",
+  "rows": 31,
+  "propagated": 8,
+  "needs_manual": 23,
+  "flagged": [
+   {
+    "qid": "E01",
+    "reasons": [
+     "evidence U037 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E02",
+    "reasons": [
+     "evidence U027 not found in sibling",
+     "evidence U028 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E03",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E05",
+    "reasons": [
+     "evidence U035 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E06",
+    "reasons": [
+     "evidence U005 not found in sibling",
+     "evidence U013 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E07",
+    "reasons": [
+     "evidence U104 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E08",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E09",
+    "reasons": [
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E10",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U005"
+    ]
+   },
+   {
+    "qid": "E12",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U013,U032,U039,U049,U050"
+    ]
+   },
+   {
+    "qid": "E13",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E14",
+    "reasons": [
+     "evidence U025 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E15",
+    "reasons": [
+     "evidence U038 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E16",
+    "reasons": [
+     "evidence U049 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E18",
+    "reasons": [
+     "evidence U024 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E19",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U077"
+    ]
+   },
+   {
+    "qid": "R01",
+    "reasons": [
+     "evidence U027 not found in sibling",
+     "evidence U037 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R02",
+    "reasons": [
+     "evidence U032 not found in sibling",
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R03",
+    "reasons": [
+     "evidence U035 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R05",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "R07",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U005"
+    ]
+   },
+   {
+    "qid": "R09",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R10",
+    "reasons": [
+     "evidence U025 not found in sibling"
+    ]
+   }
+  ],
+  "unmatched_units": 74,
+  "units": 166
+ },
+ "OL08": {
+  "reference": "OL04",
+  "rows": 31,
+  "propagated": 9,
+  "needs_manual": 22,
+  "flagged": [
+   {
+    "qid": "E01",
+    "reasons": [
+     "evidence U037 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E02",
+    "reasons": [
+     "evidence U027 not found in sibling",
+     "evidence U028 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E03",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E05",
+    "reasons": [
+     "evidence U035 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E06",
+    "reasons": [
+     "evidence U005 not found in sibling",
+     "evidence U013 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E07",
+    "reasons": [
+     "evidence U104 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E08",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E09",
+    "reasons": [
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E10",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U006"
+    ]
+   },
+   {
+    "qid": "E12",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U014,U033,U040,U050,U051"
+    ]
+   },
+   {
+    "qid": "E13",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E14",
+    "reasons": [
+     "evidence U025 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E15",
+    "reasons": [
+     "evidence U038 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E16",
+    "reasons": [
+     "evidence U049 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R01",
+    "reasons": [
+     "evidence U027 not found in sibling",
+     "evidence U037 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R02",
+    "reasons": [
+     "evidence U032 not found in sibling",
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R03",
+    "reasons": [
+     "evidence U035 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R05",
+    "reasons": [
+     "evidence U051 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "R07",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U006"
+    ]
+   },
+   {
+    "qid": "R09",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R10",
+    "reasons": [
+     "evidence U025 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R12",
+    "reasons": [
+     "evidence U078 not found in sibling"
+    ]
+   }
+  ],
+  "unmatched_units": 74,
+  "units": 165
+ },
+ "OL10": {
+  "reference": "OL04",
+  "rows": 31,
+  "propagated": 7,
+  "needs_manual": 24,
+  "flagged": [
+   {
+    "qid": "E01",
+    "reasons": [
+     "evidence U037 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E02",
+    "reasons": [
+     "evidence U027 not found in sibling",
+     "evidence U028 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E03",
+    "reasons": [
+     "evidence U051 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E04",
+    "reasons": [
+     "evidence U052 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E06",
+    "reasons": [
+     "evidence U005 not found in sibling",
+     "evidence U010 not found in sibling",
+     "evidence U013 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E07",
+    "reasons": [
+     "evidence U052 not found in sibling",
+     "evidence U104 only nearly matches: values may differ"
+    ]
+   },
+   {
+    "qid": "E08",
+    "reasons": [
+     "evidence U051 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E09",
+    "reasons": [
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E10",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U006,U051"
+    ]
+   },
+   {
+    "qid": "E11",
+    "reasons": [
+     "evidence U003 not found in sibling",
+     "evidence U052 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E12",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U004,U014,U031,U039,U048"
+    ]
+   },
+   {
+    "qid": "E13",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E14",
+    "reasons": [
+     "evidence U025 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E15",
+    "reasons": [
+     "evidence U109 not found in sibling"
+    ]
+   },
+   {
+    "qid": "E16",
+    "reasons": [
+     "evidence U049 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R01",
+    "reasons": [
+     "evidence U027 not found in sibling",
+     "evidence U037 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R02",
+    "reasons": [
+     "evidence U032 not found in sibling",
+     "evidence U033 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R04",
+    "reasons": [
+     "evidence U052 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R05",
+    "reasons": [
+     "evidence U051 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R06",
+    "reasons": [
+     "evidence U052 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R07",
+    "reasons": [
+     "sibling has units absent from the reference that match the question: U006,U051"
+    ]
+   },
+   {
+    "qid": "R09",
+    "reasons": [
+     "evidence U005 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R10",
+    "reasons": [
+     "evidence U025 not found in sibling"
+    ]
+   },
+   {
+    "qid": "R12",
+    "reasons": [
+     "evidence U078 not found in sibling"
+    ]
+   }
+  ],
+  "unmatched_units": 72,
+  "units": 167
+ },
+ "OL30": {
+  "reference": "OL26",
+  "rows": 31,
+  "propagated": 31,
+  "needs_manual": 0,
+  "flagged": [],
+  "unmatched_units": 0,
+  "units": 41
+ },
+ "OL31": {
+  "reference": "OL26",
+  "rows": 31,
+  "propagated": 31,
+  "needs_manual": 0,
+  "flagged": [],
+  "unmatched_units": 0,
+  "units": 41
+ }
+}

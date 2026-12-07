@@ -1,0 +1,175 @@
+{
+ "letter_id": "OL01",
+ "employer": "Zifo",
+ "template_id": "T01",
+ "masked_text_sha256": "e44b7964e36506ad",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "OFFER LETTER",
+   "start": 0,
+   "end": 12
+  },
+  {
+   "text": "Insurance Coverage",
+   "start": 443,
+   "end": 461
+  },
+  {
+   "text": "Probation",
+   "start": 568,
+   "end": 577
+  },
+  {
+   "text": "Non-Disclosure Agreement and Service Agreement",
+   "start": 731,
+   "end": 777
+  },
+  {
+   "text": "Leaves",
+   "start": 906,
+   "end": 912
+  },
+  {
+   "text": "Maternity and Paternity Policy",
+   "start": 1318,
+   "end": 1348
+  },
+  {
+   "text": "Working Hours",
+   "start": 1730,
+   "end": 1743
+  },
+  {
+   "text": "Background Check",
+   "start": 1818,
+   "end": 1834
+  },
+  {
+   "text": "Joining Date",
+   "start": 1970,
+   "end": 1982
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": "OFFER LETTER",
+   "text": "[REF] Dear [CANDIDATE], Congratulations!",
+   "start": 13,
+   "end": 53,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": "OFFER LETTER",
+   "text": "You have been selected to join Zifo through the Campus Recruitment process held at your College / University.",
+   "start": 54,
+   "end": 163,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": "OFFER LETTER",
+   "text": "We are pleased to offer you the position of Associate Analyst with a consolidated pay of Rs. 4,76,214/- p.a. (Rupees Four Lakhs Seventy Six Thousand Two Hundred and Fourteen only per annum). This consolidated pay includes your Basic Salary, Gratuity, Medical & Health Insurance.",
+   "start": 164,
+   "end": 442,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": "Insurance Coverage",
+   "text": "For each Zifo employee, the insurance coverage extends to yourself, your spouse and two of your children.",
+   "start": 462,
+   "end": 567,
+   "clause_labels": []
+  },
+  {
+   "id": "U005",
+   "heading": "Probation",
+   "text": "You will be on probation for a period of 12 months from the date of joining. You would receive a Confirmation letter at the end of the probation period.",
+   "start": 578,
+   "end": 730,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U006",
+   "heading": "Non-Disclosure Agreement and Service Agreement",
+   "text": "You would be required to sign a Non-Disclosure Agreement and Service Agreement (for a period of 2 years at the time of joining.",
+   "start": 778,
+   "end": 905,
+   "clause_labels": [
+    "confidentiality",
+    "bond_service"
+   ]
+  },
+  {
+   "id": "U007",
+   "heading": "Leaves",
+   "text": "You would be entitled to 12 Government-mandated public holidays per year. The office will be closed for 10 business days (which includes 5 Government mandated holidays) in a year and an additional 2 days can be chosen as optional holidays from the marked list of holidays in the calendar year.",
+   "start": 913,
+   "end": 1206,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": "Leaves",
+   "text": "In addition to this, you can avail leave for 16 days in your first year as part of the earned leave component.",
+   "start": 1207,
+   "end": 1317,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": "Maternity and Paternity Policy",
+   "text": "At Zifo, we are committed to ensuring a family-friendly environment and a culture that builds a great work-life balance. Women employees will be entitled to maternity leave with full pay for a period of 26 weeks, in line with latest Maternity Benefit (Amendment Act) 2017. Male employees will be entitled to paternity leave with full pay for a period of 7 continuous working days.",
+   "start": 1349,
+   "end": 1729,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": "Working Hours",
+   "text": "Your working hours will be from 8:45 am to 5:45 pm from Monday to Friday.",
+   "start": 1744,
+   "end": 1817,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": "Background Check",
+   "text": "Zifo is a part of the Regulated R&D industry and Zifo reserves the right to conduct background reference checks for all its employees.",
+   "start": 1835,
+   "end": 1969,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U012",
+   "heading": "Joining Date",
+   "text": "Your date of joining will be communicated through Launchpad.",
+   "start": 1983,
+   "end": 2043,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": "Joining Date",
+   "text": "We warmly welcome you to the Zifo family!",
+   "start": 2044,
+   "end": 2085,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": "Joining Date",
+   "text": "Regards, [PERSON] Head – HR",
+   "start": 2086,
+   "end": 2113,
+   "clause_labels": []
+  }
+ ]
+}

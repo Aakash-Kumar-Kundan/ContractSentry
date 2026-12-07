@@ -1,0 +1,138 @@
+{
+ "about": "Rank the six templates from 1 (most risky for that party) to 6 (least risky), using the whole letter. Do this once for the employee and once for the employer. Ties are not allowed. Give a one-line reason for each rank. Do not look at any model output or score.",
+ "expert": "AGENT (Claude subagent, masked text only; not a human expert)",
+ "templates": [
+  {
+   "template_id": "T01",
+   "employer": "Zifo",
+   "representative_letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "letters_in_template": [
+    "OL01"
+   ]
+  },
+  {
+   "template_id": "T03",
+   "employer": "Wipro",
+   "representative_letter": "OL04",
+   "pdf_file": "letters/OL04_Wipro.pdf",
+   "letters_in_template": [
+    "OL03",
+    "OL04",
+    "OL05",
+    "OL07",
+    "OL08",
+    "OL10",
+    "OL11",
+    "OL12",
+    "OL13"
+   ]
+  },
+  {
+   "template_id": "T05",
+   "employer": "NRI Fintech",
+   "representative_letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "letters_in_template": [
+    "OL16"
+   ]
+  },
+  {
+   "template_id": "T08",
+   "employer": "CBNITS",
+   "representative_letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "letters_in_template": [
+    "OL21"
+   ]
+  },
+  {
+   "template_id": "T09",
+   "employer": "Cognizant",
+   "representative_letter": "OL24",
+   "pdf_file": "letters/OL24_Cognizant.pdf",
+   "letters_in_template": [
+    "OL24",
+    "OL26",
+    "OL30",
+    "OL31"
+   ]
+  },
+  {
+   "template_id": "T12",
+   "employer": "Sopra Steria",
+   "representative_letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "letters_in_template": [
+    "OL38"
+   ]
+  }
+ ],
+ "rankings": {
+  "employee": [
+   {
+    "template_id": "T01",
+    "rank": 4,
+    "reason": "Two-year service agreement and NDA to be signed, terms undisclosed (U006); 12-month probation (U005); otherwise mostly benefits, no notice or restraint terms stated."
+   },
+   {
+    "template_id": "T03",
+    "rank": 2,
+    "reason": "Post-exit customer non-compete 6 months (U037) and 1-year non-solicit (U027), Rs 75,000 training bond even if terminated (U051), bonus clawback (U104), IP assignment beyond work hours (U035)."
+   },
+   {
+    "template_id": "T05",
+    "rank": 6,
+    "reason": "Short provisional offer: background, medical and curriculum conditions (U005), acceptance deadline (U007); no bond, restraint, notice or liability terms."
+   },
+   {
+    "template_id": "T08",
+    "rank": 1,
+    "reason": "2.6-year exit lock-in (U031), penalty/legal action for refusing transfer (U024), two months' salary damages (U030), vague harm-based termination (U032), cost recovery on abandonment (U042)."
+   },
+   {
+    "template_id": "T09",
+    "rank": 5,
+    "reason": "Offer revocable for 60% aggregate, arrears or internship/CSD non-completion (U009, U014); discretionary incentive (U053); rules may change (U007); no bond or restraint in letter."
+   },
+   {
+    "template_id": "T12",
+    "rank": 3,
+    "reason": "INR 2,00,000 bond with surety for 36-month service (U010), half annual pay; transfer to India or Europe (U009); unilateral right to change or cancel terms (U011)."
+   }
+  ],
+  "employer": [
+   {
+    "template_id": "T01",
+    "rank": 3,
+    "reason": "Requires NDA and two-year service agreement (U006) and background checks (U011), but no IP assignment, employee notice or governing law in the letter."
+   },
+   {
+    "template_id": "T03",
+    "rank": 6,
+    "reason": "Comprehensive: confidentiality (U032-U033), IP assignment (U035), non-solicit (U027), notice (U052), training bond (U051), bonus clawback (U104), severability (U040); no explicit governing law."
+   },
+   {
+    "template_id": "T05",
+    "rank": 1,
+    "reason": "Almost no protections: no confidentiality, IP assignment, notice from employee, governing law or retention; only background/medical check (U005) and acceptance deadline."
+   },
+   {
+    "template_id": "T08",
+    "rank": 5,
+    "reason": "Governing law and Kolkata jurisdiction (U041), two-month notice with damages (U029-U030), confidentiality and non-solicitation agreements (U040), background checks (U028); no IP assignment, lock-in enforceability doubtful."
+   },
+   {
+    "template_id": "T09",
+    "rank": 4,
+    "reason": "Incorporates Employment Agreement and rules (U007), reference checks and eligibility conditions (U009), compensation confidentiality (U005); letter itself lacks IP, notice, restraint terms."
+   },
+   {
+    "template_id": "T12",
+    "rank": 2,
+    "reason": "Letter of intent with bond (U010), background verification (U012) and change right (U011), but no confidentiality, IP, notice or governing-law terms."
+   }
+  ]
+ },
+ "note": "The Wipro template has nine letters; the digital representative is used so the expert is not reading garbled OCR text."
+}

@@ -1,0 +1,29 @@
+{
+ "about": "Rows whose text is unreadable (status 'unreadable'): no label, never scored.",
+ "rows": [
+  {
+   "letter": "OL10",
+   "qid": "E04",
+   "set": "test",
+   "comment": "UNREADABLE: notice/termination clause U051 is almost entirely garbled; no label possible (placeholder option removed). U051 unreadable OCR; A/B not determinable from this letter; option is a format placeholder (fixed rule: first option A), exclude from scoring."
+  },
+  {
+   "letter": "OL10",
+   "qid": "E11",
+   "set": "test",
+   "comment": "UNREADABLE: notice/termination clause U051 is almost entirely garbled; no label possible (placeholder option removed). Probation 12 months (U004). U051 unreadable OCR; A/B not determinable from this letter; option is a format placeholder (fixed rule: first option A), exclude from scoring."
+  },
+  {
+   "letter": "OL10",
+   "qid": "R04",
+   "set": "test",
+   "comment": "UNREADABLE: notice/termination clause U051 is almost entirely garbled; no label possible (placeholder option removed). U051 unreadable OCR; A/B not determinable from this letter; option is a format placeholder (fixed rule: first option A), exclude from scoring."
+  },
+  {
+   "letter": "OL10",
+   "qid": "R06",
+   "set": "test",
+   "comment": "UNREADABLE: notice/termination clause U051 is almost entirely garbled; no label possible (placeholder option removed). U051 unreadable OCR; A/B not determinable from this letter; option is a format placeholder (fixed rule: first option A), exclude from scoring."
+  }
+ ]
+}

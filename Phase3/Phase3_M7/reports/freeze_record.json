@@ -1,0 +1,17 @@
+{
+ "frozen_at": "2026-11-21 19:18",
+ "from_run": "freeze_record_k1_lite",
+ "note": "Re-frozen 2026-11-21 before any test answer: gemini-3.5-flash-lite, k=1, T=0, combined, no schema, thinking LOW. The 3.6-flash freeze (freeze_record_superseded_g36.json) was dropped because its quota ran out with 0 test calls completed. No dev tuning.",
+ "model": "gemini-3.5-flash-lite",
+ "bank_hash": "a7e27eb2ff0ea5da",
+ "prompt_hash": "d0dba7233c7e",
+ "prompt_version": "5.1",
+ "code_hash": "cb6a88d6e2b8",
+ "temperature": 0.0,
+ "k": 1,
+ "unfilled_template_policy": "exclude_evidence",
+ "thinking_level": "LOW",
+ "combined": true,
+ "temperature0_run": false,
+ "max_output_tokens": 16384
+}

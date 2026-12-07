@@ -1,0 +1,86 @@
+{
+ "milestone": "4 (question bank 0.1)",
+ "bank": {
+  "questions": 31,
+  "employee": 19,
+  "employer": 12,
+  "origin": {
+   "phase2_reused": 14,
+   "phase2_updated": 4,
+   "phase3_new": 13
+  },
+  "bank_hash": "a7e27eb2ff0ea5da",
+  "frozen": true,
+  "human_review_complete": false,
+  "clause_types_with_a_question": 13,
+  "of_13_proposed": 13
+ },
+ "hierarchy": {
+  "tiers": {
+   "1": 15,
+   "2": 13,
+   "3": 3
+  },
+  "weights": {
+   "1.0": 6,
+   "0.75": 9,
+   "0.5": 14,
+   "0.25": 2
+  },
+  "weight_steps": "four (0.25, 0.5, 0.75, 1.0), not five as the design doc says: (S+E)/4 with S in 1..3 and E in 0..1 gives sums 1 to 4",
+  "raters": "three model raters, one model family",
+  "severity_kappa_mean": 0.74,
+  "binds_after_exit_kappa_mean": 0.96,
+  "questions_with_a_disagreement": 9,
+  "kappa_caveat": "model raters share one model, so this agreement is not evidence of reliability",
+  "derived_vs_phase2_weights": "Spearman 0.53 over the 18 reused questions: Phase 2 had six distinct judgment weights (0.4 to 0.9), the rule gives three (0.5, 0.75, 1.0)"
+ },
+ "legal": {
+  "verdicts": {
+   "SUPPORTED": 4,
+   "SUPPORTED_WITH_CAVEAT": 1,
+   "CARRIED_OVER": 8,
+   "UPDATED": 4,
+   "ABSENCE_CLAIM": 3,
+   "AGENT_PROPOSED_UNVERIFIED": 9,
+   "SUPPORTED_NOT_YET_IN_FORCE": 2
+  },
+  "supported_by_a_source_retrieved_in_m4": 7,
+  "of": 31,
+  "needing_a_person_to_retrieve_or_confirm": 24,
+  "law_changed_since_phase2": [
+   "E07 (Payment of Wages Act 1936 replaced by Code on Wages 2019 ss.17 to 24)",
+   "E04, R04, R06 (Industrial Relations Code replaced the Industrial Disputes Act and Standing Orders Act)"
+  ],
+  "not_yet_in_force": "E17 and R12 rest on the DPDP Act, whose main obligations start on 13 May 2027",
+  "phase2_review_note": "the Phase 2 bank itself says its legal bases were not checked by a law-qualified reviewer"
+ },
+ "rq1": {
+  "measurable_with_agents": false,
+  "reason": "RQ1 compares assisted with manual drafting and rates both blind; a model cannot be the manual baseline or an independent blind rater of its own drafts. Minutes were not measured for agent runs.",
+  "ready_for_humans": [
+   "rq1/manual_drafting_brief.json",
+   "rq1/blind_rating_form.json (key kept separate)",
+   "code/timing.py"
+  ],
+  "matched_subset": [
+   "E12",
+   "E15",
+   "E16",
+   "E17",
+   "R09",
+   "R12"
+  ]
+ },
+ "open_decisions_still_open": [
+  "value thresholds for notice, probation and bond (proposed ranges in the risk rules, from the development letters: notice 30 to 90 days, probation 30 to 180 days, service commitment 360 to 730 days)",
+  "who the human reviewers and raters are",
+  "how stage 4 treats the unfilled DXC template"
+ ],
+ "known_limitations": [
+  "every legal basis and hierarchy score was produced by a model; none has been checked by a person",
+  "R08 (return of property) matches no clause cluster and probably cannot be evaluated",
+  "the new questions' keyword rules are untested regexes written by the agent and are tuned only at milestone 5",
+  "synthetic examples were used for the new questions; none was copied from a letter"
+ ]
+}

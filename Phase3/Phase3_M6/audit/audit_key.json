@@ -1,0 +1,425 @@
+{
+ "about": "Agents' labels for the audited rows. Keep away from the auditor.",
+ "key": {
+  "R001": {
+   "letter": "OL16",
+   "qid": "R07",
+   "template": "T05",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R002": {
+   "letter": "OL38",
+   "qid": "E11",
+   "template": "T12",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R003": {
+   "letter": "OL26",
+   "qid": "R04",
+   "template": "T09",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R004": {
+   "letter": "OL26",
+   "qid": "E01",
+   "template": "T09",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R005": {
+   "letter": "OL38",
+   "qid": "R03",
+   "template": "T12",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R006": {
+   "letter": "OL38",
+   "qid": "R12",
+   "template": "T12",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R007": {
+   "letter": "OL07",
+   "qid": "R07",
+   "template": "T03",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R008": {
+   "letter": "OL38",
+   "qid": "E06",
+   "template": "T12",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R009": {
+   "letter": "OL38",
+   "qid": "R11",
+   "template": "T12",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R010": {
+   "letter": "OL26",
+   "qid": "E12",
+   "template": "T09",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R011": {
+   "letter": "OL01",
+   "qid": "R09",
+   "template": "T01",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R012": {
+   "letter": "OL16",
+   "qid": "R12",
+   "template": "T05",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R013": {
+   "letter": "OL01",
+   "qid": "E08",
+   "template": "T01",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R014": {
+   "letter": "OL38",
+   "qid": "R09",
+   "template": "T12",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R015": {
+   "letter": "OL01",
+   "qid": "E09",
+   "template": "T01",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R016": {
+   "letter": "OL38",
+   "qid": "E17",
+   "template": "T12",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R017": {
+   "letter": "OL21",
+   "qid": "R08",
+   "template": "T08",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R018": {
+   "letter": "OL16",
+   "qid": "E19",
+   "template": "T05",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R019": {
+   "letter": "OL30",
+   "qid": "E15",
+   "template": "T09",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R020": {
+   "letter": "OL12",
+   "qid": "R05",
+   "template": "T03",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R021": {
+   "letter": "OL16",
+   "qid": "R11",
+   "template": "T05",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R022": {
+   "letter": "OL21",
+   "qid": "E04",
+   "template": "T08",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R023": {
+   "letter": "OL21",
+   "qid": "R12",
+   "template": "T08",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R024": {
+   "letter": "OL08",
+   "qid": "E12",
+   "template": "T03",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R025": {
+   "letter": "OL38",
+   "qid": "E15",
+   "template": "T12",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R026": {
+   "letter": "OL30",
+   "qid": "E16",
+   "template": "T09",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R027": {
+   "letter": "OL04",
+   "qid": "R06",
+   "template": "T03",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R028": {
+   "letter": "OL24",
+   "qid": "E08",
+   "template": "T09",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R029": {
+   "letter": "OL38",
+   "qid": "E16",
+   "template": "T12",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R030": {
+   "letter": "OL21",
+   "qid": "E01",
+   "template": "T08",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R031": {
+   "letter": "OL13",
+   "qid": "E19",
+   "template": "T03",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R032": {
+   "letter": "OL26",
+   "qid": "E05",
+   "template": "T09",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R033": {
+   "letter": "OL26",
+   "qid": "R11",
+   "template": "T09",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R034": {
+   "letter": "OL21",
+   "qid": "E18",
+   "template": "T08",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R035": {
+   "letter": "OL01",
+   "qid": "E17",
+   "template": "T01",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R036": {
+   "letter": "OL01",
+   "qid": "E14",
+   "template": "T01",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R037": {
+   "letter": "OL13",
+   "qid": "E10",
+   "template": "T03",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R038": {
+   "letter": "OL21",
+   "qid": "E13",
+   "template": "T08",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R039": {
+   "letter": "OL01",
+   "qid": "E11",
+   "template": "T01",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R040": {
+   "letter": "OL16",
+   "qid": "E15",
+   "template": "T05",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R041": {
+   "letter": "OL21",
+   "qid": "R02",
+   "template": "T08",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R042": {
+   "letter": "OL21",
+   "qid": "E12",
+   "template": "T08",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R043": {
+   "letter": "OL16",
+   "qid": "E06",
+   "template": "T05",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R044": {
+   "letter": "OL21",
+   "qid": "E14",
+   "template": "T08",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R045": {
+   "letter": "OL30",
+   "qid": "R06",
+   "template": "T09",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R046": {
+   "letter": "OL08",
+   "qid": "R08",
+   "template": "T03",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R047": {
+   "letter": "OL16",
+   "qid": "E16",
+   "template": "T05",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R048": {
+   "letter": "OL21",
+   "qid": "E17",
+   "template": "T08",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R049": {
+   "letter": "OL30",
+   "qid": "E07",
+   "template": "T09",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R050": {
+   "letter": "OL08",
+   "qid": "E07",
+   "template": "T03",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R051": {
+   "letter": "OL01",
+   "qid": "R02",
+   "template": "T01",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R052": {
+   "letter": "OL12",
+   "qid": "E12",
+   "template": "T03",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R053": {
+   "letter": "OL38",
+   "qid": "R02",
+   "template": "T12",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R054": {
+   "letter": "OL21",
+   "qid": "R03",
+   "template": "T08",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R055": {
+   "letter": "OL01",
+   "qid": "R05",
+   "template": "T01",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R056": {
+   "letter": "OL16",
+   "qid": "E08",
+   "template": "T05",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R057": {
+   "letter": "OL07",
+   "qid": "E17",
+   "template": "T03",
+   "agent_option": "A",
+   "is_none": false
+  },
+  "R058": {
+   "letter": "OL16",
+   "qid": "E11",
+   "template": "T05",
+   "agent_option": "N",
+   "is_none": true
+  },
+  "R059": {
+   "letter": "OL07",
+   "qid": "R04",
+   "template": "T03",
+   "agent_option": "B",
+   "is_none": false
+  },
+  "R060": {
+   "letter": "OL30",
+   "qid": "E11",
+   "template": "T09",
+   "agent_option": "B",
+   "is_none": false
+  }
+ }
+}

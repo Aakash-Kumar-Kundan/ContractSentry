@@ -1,0 +1,51 @@
+{
+ "audited_rows": 60,
+ "overall": {
+  "rows": 60,
+  "agree": 58,
+  "rate": 0.967,
+  "wilson_95": [
+   0.886,
+   0.991
+  ]
+ },
+ "where_agents_chose_a_real_answer": {
+  "rows": 30,
+  "agree": 29,
+  "rate": 0.967,
+  "wilson_95": [
+   0.833,
+   0.994
+  ]
+ },
+ "where_agents_chose_not_addressed": {
+  "rows": 30,
+  "agree": 29,
+  "rate": 0.967,
+  "wilson_95": [
+   0.833,
+   0.994
+  ]
+ },
+ "kappa": 0.946,
+ "disagreements": [
+  {
+   "row_id": "R019",
+   "letter": "OL30",
+   "qid": "E15",
+   "agent": "A",
+   "auditor": "B",
+   "comment": "U008: appointment subject to reference checks and 60% marks; no after-joining or open-ended withdrawal stated."
+  },
+  {
+   "row_id": "R055",
+   "letter": "OL01",
+   "qid": "R05",
+   "agent": "N",
+   "auditor": "A",
+   "comment": "U006: Service Agreement for 2 years, no bond or damages amount stated. Unclear whether this is a bond."
+  }
+ ],
+ "reading": "AGENT AUDIT, NOT A HUMAN AUDIT: a fresh Claude subagent relabelled the 60 sampled rows blind from masked text. Same model family as the labelling agents, so this measures consistency, not accuracy. The human audit (audit/audit_sheet.json) is still to be done.",
+ "auditor": "AGENT (Claude subagent, masked text only)"
+}

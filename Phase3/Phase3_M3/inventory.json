@@ -1,0 +1,2538 @@
+{
+ "method": "TF-IDF (1-2 grams) + SVD(80) + average-linkage clustering on cosine distance",
+ "k": 45,
+ "development_letters": [
+  "OL14",
+  "OL15",
+  "OL23",
+  "OL34",
+  "OL17",
+  "OL18",
+  "OL22",
+  "OL27",
+  "OL36",
+  "OL49"
+ ],
+ "unique_units": 574,
+ "note": "Built from the 10 development letters only. Identical units across letters of one template are counted once, so TCS (4 letters) does not dominate.",
+ "clusters": [
+  {
+   "cluster": "C13",
+   "size": 41,
+   "templates": [
+    "T04",
+    "T06",
+    "T11"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "information",
+    "rights",
+    "confidential",
+    "confidential information",
+    "property rights",
+    "property",
+    "intellectual",
+    "intellectual property"
+   ],
+   "top_headings": [
+    "Intellectual Property Rights",
+    "Exhibit A",
+    "Confidential Information"
+   ],
+   "provisional_rule_hits": {
+    "confidentiality": 22,
+    "ip_ownership": 23,
+    "moonlighting_outside_work": 1,
+    "termination": 8,
+    "relocation_transfer": 1,
+    "non_compete": 1
+   },
+   "proposed_name": "confidentiality_and_ip",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "confidentiality",
+    "ip_ownership"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0135",
+     "text": "Associate agrees and confirms that all intellectual property rights in the Confidential Information shall at all times vest in and remain with or belong to TCS and Associate shall have no right title or claim of any nature whatsoever in the Confidential Information."
+    },
+    {
+     "unit_uid": "D0255",
+     "text": "knowledge of business relationships; personnel-related information (including compensation); lines of business; markets; profitability and other information belonging to Amdocs, its subsidiaries, affiliates, employees, customers, and any other third party -- whether in writing, verbal, digital forma"
+    },
+    {
+     "unit_uid": "D0264",
+     "text": "Furthermore, you shall not incorporate any data, improvement, knowledge, development, discovery, or other proprietary information owned in whole or in part by any third party into any Invention, without prior written consent of Amdocs."
+    }
+   ]
+  },
+  {
+   "cluster": "C00",
+   "size": 37,
+   "templates": [
+    "T04",
+    "T06",
+    "T07",
+    "T10"
+   ],
+   "n_templates": 4,
+   "top_terms": [
+    "annexure",
+    "annexure annexure",
+    "bouquet benefits",
+    "bouquet",
+    "components",
+    "xplore",
+    "benefits",
+    "incentive"
+   ],
+   "top_headings": [
+    "Annexure 1",
+    "ANNEXURE-1",
+    "ANNEXURE-2"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "annexure_tables_and_pay_components",
+   "relevance": "information",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0373",
+     "text": "Qualification B.E./B.Tech."
+    },
+    {
+     "unit_uid": "D0342",
+     "text": "Rs. p.m."
+    },
+    {
+     "unit_uid": "D0107",
+     "text": "27,415 3,36,877 Xplore/ Learning Incentive****"
+    }
+   ]
+  },
+  {
+   "cluster": "C17",
+   "size": 33,
+   "templates": [
+    "T11"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "employee second",
+    "pls insert",
+    "pls",
+    "second",
+    "insert",
+    "insert employee",
+    "employee",
+    "company"
+   ],
+   "top_headings": [
+    "<<pls insert employee First Name, Second Name>>"
+   ],
+   "provisional_rule_hits": {
+    "confidentiality": 8,
+    "ip_ownership": 5,
+    "moonlighting_outside_work": 2
+   },
+   "proposed_name": "unfilled_ip_agreement_template",
+   "relevance": "artifact",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0497",
+     "text": "(a) to use such information only in the performance of Company duties;"
+    },
+    {
+     "unit_uid": "D0502",
+     "text": "(a) to disclose them promptly to Company;"
+    },
+    {
+     "unit_uid": "D0498",
+     "text": "(b) to hold such information in confidence and trust; and"
+    }
+   ]
+  },
+  {
+   "cluster": "C02",
+   "size": 32,
+   "templates": [
+    "T04",
+    "T06",
+    "T07",
+    "T15"
+   ],
+   "n_templates": 4,
+   "top_terms": [
+    "employee undertakings",
+    "undertakings",
+    "employee",
+    "undertakings employee",
+    "amdocs",
+    "employment",
+    "work",
+    "hours"
+   ],
+   "top_headings": [
+    "Employee Undertakings",
+    "Working Hours",
+    "Employment of Non Indian Citizens"
+   ],
+   "provisional_rule_hits": {
+    "confidentiality": 2,
+    "probation": 1,
+    "notice_period": 4,
+    "termination": 10,
+    "recovery_clawback": 2,
+    "relocation_transfer": 2,
+    "background_check": 1
+   },
+   "proposed_name": "employee_undertakings_suspension_and_offset",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "recovery_clawback",
+    "notice_period"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0227",
+     "text": "(f) Amdocs may suspend your employment at any point, including while investigating an alleged misconduct."
+    },
+    {
+     "unit_uid": "D0230",
+     "text": "relocation costs. Further, Amdocs may offset such amount against any amounts due to you upon termination of your employment."
+    },
+    {
+     "unit_uid": "D0221",
+     "text": "Embezzlement, misappropriation, misuse or causing damage to Amdocs property;"
+    }
+   ]
+  },
+  {
+   "cluster": "C09",
+   "size": 26,
+   "templates": [
+    "T04",
+    "T10",
+    "T11"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "documents",
+    "submission documents",
+    "submission",
+    "documents submission",
+    "mandatory documents",
+    "card",
+    "mandatory",
+    "citizenship"
+   ],
+   "top_headings": [
+    "Submission of Documents",
+    "Mandatory Documents List",
+    "Documents"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "documents_and_pre_joining_conditions",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "background_check"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0073",
+     "text": "*There is no criminal offence registered/pending against you"
+    },
+    {
+     "unit_uid": "D0074",
+     "text": "*There is no disciplinary case pending against you in the university"
+    },
+    {
+     "unit_uid": "D0076",
+     "text": "The original documents will be returned to you after verification."
+    }
+   ]
+  },
+  {
+   "cluster": "C07",
+   "size": 21,
+   "templates": [
+    "T04",
+    "T07",
+    "T10"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "diploma",
+    "graduation",
+    "graduation post",
+    "post",
+    "diploma graduation",
+    "note",
+    "aggregate",
+    "note note"
+   ],
+   "top_headings": [
+    "(Diploma, Graduation,Post",
+    "NOTE",
+    "Aggregate Percentage Requirements"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "academic_eligibility_conditions",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0383",
+     "text": "Graduation,Post-Graduation Aggregate of all semesters AND all appeared subjects(irrespective of the University rule) Provisional/Passing Certificate(of all courses) must state First class"
+    },
+    {
+     "unit_uid": "D0389",
+     "text": "ͻ\u0003Any pending Re-attempts/ATKTs/Backlogs/Arrears in the current course (obtained after the interview process) must be attempted and cleard with the final semester examinations Nature of Course:"
+    },
+    {
+     "unit_uid": "D0388",
+     "text": "ͻ\u0003No Re-attempts/ATKTs/Backlogs/Arrears allowed in the final semester of any course."
+    }
+   ]
+  },
+  {
+   "cluster": "C08",
+   "size": 21,
+   "templates": [
+    "T04",
+    "T11"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "general",
+    "general conditions",
+    "conditions",
+    "conditions general",
+    "general general",
+    "shall",
+    "parties",
+    "confidentiality"
+   ],
+   "top_headings": [
+    "2.11 General Conditions",
+    "General"
+   ],
+   "provisional_rule_hits": {
+    "confidentiality": 4,
+    "relocation_transfer": 1,
+    "ip_ownership": 1
+   },
+   "proposed_name": "general_conditions_and_governing_law",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0439",
+     "text": "V. The terms of the employment shall be governed by the laws of India."
+    },
+    {
+     "unit_uid": "D0443",
+     "text": "_____________________________________________"
+    },
+    {
+     "unit_uid": "D0446",
+     "text": "First Name Middle Name Last Name ______________________________________________"
+    }
+   ]
+  },
+  {
+   "cluster": "C01",
+   "size": 19,
+   "templates": [
+    "T04",
+    "T10",
+    "T15"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "notes",
+    "notes notes",
+    "allowance pm",
+    "allowance",
+    "pm",
+    "rules",
+    "deducted",
+    "regulations"
+   ],
+   "top_headings": [
+    "Notes",
+    "Compensation Structure / Salary components",
+    "Letter of Appointment"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "pay_notes_and_deductions",
+   "relevance": "information",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0351",
+     "text": "2.H.R.A. will be deducted for accommodation (if any) provided by the Company."
+    },
+    {
+     "unit_uid": "D0352",
+     "text": "3.You are covered under the ESIC Act and there will be statutory deductions as per the ESI Policy."
+    },
+    {
+     "unit_uid": "D0364",
+     "text": "- Income Tax will be deducted at source wherever applicable as per Income Tax Rules."
+    }
+   ]
+  },
+  {
+   "cluster": "C24",
+   "size": 17,
+   "templates": [
+    "T04",
+    "T10",
+    "T15"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "letter",
+    "letter acceptance",
+    "acceptance",
+    "acceptance letter",
+    "offer",
+    "letter offer",
+    "sub letter",
+    "sub"
+   ],
+   "top_headings": [
+    "Letter Acceptance",
+    "Sub: Letter of Offer",
+    "Letter of Appointment"
+   ],
+   "provisional_rule_hits": {
+    "relocation_transfer": 1,
+    "background_check": 1
+   },
+   "proposed_name": "acceptance_and_joining_deadline",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0330",
+     "text": "(https:\\\\campbuzz.lntinfotech.com) and register your credentials therein within seven(7) days from the date of this letter. If you do not register your credentials within the above period, the aforesaid offer automatically stands cancelled."
+    },
+    {
+     "unit_uid": "D0331",
+     "text": "Post registration on the CampBuzz portal, if you do not join on the date intimated to you, the aforesaid offer will be cancelled at the discretion of LTI."
+    },
+    {
+     "unit_uid": "D0329",
+     "text": "If the above stated terms and conditions are acceptable to you, kindly upload an acknowledged scanned soft copy of this ͚ Offer of Employment͛ \u0003on the CampBuzz Portal"
+    }
+   ]
+  },
+  {
+   "cluster": "C39",
+   "size": 17,
+   "templates": [
+    "T07",
+    "T11"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "capgemini",
+    "joining capgemini",
+    "joining",
+    "capgemini joining",
+    "relocation expenses",
+    "probation",
+    "relocation",
+    "date joining"
+   ],
+   "top_headings": [
+    "Upon joining Capgemini,",
+    null,
+    "1.8 Relocation Expenses"
+   ],
+   "provisional_rule_hits": {
+    "relocation_transfer": 3,
+    "probation": 3
+   },
+   "proposed_name": "training_continuance_probation_and_relocation_cost",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "probation",
+    "relocation_transfer"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0305",
+     "text": "Capgemini reserves the right to decide the continuance of your further training and your employment depending on your performance in its opinion."
+    },
+    {
+     "unit_uid": "D0312",
+     "text": "[PERSON] This is a system generated document and does not need a signature"
+    },
+    {
+     "unit_uid": "D0311",
+     "text": "Thanking you, Yours Sincerely, For & On Behalf of Capgemini"
+    }
+   ]
+  },
+  {
+   "cluster": "C05",
+   "size": 16,
+   "templates": [
+    "T04",
+    "T10",
+    "T11",
+    "T15"
+   ],
+   "n_templates": 4,
+   "top_terms": [
+    "notice",
+    "background",
+    "termination",
+    "check",
+    "background check",
+    "notice period",
+    "checks",
+    "period"
+   ],
+   "top_headings": [
+    "Background Check",
+    "2.6 Notice for Separation/ Termination",
+    "Notice Period"
+   ],
+   "provisional_rule_hits": {
+    "notice_period": 6,
+    "termination": 13,
+    "background_check": 8,
+    "probation": 1
+   },
+   "proposed_name": "notice_termination_and_background_check",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "notice_period",
+    "termination",
+    "background_check"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0426",
+     "text": "This offer of appointment is subject to reference and background checks to be conducted by the company or through designated third parties. If for any reason, the reference or background checks reveal any misrepresentation or any information detrimental to the interest of the company, the company sh"
+    },
+    {
+     "unit_uid": "D0061",
+     "text": "including termination of traineeship/service without notice."
+    },
+    {
+     "unit_uid": "D0427",
+     "text": "Your services can be terminated by either party by giving to the other, a notice of two months in writing (hereinafter referred to as 'Notice Period\"). The Company however, reserves its right to terminate your employment with immediate effect by giving you Salary for two months' in lieu of the Notic"
+    }
+   ]
+  },
+  {
+   "cluster": "C06",
+   "size": 16,
+   "templates": [
+    "T04",
+    "T06"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "additional conditions",
+    "miscellaneous additional",
+    "miscellaneous",
+    "conditions",
+    "additional",
+    "conditions miscellaneous",
+    "terms",
+    "terms conditions"
+   ],
+   "top_headings": [
+    "Miscellaneous and Additional Conditions",
+    "Terms and Conditions",
+    "Mobility"
+   ],
+   "provisional_rule_hits": {
+    "relocation_transfer": 1,
+    "non_compete": 1,
+    "non_solicit": 1
+   },
+   "proposed_name": "miscellaneous_terms_and_acknowledgement",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0241",
+     "text": "If you have any questions or would like to discuss the terms and conditions of this offer, please feel free to get in touch with Shefali Rishab."
+    },
+    {
+     "unit_uid": "D0246",
+     "text": "I have read this agreement carefully and confirm my understating of, and my full compliance with, its terms."
+    },
+    {
+     "unit_uid": "D0248",
+     "text": "I confirm that I voluntarily, and on my own free will, accept the terms of this agreement and commit to comply with them."
+    }
+   ]
+  },
+  {
+   "cluster": "C03",
+   "size": 15,
+   "templates": [
+    "T06",
+    "T07",
+    "T10",
+    "T11",
+    "T15"
+   ],
+   "n_templates": 5,
+   "top_terms": [
+    "april",
+    "april april",
+    "candidate",
+    "dear",
+    "dear candidate",
+    "welcome",
+    "dxc",
+    "technology"
+   ],
+   "top_headings": [
+    "30 April 2020",
+    null,
+    "AGREEMENT"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "letter_opening_and_closing",
+   "relevance": "administrative",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0401",
+     "text": "Thanking You, Yours Sincerely, Dear [CANDIDATE],"
+    },
+    {
+     "unit_uid": "D0395",
+     "text": "Dear [CANDIDATE], We are pleased to extend to you an offer of employment with DXC Technology. This offer letter is in confirmation of the terms and conditions set forth for the position you are being considered for."
+    },
+    {
+     "unit_uid": "D0400",
+     "text": "We welcome you to join us in this exciting journey."
+    }
+   ]
+  },
+  {
+   "cluster": "C10",
+   "size": 15,
+   "templates": [
+    "T06",
+    "T15"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "benefits",
+    "terms compensation",
+    "employment terms",
+    "compensation benefits",
+    "compensation",
+    "terms",
+    "amdocs",
+    "benefits employment"
+   ],
+   "top_headings": [
+    "Employment Terms; Compensation; Benefits",
+    "Benefits Plans",
+    "Maternity Benefits"
+   ],
+   "provisional_rule_hits": {
+    "relocation_transfer": 1,
+    "moonlighting_outside_work": 1
+   },
+   "proposed_name": "employment_terms_benefits_and_outside_engagement",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "moonlighting_outside_work"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0208",
+     "text": "(i) Shall be provided subject to the Maternity Benefit Act, 1961 and Amdocs policies."
+    },
+    {
+     "unit_uid": "D0205",
+     "text": "(e) Additional Engagement. You shall not engage in any other employment or business activities in any capacity (with or without compensation), unless you receive applicable approvals according to Amdocs Code of Ethics and Business Conduct, and subject to the terms of such approvals."
+    },
+    {
+     "unit_uid": "D0206",
+     "text": "(f) Representations. You shall not make any representations or undertake commitments on behalf of Amdocs, except as expressly authorized to do so."
+    }
+   ]
+  },
+  {
+   "cluster": "C27",
+   "size": 15,
+   "templates": [
+    "T11"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "plan fbp",
+    "plan",
+    "flexible",
+    "governing flexible",
+    "guidelines governing",
+    "fbp",
+    "flexible benefits",
+    "benefits plan"
+   ],
+   "top_headings": [
+    "Guidelines governing Flexible Benefits Plan (FBP)",
+    "Flexible Benefit Plan (FBP)"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "flexible_benefit_plan",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0477",
+     "text": "For the purposes of the plan, the quarters will be as follows:"
+    },
+    {
+     "unit_uid": "D0471",
+     "text": "Change of residential accommodation."
+    },
+    {
+     "unit_uid": "D0473",
+     "text": "While selection of the menu of benefits and spending the same, the employee must ensure that he/she should not draw more than:"
+    }
+   ]
+  },
+  {
+   "cluster": "C15",
+   "size": 14,
+   "templates": [
+    "T04",
+    "T07"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "tata",
+    "consultancy",
+    "tata consultancy",
+    "consultancy services",
+    "road",
+    "floor",
+    "services",
+    "services limited"
+   ],
+   "top_headings": [
+    null,
+    "Annexure 1",
+    "Tata Consultancy Services Limited, Tata Consultancy Services,"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "office_and_training_venue_addresses",
+   "relevance": "administrative",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0117",
+     "text": "Training Lab Venue:-Barabati, IRC Block, Ground Floor, 415/21-24, Kumaran Nagar, Old Mahabalipuram Rd, Tata Consultancy Services Limited, (UNIT-II) - BARBATI TNHB, Sholinganallur, Chennai, Tamil Nadu 600119 SEZ, IT/ITES SPECIAL ECONOMIC ZONE (SEZ),PLOT NO."
+    },
+    {
+     "unit_uid": "D0122",
+     "text": "Mihan-Sez, Nagpur, Telhara, Maharashtra 441108, Plot No. 2 & 3, MIDC-SEZ, Rajiv Gandhi Infotech Park, Hinjewadi Phase III, Pune - 411057,Maharashtra"
+    },
+    {
+     "unit_uid": "D0120",
+     "text": "IT/ITES SEZ, Scheme No. 151 & 169-B, Super Corridor, Ecospace 1B building, 2nd Floor, Plot - IIF/12 ,New Village Tigariya Badshah & Bada Bangarda, Tehsil Town, Rajarhat, Kolkata - 700160,West Bengal OR Hatod, Indore - 452018, Auditorium,2nd Floor, Wanderers Building,Delta Park - Madhya Pradesh Lords"
+    }
+   ]
+  },
+  {
+   "cluster": "C25",
+   "size": 13,
+   "templates": [
+    "T04",
+    "T06",
+    "T07"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "agreement",
+    "agreement agreement",
+    "address",
+    "address address",
+    "employment terms",
+    "mr candidate",
+    "mr",
+    "candidate address"
+   ],
+   "top_headings": [
+    "AGREEMENT",
+    null,
+    "ANNEXURE 1"
+   ],
+   "provisional_rule_hits": {
+    "probation": 1
+   },
+   "proposed_name": "agreement_cover_and_contact_text",
+   "relevance": "administrative",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0173",
+     "text": "We are very excited to have you on board."
+    },
+    {
+     "unit_uid": "D0176",
+     "text": "Please feel free to reach out to us with any questions."
+    },
+    {
+     "unit_uid": "D0174",
+     "text": "You will be joining an organization that continuously reinvents itself, creating a culture of innovation, and thus you will have many opportunities to grow and develop."
+    }
+   ]
+  },
+  {
+   "cluster": "C38",
+   "size": 13,
+   "templates": [
+    "T06",
+    "T11"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "non",
+    "non solicitation",
+    "solicitation",
+    "solicitation non",
+    "agreement",
+    "solicitation agreement",
+    "shall",
+    "amdocs"
+   ],
+   "top_headings": [
+    "Non-Solicitation",
+    "AGREEMENT",
+    "Employment Terms; Compensation; Benefits"
+   ],
+   "provisional_rule_hits": {
+    "non_compete": 5,
+    "non_solicit": 12,
+    "termination": 1,
+    "ip_ownership": 1
+   },
+   "proposed_name": "non_solicitation_and_non_compete",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "non_solicit",
+    "non_compete"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0279",
+     "text": "(a) Specific Performance. Amdocs shall have the right and remedy to have each and every one of the restrictive covenants in this Agreement specifically enforced, including by way of injunctive or other equitable relief."
+    },
+    {
+     "unit_uid": "D0282",
+     "text": "Acknowledgments Successors; Assignment Modification; Entire Agreement"
+    },
+    {
+     "unit_uid": "D0274",
+     "text": "This Agreement and all rights of Amdocs hereunder shall inure to the benefit of, and be enforceable by, Amdocs and its successors and assigns, and shall be assignable, in whole or in part, by Amdocs in its sole discretion."
+    }
+   ]
+  },
+  {
+   "cluster": "C16",
+   "size": 12,
+   "templates": [
+    "T11"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "maximum",
+    "limit",
+    "maximum limit",
+    "lease",
+    "supporting documents",
+    "supporting",
+    "documents lease",
+    "lease agreement"
+   ],
+   "top_headings": [
+    "Supporting Documents: Lease Agreement",
+    "Maximum Limit: 50% Of Annual Basic",
+    "Maximum Limit: 100% of FBP Declaration"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "allowance_limits_and_supporting_documents",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0455",
+     "text": "Maximum Limit: Rs. 2,400 per annum 01/05/2020"
+    },
+    {
+     "unit_uid": "D0457",
+     "text": "Maximum Limit: Rs. 7,200 per annum 5a. Company Car Program"
+    },
+    {
+     "unit_uid": "D0450",
+     "text": "Supporting Documents: Declaration & at least one receipt per quarter, as proof of rent, from landlord"
+    }
+   ]
+  },
+  {
+   "cluster": "C12",
+   "size": 11,
+   "templates": [
+    "T04",
+    "T06",
+    "T10",
+    "T11"
+   ],
+   "n_templates": 4,
+   "top_terms": [
+    "insurance",
+    "fund",
+    "provident fund",
+    "provident",
+    "medical",
+    "health insurance",
+    "health",
+    "premium"
+   ],
+   "top_headings": [
+    "Provident Fund",
+    "Medical Insurance Premium",
+    "1.6 Insurance"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "provident_fund_and_health_insurance",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0022",
+     "text": "TCSL brings the benefit of health insurance cover to you and your dependants under the company's Health Insurance Scheme(HIS)."
+    },
+    {
+     "unit_uid": "D0414",
+     "text": "Additionally, if you come within the purview of the Employee State Insurance Act 1948, you will be eligible for coverage as per the said Act. Your share of contribution along with the company's share of contribution will be remitted, as per the said Act."
+    },
+    {
+     "unit_uid": "D0349",
+     "text": "Employees will not be eligible for any other assistance towards domiciliary treatment other than the medical allowances."
+    }
+   ]
+  },
+  {
+   "cluster": "C18",
+   "size": 11,
+   "templates": [
+    "T04",
+    "T10"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "training",
+    "training period",
+    "offer employment",
+    "period",
+    "offer",
+    "employment offer",
+    "employment",
+    "tcs xperience"
+   ],
+   "top_headings": [
+    "OFFER OF EMPLOYMENT",
+    "Training Period",
+    "TCS Xperience Program"
+   ],
+   "provisional_rule_hits": {
+    "termination": 2
+   },
+   "proposed_name": "training_period_and_confirmation",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "probation"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0321",
+     "text": "Upon joining and during the training period, you will be continuously appraised and your confirmation is subjected to your performance during this period."
+    },
+    {
+     "unit_uid": "D0038",
+     "text": "You will be required to undergo class room and on the job training in the first twelve months (including the TCS Xperience Programme as set out herein below), during which period you will be appraised for satisfactory performance during/after which TCSL would normally confirm you."
+    },
+    {
+     "unit_uid": "D0039",
+     "text": "This confirmation will be communicated to you in writing. If your performance is found unsatisfactory during the training period, the company may afford you opportunities to assist you and enable you to improve your performance. If your performance is still found unsatisfactory, TCSL may terminate y"
+    }
+   ]
+  },
+  {
+   "cluster": "C31",
+   "size": 10,
+   "templates": [
+    "T04",
+    "T06",
+    "T11",
+    "T15"
+   ],
+   "n_templates": 4,
+   "top_terms": [
+    "bonus",
+    "gratuity",
+    "annual bonus",
+    "payment",
+    "annual",
+    "gratuity gratuity",
+    "act",
+    "bonus annual"
+   ],
+   "top_headings": [
+    "Annual Bonus",
+    "Gratuity",
+    "(e) Gratuity"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "bonus_and_gratuity",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0190",
+     "text": "Eligibility and payment subject to The Payment of Bonus Act, 1965, if applicable."
+    },
+    {
+     "unit_uid": "D0192",
+     "text": "(f) Eligibility for an annual bonus, subject to: (i) the terms and conditions of the applicable [Annual Incentive Plan (AIP)] OR [India Discretionary Bonus Plan"
+    },
+    {
+     "unit_uid": "D0194",
+     "text": "Amdocs for at least six months prior to payment of the bonus."
+    }
+   ]
+  },
+  {
+   "cluster": "C21",
+   "size": 9,
+   "templates": [
+    "T04",
+    "T15"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "data",
+    "privacy",
+    "data privacy",
+    "privacy clause",
+    "clause",
+    "personal",
+    "personal data",
+    "clause data"
+   ],
+   "top_headings": [
+    "Data Privacy Clause",
+    "Personal Data"
+   ],
+   "provisional_rule_hits": {
+    "background_check": 2,
+    "termination": 1
+   },
+   "proposed_name": "data_privacy_consent",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0085",
+     "text": "(a) Your personal data collected and developed during recruitment process will be processed in accordance with the TCS Data Privacy Policy. The personal data referred therein are details related to contact, family, education, personal identifiers issued by government, social profile, background refe"
+    },
+    {
+     "unit_uid": "D0087",
+     "text": "(c) After you join TCS, there would be more sets of Personal Information (PI) attributes processed for various legitimate purposes. All of it will be processed with compliance to applicable laws and the TCS Data Privacy Policy. In some scenarios of your PI processing, you will be provided with appro"
+    },
+    {
+     "unit_uid": "D0089",
+     "text": "(e) As TCS is a global company, your PI may be shared with entities outside India, limited for the purposes mentioned above and/or in this offer letter."
+    }
+   ]
+  },
+  {
+   "cluster": "C22",
+   "size": 9,
+   "templates": [
+    "T04",
+    "T06",
+    "T11",
+    "T15"
+   ],
+   "n_templates": 4,
+   "top_terms": [
+    "leave",
+    "annual",
+    "days",
+    "sick",
+    "annual vacation",
+    "vacation",
+    "policy",
+    "working days"
+   ],
+   "top_headings": [
+    "(g) Annual Vacation",
+    "Leave",
+    "Leave Travel Allowance"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "leave_and_vacation",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0415",
+     "text": "You are entitled for 15 days of annual Leave per annum as per the Company's leave policy."
+    },
+    {
+     "unit_uid": "D0545",
+     "text": "20 working days per year annual leave (weekends/holidays not included)."
+    },
+    {
+     "unit_uid": "D0416",
+     "text": "In addition you will be entitled to a maximum of 12 working days of sick−cum−casual leave per annum. You may utilize your leave as per the company policy."
+    }
+   ]
+  },
+  {
+   "cluster": "C23",
+   "size": 9,
+   "templates": [
+    "T10",
+    "T15"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "declaration",
+    "self declaration",
+    "self",
+    "declaration self",
+    "declaration declaration",
+    "lti",
+    "declaration confirm",
+    "declare"
+   ],
+   "top_headings": [
+    "Self Declaration",
+    "Declaration"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "candidate_self_declaration",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0366",
+     "text": "I hereby declare that I meet ALL the eligibility criteria exactly as stated above."
+    },
+    {
+     "unit_uid": "D0370",
+     "text": "I confirm that I have NOT appeared for any LTI interview process anywhere in the past 6 months."
+    },
+    {
+     "unit_uid": "D0367",
+     "text": "I am aware that I may be subjected to immediate action by the company at any time during or after the Interview/Selection/Joining if found hiding any information/producing incorrect information or not meeting all the criteria mentioned above."
+    }
+   ]
+  },
+  {
+   "cluster": "C32",
+   "size": 9,
+   "templates": [
+    "T06",
+    "T11"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "copies",
+    "copies copies",
+    "copy",
+    "pan card",
+    "pan",
+    "passport",
+    "card",
+    "proof"
+   ],
+   "top_headings": [
+    "No. of Copies: Two",
+    "No of Copies: One",
+    "No. of Copies: One"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "identity_document_copies",
+   "relevance": "administrative",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0489",
+     "text": "6 Age Proof Copy of Passport or Pan card or Driving license"
+    },
+    {
+     "unit_uid": "D0490",
+     "text": "7 Photo identity proof Copy of PAN Card or Passport or Driving license"
+    },
+    {
+     "unit_uid": "D0488",
+     "text": "5 Copy of PAN card/Application ID for PAN card applied"
+    }
+   ]
+  },
+  {
+   "cluster": "C34",
+   "size": 9,
+   "templates": [
+    "T07",
+    "T11",
+    "T15"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "position",
+    "limited",
+    "email",
+    "india",
+    "technology",
+    "position position",
+    "services",
+    "technology services"
+   ],
+   "top_headings": [
+    null,
+    "Position",
+    "1 message"
+   ],
+   "provisional_rule_hits": {
+    "relocation_transfer": 1,
+    "moonlighting_outside_work": 1
+   },
+   "proposed_name": "offer_header_and_position_details",
+   "relevance": "administrative",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0294",
+     "text": "With reference to your interview conducted by us, we are pleased to inform that you have been shortlisted for the position of Analyst and A4 with Capgemini Technology Services India Limited., (hereinafter referred to as \"Capgemini\")."
+    },
+    {
+     "unit_uid": "D0288",
+     "text": "Capgemini Technology Services India Limited"
+    },
+    {
+     "unit_uid": "D0534",
+     "text": "You will be appointed as System Validation Engineer to be based in India, Karnataka."
+    }
+   ]
+  },
+  {
+   "cluster": "C41",
+   "size": 9,
+   "templates": [
+    "T04",
+    "T11",
+    "T15"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "pay",
+    "performance pay",
+    "performance",
+    "monthly performance",
+    "pay benefits",
+    "pay monthly",
+    "monthly",
+    "base pay"
+   ],
+   "top_headings": [
+    "Annexure 1",
+    "1 PAY and BENEFITS",
+    "1.5 Variable Pay Program"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "pay_and_performance_pay",
+   "relevance": "information",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0406",
+     "text": "*Subject to deduction of the statutory liabilities, if any."
+    },
+    {
+     "unit_uid": "D0015",
+     "text": "You will receive a monthly performance pay of `1,700/-. The same will be reviewed on completion of your first Anniversary with the company and will undergo a change basis your own ongoing individual performance."
+    },
+    {
+     "unit_uid": "D0165",
+     "text": "13,000 1,56,000 Performance Pay** Monthly Performance Pay"
+    }
+   ]
+  },
+  {
+   "cluster": "C14",
+   "size": 8,
+   "templates": [
+    "T04",
+    "T10"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "variable",
+    "variable allowance",
+    "quarterly variable",
+    "quarterly",
+    "allowance",
+    "variable pa",
+    "total variable",
+    "pa"
+   ],
+   "top_headings": [
+    "Quarterly Variable Allowance",
+    "B. Total Variable (PA)",
+    "Annexure 1"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "variable_pay",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0016",
+     "text": "Your variable allowance will be `600/- per month, and will be paid at the closure of each quarter based on the performance of the company and your unit and to the extent of your allocation to the business unit."
+    },
+    {
+     "unit_uid": "D0017",
+     "text": "Quarterly Variable Allowance is subject to review on your first anniversary and may undergo a change based on the actual performance of the Company, your business unit and your own ongoing individual performance. The payment is subject to your being active on the company rolls on the date of announc"
+    },
+    {
+     "unit_uid": "D0018",
+     "text": "This Pay/Allowance shall be treated as productivity bonus in lieu of statutory profit bonus."
+    }
+   ]
+  },
+  {
+   "cluster": "C19",
+   "size": 8,
+   "templates": [
+    "T04",
+    "T10"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "international assignment",
+    "international",
+    "assignment",
+    "overseas",
+    "serve",
+    "service agreement",
+    "agreement",
+    "tcsl"
+   ],
+   "top_headings": [
+    "Overseas International Assignment Agreement",
+    "Service Agreement",
+    "Overseas Deputation/International Assignment"
+   ],
+   "provisional_rule_hits": {
+    "bond_service": 3,
+    "notice_period": 2
+   },
+   "proposed_name": "service_agreement_and_overseas_assignment",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "bond_service",
+    "notice_period"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0051",
+     "text": "This is to ensure that the knowledge and information gained by you during your assignment is shared and available to TCSL and its associates.This transfer of knowledge and information is essential for TCSL to continue to serve its clients and customers better.If you are deputed internationally for t"
+    },
+    {
+     "unit_uid": "D0157",
+     "text": "This is to ensure that the knowledge and information gained by you during your assignment is shared and available to TCSL and its associates. This transfer of knowledge and information is essential for TCSL to continue to serve its clients and customers better. If you are deputed internationally for"
+    },
+    {
+     "unit_uid": "D0050",
+     "text": "If you are on international assignment, you will be covered by the TCS India Policy-International Assignments (from India to other Countries) from the date of placement for an international assignment. Accordingly, you will be required to sign the Overseas International Assignment Agreement/s and an"
+    }
+   ]
+  },
+  {
+   "cluster": "C20",
+   "size": 8,
+   "templates": [
+    "T15"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "grade",
+    "special allowance",
+    "special",
+    "grade grade",
+    "allowance",
+    "compensation special",
+    "understanding compensation",
+    "understanding"
+   ],
+   "top_headings": [
+    "UNDERSTANDING YOUR COMPENSATION (SPECIAL ALLOWANCE)",
+    "Grade",
+    "Job Grade"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "compensation_grade_and_allowances",
+   "relevance": "information",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0571",
+     "text": "Special Allowance for Employees (INR) 22,674"
+    },
+    {
+     "unit_uid": "D0573",
+     "text": "Date:"
+    },
+    {
+     "unit_uid": "D0572",
+     "text": "Authorized Signatory Vasanthi Naidu Signature:"
+    }
+   ]
+  },
+  {
+   "cluster": "C43",
+   "size": 8,
+   "templates": [
+    "T04",
+    "T07"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "withdrawal",
+    "withdrawal offer",
+    "offer",
+    "offer withdrawal",
+    "head",
+    "hiring",
+    "global",
+    "fail"
+   ],
+   "top_headings": [
+    "Withdrawal of Offer",
+    "Head - Fresher Hiring"
+   ],
+   "provisional_rule_hits": {
+    "termination": 1
+   },
+   "proposed_name": "offer_withdrawal_and_validation",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0095",
+     "text": "[PERSON] Global Head Talent Acquisition & AIP"
+    },
+    {
+     "unit_uid": "D0096",
+     "text": "Click here or use a QR code scanner from your mobile to validate the offer letter"
+    },
+    {
+     "unit_uid": "D0093",
+     "text": "We look forward to having you in our global team"
+    }
+   ]
+  },
+  {
+   "cluster": "C04",
+   "size": 7,
+   "templates": [
+    "T04",
+    "T10",
+    "T11",
+    "T15"
+   ],
+   "n_templates": 4,
+   "top_terms": [
+    "ref",
+    "recruitment",
+    "date",
+    "retirement",
+    "recruitment recruitment",
+    "ref ref",
+    "recorded",
+    "retirement retirement"
+   ],
+   "top_headings": [
+    null,
+    "Recruitment",
+    "Retirement"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "letter_reference_and_retirement_age",
+   "relevance": "information",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0000",
+     "text": "Offer: Computer Consultancy Ref: [REF] Date: 29/10/2020"
+    },
+    {
+     "unit_uid": "D0316",
+     "text": "Date: August 21, 2019 Ref: [REF] Name: [CANDIDATE]"
+    },
+    {
+     "unit_uid": "D0425",
+     "text": "You will retire from the services of the company on the last date of the month in which you reach the age of sixty. The date of birth as recorded at the time of employment will be reckoned for this purpose."
+    }
+   ]
+  },
+  {
+   "cluster": "C11",
+   "size": 7,
+   "templates": [
+    "T04",
+    "T07",
+    "T10"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "loans",
+    "policy",
+    "promotions",
+    "increments",
+    "increments promotions",
+    "eligible",
+    "tcsl",
+    "professional"
+   ],
+   "top_headings": [
+    "Increments and Promotions",
+    "CITY ALLOWANCE",
+    "Loans"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "loans_increments_and_promotions",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0030",
+     "text": "You will be eligible for loans, as per TCSL's loan policy."
+    },
+    {
+     "unit_uid": "D0031",
+     "text": "You will be eligible for reimbursement of expenses towards professional membership as per TCSL's policy."
+    },
+    {
+     "unit_uid": "D0153",
+     "text": "You will be eligible for a monthly personal allowance of of `7,570/- per month. This component is subject to review and may change as per TCSL's compensation policy."
+    }
+   ]
+  },
+  {
+   "cluster": "C42",
+   "size": 7,
+   "templates": [
+    "T04",
+    "T11"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "basic",
+    "hospitalisation",
+    "higher hospitalisation",
+    "higher",
+    "basic salary",
+    "salary",
+    "salary basic",
+    "premium"
+   ],
+   "top_headings": [
+    "Higher Hospitalisation",
+    "Basic Cover",
+    "BASIC SALARY"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "health_insurance_cover_details",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0024",
+     "text": "Premium - Basic premium for self, spouse and three children is entirely borne by TCSL, provided these members are explicitly enrolled by you under the scheme. Additionally, if you wish to cover dependent parents/parents-in-law or remaining children, the applicable premium per insured person is to be"
+    },
+    {
+     "unit_uid": "D0023",
+     "text": "Entitlement - Includes domiciliary expenses up to `6,000/- per insured person per annum and basic hospitalization expenses up to `2,00,000/- per insured person per annum."
+    },
+    {
+     "unit_uid": "D0026",
+     "text": "Entitlement - You and your enrolled dependants will be entitled for `12, 00,000/- as a family floater coverage towards hospitalisation expenses, over and above the individual basic coverage."
+    }
+   ]
+  },
+  {
+   "cluster": "C36",
+   "size": 6,
+   "templates": [
+    "T07",
+    "T15"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "regd office",
+    "regd",
+    "office",
+    "phone",
+    "office regd",
+    "tel phone",
+    "fax phone",
+    "fax"
+   ],
+   "top_headings": [
+    "Regd. Office",
+    null,
+    "Analyst and A4"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "registered_office_details",
+   "relevance": "administrative",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0529",
+     "text": "Tel: [PHONE] #23-56P, Outer Ring Road Fax: [PHONE]"
+    },
+    {
+     "unit_uid": "D0530",
+     "text": "Devarabeesanahalli, Varthur Hobli Bellandur Post"
+    },
+    {
+     "unit_uid": "D0531",
+     "text": "Bangalore 560 103, India 29-Jul-18 [CANDIDATE] NATH"
+    }
+   ]
+  },
+  {
+   "cluster": "C29",
+   "size": 5,
+   "templates": [
+    "T04",
+    "T11"
+   ],
+   "n_templates": 2,
+   "top_terms": [
+    "security",
+    "information security",
+    "prior knowledge",
+    "information",
+    "knowledge",
+    "security information",
+    "prior",
+    "policies"
+   ],
+   "top_headings": [
+    "2.9 Information Security",
+    "Prior knowledge"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "information_security_obligations",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "confidentiality"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0431",
+     "text": "All employees are expected to maintain the confidentiality and integrity of the information assets and comply with the Information Security Policies. Employees are expected to"
+    },
+    {
+     "unit_uid": "D0432",
+     "text": "maintain confidentiality of information residing in mobile computing devices such as portable laptops, notebooks, palmtops, other transportable computers and storage media."
+    },
+    {
+     "unit_uid": "D0433",
+     "text": "Employees are responsible for maintaining information security outside the premises of organization and outside the normal working hours."
+    }
+   ]
+  },
+  {
+   "cluster": "C30",
+   "size": 5,
+   "templates": [
+    "T06"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "remedies breach",
+    "breach employee",
+    "rights remedies",
+    "remedies",
+    "breach",
+    "rights",
+    "employee rights",
+    "employee"
+   ],
+   "top_headings": [
+    "Rights and Remedies Upon Breach by Employee"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "remedies_upon_breach",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0284",
+     "text": "IN WITNESS WHEREOF, the parties hereto have executed this Agreement on the date set forth below."
+    },
+    {
+     "unit_uid": "D0286",
+     "text": "___________________________________ Talent Acquisition Manager"
+    },
+    {
+     "unit_uid": "D0285",
+     "text": "Amdocs Development Centre India LLP."
+    }
+   ]
+  },
+  {
+   "cluster": "C44",
+   "size": 5,
+   "templates": [
+    "T15"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "transfer clause",
+    "transfer",
+    "clause",
+    "clause transfer",
+    "employer",
+    "intel",
+    "management",
+    "current"
+   ],
+   "top_headings": [
+    "Transfer Clause"
+   ],
+   "provisional_rule_hits": {
+    "relocation_transfer": 2,
+    "ip_ownership": 1
+   },
+   "proposed_name": "transfer_clause_and_prior_employer_ip",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "relocation_transfer",
+    "ip_ownership"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0553",
+     "text": "Intel has extended this offer to you based upon your general knowledge, background, experience and skills and abilities and not because of your knowledge of your current employer's or any previous employer's trade secrets or other company specific information."
+    },
+    {
+     "unit_uid": "D0552",
+     "text": "Intellectual Property of other Employer(s)"
+    },
+    {
+     "unit_uid": "D0550",
+     "text": "Management reserves the right at any time to alter, change, reassign or transfer you to other job positions (including from a management to non-management role, non-shift to shift or vice versa) and/or assign additional responsibilities. This includes the right to assign (temporarily or permanently)"
+    }
+   ]
+  },
+  {
+   "cluster": "C28",
+   "size": 4,
+   "templates": [
+    "T11"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "job",
+    "software",
+    "job family",
+    "software engineering",
+    "family software",
+    "engineering",
+    "listed",
+    "family"
+   ],
+   "top_headings": [
+    "Job Family: Software Engineering",
+    "2.1.Your job classification detail is as listed below",
+    "Annexure II"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "job_classification_and_title",
+   "relevance": "information",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0420",
+     "text": "Job Title (Internal): Associate Professional Software Engineer"
+    },
+    {
+     "unit_uid": "D0421",
+     "text": "Salary Grade: 51007431 You are initially appointed to work in our office in Bangalore. You may be transferred or required to travel for the Company's business/training at the sole discretion of the Company."
+    },
+    {
+     "unit_uid": "D0419",
+     "text": "Job Function: Technology Applications Group"
+    }
+   ]
+  },
+  {
+   "cluster": "C33",
+   "size": 4,
+   "templates": [
+    "T11"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "total entitlement",
+    "fuel",
+    "fuel maintenance",
+    "maintenance allowance",
+    "balance total",
+    "allowance balance",
+    "entitlement chauffeur",
+    "allowance"
+   ],
+   "top_headings": [
+    "5d. Fuel and Maintenance Allowance: Balance of Total Entitlement less Chauffeur Allowance"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "transport_and_fuel_allowances",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0462",
+     "text": "Transport Allowance through Payroll − Balance of the above items paid with the Salary after appropriate tax deductions at the end of the year"
+    },
+    {
+     "unit_uid": "D0459",
+     "text": "Food Coupon Vouchers (Such vouchers are to be used for food expenses incurred at hotels/restaurants during the course of the workday)"
+    },
+    {
+     "unit_uid": "D0460",
+     "text": "Maximum Limit: Rs.26,400 Supporting Documentation: As per program guidelines"
+    }
+   ]
+  },
+  {
+   "cluster": "C40",
+   "size": 4,
+   "templates": [
+    "T04",
+    "T11",
+    "T15"
+   ],
+   "n_templates": 3,
+   "top_terms": [
+    "conduct",
+    "code conduct",
+    "code",
+    "intel",
+    "intel code",
+    "standards",
+    "standards business",
+    "follow"
+   ],
+   "top_headings": [
+    "Intel's Code of Conduct",
+    "TATA Code of Conduct",
+    "2.8 Standards of Business Conduct"
+   ],
+   "provisional_rule_hits": {
+    "termination": 2
+   },
+   "proposed_name": "code_of_conduct",
+   "relevance": "risk",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0555",
+     "text": "You hereby confirm that you have received a copy of Intel's Code of Conduct (COCs) along- with this letter. You agree that you shall be responsible to familiarize yourself with and follow Intel's COCs at all times during your employment with Intel. Non Compliance of COCs by you may lead to disciplin"
+    },
+    {
+     "unit_uid": "D0556",
+     "text": "[PERSON] Intel has a worldwide human resources database of information relating to its employees. By signing this letter/agreement you consent to Intel transferring and storing information relating to you in a central database in the U.S.A. or at such other location as Intel may from time to time de"
+    },
+    {
+     "unit_uid": "D0053",
+     "text": "You are required to sign the TATA Code of Conduct and follow the same in your day-to-day conduct as an associate of TCSL."
+    }
+   ]
+  },
+  {
+   "cluster": "C26",
+   "size": 3,
+   "templates": [
+    "T04"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "food",
+    "food card",
+    "card",
+    "card food",
+    "eligible food",
+    "restaurants",
+    "plan join",
+    "tax plan"
+   ],
+   "top_headings": [
+    "Food Card"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "food_card",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0014",
+     "text": "You will be eligible for a Food Card. It can be used to purchase food items at all domestic VISA enabled restaurants and fast food restaurants including TCS cafeterias.As per the Pre-Defined structure you will be eligible for a Food Card with an amount of `500/- being credited to this card per month"
+    },
+    {
+     "unit_uid": "D0154",
+     "text": "You will be eligible for a Food Card. It can be used to purchase food items at all domestic VISA enabled restaurants and fast food restaurants including TCS cafeterias.As per the Pre-Defined structure you will be eligible for a Food Card with an amount of `500/- being credited to this card per month"
+    },
+    {
+     "unit_uid": "D0155",
+     "text": "amount between the components as per your tax plan, once you join TCSL."
+    }
+   ]
+  },
+  {
+   "cluster": "C35",
+   "size": 3,
+   "templates": [
+    "T04"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "occupation",
+    "occupation employment",
+    "alternative",
+    "alternative occupation",
+    "employment alternative",
+    "employment",
+    "period traineeship",
+    "period"
+   ],
+   "top_headings": [
+    "Alternative Occupation / Employment"
+   ],
+   "provisional_rule_hits": {
+    "moonlighting_outside_work": 3
+   },
+   "proposed_name": "outside_employment_ban",
+   "relevance": "risk",
+   "matches_provisional_rules": [
+    "moonlighting_outside_work"
+   ],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0156",
+     "text": "Either during the period of your traineeship or during the period of your employment as a confirmed employee of TCSL, you are not permitted to undertake any other employment, business, assume any public or private office, honorary or remunerative, without the prior written permission of TCSL."
+    },
+    {
+     "unit_uid": "D0047",
+     "text": "confirmed employee of TCSL, you are not permitted to undertake any other employment, business, assume any public or private office, honorary or remunerative, without the prior written permission of TCSL."
+    },
+    {
+     "unit_uid": "D0046",
+     "text": "Either during the period of your traineeship or during the period of your employment as a"
+    }
+   ]
+  },
+  {
+   "cluster": "C37",
+   "size": 3,
+   "templates": [
+    "T11"
+   ],
+   "n_templates": 1,
+   "top_terms": [
+    "february",
+    "january february",
+    "february march",
+    "january",
+    "march",
+    "march january",
+    "employee",
+    "value"
+   ],
+   "top_headings": [
+    "Q4 − January, February, March"
+   ],
+   "provisional_rule_hits": {},
+   "proposed_name": "tax_recovery_and_benefit_menu",
+   "relevance": "benefit",
+   "matches_provisional_rules": [],
+   "status": "proposed, to be confirmed by a person",
+   "examples": [
+    {
+     "unit_uid": "D0481",
+     "text": "The company will recover tax from the salary every month as per the tax laws in force in respect of benefits selected by the employee."
+    },
+    {
+     "unit_uid": "D0482",
+     "text": "The maximum value prescribed in the menu of benefits is the upper limit, beyond which the company will not permit reimbursements except in the case of 3(d) referred above. The employee, however, has a choice to opt for lesser value."
+    },
+    {
+     "unit_uid": "D0480",
+     "text": "In the event of separation of an employee from the services of the company, only pro−rata amount of the kitty will be allowed to be utilized by the employee for the period of actual employment during that year."
+    }
+   ]
+  }
+ ],
+ "provisional_rules_vs_clusters": {
+  "confidentiality": {
+   "units_hit": 36,
+   "in_clusters_named_for_this_rule": 22,
+   "share": 0.61,
+   "top_clusters": [
+    {
+     "cluster": "C13",
+     "named": "confidentiality_and_ip",
+     "units": 22
+    },
+    {
+     "cluster": "C17",
+     "named": "unfilled_ip_agreement_template",
+     "units": 8
+    },
+    {
+     "cluster": "C08",
+     "named": "general_conditions_and_governing_law",
+     "units": 4
+    },
+    {
+     "cluster": "C02",
+     "named": "employee_undertakings_suspension_and_offset",
+     "units": 2
+    }
+   ]
+  },
+  "ip_ownership": {
+   "units_hit": 31,
+   "in_clusters_named_for_this_rule": 24,
+   "share": 0.77,
+   "top_clusters": [
+    {
+     "cluster": "C13",
+     "named": "confidentiality_and_ip",
+     "units": 23
+    },
+    {
+     "cluster": "C17",
+     "named": "unfilled_ip_agreement_template",
+     "units": 5
+    },
+    {
+     "cluster": "C08",
+     "named": "general_conditions_and_governing_law",
+     "units": 1
+    },
+    {
+     "cluster": "C38",
+     "named": "non_solicitation_and_non_compete",
+     "units": 1
+    }
+   ]
+  },
+  "moonlighting_outside_work": {
+   "units_hit": 8,
+   "in_clusters_named_for_this_rule": 4,
+   "share": 0.5,
+   "top_clusters": [
+    {
+     "cluster": "C35",
+     "named": "outside_employment_ban",
+     "units": 3
+    },
+    {
+     "cluster": "C17",
+     "named": "unfilled_ip_agreement_template",
+     "units": 2
+    },
+    {
+     "cluster": "C13",
+     "named": "confidentiality_and_ip",
+     "units": 1
+    },
+    {
+     "cluster": "C10",
+     "named": "employment_terms_benefits_and_outside_engagement",
+     "units": 1
+    }
+   ]
+  },
+  "termination": {
+   "units_hit": 38,
+   "in_clusters_named_for_this_rule": 13,
+   "share": 0.34,
+   "top_clusters": [
+    {
+     "cluster": "C05",
+     "named": "notice_termination_and_background_check",
+     "units": 13
+    },
+    {
+     "cluster": "C02",
+     "named": "employee_undertakings_suspension_and_offset",
+     "units": 10
+    },
+    {
+     "cluster": "C13",
+     "named": "confidentiality_and_ip",
+     "units": 8
+    },
+    {
+     "cluster": "C18",
+     "named": "training_period_and_confirmation",
+     "units": 2
+    }
+   ]
+  },
+  "relocation_transfer": {
+   "units_hit": 13,
+   "in_clusters_named_for_this_rule": 5,
+   "share": 0.38,
+   "top_clusters": [
+    {
+     "cluster": "C39",
+     "named": "training_continuance_probation_and_relocation_cost",
+     "units": 3
+    },
+    {
+     "cluster": "C02",
+     "named": "employee_undertakings_suspension_and_offset",
+     "units": 2
+    },
+    {
+     "cluster": "C44",
+     "named": "transfer_clause_and_prior_employer_ip",
+     "units": 2
+    },
+    {
+     "cluster": "C13",
+     "named": "confidentiality_and_ip",
+     "units": 1
+    }
+   ]
+  },
+  "non_compete": {
+   "units_hit": 7,
+   "in_clusters_named_for_this_rule": 5,
+   "share": 0.71,
+   "top_clusters": [
+    {
+     "cluster": "C38",
+     "named": "non_solicitation_and_non_compete",
+     "units": 5
+    },
+    {
+     "cluster": "C13",
+     "named": "confidentiality_and_ip",
+     "units": 1
+    },
+    {
+     "cluster": "C06",
+     "named": "miscellaneous_terms_and_acknowledgement",
+     "units": 1
+    }
+   ]
+  },
+  "probation": {
+   "units_hit": 6,
+   "in_clusters_named_for_this_rule": 3,
+   "share": 0.5,
+   "top_clusters": [
+    {
+     "cluster": "C39",
+     "named": "training_continuance_probation_and_relocation_cost",
+     "units": 3
+    },
+    {
+     "cluster": "C02",
+     "named": "employee_undertakings_suspension_and_offset",
+     "units": 1
+    },
+    {
+     "cluster": "C05",
+     "named": "notice_termination_and_background_check",
+     "units": 1
+    },
+    {
+     "cluster": "C25",
+     "named": "agreement_cover_and_contact_text",
+     "units": 1
+    }
+   ]
+  },
+  "notice_period": {
+   "units_hit": 12,
+   "in_clusters_named_for_this_rule": 12,
+   "share": 1.0,
+   "top_clusters": [
+    {
+     "cluster": "C05",
+     "named": "notice_termination_and_background_check",
+     "units": 6
+    },
+    {
+     "cluster": "C02",
+     "named": "employee_undertakings_suspension_and_offset",
+     "units": 4
+    },
+    {
+     "cluster": "C19",
+     "named": "service_agreement_and_overseas_assignment",
+     "units": 2
+    }
+   ]
+  },
+  "recovery_clawback": {
+   "units_hit": 2,
+   "in_clusters_named_for_this_rule": 2,
+   "share": 1.0,
+   "top_clusters": [
+    {
+     "cluster": "C02",
+     "named": "employee_undertakings_suspension_and_offset",
+     "units": 2
+    }
+   ]
+  },
+  "background_check": {
+   "units_hit": 12,
+   "in_clusters_named_for_this_rule": 8,
+   "share": 0.67,
+   "top_clusters": [
+    {
+     "cluster": "C05",
+     "named": "notice_termination_and_background_check",
+     "units": 8
+    },
+    {
+     "cluster": "C21",
+     "named": "data_privacy_consent",
+     "units": 2
+    },
+    {
+     "cluster": "C02",
+     "named": "employee_undertakings_suspension_and_offset",
+     "units": 1
+    },
+    {
+     "cluster": "C24",
+     "named": "acceptance_and_joining_deadline",
+     "units": 1
+    }
+   ]
+  },
+  "non_solicit": {
+   "units_hit": 13,
+   "in_clusters_named_for_this_rule": 12,
+   "share": 0.92,
+   "top_clusters": [
+    {
+     "cluster": "C38",
+     "named": "non_solicitation_and_non_compete",
+     "units": 12
+    },
+    {
+     "cluster": "C06",
+     "named": "miscellaneous_terms_and_acknowledgement",
+     "units": 1
+    }
+   ]
+  },
+  "bond_service": {
+   "units_hit": 3,
+   "in_clusters_named_for_this_rule": 3,
+   "share": 1.0,
+   "top_clusters": [
+    {
+     "cluster": "C19",
+     "named": "service_agreement_and_overseas_assignment",
+     "units": 3
+    }
+   ]
+  }
+ },
+ "proposed_clause_types": {
+  "confidentiality_and_ip": {
+   "clusters": [
+    "C13",
+    "C29"
+   ],
+   "units": 46,
+   "development_templates": [
+    "T04",
+    "T06",
+    "T11"
+   ],
+   "provisional_rules_covered": [
+    "confidentiality",
+    "ip_ownership"
+   ]
+  },
+  "non_solicitation_and_non_compete": {
+   "clusters": [
+    "C38",
+    "C30"
+   ],
+   "units": 18,
+   "development_templates": [
+    "T06",
+    "T11"
+   ],
+   "provisional_rules_covered": [
+    "non_compete",
+    "non_solicit"
+   ]
+  },
+  "notice_period_and_termination": {
+   "clusters": [
+    "C05",
+    "C02"
+   ],
+   "units": 48,
+   "development_templates": [
+    "T04",
+    "T06",
+    "T07",
+    "T10",
+    "T11",
+    "T15"
+   ],
+   "provisional_rules_covered": [
+    "background_check",
+    "notice_period",
+    "recovery_clawback",
+    "termination"
+   ]
+  },
+  "service_agreement_bond_and_cost_recovery": {
+   "clusters": [
+    "C19",
+    "C02",
+    "C39"
+   ],
+   "units": 57,
+   "development_templates": [
+    "T04",
+    "T06",
+    "T07",
+    "T10",
+    "T11",
+    "T15"
+   ],
+   "provisional_rules_covered": [
+    "bond_service",
+    "notice_period",
+    "probation",
+    "recovery_clawback",
+    "relocation_transfer"
+   ]
+  },
+  "probation_training_and_confirmation": {
+   "clusters": [
+    "C18",
+    "C39"
+   ],
+   "units": 28,
+   "development_templates": [
+    "T04",
+    "T07",
+    "T10",
+    "T11"
+   ],
+   "provisional_rules_covered": [
+    "probation",
+    "relocation_transfer"
+   ]
+  },
+  "relocation_and_transfer": {
+   "clusters": [
+    "C44",
+    "C39"
+   ],
+   "units": 22,
+   "development_templates": [
+    "T07",
+    "T11",
+    "T15"
+   ],
+   "provisional_rules_covered": [
+    "ip_ownership",
+    "probation",
+    "relocation_transfer"
+   ]
+  },
+  "outside_employment": {
+   "clusters": [
+    "C10",
+    "C35"
+   ],
+   "units": 18,
+   "development_templates": [
+    "T04",
+    "T06",
+    "T15"
+   ],
+   "provisional_rules_covered": [
+    "moonlighting_outside_work"
+   ]
+  },
+  "background_verification_and_documents": {
+   "clusters": [
+    "C05",
+    "C09",
+    "C23"
+   ],
+   "units": 51,
+   "development_templates": [
+    "T04",
+    "T10",
+    "T11",
+    "T15"
+   ],
+   "provisional_rules_covered": [
+    "background_check",
+    "notice_period",
+    "termination"
+   ]
+  },
+  "conditions_precedent_and_offer_withdrawal": {
+   "clusters": [
+    "C07",
+    "C43",
+    "C09"
+   ],
+   "units": 55,
+   "development_templates": [
+    "T04",
+    "T07",
+    "T10",
+    "T11"
+   ],
+   "provisional_rules_covered": [
+    "background_check"
+   ]
+  },
+  "data_privacy_consent": {
+   "clusters": [
+    "C21"
+   ],
+   "units": 9,
+   "development_templates": [
+    "T04",
+    "T15"
+   ],
+   "provisional_rules_covered": []
+  },
+  "code_of_conduct": {
+   "clusters": [
+    "C40"
+   ],
+   "units": 4,
+   "development_templates": [
+    "T04",
+    "T11",
+    "T15"
+   ],
+   "provisional_rules_covered": []
+  },
+  "general_terms_and_governing_law": {
+   "clusters": [
+    "C08",
+    "C06"
+   ],
+   "units": 37,
+   "development_templates": [
+    "T04",
+    "T06",
+    "T11"
+   ],
+   "provisional_rules_covered": []
+  },
+  "acceptance_and_joining_deadline": {
+   "clusters": [
+    "C24"
+   ],
+   "units": 17,
+   "development_templates": [
+    "T04",
+    "T10",
+    "T15"
+   ],
+   "provisional_rules_covered": []
+  }
+ },
+ "provisional_rules_not_found_as_a_cluster_in_development": []
+}

@@ -1,0 +1,198 @@
+{
+ "own": [
+  {
+   "letter": "OL14",
+   "set": "development",
+   "template": "T04",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL17",
+   "set": "development",
+   "template": "T06",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL18",
+   "set": "development",
+   "template": "T07",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL27",
+   "set": "development",
+   "template": "T10",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL36",
+   "set": "development",
+   "template": "T11",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL49",
+   "set": "development",
+   "template": "T15",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL01",
+   "set": "test",
+   "template": "T01",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL04",
+   "set": "test",
+   "template": "T03",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL16",
+   "set": "test",
+   "template": "T05",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL21",
+   "set": "test",
+   "template": "T08",
+   "read_mode": "ocr"
+  },
+  {
+   "letter": "OL24",
+   "set": "test",
+   "template": "T09",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL26",
+   "set": "test",
+   "template": "T09",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL38",
+   "set": "test",
+   "template": "T12",
+   "read_mode": "ocr"
+  }
+ ],
+ "siblings": [
+  {
+   "letter": "OL15",
+   "reference": "OL14",
+   "exact_unit_share": 0.99,
+   "set": "development",
+   "template": "T04",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL23",
+   "reference": "OL14",
+   "exact_unit_share": 0.99,
+   "set": "development",
+   "template": "T04",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL34",
+   "reference": "OL14",
+   "exact_unit_share": 0.82,
+   "set": "development",
+   "template": "T04",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL22",
+   "reference": "OL18",
+   "exact_unit_share": 1.0,
+   "set": "development",
+   "template": "T07",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL07",
+   "reference": "OL04",
+   "exact_unit_share": 0.99,
+   "set": "test",
+   "template": "T03",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL11",
+   "reference": "OL04",
+   "exact_unit_share": 0.99,
+   "set": "test",
+   "template": "T03",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL12",
+   "reference": "OL04",
+   "exact_unit_share": 0.99,
+   "set": "test",
+   "template": "T03",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL13",
+   "reference": "OL04",
+   "exact_unit_share": 0.84,
+   "set": "test",
+   "template": "T03",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL03",
+   "reference": "OL04",
+   "exact_unit_share": 0.46,
+   "set": "test",
+   "template": "T03",
+   "read_mode": "ocr"
+  },
+  {
+   "letter": "OL05",
+   "reference": "OL04",
+   "exact_unit_share": 0.46,
+   "set": "test",
+   "template": "T03",
+   "read_mode": "ocr"
+  },
+  {
+   "letter": "OL08",
+   "reference": "OL04",
+   "exact_unit_share": 0.46,
+   "set": "test",
+   "template": "T03",
+   "read_mode": "ocr"
+  },
+  {
+   "letter": "OL10",
+   "reference": "OL04",
+   "exact_unit_share": 0.5,
+   "set": "test",
+   "template": "T03",
+   "read_mode": "ocr"
+  },
+  {
+   "letter": "OL30",
+   "reference": "OL26",
+   "exact_unit_share": 0.98,
+   "set": "test",
+   "template": "T09",
+   "read_mode": "digital"
+  },
+  {
+   "letter": "OL31",
+   "reference": "OL26",
+   "exact_unit_share": 0.98,
+   "set": "test",
+   "template": "T09",
+   "read_mode": "digital"
+  }
+ ],
+ "rows_to_label_by_hand": 403,
+ "rows_propagated_then_checked": 434
+}

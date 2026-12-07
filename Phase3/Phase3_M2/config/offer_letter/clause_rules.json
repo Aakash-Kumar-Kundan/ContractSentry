@@ -1,0 +1,18 @@
+{
+  "_about": "Provisional clause-type keyword rules for stage 2, carried over from the milestone 1 variability screen. Milestone 3 (clause inventory) confirms or revises this list. A unit can carry several labels.",
+  "version": "0.1-provisional",
+  "rules": {
+    "confidentiality": "\\bconfidential(?:ity)? (?:information|obligations?|clause|agreement)|non[- ]?disclosure|\\bNDA\\b|keep (?:\\w+ ){0,4}confidential|strictly confidential and",
+    "probation": "\\bprobation",
+    "background_check": "background (?:check|verification|screening)|reference check",
+    "notice_period": "notice period|\\b\\d+\\s*(?:\\(\\w+\\)\\s*)?(?:days|months)'?\\s*(?:written |prior )?notice|notice of \\d+|(?:days|months) (?:of )?(?:written |prior )?notice",
+    "relocation_transfer": "\\brelocat|\\btransfer(?:red)? (?:you )?(?:to|at|from)|place of (?:work|posting)|location of posting|any (?:other )?location|location change",
+    "bond_service": "\\bbond\\b|service agreement|training agreement|minimum (?:period of )?service|liquidated damages|serve the company for",
+    "non_compete": "non[- ]?compet|restrictive covenant|(?:shall|will) not (?:\\w+ ){0,6}(?:join|work for|engage with|be employed by) (?:\\w+ ){0,3}competitor|compet(?:ing|itor)s? (?:\\w+ ){0,5}(?:during|after|for a period)",
+    "non_solicit": "non[- ]?solicit|not (?:\\w+ ){0,4}solicit",
+    "recovery_clawback": "(?:recover(?:y|ed|ing)?|refund(?:ed)?|repa(?:y|id|yment)|reimburse(?!ment)) (?:\\w+ ){0,8}?(?:training|bonus|joining|relocation|costs?|expenses|amount|stipend|salary in lieu|notice)|claw ?back|liable to (?:pay|compensate) (?:the )?company",
+    "ip_ownership": "intellectual property|\\binventions?\\b|work product|copyright",
+    "moonlighting_outside_work": "(?:other|alternative|outside|part[- ]time) (?:employment|occupation|work|business)|moonlight",
+    "termination": "\\bterminat"
+  }
+}

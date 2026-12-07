@@ -1,0 +1,19 @@
+{
+ "blind_test_letters": [
+  "OL01",
+  "OL10",
+  "OL16",
+  "OL21",
+  "OL31",
+  "OL38"
+ ],
+ "annotators": {
+  "AGENT-A": {
+   "letters": 13,
+   "rows": 403,
+   "blind_letters": 4
+  }
+ },
+ "prefill_source": null,
+ "rows_per_letter": 31
+}

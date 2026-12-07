@@ -1,0 +1,500 @@
+{
+ "letter_id": "OL24",
+ "employer": "Cognizant",
+ "template_id": "T09",
+ "masked_text_sha256": "4e30ad8559e703e0",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "3.1 Cognizant Internship",
+   "start": 3712,
+   "end": 3737
+  },
+  {
+   "text": "3.2 Continuous Skill Development (CSD) Program",
+   "start": 4228,
+   "end": 4275
+  },
+  {
+   "text": "3.3 GenC Training Post joining",
+   "start": 5152,
+   "end": 5183
+  },
+  {
+   "text": "Leave & Vacation",
+   "start": 7023,
+   "end": 7040
+  },
+  {
+   "text": "Casual Leave",
+   "start": 7343,
+   "end": 7355
+  },
+  {
+   "text": "Provident Fund Wages",
+   "start": 7777,
+   "end": 7798
+  },
+  {
+   "text": "Employees State Insurance",
+   "start": 8270,
+   "end": 8296
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "27-Apr-2021 Dear [CANDIDATE], B.Tech/B.E., Information Technology",
+   "start": 87,
+   "end": 152,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": null,
+   "text": "[COLLEGE] Candidate ID – [ID] Thank you for exploring career opportunities with Cognizant Technology Solutions India Private Limited (\"Cognizant\").You have successfully cleared our initial selection process and we are pleased to make you an offer of employment. This offer is based on your profile and performance in the selection process.",
+   "start": 153,
+   "end": 492,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": null,
+   "text": "You have been selected for the position of Programmer Analyst Trainee",
+   "start": 493,
+   "end": 562,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": null,
+   "text": "During your probation period of 12 months, which includes your training program, you will be entitled to an Annual Total Remuneration (ATR) of INR 401,988/-. This includes an annual target incentive of INR 22,500 /- as well as Cognizant's contribution of INR 19,500/- towards benefits such as Medical, Accident and Life Insurance. The incentive amount may vary, depending on Cognizant's performance and your performance.",
+   "start": 563,
+   "end": 983,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U005",
+   "heading": null,
+   "text": "The other details about your compensation are detailed in Compensation and Benefits. Your compensation is highly confidential and if the need arises, you may discuss it only with your Manager.",
+   "start": 984,
+   "end": 1176,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": null,
+   "text": "On successful completion of the probation period, clearing the required training assessments and subject to you being part of a delivery project, your Annual Total Remuneration (ATR) would stand revised to INR Rs.450,740/-. This includes an annual target incentive of INR 22,500/- as well as Cognizant's contribution towards benefits such as Medical, Accident and Life Insurance, as applicable.",
+   "start": 1177,
+   "end": 1571,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U007",
+   "heading": null,
+   "text": "Your appointment will be governed by the terms and conditions of employment as presented in Employment Agreement. You will also be governed by the other rules, regulations and practices in vogue and those that may change from time to time.",
+   "start": 1572,
+   "end": 1811,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": null,
+   "text": "This offer of employment is subject to your fulfillment of other pre-requirements as detailed in this letter and other communications shared with you.",
+   "start": 1812,
+   "end": 1962,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": null,
+   "text": "Please note: This appointment is subject to satisfactory professional reference checks and you securing a minimum of 60% aggregate (all subjects taken into consideration) with no standing arrears in your Graduation/Post-Graduation.",
+   "start": 1963,
+   "end": 2194,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U010",
+   "heading": null,
+   "text": "This offer from Cognizant is valid for 3 months and hence you are expected to accept or decline the offer through the company's online portal within this time-period. In case we do not receive any response from you within this time-period, this Offer shall stand withdrawn and will be considered as void. Any extension to the offer validity will be at the sole discretion of Cognizant",
+   "start": 2195,
+   "end": 2579,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": null,
+   "text": "Prior to commencing employment with Cognizant you must provide Cognizant with evidence of your right to work in India and other such documents as Cognizant may request.",
+   "start": 2580,
+   "end": 2748,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": null,
+   "text": "Prior to joining Cognizant, you must successfully complete the prescribed Internship or Continuous Skill Development (CSD) program as detailed below:",
+   "start": 2749,
+   "end": 2898,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": null,
+   "text": "At Cognizant, we invest in skill and capability development of our campus selects even before they join us.",
+   "start": 2899,
+   "end": 3006,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": null,
+   "text": "This is through Cognizant Internship and Continuous Skill Development (CSD) program. These programs focuses primarily on technical skills development. You could enroll in either of these as per your college processes while in the final semester and continue with skill building until you join Cognizant. This forms a critical part of your employment with Cognizant. Your onboarding with Cognizant would be prioritized based on the successful completion of same. In event of non-completion of the Internship or Continuous Skill Development program, Cognizant may at its sole discretion revoke this offer of employment.",
+   "start": 3007,
+   "end": 3624,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "3.1 Cognizant Internship",
+   "text": "Cognizant Internship is for approximately 3 to 6 months based on business skilling requirements. The performance during Internship would be monitored through formal evaluations and rewarded with monthly stipend. The stipend details would be notified upon your registration for Internship.",
+   "start": 3738,
+   "end": 4026,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "3.1 Cognizant Internship",
+   "text": "Interns are covered under Cognizant's calendar holidays and need to adhere with attendance requirements and pre-approvals are to be sought towards unavoidable leave or break requests from the program.",
+   "start": 4027,
+   "end": 4227,
+   "clause_labels": []
+  },
+  {
+   "id": "U017",
+   "heading": "3.2 Continuous Skill Development (CSD) Program",
+   "text": "CSD program is offered through a platform based engagement model combined with integrated skill assessment and certifications as the CSD program completion criteria. Upon meeting the completion criteria of the CSD program, enrolled candidates would be eligible for a one-time Cognizant CSD rewards post joining Cognizant. The Cognizant CSD reward details would be provided after your enrollment into the program.",
+   "start": 4276,
+   "end": 4688,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "3.2 Continuous Skill Development (CSD) Program",
+   "text": "There would be zero tolerance to malpractices and misconduct during Internship and CSD engagement.",
+   "start": 4689,
+   "end": 4787,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "3.2 Continuous Skill Development (CSD) Program",
+   "text": "Any such misconduct would lead to appropriate disciplinary action including the revocation of this employment offer. Cognizant reserves clauses regarding IT infrastructure, if applicable and access to information and material of Cognizant during the period and could modify or amend the Cognizant Internship and CSD program terms and conditions from time to time.",
+   "start": 4788,
+   "end": 5151,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Cognizant continues to invest in skill building of the entry-level talent and GenC training is a formal on-the-job training offered to trainees based on the business specific skilling needs. The terms and conditions of this training will be governed by Cognizant GenC program guidelines.",
+   "start": 5184,
+   "end": 5471,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "The Cognizant Internship or the Continuous Skill Development (CSD) completion qualify as the entry criteria to the GenC training and is used as basis towards your allocation to projects/roles.",
+   "start": 5472,
+   "end": 5664,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "We look forward to you joining us. Should you have any further questions or clarifications, please log into [URL]",
+   "start": 5665,
+   "end": 5778,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Yours sincerely, For Cognizant Technology Solutions India Pvt. Ltd.",
+   "start": 5779,
+   "end": 5846,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "[PERSON] Vice President – Human Resources",
+   "start": 5847,
+   "end": 5888,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "I have read the offer, understood and accept the above mentioned terms and conditions.",
+   "start": 5889,
+   "end": 5975,
+   "clause_labels": []
+  },
+  {
+   "id": "U026",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Signature: Date: Compensation and Benefits",
+   "start": 5976,
+   "end": 6105,
+   "clause_labels": []
+  },
+  {
+   "id": "U027",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Name: [CANDIDATE] Designation: Programmer Analyst",
+   "start": 6106,
+   "end": 6155,
+   "clause_labels": []
+  },
+  {
+   "id": "U028",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Trainee Sl. No.",
+   "start": 6156,
+   "end": 6171,
+   "clause_labels": []
+  },
+  {
+   "id": "U029",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Description Monthly Yearly Basic 126,000",
+   "start": 6172,
+   "end": 6212,
+   "clause_labels": []
+  },
+  {
+   "id": "U030",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "HRA* 75,600 Conveyance Allowance* 9,600 Medical Allowance*",
+   "start": 6213,
+   "end": 6271,
+   "clause_labels": []
+  },
+  {
+   "id": "U031",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "15,000 Company's contribution of PF # 21,600",
+   "start": 6272,
+   "end": 6316,
+   "clause_labels": []
+  },
+  {
+   "id": "U032",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Advance Statutory Bonus*** 24,000 Special Allowance*",
+   "start": 6317,
+   "end": 6369,
+   "clause_labels": []
+  },
+  {
+   "id": "U033",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "88,188 Annual Gross Compensation 359,988",
+   "start": 6370,
+   "end": 6410,
+   "clause_labels": []
+  },
+  {
+   "id": "U034",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Incentive Indication (per annum)** 22,500",
+   "start": 6411,
+   "end": 6452,
+   "clause_labels": []
+  },
+  {
+   "id": "U035",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "Annual Total Compensation 382,488 Company's contribution towards benefits (Medical, Accident and Life Insurance)",
+   "start": 6453,
+   "end": 6565,
+   "clause_labels": []
+  },
+  {
+   "id": "U036",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "19,500 Annual Total Remuneration 401,988",
+   "start": 6566,
+   "end": 6606,
+   "clause_labels": []
+  },
+  {
+   "id": "U037",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "As an associate you are also entitled to the following additional benefits:",
+   "start": 6607,
+   "end": 6682,
+   "clause_labels": []
+  },
+  {
+   "id": "U038",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "• Floating Medical Insurance Coverage • Round the Clock Group Personal Accident Insurance coverage",
+   "start": 6683,
+   "end": 6781,
+   "clause_labels": []
+  },
+  {
+   "id": "U039",
+   "heading": "3.3 GenC Training Post joining",
+   "text": "• Group Term Life Insurance • Employees' Compensation Insurance benefit as per the Employees' Compensation Act, 2010 • Gratuity, on separation after 4 years and 240 calendar days of continuous service, payable as per Payment of Gratuity Act",
+   "start": 6782,
+   "end": 7022,
+   "clause_labels": []
+  },
+  {
+   "id": "U040",
+   "heading": "Leave & Vacation",
+   "text": "• From the Date of your Joining, you will be entitled with the below mentioned leaves as per your eligibility in line with the statutory requirements. You shall be entitled to avail the leaves only with prior approval from your Manager",
+   "start": 7041,
+   "end": 7276,
+   "clause_labels": []
+  },
+  {
+   "id": "U041",
+   "heading": "Leave & Vacation",
+   "text": "SI No Category of Leave No. of leave days",
+   "start": 7277,
+   "end": 7318,
+   "clause_labels": []
+  },
+  {
+   "id": "U042",
+   "heading": "Leave & Vacation",
+   "text": "Earned Leave Sick Leave • From date of joining, women associates will be entitled to maternity leave based on eligibility as specified in the Maternity Benefit Act",
+   "start": 7319,
+   "end": 7495,
+   "clause_labels": []
+  },
+  {
+   "id": "U043",
+   "heading": "Casual Leave",
+   "text": "• In addition to the above, as per Cognizant policy, you are eligible for child adoption leave and paternity leave by adhering to the conditions as specified in the Cognizant India Leave policy",
+   "start": 7496,
+   "end": 7689,
+   "clause_labels": []
+  },
+  {
+   "id": "U044",
+   "heading": "Provident Fund Wages",
+   "text": "• For the purpose of computing PF Wages to Provident Fund, Pension Fund & EDLI Scheme, PF Wages shall be Monthly Gross Salary as per Annexure A of this letter excluding \"Advance Statutory Bonus\" & \"House Rent Allowance\" will be considered. This does not include payments made through \"Special Payout\".",
+   "start": 7799,
+   "end": 8100,
+   "clause_labels": []
+  },
+  {
+   "id": "U045",
+   "heading": "Provident Fund Wages",
+   "text": "• Determination of PF Wages for the purpose of contribution: PF contribution shall be payable on the earned PF wages or PF wages as per this letter, whichever is lesser",
+   "start": 8101,
+   "end": 8269,
+   "clause_labels": []
+  },
+  {
+   "id": "U046",
+   "heading": "Employees State Insurance",
+   "text": "• Eligibility to ESI shall be decided by deducting the Advanced Statutory Bonus, Employer PF & ESI contribution from the monthly Gross Compensation (AGC/12) as per Annexure A of this letter.",
+   "start": 8297,
+   "end": 8487,
+   "clause_labels": []
+  },
+  {
+   "id": "U047",
+   "heading": "Employees State Insurance",
+   "text": "• Monthly ESI contribution will be computed on total remuneration paid to an Associate in a particular month which includes any recurring (or) adhoc special payouts during the month.",
+   "start": 8488,
+   "end": 8670,
+   "clause_labels": []
+  },
+  {
+   "id": "U048",
+   "heading": "Employees State Insurance",
+   "text": "• ESI shall be continued till end of the contribution period (Apr to Sep & Oct to Mar), if the Associate contributes even for one month in the said contribution period.",
+   "start": 8671,
+   "end": 8839,
+   "clause_labels": []
+  },
+  {
+   "id": "U049",
+   "heading": "Employees State Insurance",
+   "text": "* Flexible Benefit Plan: Your compensation has been structured to ensure that you are adequately empowered to apportion components of your salary in a manner that suits you the best. This plan will enable you to",
+   "start": 8840,
+   "end": 9051,
+   "clause_labels": []
+  },
+  {
+   "id": "U050",
+   "heading": "Employees State Insurance",
+   "text": "Choose from a bouquet of allowance or benefits",
+   "start": 9052,
+   "end": 9098,
+   "clause_labels": []
+  },
+  {
+   "id": "U051",
+   "heading": "Employees State Insurance",
+   "text": "Redefine your salary structure within prescribed guidelines",
+   "start": 9099,
+   "end": 9158,
+   "clause_labels": []
+  },
+  {
+   "id": "U052",
+   "heading": "Employees State Insurance",
+   "text": "Optimize your earnings ** Incentive Indication: Incentive amount may be higher, lower, or nil as per the terms described herein.",
+   "start": 9159,
+   "end": 9287,
+   "clause_labels": []
+  },
+  {
+   "id": "U053",
+   "heading": "Employees State Insurance",
+   "text": "The incentive program is discretionary, subject to change, and based on individual and company performance. It is prorated to the duration spent with Cognizant India for the calendar year and will be paid to you only if you are active on Cognizant's payroll on the day of incentive payout.",
+   "start": 9288,
+   "end": 9577,
+   "clause_labels": []
+  },
+  {
+   "id": "U054",
+   "heading": "Employees State Insurance",
+   "text": "*** Advance Statutory Bonus is in line with the provisions of Payment of Bonus Act, 1965.",
+   "start": 9578,
+   "end": 9667,
+   "clause_labels": []
+  },
+  {
+   "id": "U055",
+   "heading": "Employees State Insurance",
+   "text": "Note: Any statutory revision of Provident Fund/ESI Contribution or any other similar statutory benefits will result in a change in the Net take home salary and the Annual Gross Compensation will remain the same.",
+   "start": 9668,
+   "end": 9879,
+   "clause_labels": []
+  },
+  {
+   "id": "U056",
+   "heading": "Employees State Insurance",
+   "text": "Cognizant has made this offer in good faith after expending significant time and resources in the hiring process. We hope you will join us, but appreciate your right to pursue another path. Your formal commitment to joining us forms the basis of further planning and client communication at Cognizant. If you renege on the commitment and decide not to join us after signing the offer letter, Cognizant reserves the right to not consider you for future career opportunities in the company. We look forward to welcoming you to Cognizant.",
+   "start": 9880,
+   "end": 10415,
+   "clause_labels": []
+  }
+ ]
+}

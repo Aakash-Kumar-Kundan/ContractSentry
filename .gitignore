@@ -1,0 +1,40 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & Local Config
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Large Model Checkpoints & Archives (>100 MB GitHub limit)
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.zip
+*.tar.gz
+*.rar
+
+# Jupyter & Tooling Artifacts
+.ipynb_checkpoints/
+.playwright-cli/
+*.bak-*
+*.log
+nul
+
+# HuggingFace Cache & Backups
+Phase2/artifacts/cache/
+Phase2/sample_run_backup_*/
+
+# OS Files
+.DS_Store
+Thumbs.db

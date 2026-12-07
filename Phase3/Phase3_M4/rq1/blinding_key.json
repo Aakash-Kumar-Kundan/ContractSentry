@@ -1,0 +1,53 @@
+{
+ "about": "Blinding key. Keep away from the rater.",
+ "key": {
+  "V01": {
+   "qid": "E17",
+   "version": "manual"
+  },
+  "V02": {
+   "qid": "R12",
+   "version": "manual"
+  },
+  "V03": {
+   "qid": "E15",
+   "version": "manual"
+  },
+  "V04": {
+   "qid": "R12",
+   "version": "assisted"
+  },
+  "V05": {
+   "qid": "R09",
+   "version": "assisted"
+  },
+  "V06": {
+   "qid": "E16",
+   "version": "assisted"
+  },
+  "V07": {
+   "qid": "R09",
+   "version": "manual"
+  },
+  "V08": {
+   "qid": "E12",
+   "version": "manual"
+  },
+  "V09": {
+   "qid": "E12",
+   "version": "assisted"
+  },
+  "V10": {
+   "qid": "E17",
+   "version": "assisted"
+  },
+  "V11": {
+   "qid": "E15",
+   "version": "assisted"
+  },
+  "V12": {
+   "qid": "E16",
+   "version": "manual"
+  }
+ }
+}

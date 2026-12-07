@@ -1,0 +1,348 @@
+{
+ "about": "Three blind MODEL raters (Claude Sonnet, Opus, Haiku; one model family). Not human ratings; agreement is not evidence of reliability. Consensus and weights computed with hierarchy.py.",
+ "agreement": {
+  "severity_quadratic_weighted_kappa": {
+   "pairs": {
+    "haiku-opus": 0.5096660808435851,
+    "haiku-sonnet": 0.6436781609195401,
+    "opus-sonnet": 0.8436974789915965
+   },
+   "mean": 0.6656805735849073
+  },
+  "binds_after_exit_cohen_kappa": {
+   "pairs": {
+    "haiku-opus": 0.8708333333333332,
+    "haiku-sonnet": 0.9355509355509355,
+    "opus-sonnet": 0.9355509355509355
+   },
+   "mean": 0.9139784014784014
+  }
+ },
+ "consensus": {
+  "E01": {
+   "S": 3,
+   "E": 1,
+   "tier": 1,
+   "weight": 1.0,
+   "raters_disagree": false
+  },
+  "E02": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": true
+  },
+  "E03": {
+   "S": 3,
+   "E": 1,
+   "tier": 1,
+   "weight": 1.0,
+   "raters_disagree": false
+  },
+  "E04": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": false
+  },
+  "E05": {
+   "S": 3,
+   "E": 1,
+   "tier": 1,
+   "weight": 1.0,
+   "raters_disagree": false
+  },
+  "E06": {
+   "S": 3,
+   "E": 0,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": true
+  },
+  "E07": {
+   "S": 3,
+   "E": 1,
+   "tier": 1,
+   "weight": 1.0,
+   "raters_disagree": false
+  },
+  "E08": {
+   "S": 3,
+   "E": 1,
+   "tier": 1,
+   "weight": 1.0,
+   "raters_disagree": false
+  },
+  "E09": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": false
+  },
+  "E10": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": false
+  },
+  "E11": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": false
+  },
+  "E12": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": false
+  },
+  "E13": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": false
+  },
+  "E14": {
+   "S": 3,
+   "E": 0,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": true
+  },
+  "E15": {
+   "S": 3,
+   "E": 0,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": false
+  },
+  "E16": {
+   "S": 3,
+   "E": 0,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": true
+  },
+  "E17": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": false
+  },
+  "E18": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": true
+  },
+  "E19": {
+   "S": 1,
+   "E": 0,
+   "tier": 3,
+   "weight": 0.25,
+   "raters_disagree": true
+  },
+  "R01": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": false
+  },
+  "R02": {
+   "S": 3,
+   "E": 1,
+   "tier": 1,
+   "weight": 1.0,
+   "raters_disagree": true
+  },
+  "R03": {
+   "S": 3,
+   "E": 1,
+   "tier": 1,
+   "weight": 1.0,
+   "raters_disagree": false
+  },
+  "R04": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": false
+  },
+  "R05": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": true
+  },
+  "R06": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": false
+  },
+  "R07": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": true
+  },
+  "R08": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": false
+  },
+  "R09": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": true
+  },
+  "R10": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": false
+  },
+  "R11": {
+   "S": 2,
+   "E": 0,
+   "tier": 2,
+   "weight": 0.5,
+   "raters_disagree": false
+  },
+  "R12": {
+   "S": 2,
+   "E": 1,
+   "tier": 1,
+   "weight": 0.75,
+   "raters_disagree": true
+  }
+ },
+ "questions_with_a_disagreement": 11,
+ "differences_from_m4_consensus": [
+  {
+   "qid": "E05",
+   "m4": {
+    "S": 2,
+    "E": 1,
+    "weight": 0.75,
+    "tier": 1
+   },
+   "agents_2026_11_21": {
+    "S": 3,
+    "E": 1,
+    "weight": 1.0,
+    "tier": 1
+   }
+  },
+  {
+   "qid": "E06",
+   "m4": {
+    "S": 2,
+    "E": 0,
+    "weight": 0.5,
+    "tier": 2
+   },
+   "agents_2026_11_21": {
+    "S": 3,
+    "E": 0,
+    "weight": 0.75,
+    "tier": 1
+   }
+  },
+  {
+   "qid": "E14",
+   "m4": {
+    "S": 2,
+    "E": 0,
+    "weight": 0.5,
+    "tier": 2
+   },
+   "agents_2026_11_21": {
+    "S": 3,
+    "E": 0,
+    "weight": 0.75,
+    "tier": 1
+   }
+  },
+  {
+   "qid": "E15",
+   "m4": {
+    "S": 2,
+    "E": 0,
+    "weight": 0.5,
+    "tier": 2
+   },
+   "agents_2026_11_21": {
+    "S": 3,
+    "E": 0,
+    "weight": 0.75,
+    "tier": 1
+   }
+  },
+  {
+   "qid": "E16",
+   "m4": {
+    "S": 2,
+    "E": 0,
+    "weight": 0.5,
+    "tier": 2
+   },
+   "agents_2026_11_21": {
+    "S": 3,
+    "E": 0,
+    "weight": 0.75,
+    "tier": 1
+   }
+  },
+  {
+   "qid": "R07",
+   "m4": {
+    "S": 1,
+    "E": 1,
+    "weight": 0.5,
+    "tier": 3
+   },
+   "agents_2026_11_21": {
+    "S": 2,
+    "E": 1,
+    "weight": 0.75,
+    "tier": 1
+   }
+  },
+  {
+   "qid": "R09",
+   "m4": {
+    "S": 1,
+    "E": 0,
+    "weight": 0.25,
+    "tier": 3
+   },
+   "agents_2026_11_21": {
+    "S": 2,
+    "E": 0,
+    "weight": 0.5,
+    "tier": 2
+   }
+  }
+ ]
+}

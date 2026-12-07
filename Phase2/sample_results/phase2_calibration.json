@@ -1,0 +1,1 @@
+{"arm": "tfidf", "strategy": "all", "tau": 0.5240459192343708, "review_cut": 0.593, "review_coverage": 1.0, "taus_by_fold": [0.5558811618889226, 0.5344497535922754, 0.44778448486928923, 0.5558811618889226, 0.503841884934774], "n_pairs": 540, "n_contracts": 30, "sample_data": true}

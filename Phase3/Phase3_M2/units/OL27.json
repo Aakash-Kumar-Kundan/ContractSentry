@@ -1,0 +1,787 @@
+{
+ "letter_id": "OL27",
+ "employer": "LTI",
+ "template_id": "T10",
+ "masked_text_sha256": "468fdd1f9a17f572",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "OFFER OF EMPLOYMENT",
+   "start": 61,
+   "end": 80
+  },
+  {
+   "text": "TERMS AND CONDITIONS",
+   "start": 1649,
+   "end": 1669
+  },
+  {
+   "text": "Increments and Promotions",
+   "start": 1670,
+   "end": 1695
+  },
+  {
+   "text": "Overseas Deputation/International Assignment",
+   "start": 1903,
+   "end": 1947
+  },
+  {
+   "text": "Documents",
+   "start": 2278,
+   "end": 2287
+  },
+  {
+   "text": "Background Verification",
+   "start": 2542,
+   "end": 2565
+  },
+  {
+   "text": "Service Agreement",
+   "start": 3117,
+   "end": 3134
+  },
+  {
+   "text": "Letter Acceptance",
+   "start": 3366,
+   "end": 3383
+  },
+  {
+   "text": "Recruitment",
+   "start": 4523,
+   "end": 4534
+  },
+  {
+   "text": "ANNEXURE-1",
+   "start": 4621,
+   "end": 4631
+  },
+  {
+   "text": "B. Total Variable (PA)",
+   "start": 4817,
+   "end": 4839
+  },
+  {
+   "text": "Medical Insurance Premium",
+   "start": 5017,
+   "end": 5042
+  },
+  {
+   "text": "Notes",
+   "start": 5318,
+   "end": 5324
+  },
+  {
+   "text": "Self Declaration",
+   "start": 7105,
+   "end": 7123
+  },
+  {
+   "text": "ANNEXURE-2",
+   "start": 8234,
+   "end": 8244
+  },
+  {
+   "text": "Branches",
+   "start": 8342,
+   "end": 8351
+  },
+  {
+   "text": "Academic Gap",
+   "start": 8476,
+   "end": 8489
+  },
+  {
+   "text": "Course must complete in",
+   "start": 8633,
+   "end": 8657
+  },
+  {
+   "text": "4 years",
+   "start": 8658,
+   "end": 8665
+  },
+  {
+   "text": "3 years",
+   "start": 8666,
+   "end": 8673
+  },
+  {
+   "text": "Percentages / CGPA",
+   "start": 8709,
+   "end": 8728
+  },
+  {
+   "text": "NOTE",
+   "start": 8760,
+   "end": 8765
+  },
+  {
+   "text": "Percentages/CGPA",
+   "start": 9147,
+   "end": 9164
+  },
+  {
+   "text": "Aggregate of 60% & Above OR Equivalent CGPA",
+   "start": 9165,
+   "end": 9208
+  },
+  {
+   "text": "/Backlogs/Arrears",
+   "start": 9388,
+   "end": 9406
+  },
+  {
+   "text": "(Diploma, Graduation,Post",
+   "start": 9407,
+   "end": 9432
+  },
+  {
+   "text": "Year of Passing",
+   "start": 10230,
+   "end": 10246
+  },
+  {
+   "text": "2020 SUMMER Pass outs Only",
+   "start": 10247,
+   "end": 10273
+  },
+  {
+   "text": "Citizenship",
+   "start": 10274,
+   "end": 10286
+  },
+  {
+   "text": "Pre-Employment Verification",
+   "start": 10353,
+   "end": 10381
+  },
+  {
+   "text": "Certificate",
+   "start": 10481,
+   "end": 10493
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "Date: August 21, 2019 Ref: [REF] Name: [CANDIDATE]",
+   "start": 0,
+   "end": 50,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": null,
+   "text": "[COLLEGE] Dear [CANDIDATE], Welcome to LTI (hereinafter referred as the \"Company\"). Congratulations on successfully completing our initial selection process and being selected as Graduate Engineer Trainee.",
+   "start": 51,
+   "end": 276,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": "OFFER OF EMPLOYMENT",
+   "text": "During the initial training period of 12 months, your CTC including all benefits will be Rs.3,50,000/- as per the details mentioned in ͚ Annexure-1͛͘",
+   "start": 277,
+   "end": 426,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": "OFFER OF EMPLOYMENT",
+   "text": "You will also be issued a detailed ͚ Letter of Appointment͛ \u0003at the time of your joining LTI subject to you meeting the eligibility criteria as mentioned in ͚ Annexure-2͛͘",
+   "start": 427,
+   "end": 598,
+   "clause_labels": []
+  },
+  {
+   "id": "U005",
+   "heading": "OFFER OF EMPLOYMENT",
+   "text": "The date of commencement of training and venue for reporting will be intimated to you in advance.",
+   "start": 599,
+   "end": 696,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": "OFFER OF EMPLOYMENT",
+   "text": "Upon joining and during the training period, you will be continuously appraised and your confirmation is subjected to your performance during this period.",
+   "start": 697,
+   "end": 851,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": "OFFER OF EMPLOYMENT",
+   "text": "As a part of your transition from campus to corporate world, you may be engaged in various learning and development programs prior to your joining LTI. You are therefore requested to complete the LTI training which will be communicated to you separately. LTI has made significant investments into these learning and development programs for your professional development and therefore would urge you to actively participate in the trainings and complete them with at least the minimum score required. The evaluations of your performance in these trainings will be used to allocate you on various projects and the results would also impact your date of joining. If you do not get the minimum score required, you will be asked to reappear for the training assessments prior to your date of joining.",
+   "start": 852,
+   "end": 1648,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": "Increments and Promotions",
+   "text": "Your performance and contribution to LTI will be an important consideration for your salary increments, promotions and your career progressions which is subject to Company͛ s policy and guidelines in force.",
+   "start": 1696,
+   "end": 1902,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": "Overseas Deputation/International Assignment",
+   "text": "It would be to your advantage to possess a valid passport and driving license. In case you do not already have one, you are required to apply for the same at your own expense.",
+   "start": 1948,
+   "end": 2123,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": "Overseas Deputation/International Assignment",
+   "text": "Based on the business requirements and your performance, you may be given an International Assignment subjected to the guidelines defined by the Company.",
+   "start": 2124,
+   "end": 2277,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": "Documents",
+   "text": "Your offer is subject to you submitting all the mandatory documents at the time of joining, the details of which will be intimated to you prior to your joining LTI. You may also need to submit other such documents as Company deems fit from time to time.",
+   "start": 2288,
+   "end": 2541,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": "Background Verification",
+   "text": "As a part of background verification, we need your acknowledgement and authorization to undertake necessary background verification through internal or external agencies. These are including but not limited to your current / previous employment history (if applicable), educational / professional credentials/medical background and other background checks. If any discrepancy is discovered after you have joined the Company or during background verification, you are liable to be terminated, apart from other legal action being initiated against you.",
+   "start": 2566,
+   "end": 3116,
+   "clause_labels": [
+    "background_check",
+    "termination"
+   ]
+  },
+  {
+   "id": "U013",
+   "heading": "Service Agreement",
+   "text": "You will be required to execute a service agreement at the time of joining to serve LTI for a minimum period of 2 years, failing which, you (and your surety) jointly or severally will be liable to pay LTI an amount of Rs.2,00,000.",
+   "start": 3135,
+   "end": 3365,
+   "clause_labels": [
+    "bond_service"
+   ]
+  },
+  {
+   "id": "U014",
+   "heading": "Letter Acceptance",
+   "text": "If the above stated terms and conditions are acceptable to you, kindly upload an acknowledged scanned soft copy of this ͚ Offer of Employment͛ \u0003on the CampBuzz Portal",
+   "start": 3384,
+   "end": 3550,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "Letter Acceptance",
+   "text": "(https:\\\\campbuzz.lntinfotech.com) and register your credentials therein within seven(7) days from the date of this letter. If you do not register your credentials within the above period, the aforesaid offer automatically stands cancelled.",
+   "start": 3551,
+   "end": 3791,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "Letter Acceptance",
+   "text": "Post registration on the CampBuzz portal, if you do not join on the date intimated to you, the aforesaid offer will be cancelled at the discretion of LTI.",
+   "start": 3792,
+   "end": 3946,
+   "clause_labels": []
+  },
+  {
+   "id": "U017",
+   "heading": "Letter Acceptance",
+   "text": "Your employment will be governed by the rules, regulations and policies of the Company in effect.",
+   "start": 3947,
+   "end": 4044,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "Letter Acceptance",
+   "text": "The terms and conditions mentioned above are subject to changes at any time at sole discretion of the Company and as per business demands without prior notice.",
+   "start": 4045,
+   "end": 4204,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "Letter Acceptance",
+   "text": "According to the standard practice of our Company, you will treat the above terms of this letter as strictly confidential.",
+   "start": 4205,
+   "end": 4327,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "Letter Acceptance",
+   "text": "We welcome you to the LTI family and look forward to a long and fruitful association with you.",
+   "start": 4328,
+   "end": 4422,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "Letter Acceptance",
+   "text": "Yours faithfully, For Larsen & Toubro Infotech Ltd.",
+   "start": 4423,
+   "end": 4474,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "Letter Acceptance",
+   "text": "_________________ [PERSON] Sr. Manager 2\u0003Campus",
+   "start": 4475,
+   "end": 4522,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "Recruitment",
+   "text": "I have read the letter and accept the same.",
+   "start": 4535,
+   "end": 4578,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "Recruitment",
+   "text": "______________________ Signature and Date",
+   "start": 4579,
+   "end": 4620,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "ANNEXURE-1",
+   "text": "Name : [CANDIDATE] Date : August 21, 2019",
+   "start": 4632,
+   "end": 4673,
+   "clause_labels": []
+  },
+  {
+   "id": "U026",
+   "heading": "ANNEXURE-1",
+   "text": "Salary Grade : GET(I) Components Rs. p.a.",
+   "start": 4674,
+   "end": 4715,
+   "clause_labels": []
+  },
+  {
+   "id": "U027",
+   "heading": "ANNEXURE-1",
+   "text": "Rs. p.m.",
+   "start": 4716,
+   "end": 4724,
+   "clause_labels": []
+  },
+  {
+   "id": "U028",
+   "heading": "ANNEXURE-1",
+   "text": "Basic 15,000 Bouquet of Benefits 11,300 A. Base Salary (PA)",
+   "start": 4725,
+   "end": 4784,
+   "clause_labels": []
+  },
+  {
+   "id": "U029",
+   "heading": "ANNEXURE-1",
+   "text": "315,602 26,300 Annual Incentive C. Total Target Cash (A+B)",
+   "start": 4785,
+   "end": 4866,
+   "clause_labels": []
+  },
+  {
+   "id": "U030",
+   "heading": "B. Total Variable (PA)",
+   "text": "315,602 Provident Fund (PF) 21,600 1,800",
+   "start": 4867,
+   "end": 4907,
+   "clause_labels": []
+  },
+  {
+   "id": "U031",
+   "heading": "B. Total Variable (PA)",
+   "text": "Gratuity 8,664 Mediclaim Premium 4,140 D. Retirals & Other Benefits",
+   "start": 4908,
+   "end": 4975,
+   "clause_labels": []
+  },
+  {
+   "id": "U032",
+   "heading": "B. Total Variable (PA)",
+   "text": "34,398 Cost to Company (CTC) C+D 350,000",
+   "start": 4976,
+   "end": 5016,
+   "clause_labels": []
+  },
+  {
+   "id": "U033",
+   "heading": "Medical Insurance Premium",
+   "text": "The Group Mediclaim Policy of Company covers Employee, Spouse & upto 2 dependent children (below 25 yrs of age) for maximum amount of Rs. 3,00,000/- p.a.",
+   "start": 5043,
+   "end": 5196,
+   "clause_labels": []
+  },
+  {
+   "id": "U034",
+   "heading": "Medical Insurance Premium",
+   "text": "Employees will not be eligible for any other assistance towards domiciliary treatment other than the medical allowances.",
+   "start": 5197,
+   "end": 5317,
+   "clause_labels": []
+  },
+  {
+   "id": "U035",
+   "heading": "Notes",
+   "text": "1.Basic will be reckoned for PF, Gratuity (If applicable) and Leave Encashment as per rules.",
+   "start": 5325,
+   "end": 5417,
+   "clause_labels": []
+  },
+  {
+   "id": "U036",
+   "heading": "Notes",
+   "text": "2.H.R.A. will be deducted for accommodation (if any) provided by the Company.",
+   "start": 5418,
+   "end": 5495,
+   "clause_labels": []
+  },
+  {
+   "id": "U037",
+   "heading": "Notes",
+   "text": "3.You are covered under the ESIC Act and there will be statutory deductions as per the ESI Policy.",
+   "start": 5496,
+   "end": 5594,
+   "clause_labels": []
+  },
+  {
+   "id": "U038",
+   "heading": "Notes",
+   "text": "4.The Company can set off or make appropriate adjustment from Adhoc Allowance towards bonus payable, if any, subsequent to the amendments of payment of Bonus Act.",
+   "start": 5595,
+   "end": 5757,
+   "clause_labels": []
+  },
+  {
+   "id": "U039",
+   "heading": "Notes",
+   "text": "5.The PF amount shown is the Employer's contribution. An equal amount will be deducted as Employee's contribution",
+   "start": 5758,
+   "end": 5871,
+   "clause_labels": []
+  },
+  {
+   "id": "U040",
+   "heading": "Notes",
+   "text": "6.The eligibility for payment of Gratuity is a minimum of five years of service in the Company.",
+   "start": 5872,
+   "end": 5967,
+   "clause_labels": []
+  },
+  {
+   "id": "U041",
+   "heading": "Notes",
+   "text": "7.Any or all of the above allowances may be altered / withdrawn at the sole discretion of the management and the payment of allowances will be governed by the rules and regulations of the Company as may be applicable from time to time. For all salary components refer to the respective policy documents.",
+   "start": 5968,
+   "end": 6271,
+   "clause_labels": []
+  },
+  {
+   "id": "U042",
+   "heading": "Notes",
+   "text": "- Following are the components applicable to you under Bouquet of Benefits (BOB).",
+   "start": 6272,
+   "end": 6353,
+   "clause_labels": []
+  },
+  {
+   "id": "U043",
+   "heading": "Notes",
+   "text": "Components Limits Remarks House Rent Allowance (PM)",
+   "start": 6354,
+   "end": 6405,
+   "clause_labels": []
+  },
+  {
+   "id": "U044",
+   "heading": "Notes",
+   "text": "10% - 50% of basic Mandatory Medical Allowance (PM)",
+   "start": 6406,
+   "end": 6457,
+   "clause_labels": []
+  },
+  {
+   "id": "U045",
+   "heading": "Notes",
+   "text": "Rs. 1,250/- Conveyance Allowance (PM) Rs. 1,600/-",
+   "start": 6458,
+   "end": 6507,
+   "clause_labels": []
+  },
+  {
+   "id": "U046",
+   "heading": "Notes",
+   "text": "Meal Allowance (PM) Rs. 1,100/- OR Rs. 2,200/-",
+   "start": 6508,
+   "end": 6554,
+   "clause_labels": []
+  },
+  {
+   "id": "U047",
+   "heading": "Notes",
+   "text": "*Balance amount under BoB will be paid as Adhoc Allowance per month and will be fully taxable.",
+   "start": 6555,
+   "end": 6649,
+   "clause_labels": []
+  },
+  {
+   "id": "U048",
+   "heading": "Notes",
+   "text": "-You are required to declare your options under BoB in the SSC Portal.The guidelines relating to BoB are available under HR Policies.",
+   "start": 6650,
+   "end": 6783,
+   "clause_labels": []
+  },
+  {
+   "id": "U049",
+   "heading": "Notes",
+   "text": "- Income Tax will be deducted at source wherever applicable as per Income Tax Rules.",
+   "start": 6784,
+   "end": 6868,
+   "clause_labels": []
+  },
+  {
+   "id": "U050",
+   "heading": "Notes",
+   "text": "- Any or all of the above allowances may be altered / withdrawn at the sole discretion of the management and the payment of allowances will be governed by the rules and regulations of the Company as may be applicable from time to time.",
+   "start": 6869,
+   "end": 7104,
+   "clause_labels": []
+  },
+  {
+   "id": "U051",
+   "heading": "Self Declaration",
+   "text": "I hereby declare that I meet ALL the eligibility criteria exactly as stated above.",
+   "start": 7124,
+   "end": 7206,
+   "clause_labels": []
+  },
+  {
+   "id": "U052",
+   "heading": "Self Declaration",
+   "text": "I am aware that I may be subjected to immediate action by the company at any time during or after the Interview/Selection/Joining if found hiding any information/producing incorrect information or not meeting all the criteria mentioned above.",
+   "start": 7207,
+   "end": 7449,
+   "clause_labels": []
+  },
+  {
+   "id": "U053",
+   "heading": "Self Declaration",
+   "text": "I am flexible to work at any LTI Development Center/ Customer Site/ Partner premise as per business requirement.",
+   "start": 7450,
+   "end": 7562,
+   "clause_labels": []
+  },
+  {
+   "id": "U054",
+   "heading": "Self Declaration",
+   "text": "I am flexible to work in any technology/domain/workshift assigned to me based on the business requirement.",
+   "start": 7563,
+   "end": 7669,
+   "clause_labels": []
+  },
+  {
+   "id": "U055",
+   "heading": "Self Declaration",
+   "text": "I confirm that I have NOT appeared for any LTI interview process anywhere in the past 6 months.",
+   "start": 7670,
+   "end": 7765,
+   "clause_labels": []
+  },
+  {
+   "id": "U056",
+   "heading": "Self Declaration",
+   "text": "(If found so, LTI may take immediate action and cancel the candidature at ANY stage) Signature: ________________________________________________________________________ Name: ________________________________________________________________________ Mobile No: ________________________________________________________________________ College Name : ________________________________________________________________________ Today's Date: _________________________________",
+   "start": 7766,
+   "end": 8233,
+   "clause_labels": []
+  },
+  {
+   "id": "U057",
+   "heading": "ANNEXURE-2",
+   "text": "Eligibility Criteria for Engineering & MCA Candidates- 2020 Batch",
+   "start": 8245,
+   "end": 8310,
+   "clause_labels": []
+  },
+  {
+   "id": "U058",
+   "heading": "ANNEXURE-2",
+   "text": "Qualification B.E./B.Tech.",
+   "start": 8311,
+   "end": 8337,
+   "clause_labels": []
+  },
+  {
+   "id": "U059",
+   "heading": "ANNEXURE-2",
+   "text": "MCA All Branches Computer Application Age Criteria: As on 1st July of",
+   "start": 8338,
+   "end": 8417,
+   "clause_labels": []
+  },
+  {
+   "id": "U060",
+   "heading": "Branches",
+   "text": "Passing year (2020) Less than 24 years Less than 26 years",
+   "start": 8418,
+   "end": 8475,
+   "clause_labels": []
+  },
+  {
+   "id": "U061",
+   "heading": "Academic Gap",
+   "text": "Academic gap allowed only after the completion of the entire course i.e after SSC/after HSC or Diploma/after Graduation.",
+   "start": 8490,
+   "end": 8610,
+   "clause_labels": []
+  },
+  {
+   "id": "U062",
+   "heading": "Academic Gap",
+   "text": "No Year drop allowed.",
+   "start": 8611,
+   "end": 8632,
+   "clause_labels": []
+  },
+  {
+   "id": "U063",
+   "heading": "3 years",
+   "text": "SSC, HSC , Diploma (if applicable) 60% & Above OR Equivalent CGPA",
+   "start": 8674,
+   "end": 8759,
+   "clause_labels": []
+  },
+  {
+   "id": "U064",
+   "heading": "NOTE",
+   "text": "ͻ\u0003SSC /HSC should have cleared in FIRST ATTEMPT only.",
+   "start": 8766,
+   "end": 8819,
+   "clause_labels": []
+  },
+  {
+   "id": "U065",
+   "heading": "NOTE",
+   "text": "ͻ\u0003Re-exam (Supplementary or Improvement exams) given soon after the Main exam will NOT be considered.",
+   "start": 8820,
+   "end": 8921,
+   "clause_labels": []
+  },
+  {
+   "id": "U066",
+   "heading": "NOTE",
+   "text": "ͻ\u0003For Diploma Holders, final semester should have cleared in FIRST ATTEMPT only.",
+   "start": 8922,
+   "end": 9002,
+   "clause_labels": []
+  },
+  {
+   "id": "U067",
+   "heading": "NOTE",
+   "text": "ͻ\u0003For candidates pursuing HSC and Diploma(both),marks scored in the Diploma course will be taken into consideration.",
+   "start": 9003,
+   "end": 9119,
+   "clause_labels": []
+  },
+  {
+   "id": "U068",
+   "heading": "NOTE",
+   "text": "Graduation,Post-Graduation Aggregate of all semesters AND all appeared subjects(irrespective of the University rule) Provisional/Passing Certificate(of all courses) must state First class",
+   "start": 9120,
+   "end": 9369,
+   "clause_labels": []
+  },
+  {
+   "id": "U069",
+   "heading": "Aggregate of 60% & Above OR Equivalent CGPA",
+   "text": "Re-attempts/ATKTs Graduation) ͻ\u0003No active/live backlogs allowed at the time of the interview process.",
+   "start": 9370,
+   "end": 9516,
+   "clause_labels": []
+  },
+  {
+   "id": "U070",
+   "heading": "(Diploma, Graduation,Post",
+   "text": "ͻ\u0003Backlogs includes Reattempts/ATKTs/Arrears in all appeared subjects irrespective of the exemption rules implemented by the College/University.",
+   "start": 9517,
+   "end": 9661,
+   "clause_labels": []
+  },
+  {
+   "id": "U071",
+   "heading": "(Diploma, Graduation,Post",
+   "text": "ͻ\u0003This also includes Internal,External, Oral/Verbal/Practical Re-attempt/ATKTs/Backlogs/Arrears and re-attempts due to Absenteeism.",
+   "start": 9662,
+   "end": 9793,
+   "clause_labels": []
+  },
+  {
+   "id": "U072",
+   "heading": "(Diploma, Graduation,Post",
+   "text": "ͻ\u0003Re-exam(Supplementary or Additional exams) given soon after the main exam is also considered as Re-attempt/ATKT/Backlog/Arrear.",
+   "start": 9794,
+   "end": 9923,
+   "clause_labels": []
+  },
+  {
+   "id": "U073",
+   "heading": "(Diploma, Graduation,Post",
+   "text": "ͻ\u0003No Re-attempts/ATKTs/Backlogs/Arrears allowed in the final semester of any course.",
+   "start": 9924,
+   "end": 10008,
+   "clause_labels": []
+  },
+  {
+   "id": "U074",
+   "heading": "(Diploma, Graduation,Post",
+   "text": "ͻ\u0003Any pending Re-attempts/ATKTs/Backlogs/Arrears in the current course (obtained after the interview process) must be attempted and cleard with the final semester examinations Nature of Course:",
+   "start": 10009,
+   "end": 10202,
+   "clause_labels": []
+  },
+  {
+   "id": "U075",
+   "heading": "(Diploma, Graduation,Post",
+   "text": "All Full Time courses Only Resident [COLLEGE]/Institution MUST be:",
+   "start": 10203,
+   "end": 10326,
+   "clause_labels": []
+  },
+  {
+   "id": "U076",
+   "heading": "Citizenship",
+   "text": "UGC / AICTE Approved ONLY Not been involved in any court proceedings and/or convicted for any offence",
+   "start": 10327,
+   "end": 10457,
+   "clause_labels": []
+  },
+  {
+   "id": "U077",
+   "heading": "Pre-Employment Verification",
+   "text": "Pre-Employment Medical Submitting a Medical Certificate of Fitness(in the format prescribed by LTI) at time of joining, which needs to be verified by a registered medical practitioner having a minimum qualification of MBBS",
+   "start": 10458,
+   "end": 10693,
+   "clause_labels": []
+  }
+ ]
+}

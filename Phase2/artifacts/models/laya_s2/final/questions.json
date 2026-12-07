@@ -1,0 +1,93 @@
+{
+  "E01": {
+    "type": "choice",
+    "instructions": "Does this text restrict the employee from working for a competitor or starting a competing business AFTER the employment has ended?",
+    "criteria": {
+      "A": "yes, the restriction continues after the employment ends",
+      "B": "no, the restriction applies only while the employee is still employed",
+      "N": "this text does not address competing with the employer"
+    }
+  },
+  "R01": {
+    "type": "choice",
+    "instructions": "Does this text restrict the employee, AFTER the employment has ended, from competing or from soliciting the employer's customers or staff?",
+    "criteria": {
+      "A": "yes, the restriction continues after the employment ends",
+      "B": "no, the restriction applies only while the employee is still employed",
+      "N": "this text does not address competing or soliciting"
+    }
+  },
+  "E04": {
+    "type": "choice",
+    "instructions": "Does this text let the employer end the employment on shorter notice, or without notice or cause, than the employee must give?",
+    "criteria": {
+      "A": "yes, the employer can end it on shorter notice or without cause, while the employee must give longer notice",
+      "B": "no, both parties have the same notice terms, or the employee has the shorter notice",
+      "N": "this text does not address ending the employment"
+    }
+  },
+  "R04": {
+    "type": "choice",
+    "instructions": "Does this text let the employee leave on less than 30 days' notice, or without notice?",
+    "criteria": {
+      "A": "yes, notice shorter than 30 days, or none",
+      "B": "no, the notice is 30 days or longer",
+      "N": "this text does not address the employee's notice"
+    }
+  },
+  "E03": {
+    "type": "choice",
+    "instructions": "Must the employee pay money to the employer (a bond, liquidated damages, or repayment of training or joining costs) if the employee leaves before a minimum period of service?",
+    "criteria": {
+      "A": "yes, the employee must pay or repay money if they leave early",
+      "B": "no, there is no payment for leaving early",
+      "N": "this text does not address leaving early"
+    }
+  },
+  "AG1": {
+    "type": "choice",
+    "instructions": "Which party must act, or must refrain from acting, under this text?",
+    "criteria": {
+      "A": "the employer, the Company",
+      "B": "the employee, the Employee",
+      "C": "both parties",
+      "D": "neither party, or the text states no duty"
+    }
+  },
+  "AG2": {
+    "type": "choice",
+    "instructions": "What kind of rule does this text state?",
+    "criteria": {
+      "A": "an obligation: someone must do something",
+      "B": "a prohibition: someone must not do something",
+      "C": "a permission: someone may do something",
+      "D": "an entitlement: someone is owed something",
+      "E": "none of these"
+    }
+  },
+  "R02": {
+    "type": "choice",
+    "instructions": "Does this text impose a duty of confidentiality on the employee?",
+    "criteria": {
+      "A": "yes, the employee must keep information confidential",
+      "N": "this text does not address confidentiality"
+    }
+  },
+  "R03": {
+    "type": "choice",
+    "instructions": "Does this text assign to the employer the intellectual property that the employee creates for the employer?",
+    "criteria": {
+      "A": "yes, work the employee creates for the employer belongs to the employer",
+      "N": "this text does not address ownership of work or inventions"
+    }
+  },
+  "E05": {
+    "type": "choice",
+    "instructions": "Does this text give the employer ownership of ALL of the employee's work or inventions, including things created outside working hours or unrelated to the job?",
+    "criteria": {
+      "A": "yes, it covers work created outside working hours or unrelated to the employment",
+      "B": "no, it covers only work done for the employer or in the course of employment",
+      "N": "this text does not address ownership of work or inventions"
+    }
+  }
+}

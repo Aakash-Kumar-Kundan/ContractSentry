@@ -1,0 +1,741 @@
+{
+  "bank_id": "employee",
+  "party": "employee",
+  "version": "0.1-draft",
+  "description": "Risk questions asked from the EMPLOYEE's side. risky=true marks the answer that exposes the employee.",
+  "review_status": "DRAFT: written by the project team; legal basis not yet checked by a law-qualified reviewer.",
+  "questions": [
+    {
+      "id": "E01",
+      "core": true,
+      "title": "Post-employment non-compete",
+      "instructions": "Does this text restrict the employee from working for a competitor or starting a competing business AFTER the employment has ended?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the restriction continues after the employment ends",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, the restriction applies only while the employee is still employed",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address competing with the employer",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.8,
+      "cuad_categories": [
+        "Non-Compete"
+      ],
+      "keywords": [
+        "compet",
+        "non-?compete",
+        "similar business",
+        "rival",
+        "restraint of trade"
+      ],
+      "rules": {
+        "A": [
+          "after (the )?(termination|cessation|end|expiry|expiration|separation)",
+          "following (the )?(termination|cessation|end|expiry|separation|leaving)",
+          "post[- ]?(employment|termination)",
+          "(for|of) a period of .{0,40}(after|following)",
+          "(after|upon) (leaving|resignation|exit)",
+          "for (a|the) .{0,30}(after|following) (he|she|the employee|you)"
+        ],
+        "B": [
+          "during (the )?(term|tenure|continuance|period) of (this agreement|employment|his|her|the employment|service)",
+          "while (the employee )?(is |remains |shall remain )?(employed|in (the )?(service|employment))",
+          "during (his|her) employment",
+          "during the employment"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade  is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980).",
+        "effect": "A post-employment restraint is likely unenforceable, so the practical exposure is lower than the text suggests, but the clause can still deter job changes.",
+        "factor": 0.4,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Employee shall not, for a period of 12 months after termination of employment, engage in any business competing with the Company.",
+          "option": "A"
+        },
+        {
+          "text": "Following cessation of service the Employee agrees not to join or assist any competitor of the Company for two years.",
+          "option": "A"
+        },
+        {
+          "text": "During the term of this Agreement the Employee shall not engage in any business that competes with the Company.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall receive a CTC of Rs. 12,00,000 per annum, payable monthly.",
+          "option": "N"
+        }
+      ],
+      "intimation": "This clause tries to stop you working for a competitor for {duration} after you leave. Restraints like this are generally unenforceable in India (Section 27), but get advice before relying on that."
+    },
+    {
+      "id": "E02",
+      "core": false,
+      "title": "Post-employment non-solicitation",
+      "instructions": "Does this text restrict the employee, AFTER the employment has ended, from soliciting or hiring the employer's customers, clients or employees?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the restriction continues after the employment ends",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, the restriction applies only while the employee is still employed",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address soliciting customers or employees",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.5,
+      "cuad_categories": [
+        "No-Solicit Of Employees",
+        "No-Solicit Of Customers"
+      ],
+      "keywords": [
+        "solicit",
+        "poach",
+        "entice",
+        "induce",
+        "non-?solicit"
+      ],
+      "rules": {
+        "A": [
+          "after (the )?(termination|cessation|end|expiry|expiration|separation)",
+          "following (the )?(termination|cessation|end|expiry|separation|leaving)",
+          "post[- ]?(employment|termination)",
+          "(for|of) a period of .{0,40}(after|following)",
+          "(after|upon) (leaving|resignation|exit)",
+          "for (a|the) .{0,30}(after|following) (he|she|the employee|you)"
+        ],
+        "B": [
+          "during (the )?(term|tenure|continuance|period) of (this agreement|employment|his|her|the employment|service)",
+          "while (the employee )?(is |remains |shall remain )?(employed|in (the )?(service|employment))",
+          "during (his|her) employment",
+          "during the employment"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, s.27: an agreement in restraint of trade is void (the exception is the sale of goodwill). Courts have generally allowed restraints that operate during employment but not ones that operate after it. Commonly cited: Niranjan Shankar Golikari v Century Spinning (SC 1967) and Superintendence Co of India v Krishan Murgai (SC 1980). Whether narrow non-solicitation covenants survive s.27 after employment is less settled than for non-competes.",
+        "effect": "Likely weaker than a non-compete in practice, but enforceability of narrow covenants is less settled.",
+        "factor": 0.6,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Employee shall not, for 12 months after leaving, solicit or hire any employee of the Company.",
+          "option": "A"
+        },
+        {
+          "text": "During the employment the Employee shall not solicit the Company's customers for any competing business.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall be on probation for a period of six months.",
+          "option": "N"
+        }
+      ],
+      "intimation": "This clause stops you from approaching the employer's customers or staff for {duration} after you leave. Narrow clauses of this kind may be enforced more readily than a non-compete; read it closely."
+    },
+    {
+      "id": "E03",
+      "core": true,
+      "title": "Bond or payment for leaving early",
+      "instructions": "Must the employee pay money to the employer (a bond, liquidated damages, or repayment of training or joining costs) if the employee leaves before a minimum period of service?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the employee must pay or repay money if they leave early",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, there is no payment for leaving early",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address leaving early",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.9,
+      "cuad_categories": [
+        "Liquidated Damages"
+      ],
+      "keywords": [
+        "bond",
+        "liquidated damages",
+        "training cost",
+        "repay",
+        "reimburse",
+        "minimum (period|service)",
+        "lock-?in",
+        "sign-?on",
+        "joining bonus",
+        "recover"
+      ],
+      "rules": {
+        "A": [
+          "shall (pay|repay|reimburse|refund)",
+          "liquidated damages",
+          "recover",
+          "bond"
+        ],
+        "B": [
+          "no (amount|sum|penalty|payment) (shall be|is|will be) (payable|due|recoverable)"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, s.74: where a sum is named as payable on breach, the injured party is entitled to reasonable compensation not exceeding that sum; courts can reduce a penal amount. Also s.23 (public policy).",
+        "effect": "Reasonable, proportionate bonds are generally enforceable; an excessive or penal amount may be cut down.",
+        "factor": 0.8,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "If the Employee resigns within 24 months of joining, the Employee shall pay Rs. 2,00,000 to the Company as liquidated damages towards training costs.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee shall repay the sign-on bonus in full if employment ends before completion of 18 months.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee may resign at any time by giving 30 days notice and no amount shall be payable on resignation.",
+          "option": "B"
+        },
+        {
+          "text": "This Agreement shall be governed by the laws of India.",
+          "option": "N"
+        }
+      ],
+      "intimation": "If you leave within {duration}, this clause says you must pay {amount}. Courts may reduce an excessive amount (Section 74), but the clause can still be enforced if it is reasonable."
+    },
+    {
+      "id": "E04",
+      "core": true,
+      "title": "Employer can end the job more easily than the employee",
+      "instructions": "Does this text let the employer end the employment on shorter notice, or without notice or cause, than the employee must give?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the employer can end it on shorter notice or without cause, while the employee must give longer notice",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, both parties have the same notice terms, or the employee has the shorter notice",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address ending the employment",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.7,
+      "cuad_categories": [
+        "Termination For Convenience"
+      ],
+      "keywords": [
+        "terminat",
+        "notice",
+        "resign",
+        "without cause",
+        "in lieu"
+      ],
+      "rules": {
+        "A": [
+          "(company|employer|management).{0,80}without (assigning |giving |any |prior )*(reason|cause|notice)",
+          "immediate(ly)? terminat",
+          "forthwith"
+        ],
+        "B": [
+          "either party",
+          "both parties",
+          "(employee|company|employer) (may|shall).{0,40}(thirty|30|sixty|60|ninety|90) ?(\\(\\d+\\) )?days"
+        ]
+      },
+      "legal": {
+        "type": "doctrine",
+        "basis": "No general statute fixes notice for private-sector non-workmen; the contract and any applicable state Shops and Establishments Act or labour code govern. Grossly one-sided terms can be challenged as unconscionable or contrary to public policy (Indian Contract Act s.23).",
+        "effect": "No automatic remedy; depends on the contract and the employee's category.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Company may terminate this Agreement at any time without assigning any reason or notice, whereas the Employee must give 90 days notice.",
+          "option": "A"
+        },
+        {
+          "text": "Either party may terminate this Agreement by giving 30 days written notice to the other.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall receive a CTC of Rs. 12,00,000 per annum, payable monthly.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The employer can end your job on {employer_notice} but you must give {employee_notice}. Check whether this one-sided notice is acceptable before you sign."
+    },
+    {
+      "id": "E05",
+      "core": true,
+      "title": "Employer owns all the employee's work",
+      "instructions": "Does this text give the employer ownership of ALL of the employee's work or inventions, including things created outside working hours or unrelated to the job?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, it covers work created outside working hours or unrelated to the employment",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, it covers only work done for the employer or in the course of employment",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address ownership of work or inventions",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.6,
+      "cuad_categories": [
+        "Ip Ownership Assignment"
+      ],
+      "keywords": [
+        "intellectual property",
+        "invention",
+        "work product",
+        "copyright",
+        "patent",
+        "assign",
+        "ownership",
+        "proprietary rights"
+      ],
+      "rules": {
+        "A": [
+          "whether or not (during|within|in) (working|office|business) hours",
+          "outside (of )?(working|office|business) hours",
+          "unrelated to",
+          "any and all (inventions|works|ideas|creations)"
+        ],
+        "B": [
+          "in the course of (his|her|the|their)? ?(employment|duties|services)",
+          "arising out of (the )?(employment|services)",
+          "in connection with (the )?(employment|services|business of the company)"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Copyright Act 1957, s.17(c): the employer is first owner of a work made in the course of employment under a contract of service, unless agreed otherwise. s.19(5)-(6): if an assignment states no period it is deemed to run five years, and if no territory it is presumed to be India.",
+        "effect": "An assignment reaching beyond the course of employment is broader than the default rule and may be contested.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "All inventions, works and ideas created by the Employee, whether or not during working hours and whether or not related to the business, shall belong to the Company.",
+          "option": "A"
+        },
+        {
+          "text": "All work product created by the Employee in the course of employment shall be the sole property of the Company.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall be on probation for a period of six months.",
+          "option": "N"
+        }
+      ],
+      "intimation": "This clause gives the employer ownership of things you create even outside work. Indian law's default covers only work made in the course of employment; consider asking to narrow it."
+    },
+    {
+      "id": "E06",
+      "core": false,
+      "title": "Employer can change terms unilaterally",
+      "instructions": "Does this text let the employer change the employee's role, pay, location or terms at its sole discretion, without the employee's consent?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the employer can change them at its sole discretion",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, changes need the employee's agreement or consent",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address changes to the terms",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.5,
+      "cuad_categories": [],
+      "keywords": [
+        "sole discretion",
+        "at its discretion",
+        "transfer",
+        "amend",
+        "modify",
+        "vary",
+        "revise",
+        "from time to time"
+      ],
+      "rules": {
+        "A": [
+          "sole (and absolute )?discretion",
+          "at (its|the company's|the management's) (sole )?discretion",
+          "without (the )?(employee's )?consent"
+        ],
+        "B": [
+          "mutual(ly)? (agree|consent)",
+          "written (consent|agreement)",
+          "with the (prior )?consent of the employee"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, s.62: parties may alter a contract by agreement. A term letting one side vary the contract unilaterally departs from this and can be challenged as unfair.",
+        "effect": "No automatic remedy; depends on the term and the facts.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Company may amend the Employee's designation, duties, salary structure or place of work at its sole discretion from time to time.",
+          "option": "A"
+        },
+        {
+          "text": "Any change to the terms of this Agreement shall be made only by mutual written agreement.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall report to the Head of Engineering.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The employer can change your role, pay or location without asking you. Ask for changes to need your written consent."
+    },
+    {
+      "id": "E07",
+      "core": false,
+      "title": "Withholding or forfeiting pay",
+      "instructions": "Does this text let the employer withhold, deduct or forfeit the employee's salary, bonus or dues (for example on resignation or breach)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the employer may withhold, deduct or forfeit pay or dues",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, the text says no such deduction or forfeiture is allowed",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address withholding or forfeiting pay",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.6,
+      "cuad_categories": [],
+      "keywords": [
+        "withhold",
+        "deduct",
+        "forfeit",
+        "set-?off",
+        "recover from",
+        "full and final"
+      ],
+      "rules": {
+        "A": [
+          "withhold",
+          "deduct",
+          "forfeit",
+          "set[- ]?off"
+        ],
+        "B": [
+          "no (deduction|forfeiture|set[- ]?off)",
+          "shall not (withhold|deduct|forfeit)"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Payment of Wages Act 1936, s.7, or the Code on Wages 2019 (check which is in force for the contract date and whether the employee is covered): permitted deductions from wages are limited.",
+        "effect": "For covered employees, unlisted deductions from wages are restricted.",
+        "factor": 0.7,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Company may deduct from the final settlement any amount it considers due from the Employee and may forfeit unpaid bonus on resignation.",
+          "option": "A"
+        },
+        {
+          "text": "No deduction shall be made from the Employee's salary except as required by law.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee is entitled to 24 days of paid leave per year.",
+          "option": "N"
+        }
+      ],
+      "intimation": "The employer may hold back or deduct pay and dues in the situations this clause describes. For many employees the law limits such deductions; check before you agree."
+    },
+    {
+      "id": "E08",
+      "core": false,
+      "title": "Uncapped liability or indemnity",
+      "instructions": "Must the employee compensate or indemnify the employer for losses without any cap or limit on the amount?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the employee must indemnify or compensate without a stated limit",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, the liability is capped, limited, or only for wilful misconduct",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address the employee's liability for losses",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.6,
+      "cuad_categories": [],
+      "keywords": [
+        "indemnif",
+        "liable",
+        "liability",
+        "damages",
+        "losses",
+        "hold harmless"
+      ],
+      "rules": {
+        "A": [
+          "indemnif",
+          "hold harmless",
+          "any and all (loss|losses|damages|claims)"
+        ],
+        "B": [
+          "limited to",
+          "not exceed",
+          "capped",
+          "wilful (misconduct|default)"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, ss.124-125: a contract of indemnity and the indemnity-holder's rights. Courts may still read an unlimited indemnity against an employee narrowly.",
+        "effect": "An unlimited indemnity can expose an individual to large claims; its enforceability against an employee is fact-dependent.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Employee shall indemnify and hold harmless the Company against any and all losses, damages and claims arising from the Employee's acts or omissions.",
+          "option": "A"
+        },
+        {
+          "text": "The Employee's total liability under this Agreement shall not exceed the salary received in the preceding 12 months.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall be on probation for a period of six months.",
+          "option": "N"
+        }
+      ],
+      "intimation": "This clause makes you responsible for the employer's losses with no upper limit. Ask for a cap tied to your salary."
+    },
+    {
+      "id": "E09",
+      "core": false,
+      "title": "Confidentiality with no end date",
+      "instructions": "Does this text make the employee's confidentiality duty last indefinitely or without a stated end date?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, the duty is perpetual or has no stated end",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, the duty lasts for a stated limited period",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not address confidentiality",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.4,
+      "cuad_categories": [],
+      "keywords": [
+        "confidential",
+        "non-?disclosure",
+        "proprietary information",
+        "trade secret"
+      ],
+      "rules": {
+        "A": [
+          "perpetual",
+          "indefinite",
+          "forever",
+          "survive.{0,40}(termination|expiry|expiration)",
+          "at all times"
+        ],
+        "B": [
+          "(for|period of|term of) (a period of )?\\w+ ?(\\(\\d+\\) )?(years?|months?)"
+        ]
+      },
+      "legal": {
+        "type": "none",
+        "basis": "No statutory limit on duration. Courts enforce reasonable confidentiality duties through contract and equity; there is no dedicated trade-secret statute.",
+        "effect": "A perpetual duty is common and usually enforceable for genuine trade secrets, but wide definitions can be hard to comply with.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "The Employee shall keep all Confidential Information secret during and after the employment, without limit in time.",
+          "option": "A"
+        },
+        {
+          "text": "The confidentiality obligations shall continue for a period of three years after the end of employment.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall be paid salary on the last working day of each month.",
+          "option": "N"
+        }
+      ],
+      "intimation": "Your duty to keep information confidential never ends under this clause. Check what counts as confidential information."
+    },
+    {
+      "id": "E10",
+      "core": false,
+      "title": "Foreign law or foreign courts",
+      "instructions": "Does this text make a foreign law, or a court outside India, govern disputes under this contract?",
+      "options": [
+        {
+          "key": "A",
+          "text": "yes, a foreign law or a court outside India applies",
+          "risky": true
+        },
+        {
+          "key": "B",
+          "text": "no, Indian law or Indian courts apply",
+          "risky": false
+        },
+        {
+          "key": "N",
+          "text": "this text does not say which law or court applies",
+          "risky": false
+        }
+      ],
+      "none_key": "N",
+      "risk_mode": "present_variant",
+      "weight": 0.4,
+      "cuad_categories": [
+        "Governing Law"
+      ],
+      "keywords": [
+        "governed by",
+        "governing law",
+        "jurisdiction",
+        "courts? of",
+        "arbitration",
+        "laws? of"
+      ],
+      "rules": {
+        "A": [
+          "laws? of (the )?(state of |england|singapore|united states|usa|delaware|california|new york|uk|united kingdom|dubai|uae)",
+          "courts? (of|in|at) (london|singapore|new york|delaware|california|dubai)"
+        ],
+        "B": [
+          "laws? of india",
+          "courts? (at|of|in) (bengaluru|bangalore|mumbai|delhi|chennai|hyderabad|pune|kolkata)",
+          "indian"
+        ]
+      },
+      "legal": {
+        "type": "statute",
+        "basis": "Indian Contract Act 1872, s.28: agreements restraining legal proceedings are void, subject to exceptions such as arbitration. Choice among competent forums is generally upheld, but a foreign forum raises cost and access risk for an Indian employee.",
+        "effect": "A foreign forum is usually upheld between competent courts but is costly for an individual.",
+        "factor": 1.0,
+        "verify": false,
+        "reviewed_by": "User-confirmed (2026-10-18)"
+      },
+      "examples": [
+        {
+          "text": "This Agreement shall be governed by the laws of the State of California and the courts of San Francisco shall have exclusive jurisdiction.",
+          "option": "A"
+        },
+        {
+          "text": "This Agreement shall be governed by the laws of India and the courts at Bengaluru shall have exclusive jurisdiction.",
+          "option": "B"
+        },
+        {
+          "text": "The Employee shall report to the Head of Engineering.",
+          "option": "N"
+        }
+      ],
+      "intimation": "Disputes under this contract go to {forum}. If that is outside India it could be costly for you to defend or bring a claim."
+    }
+  ]
+}

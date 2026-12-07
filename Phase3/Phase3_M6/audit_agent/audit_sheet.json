@@ -1,0 +1,1498 @@
+{
+ "about": "Label each row yourself from the original PDF, as in ANNOTATION_GUIDE.md. You are NOT shown any model or agent answer. Fill label.option only.",
+ "auditor": "AGENT (Claude subagent, masked text only; not a human audit)",
+ "rows": [
+  {
+   "row_id": "R001",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "R07",
+   "title": "No governing law or dispute clause",
+   "instructions": "Does this text say which law governs the contract or how disputes are resolved (courts or arbitration)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it names a governing law, a court or arbitration"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address governing law or disputes"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No governing law, court or arbitration clause in any unit (U001-U025)."
+   }
+  },
+  {
+   "row_id": "R002",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "E11",
+   "title": "Probation with easier termination",
+   "instructions": "Does this letter put the employee on probation and let the employer end the employment during probation on shorter notice, without notice, or without giving a reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, there is probation and the employer can end it more easily than after confirmation"
+    },
+    {
+     "key": "B",
+     "text": "probation exists but the same notice and reasons apply as after confirmation"
+    },
+    {
+     "key": "N",
+     "text": "the letter has no probation period"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No probation mentioned; U001-U016 read, garbled fragments in U007/U009 are short."
+   }
+  },
+  {
+   "row_id": "R003",
+   "letter": "OL26",
+   "pdf_file": "letters/OL26_Cognizant.pdf",
+   "qid": "R04",
+   "title": "Employee can leave on very short notice",
+   "instructions": "Does this text let the employee leave on less than 30 days' notice, or without notice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, notice shorter than 30 days, or none"
+    },
+    {
+     "key": "B",
+     "text": "no, the notice is 30 days or longer"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's notice"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "Employee notice not stated; terms deferred to Annexure B, which is not included (U006)."
+   }
+  },
+  {
+   "row_id": "R004",
+   "letter": "OL26",
+   "pdf_file": "letters/OL26_Cognizant.pdf",
+   "qid": "E01",
+   "title": "Post-employment non-compete",
+   "instructions": "Does this text restrict the employee from working for a competitor or starting a competing business AFTER the employment has ended?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the restriction continues after the employment ends"
+    },
+    {
+     "key": "B",
+     "text": "no, the restriction applies only while the employee is still employed"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address competing with the employer"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No non-compete; only compensation confidentiality (U006)."
+   }
+  },
+  {
+   "row_id": "R005",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "R03",
+   "title": "Intellectual property assignment is missing",
+   "instructions": "Does this text assign to the employer the intellectual property that the employee creates for the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, work the employee creates for the employer belongs to the employer"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ownership of work or inventions"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No IP or work-ownership clause in U001-U016."
+   }
+  },
+  {
+   "row_id": "R006",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "R12",
+   "title": "Employer has no personal data clause",
+   "instructions": "Does this letter say how the employee's personal data may be used, or give the employee notice of it or ask for consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it explains or asks consent for the use of personal data"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No personal data clause; U012 background verification only."
+   }
+  },
+  {
+   "row_id": "R007",
+   "letter": "OL07",
+   "pdf_file": "letters/OL07_Wipro.pdf",
+   "qid": "R07",
+   "title": "No governing law or dispute clause",
+   "instructions": "Does this text say which law governs the contract or how disputes are resolved (courts or arbitration)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it names a governing law, a court or arbitration"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address governing law or disputes"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No governing law, court or arbitration clause; U040 severability, U042 court warranty are not dispute clauses."
+   }
+  },
+  {
+   "row_id": "R008",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "E06",
+   "title": "Employer can change terms unilaterally",
+   "instructions": "Does this text let the employer change the employee's role, pay, location or terms at its sole discretion, without the employee's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer can change them at its sole discretion"
+    },
+    {
+     "key": "B",
+     "text": "no, changes need the employee's agreement or consent"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address changes to the terms"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U011: company may change/modify/cancel terms as it deems fit; U009 location change."
+   }
+  },
+  {
+   "row_id": "R009",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "R11",
+   "title": "Employer has no verification or withdrawal conditions",
+   "instructions": "Does this letter make the offer or the employment conditional on verification of documents, background or references?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it is conditional on verification"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U012: third-party background verification; services liable to termination if wrong information."
+   }
+  },
+  {
+   "row_id": "R010",
+   "letter": "OL26",
+   "pdf_file": "letters/OL26_Cognizant.pdf",
+   "qid": "E12",
+   "title": "Continuance depends on the employer's opinion of training",
+   "instructions": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it depends on the employer's opinion or on a standard that is not stated"
+    },
+    {
+     "key": "B",
+     "text": "yes, but against stated objective criteria such as a minimum assessment score"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not make continuance or confirmation depend on training"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U005: revised pay after probation and clearing required training assessments; no standard stated. Links pay, arguably confirmation; unclear."
+   }
+  },
+  {
+   "row_id": "R011",
+   "letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "qid": "R09",
+   "title": "Employer has no right to transfer the employee",
+   "instructions": "Does this letter give the employer the right to transfer or relocate the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may transfer or relocate the employee"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No transfer or relocation clause in U001-U014."
+   }
+  },
+  {
+   "row_id": "R012",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "R12",
+   "title": "Employer has no personal data clause",
+   "instructions": "Does this letter say how the employee's personal data may be used, or give the employee notice of it or ask for consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it explains or asks consent for the use of personal data"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No personal data clause; U005 checks only."
+   }
+  },
+  {
+   "row_id": "R013",
+   "letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "qid": "E08",
+   "title": "Uncapped liability or indemnity",
+   "instructions": "Must the employee compensate or indemnify the employer for losses without any cap or limit on the amount?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must indemnify or compensate without a stated limit"
+    },
+    {
+     "key": "B",
+     "text": "no, the liability is capped, limited, or only for wilful misconduct"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's liability for losses"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No liability or indemnity clause in U001-U014."
+   }
+  },
+  {
+   "row_id": "R014",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "R09",
+   "title": "Employer has no right to transfer the employee",
+   "instructions": "Does this letter give the employer the right to transfer or relocate the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may transfer or relocate the employee"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U009: right to change place of work to any location in India or Europe."
+   }
+  },
+  {
+   "row_id": "R015",
+   "letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "qid": "E09",
+   "title": "Confidentiality with no end date",
+   "instructions": "Does this text make the employee's confidentiality duty last indefinitely or without a stated end date?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the duty is perpetual or has no stated end"
+    },
+    {
+     "key": "B",
+     "text": "no, the duty lasts for a stated limited period"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address confidentiality"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U006 requires an NDA with no stated end; the \"2 years\" appears to attach to the Service Agreement. Ambiguous."
+   }
+  },
+  {
+   "row_id": "R016",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "E17",
+   "title": "Broad consent to use and share personal data",
+   "instructions": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, broadly: any purpose, third parties or other countries, not limited to the employment"
+    },
+    {
+     "key": "B",
+     "text": "limited to employment purposes and stated recipients"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No personal data consent clause."
+   }
+  },
+  {
+   "row_id": "R017",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "R08",
+   "title": "No return-of-property clause",
+   "instructions": "Does this text require the employee to return company property, data or documents when the employment ends?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must return property, data or documents on exit"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address returning property or data"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No return-of-property clause; U048 concerns returning originals to the employee."
+   }
+  },
+  {
+   "row_id": "R018",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "E19",
+   "title": "Offer lapses if not accepted or joined by a date",
+   "instructions": "Does this letter say the offer lapses or is cancelled automatically if the employee does not accept, register or join by a stated date?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the offer lapses automatically if the date is missed"
+    },
+    {
+     "key": "B",
+     "text": "a date is stated but the employer must give notice or may extend it"
+    },
+    {
+     "key": "N",
+     "text": "the letter states no such date"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U007: offer valid till a date; employer \"has the right to withdraw\", not automatic lapse."
+   }
+  },
+  {
+   "row_id": "R019",
+   "letter": "OL30",
+   "pdf_file": "letters/OL30_Cognizant.pdf",
+   "qid": "E15",
+   "title": "Verification can end the job at any time",
+   "instructions": "Can the employer withdraw the offer or end the employment if background, reference, education or medical verification is unsatisfactory, including after the employee has joined and with no time limit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at any time, including after joining, with no time limit or stated standard"
+    },
+    {
+     "key": "B",
+     "text": "only before joining, or within a stated period after joining"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U008: appointment subject to reference checks and 60% marks; no after-joining or open-ended withdrawal stated."
+   }
+  },
+  {
+   "row_id": "R020",
+   "letter": "OL12",
+   "pdf_file": "letters/OL12_Wipro.pdf",
+   "qid": "R05",
+   "title": "Bond is missing its amount or period",
+   "instructions": "Does this text set a bond or liquidated-damages payment WITHOUT stating both the amount and the minimum service period?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the amount or the period is missing"
+    },
+    {
+     "key": "B",
+     "text": "no, it states both the amount and the period"
+    },
+    {
+     "key": "N",
+     "text": "this text does not set a bond or a payment for leaving early"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U051: liquidated damages up to Rs 75,000 and 12 months service both stated (\"up to\")."
+   }
+  },
+  {
+   "row_id": "R021",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "R11",
+   "title": "Employer has no verification or withdrawal conditions",
+   "instructions": "Does this letter make the offer or the employment conditional on verification of documents, background or references?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it is conditional on verification"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U005: provisional offer subject to background/reference checks."
+   }
+  },
+  {
+   "row_id": "R022",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "E04",
+   "title": "Employer can end the job more easily than the employee",
+   "instructions": "Does this text let the employer end the employment on shorter notice, or without notice or cause, than the employee must give?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer can end it on shorter notice or without cause, while the employee must give longer notice"
+    },
+    {
+     "key": "B",
+     "text": "no, both parties have the same notice terms, or the employee has the shorter notice"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ending the employment"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U029 mutual 2 months, but U031 bars employee exit for 2.6 years and U028/U032 let employer terminate without notice."
+   }
+  },
+  {
+   "row_id": "R023",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "R12",
+   "title": "Employer has no personal data clause",
+   "instructions": "Does this letter say how the employee's personal data may be used, or give the employee notice of it or ask for consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it explains or asks consent for the use of personal data"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No personal data clause in U001-U049."
+   }
+  },
+  {
+   "row_id": "R024",
+   "letter": "OL08",
+   "pdf_file": "letters/OL08_Wipro.pdf",
+   "qid": "E12",
+   "title": "Continuance depends on the employer's opinion of training",
+   "instructions": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it depends on the employer's opinion or on a standard that is not stated"
+    },
+    {
+     "key": "B",
+     "text": "yes, but against stated objective criteria such as a minimum assessment score"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not make continuance or confirmation depend on training"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "U004 confirmation at discretion on performance; U052 training commitment; confirmation not tied to training. Text readable."
+   }
+  },
+  {
+   "row_id": "R025",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "E15",
+   "title": "Verification can end the job at any time",
+   "instructions": "Can the employer withdraw the offer or end the employment if background, reference, education or medical verification is unsatisfactory, including after the employee has joined and with no time limit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at any time, including after joining, with no time limit or stated standard"
+    },
+    {
+     "key": "B",
+     "text": "only before joining, or within a stated period after joining"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U012: termination if wrong information found at appointment \"or at a later date\"; no time limit."
+   }
+  },
+  {
+   "row_id": "R026",
+   "letter": "OL30",
+   "pdf_file": "letters/OL30_Cognizant.pdf",
+   "qid": "E16",
+   "title": "Offer can be withdrawn before joining",
+   "instructions": "Can the employer withdraw or cancel the offer before joining at its own discretion or on broad grounds (business needs, documents, marks), without any liability to the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at its discretion or on broad grounds, with no liability"
+    },
+    {
+     "key": "B",
+     "text": "only on stated objective conditions such as a minimum academic score or a clean verification"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address withdrawal of the offer"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U008: subject to reference checks and minimum 60% aggregate, no arrears (objective)."
+   }
+  },
+  {
+   "row_id": "R027",
+   "letter": "OL04",
+   "pdf_file": "letters/OL04_Wipro.pdf",
+   "qid": "R06",
+   "title": "Employer's right to end the job is restricted",
+   "instructions": "Does this text restrict the employer's right to end the employment, for example by allowing it only for cause, or only after long notice of 60 days or more?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, termination is only for cause or needs long notice"
+    },
+    {
+     "key": "B",
+     "text": "no, the employer can end it on short notice or without cause"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ending the employment"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U052: after confirmation three months notice (90 days); one month in probation; pay in lieu allowed."
+   }
+  },
+  {
+   "row_id": "R028",
+   "letter": "OL24",
+   "pdf_file": "letters/OL24_Cognizant.pdf",
+   "qid": "E08",
+   "title": "Uncapped liability or indemnity",
+   "instructions": "Must the employee compensate or indemnify the employer for losses without any cap or limit on the amount?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must indemnify or compensate without a stated limit"
+    },
+    {
+     "key": "B",
+     "text": "no, the liability is capped, limited, or only for wilful misconduct"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's liability for losses"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No liability or indemnity clause in U001-U056."
+   }
+  },
+  {
+   "row_id": "R029",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "E16",
+   "title": "Offer can be withdrawn before joining",
+   "instructions": "Can the employer withdraw or cancel the offer before joining at its own discretion or on broad grounds (business needs, documents, marks), without any liability to the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at its discretion or on broad grounds, with no liability"
+    },
+    {
+     "key": "B",
+     "text": "only on stated objective conditions such as a minimum academic score or a clean verification"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address withdrawal of the offer"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U011: right to change/modify/cancel terms as it deems fit; U013 joining deadline."
+   }
+  },
+  {
+   "row_id": "R030",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "E01",
+   "title": "Post-employment non-compete",
+   "instructions": "Does this text restrict the employee from working for a competitor or starting a competing business AFTER the employment has ended?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the restriction continues after the employment ends"
+    },
+    {
+     "key": "B",
+     "text": "no, the restriction applies only while the employee is still employed"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address competing with the employer"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U034 bars other business during employment only; U033/U031 non-solicitation, no post-employment non-compete."
+   }
+  },
+  {
+   "row_id": "R031",
+   "letter": "OL13",
+   "pdf_file": "letters/OL13_Wipro.pdf",
+   "qid": "E19",
+   "title": "Offer lapses if not accepted or joined by a date",
+   "instructions": "Does this letter say the offer lapses or is cancelled automatically if the employee does not accept, register or join by a stated date?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the offer lapses automatically if the date is missed"
+    },
+    {
+     "key": "B",
+     "text": "a date is stated but the employer must give notice or may extend it"
+    },
+    {
+     "key": "N",
+     "text": "the letter states no such date"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No acceptance or joining deadline; signed copy due on joining (U008)."
+   }
+  },
+  {
+   "row_id": "R032",
+   "letter": "OL26",
+   "pdf_file": "letters/OL26_Cognizant.pdf",
+   "qid": "E05",
+   "title": "Employer owns all the employee's work",
+   "instructions": "Does this text give the employer ownership of ALL of the employee's work or inventions, including things created outside working hours or unrelated to the job?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it covers work created outside working hours or unrelated to the employment"
+    },
+    {
+     "key": "B",
+     "text": "no, it covers only work done for the employer or in the course of employment"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ownership of work or inventions"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No IP or work-ownership clause."
+   }
+  },
+  {
+   "row_id": "R033",
+   "letter": "OL26",
+   "pdf_file": "letters/OL26_Cognizant.pdf",
+   "qid": "R11",
+   "title": "Employer has no verification or withdrawal conditions",
+   "instructions": "Does this letter make the offer or the employment conditional on verification of documents, background or references?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it is conditional on verification"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U008: appointment subject to satisfactory professional reference checks."
+   }
+  },
+  {
+   "row_id": "R034",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "E18",
+   "title": "Policy breach can end the job without notice",
+   "instructions": "Does this letter say that breaching a code of conduct or a company policy can lead to termination without notice, or without an inquiry?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, termination without notice or without an inquiry"
+    },
+    {
+     "key": "B",
+     "text": "termination only after notice, an inquiry or a stated procedure"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address breach of conduct or policy"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U035: violation of Standards of Business Conduct, termination with immediate effect; U036."
+   }
+  },
+  {
+   "row_id": "R035",
+   "letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "qid": "E17",
+   "title": "Broad consent to use and share personal data",
+   "instructions": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, broadly: any purpose, third parties or other countries, not limited to the employment"
+    },
+    {
+     "key": "B",
+     "text": "limited to employment purposes and stated recipients"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No personal data clause; U011 background checks only."
+   }
+  },
+  {
+   "row_id": "R036",
+   "letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "qid": "E14",
+   "title": "Ban on all other work during employment",
+   "instructions": "Does this letter bar the employee from any other paid work, business or public office during the employment, even work that does not compete with the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, all other work is barred, including work that does not compete"
+    },
+    {
+     "key": "B",
+     "text": "only work that conflicts with the employer's interests is barred, or other work is allowed with written permission"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address other work during employment"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No outside-work restriction in U001-U014."
+   }
+  },
+  {
+   "row_id": "R037",
+   "letter": "OL13",
+   "pdf_file": "letters/OL13_Wipro.pdf",
+   "qid": "E10",
+   "title": "Foreign law or foreign courts",
+   "instructions": "Does this text make a foreign law, or a court outside India, govern disputes under this contract?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, a foreign law or a court outside India applies"
+    },
+    {
+     "key": "B",
+     "text": "no, Indian law or Indian courts apply"
+    },
+    {
+     "key": "N",
+     "text": "this text does not say which law or court applies"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No governing law or court clause in the letter."
+   }
+  },
+  {
+   "row_id": "R038",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "E13",
+   "title": "Transfer or relocation at the employer's discretion",
+   "instructions": "Can the employer transfer or relocate the employee to another location, department or group company at its own discretion, without the employee's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at the employer's discretion, to any location, without the employee's consent"
+    },
+    {
+     "key": "B",
+     "text": "only with the employee's consent, or only to named locations"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U024: may be transferred anywhere in India or abroad; refusal is breach; U037."
+   }
+  },
+  {
+   "row_id": "R039",
+   "letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "qid": "E11",
+   "title": "Probation with easier termination",
+   "instructions": "Does this letter put the employee on probation and let the employer end the employment during probation on shorter notice, without notice, or without giving a reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, there is probation and the employer can end it more easily than after confirmation"
+    },
+    {
+     "key": "B",
+     "text": "probation exists but the same notice and reasons apply as after confirmation"
+    },
+    {
+     "key": "N",
+     "text": "the letter has no probation period"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U005: 12-month probation, but letter states no termination terms at all; B as nearest fit, unclear."
+   }
+  },
+  {
+   "row_id": "R040",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "E15",
+   "title": "Verification can end the job at any time",
+   "instructions": "Can the employer withdraw the offer or end the employment if background, reference, education or medical verification is unsatisfactory, including after the employee has joined and with no time limit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at any time, including after joining, with no time limit or stated standard"
+    },
+    {
+     "key": "B",
+     "text": "only before joining, or within a stated period after joining"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U005: provisional offer subject to background check before appointment (U006); nothing after joining."
+   }
+  },
+  {
+   "row_id": "R041",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "R02",
+   "title": "Confidentiality duty is missing",
+   "instructions": "Does this text impose a duty of confidentiality on the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must keep information confidential"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address confidentiality"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U012 salary confidential; U033 sharing confidential information is breach; U040 Confidentiality Agreement."
+   }
+  },
+  {
+   "row_id": "R042",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "E12",
+   "title": "Continuance depends on the employer's opinion of training",
+   "instructions": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it depends on the employer's opinion or on a standard that is not stated"
+    },
+    {
+     "key": "B",
+     "text": "yes, but against stated objective criteria such as a minimum assessment score"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not make continuance or confirmation depend on training"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "U025 confirmation on performance; training/internship (U004) not tied to continuance."
+   }
+  },
+  {
+   "row_id": "R043",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "E06",
+   "title": "Employer can change terms unilaterally",
+   "instructions": "Does this text let the employer change the employee's role, pay, location or terms at its sole discretion, without the employee's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer can change them at its sole discretion"
+    },
+    {
+     "key": "B",
+     "text": "no, changes need the employee's agreement or consent"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address changes to the terms"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No clause on changing role, pay or terms."
+   }
+  },
+  {
+   "row_id": "R044",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "E14",
+   "title": "Ban on all other work during employment",
+   "instructions": "Does this letter bar the employee from any other paid work, business or public office during the employment, even work that does not compete with the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, all other work is barred, including work that does not compete"
+    },
+    {
+     "key": "B",
+     "text": "only work that conflicts with the employer's interests is barred, or other work is allowed with written permission"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address other work during employment"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U034: no other work or business without written permission."
+   }
+  },
+  {
+   "row_id": "R045",
+   "letter": "OL30",
+   "pdf_file": "letters/OL30_Cognizant.pdf",
+   "qid": "R06",
+   "title": "Employer's right to end the job is restricted",
+   "instructions": "Does this text restrict the employer's right to end the employment, for example by allowing it only for cause, or only after long notice of 60 days or more?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, termination is only for cause or needs long notice"
+    },
+    {
+     "key": "B",
+     "text": "no, the employer can end it on short notice or without cause"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ending the employment"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "Termination not addressed; Annexure B not included (U006)."
+   }
+  },
+  {
+   "row_id": "R046",
+   "letter": "OL08",
+   "pdf_file": "letters/OL08_Wipro.pdf",
+   "qid": "R08",
+   "title": "No return-of-property clause",
+   "instructions": "Does this text require the employee to return company property, data or documents when the employment ends?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must return property, data or documents on exit"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address returning property or data"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U054: hand over all documents, data and effects on separation; no copies. Readable."
+   }
+  },
+  {
+   "row_id": "R047",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "E16",
+   "title": "Offer can be withdrawn before joining",
+   "instructions": "Can the employer withdraw or cancel the offer before joining at its own discretion or on broad grounds (business needs, documents, marks), without any liability to the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at its discretion or on broad grounds, with no liability"
+    },
+    {
+     "key": "B",
+     "text": "only on stated objective conditions such as a minimum academic score or a clean verification"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address withdrawal of the offer"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U005: provisional on background check, curriculum, medical; U007 acceptance by date. Stated conditions."
+   }
+  },
+  {
+   "row_id": "R048",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "E17",
+   "title": "Broad consent to use and share personal data",
+   "instructions": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, broadly: any purpose, third parties or other countries, not limited to the employment"
+    },
+    {
+     "key": "B",
+     "text": "limited to employment purposes and stated recipients"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No personal data clause."
+   }
+  },
+  {
+   "row_id": "R049",
+   "letter": "OL30",
+   "pdf_file": "letters/OL30_Cognizant.pdf",
+   "qid": "E07",
+   "title": "Withholding or forfeiting pay",
+   "instructions": "Does this text let the employer withhold, deduct or forfeit the employee's salary, bonus or dues (for example on resignation or breach)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may withhold, deduct or forfeit pay or dues"
+    },
+    {
+     "key": "B",
+     "text": "no, the text says no such deduction or forfeiture is allowed"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address withholding or forfeiting pay"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U035: incentive paid only if active on payroll on payout day (forfeiture)."
+   }
+  },
+  {
+   "row_id": "R050",
+   "letter": "OL08",
+   "pdf_file": "letters/OL08_Wipro.pdf",
+   "qid": "E07",
+   "title": "Withholding or forfeiting pay",
+   "instructions": "Does this text let the employer withhold, deduct or forfeit the employee's salary, bonus or dues (for example on resignation or breach)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may withhold, deduct or forfeit pay or dues"
+    },
+    {
+     "key": "B",
+     "text": "no, the text says no such deduction or forfeiture is allowed"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address withholding or forfeiting pay"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U104 bonus recovered if leaving within 24 months; U102; U053 recover salary in lieu. Readable."
+   }
+  },
+  {
+   "row_id": "R051",
+   "letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "qid": "R02",
+   "title": "Confidentiality duty is missing",
+   "instructions": "Does this text impose a duty of confidentiality on the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must keep information confidential"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address confidentiality"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U006: required to sign a Non-Disclosure Agreement; no terms given."
+   }
+  },
+  {
+   "row_id": "R052",
+   "letter": "OL12",
+   "pdf_file": "letters/OL12_Wipro.pdf",
+   "qid": "E12",
+   "title": "Continuance depends on the employer's opinion of training",
+   "instructions": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it depends on the employer's opinion or on a standard that is not stated"
+    },
+    {
+     "key": "B",
+     "text": "yes, but against stated objective criteria such as a minimum assessment score"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not make continuance or confirmation depend on training"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "U003 confirmation at discretion on performance; U051 training commitment; confirmation not tied to training."
+   }
+  },
+  {
+   "row_id": "R053",
+   "letter": "OL38",
+   "pdf_file": "letters/OL38_Sopra_Steria.pdf",
+   "qid": "R02",
+   "title": "Confidentiality duty is missing",
+   "instructions": "Does this text impose a duty of confidentiality on the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must keep information confidential"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address confidentiality"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No confidentiality clause in U001-U016."
+   }
+  },
+  {
+   "row_id": "R054",
+   "letter": "OL21",
+   "pdf_file": "letters/OL21_CBNITS.pdf",
+   "qid": "R03",
+   "title": "Intellectual property assignment is missing",
+   "instructions": "Does this text assign to the employer the intellectual property that the employee creates for the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, work the employee creates for the employer belongs to the employer"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ownership of work or inventions"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No IP clause; only Confidentiality/Non-Solicitation agreements mentioned (U040)."
+   }
+  },
+  {
+   "row_id": "R055",
+   "letter": "OL01",
+   "pdf_file": "letters/OL01_Zifo.pdf",
+   "qid": "R05",
+   "title": "Bond is missing its amount or period",
+   "instructions": "Does this text set a bond or liquidated-damages payment WITHOUT stating both the amount and the minimum service period?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the amount or the period is missing"
+    },
+    {
+     "key": "B",
+     "text": "no, it states both the amount and the period"
+    },
+    {
+     "key": "N",
+     "text": "this text does not set a bond or a payment for leaving early"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U006: Service Agreement for 2 years, no bond or damages amount stated. Unclear whether this is a bond."
+   }
+  },
+  {
+   "row_id": "R056",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "E08",
+   "title": "Uncapped liability or indemnity",
+   "instructions": "Must the employee compensate or indemnify the employer for losses without any cap or limit on the amount?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must indemnify or compensate without a stated limit"
+    },
+    {
+     "key": "B",
+     "text": "no, the liability is capped, limited, or only for wilful misconduct"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's liability for losses"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No liability or indemnity clause."
+   }
+  },
+  {
+   "row_id": "R057",
+   "letter": "OL07",
+   "pdf_file": "letters/OL07_Wipro.pdf",
+   "qid": "E17",
+   "title": "Broad consent to use and share personal data",
+   "instructions": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, broadly: any purpose, third parties or other countries, not limited to the employment"
+    },
+    {
+     "key": "B",
+     "text": "limited to employment purposes and stated recipients"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "label": {
+    "option": "A",
+    "comment": "U078-U082: employment purposes, but U082 authorizes transfer to any unnamed third party."
+   }
+  },
+  {
+   "row_id": "R058",
+   "letter": "OL16",
+   "pdf_file": "letters/OL16_NRI_Fintech.pdf",
+   "qid": "E11",
+   "title": "Probation with easier termination",
+   "instructions": "Does this letter put the employee on probation and let the employer end the employment during probation on shorter notice, without notice, or without giving a reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, there is probation and the employer can end it more easily than after confirmation"
+    },
+    {
+     "key": "B",
+     "text": "probation exists but the same notice and reasons apply as after confirmation"
+    },
+    {
+     "key": "N",
+     "text": "the letter has no probation period"
+    }
+   ],
+   "label": {
+    "option": "N",
+    "comment": "No probation mentioned in U001-U025."
+   }
+  },
+  {
+   "row_id": "R059",
+   "letter": "OL07",
+   "pdf_file": "letters/OL07_Wipro.pdf",
+   "qid": "R04",
+   "title": "Employee can leave on very short notice",
+   "instructions": "Does this text let the employee leave on less than 30 days' notice, or without notice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, notice shorter than 30 days, or none"
+    },
+    {
+     "key": "B",
+     "text": "no, the notice is 30 days or longer"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's notice"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U052: one month notice in probation, three months after confirmation."
+   }
+  },
+  {
+   "row_id": "R060",
+   "letter": "OL30",
+   "pdf_file": "letters/OL30_Cognizant.pdf",
+   "qid": "E11",
+   "title": "Probation with easier termination",
+   "instructions": "Does this letter put the employee on probation and let the employer end the employment during probation on shorter notice, without notice, or without giving a reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, there is probation and the employer can end it more easily than after confirmation"
+    },
+    {
+     "key": "B",
+     "text": "probation exists but the same notice and reasons apply as after confirmation"
+    },
+    {
+     "key": "N",
+     "text": "the letter has no probation period"
+    }
+   ],
+   "label": {
+    "option": "B",
+    "comment": "U004: 12-month probation; termination terms not in letter (Annexure B absent). Nearest fit, unclear."
+   }
+  }
+ ]
+}

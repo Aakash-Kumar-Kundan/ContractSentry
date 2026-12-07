@@ -1,0 +1,189 @@
+{
+ "source": {
+  "file": "1669358273-Offer_Appointment_letters_required_by_NAAC_for_DVV.pdf",
+  "pages": 289,
+  "pages_read_by_ocr": 75,
+  "ocr_mean_confidence": 96.0,
+  "reader": "Phase 2 P2_00 reader and cleaning (PyMuPDF text layer, RapidOCR for pages without text), ported to code/p3_read.py",
+  "reader_change": "pages whose text is drawn as vector outlines (no image, no text layer) are now OCR'd; the Phase 2 rule would have left 35 such pages empty in this file",
+  "pages_handled_by_hand": {
+   "131": "content is an image with only a short text layer (header); OCR used instead",
+   "150": "content is an image with only a short text layer (header); OCR used instead",
+   "174": "text layer incomplete (right side of lines missing); OCR used instead",
+   "175": "text layer incomplete (right side of lines missing); OCR used instead",
+   "176": "text layer incomplete (right side of lines missing); OCR used instead",
+   "177": "text layer incomplete (right side of lines missing); OCR used instead",
+   "178": "text layer incomplete (right side of lines missing); OCR used instead",
+   "179": "text layer incomplete (right side of lines missing); OCR used instead",
+   "180": "text layer incomplete (right side of lines missing); OCR used instead",
+   "197": "content is an image with only a short text layer (header); OCR used instead",
+   "239": "content is an image with only a short text layer (header); OCR used instead",
+   "262": "page is a scan carrying an old, poor OCR text layer; re-read with RapidOCR",
+   "263": "photo of the page rotated 90 degrees; image turned 90 degrees before OCR"
+  }
+ },
+ "documents": {
+  "total": 51,
+  "by_kind": {
+   "full_letter": 28,
+   "blank_template": 1,
+   "email_notice": 4,
+   "certificate": 2,
+   "partial_letter": 4,
+   "letter_of_intent": 2,
+   "short_letter": 10
+  },
+  "offer_letters_analysable": 44,
+  "not_offer_letters": {
+   "email_notice": 4,
+   "certificate": 2,
+   "blank_template": 1
+  }
+ },
+ "employers": {
+  "total": 20,
+  "by_industry": {
+   "IT services": 15,
+   "Education": 1,
+   "Logistics": 1,
+   "Healthcare retail": 1,
+   "Medical devices": 1,
+   "Semiconductors": 1
+  }
+ },
+ "running_example": {
+  "rule": "analysable letters from IT services or semiconductor employers",
+  "letters": 27,
+  "full_letters": 26,
+  "employers": 12,
+  "letters_by_employer": {
+   "Wipro": 9,
+   "TCS": 5,
+   "Cognizant": 5,
+   "LTI": 3,
+   "Capgemini": 2,
+   "Zifo": 1,
+   "NRI Fintech": 1,
+   "Amdocs": 1,
+   "CBNITS": 1,
+   "DXC Technology": 1,
+   "Sopra Steria": 1,
+   "Intel": 1
+  },
+  "distinct_templates": 12,
+  "letters_by_template": {
+   "T03": 9,
+   "T04": 5,
+   "T09": 5,
+   "T10": 3,
+   "T07": 2,
+   "T01": 1,
+   "T05": 1,
+   "T06": 1,
+   "T08": 1,
+   "T11": 1,
+   "T12": 1,
+   "T15": 1
+  },
+  "note": "4 first-page-only letters (OL28, OL29, OL33, OL37) dropped 2026-11-19; still 12 templates",
+  "development_letters": 10,
+  "test_letters": 17
+ },
+ "excluded_from_running_example": {
+  "OL02": "PlanetSpark (Winspark Innovations Learning): full_letter, Education",
+  "OL06": "XenonStack: blank_template, IT services",
+  "OL09": "Wipro: email_notice, IT services",
+  "OL19": "Virtusa: certificate, IT services",
+  "OL20": "Dimentics Info Tech (via Internshala): certificate, IT services",
+  "OL25": "GyanSys: email_notice, IT services",
+  "OL32": "Wipro: email_notice, IT services",
+  "OL35": "Wipro: email_notice, IT services",
+  "OL39": "DTDC Express: letter_of_intent, Logistics",
+  "OL40": "Hearing Plus: short_letter, Healthcare retail",
+  "OL41": "Hearing Plus: short_letter, Healthcare retail",
+  "OL42": "Medtronic: full_letter, Medical devices",
+  "OL43": "Hearing Plus: short_letter, Healthcare retail",
+  "OL44": "Hearing Plus: short_letter, Healthcare retail",
+  "OL45": "Hearing Plus: short_letter, Healthcare retail",
+  "OL46": "Hearing Plus: short_letter, Healthcare retail",
+  "OL47": "Hearing Plus: short_letter, Healthcare retail",
+  "OL48": "Hearing Plus: short_letter, Healthcare retail",
+  "OL50": "Hearing Plus: short_letter, Healthcare retail",
+  "OL51": "Hearing Plus: short_letter, Healthcare retail"
+ },
+ "variability_check": {
+  "clause_presence": {
+   "confidentiality": {
+    "letters": "17/31",
+    "templates": "6/12"
+   },
+   "probation": {
+    "letters": "20/31",
+    "templates": "7/12"
+   },
+   "background_check": {
+    "letters": "26/31",
+    "templates": "11/12"
+   },
+   "notice_period": {
+    "letters": "18/31",
+    "templates": "7/12"
+   },
+   "relocation_transfer": {
+    "letters": "20/31",
+    "templates": "8/12"
+   },
+   "bond_service": {
+    "letters": "16/31",
+    "templates": "5/12"
+   },
+   "non_compete": {
+    "letters": "10/31",
+    "templates": "2/12"
+   },
+   "non_solicit": {
+    "letters": "11/31",
+    "templates": "3/12"
+   },
+   "recovery_clawback": {
+    "letters": "9/31",
+    "templates": "2/12"
+   },
+   "ip_ownership": {
+    "letters": "16/31",
+    "templates": "5/12"
+   },
+   "moonlighting_outside_work": {
+    "letters": "7/31",
+    "templates": "4/12"
+   },
+   "termination": {
+    "letters": "19/31",
+    "templates": "8/12"
+   }
+  },
+  "finding": "clause presence varies between templates, not between letters of one template: within Wipro (9), TCS (5), Cognizant (5), LTI (3) and Capgemini (2) the clause set is the same apart from partial or badly OCR'd letters",
+  "values_within_template": "pay, notice and probation are also near-constant within a template (Wipro 3,50,004 in all 9; TCS about 3,36,877 in all 4 full letters)",
+  "effective_sample": "12 templates, not 31 independent letters",
+  "rq2": "measurable, but the unit of independence is the template: resample templates for intervals, and split development and test by template so no template is in both",
+  "rq4": "weak as planned: letters sharing a template tie on every clause, so a ranking mostly orders 12 templates; within-template differences are pay and dates",
+  "corrections_to_design_doc": [
+   "about 51 documents, of which 44 are analysable offer letters; 31 are in the IT running example (the doc says about 40 letters from about 10 employers)",
+   "employers in the running example: 12, not about 10, and every letter now has its employer identified",
+   "the doc's clause counts (bond 13, non-compete 13, clawback 12, relocation 14) and '29 distinct pay figures' came from a keyword count over the supplied markdown and do not hold; see clause_variability.json",
+   "the file also holds 10 one-page Hearing Plus letters (healthcare retail), a Medtronic letter, a DTDC letter of intent and a PlanetSpark letter, outside the IT scope"
+  ],
+  "decision_2026_11_19": "split by template (split.json); no more letters can be collected, so the 12-template limit is accepted and stated in the methodology"
+ },
+ "privacy": "letters/ and text/ contain names, addresses and pay exactly as in the source; manifest, values, templates and clause files hold no names. Masking is part of stage 1 and is not applied yet",
+ "files": {
+  "letters/": "one PDF per document, named <letter_id>_<employer>.pdf",
+  "text/": "per letter: page texts with OCR flags and confidence, and the cleaned text",
+  "manifest.json": "one row per document: pages, employer, industry, kind, OCR use, template, running-example flag",
+  "templates.json": "letters grouped into shared templates by text overlap",
+  "clause_variability.json": "per clause type: pattern, counts per scope and template, evidence sentence per letter",
+  "values.json": "pay, notice, probation, service-commitment and exit-payment candidates per letter",
+  "code/": "the reader and the letter boundaries, to reproduce this locally",
+  "split.json": "template-based development/test split (6 templates each), fixed on 19 Nov 2026"
+ }
+}

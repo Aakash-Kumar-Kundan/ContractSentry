@@ -1,0 +1,391 @@
+{
+ "annotators": [
+  "AGENT-A",
+  "AGENT-B"
+ ],
+ "test_rows_compared": 217,
+ "pooled_percent_agreement": 94.5,
+ "pooled_kappa": 0.898,
+ "value_agreement": {
+  "agree": 30,
+  "compared": 34
+ },
+ "evidence_unit_overlap_mean_jaccard": 0.949,
+ "per_question": [
+  {
+   "qid": "E01",
+   "n": 7,
+   "percent_agreement": 85.7,
+   "kappa": 0.611,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E02",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E03",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "E04",
+   "n": 7,
+   "percent_agreement": 85.7,
+   "kappa": 0.682,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E05",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "E06",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "E07",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "E08",
+   "n": 7,
+   "percent_agreement": 71.4,
+   "kappa": 0.222,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E09",
+   "n": 7,
+   "percent_agreement": 85.7,
+   "kappa": 0.72,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E10",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E11",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E12",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "E13",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "E14",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E15",
+   "n": 7,
+   "percent_agreement": 85.7,
+   "kappa": 0.611,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E16",
+   "n": 7,
+   "percent_agreement": 71.4,
+   "kappa": 0.562,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E17",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "E18",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "E19",
+   "n": 7,
+   "percent_agreement": 71.4,
+   "kappa": 0.562,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "R01",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "R02",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "R03",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "R04",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "R05",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "R06",
+   "n": 7,
+   "percent_agreement": 85.7,
+   "kappa": 0.682,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "qid": "R07",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "R08",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "R09",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "R10",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "R11",
+   "n": 7,
+   "percent_agreement": 85.7,
+   "kappa": 0.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  },
+  {
+   "qid": "R12",
+   "n": 7,
+   "percent_agreement": 100.0,
+   "kappa": 1.0,
+   "kappa_note": null,
+   "distinct_answers": [
+    "A",
+    "N"
+   ]
+  }
+ ],
+ "disagreements": 14,
+ "correction_and_anchoring": {
+  "AGENT-A": {
+   "non_blind_rows": 0,
+   "changed_from_prefill": 0,
+   "correction_rate": null,
+   "agree_with_model_non_blind": null,
+   "blind_rows": 0,
+   "agree_with_model_blind": null
+  },
+  "AGENT-B": {
+   "non_blind_rows": 0,
+   "changed_from_prefill": 0,
+   "correction_rate": null,
+   "agree_with_model_non_blind": null,
+   "blind_rows": 0,
+   "agree_with_model_blind": null
+  }
+ },
+ "reading_the_anchoring_gap": "agreement with the model on rows where the annotator saw its answer, minus agreement on the blind letters where they did not; different letters, so read it as a rough guide, not a test",
+ "note": "Kappa is computed per question over the test letters; letters of one template share clauses, so the effective sample is smaller than the row count."
+}

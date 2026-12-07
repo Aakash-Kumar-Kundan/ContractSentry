@@ -1,0 +1,1611 @@
+{
+ "method": "case-insensitive regular expression per clause type over each letter's cleaned text; the first matching sentence is kept as evidence. A keyword screen, not a label: check the evidence before using a count",
+ "scopes": {
+  "it_analysable": "running-example letters (31)",
+  "it_full_letters": "running-example letters of kind full_letter (26)",
+  "all_analysable": "every analysable letter including other industries (44)",
+  "it_templates": "distinct templates among the running-example letters"
+ },
+ "known_issues": [
+  "OL10 (Wipro, scanned) has garbled OCR lines, so it can miss clauses its template contains",
+  "partial letters (OL28 Cognizant, OL29 and OL33 LTI, OL37 TCS) hold only a first page, which is why TCS and LTI show as mixed",
+  "relocation_transfer and background_check also match general mentions; termination matches any use of the word"
+ ],
+ "clauses": {
+  "confidentiality": {
+   "pattern": "\\bconfidential(?:ity)? (?:information|obligations?|clause|agreement)|non[- ]?disclosure|\\bNDA\\b|keep (?:\\w+ ){0,4}confidential|strictly confidential and",
+   "letters": {
+    "OL01": {
+     "template_id": "T01",
+     "n_matches": 2,
+     "evidence": "Non-Disclosure Agreement and Service Agreement"
+    },
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "In consideration of the opportunities, training and access to new techniques and know-how that will be made avlid yo o yoliy o ot i oei y y o ase maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use"
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Therefore, please maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use or disclose any such Confidential Information except as"
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "In consideration of the opportunities, training and access to new techniques and know-how that will be made dval yo oly o ot iy oeiy y y ase maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use or d"
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Therefore, please maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use or disclose any such Confidential Information except as"
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "In consideration of the opportunities, training and access to new techniques and know-how that will be made dva yo oliy o ot i oeiy y y ase maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use or di"
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "Company, as secret and confidential and do not use or disclose any such Confidential Information except as may be required under obligation of law or as may be required by the Company and in the course of your employment."
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Therefore, please maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use or disclose any such Confidential Information except as"
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Therefore, please maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use or disclose any such Confidential Information except as"
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Therefore, please maintain all Confidential Information as defined from time to time in the Confidentiality Policy of the Company, as secret and confidential and do not use or disclose any such Confidential Information except as may be required under obligation of law or as may be required by the Co"
+    },
+    "OL14": {
+     "template_id": "T04",
+     "n_matches": 24,
+     "evidence": "Confidentiality Agreement"
+    },
+    "OL15": {
+     "template_id": "T04",
+     "n_matches": 24,
+     "evidence": "Confidentiality Agreement"
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 13,
+     "evidence": "You shall treat this agreement as strictly confidential and not disclose its content to any person without Amdocs' prior written approval."
+    },
+    "OL21": {
+     "template_id": "T08",
+     "n_matches": 3,
+     "evidence": "Your salary& stipend are confidential information and you are not supposed to share this within the Company with other employees."
+    },
+    "OL23": {
+     "template_id": "T04",
+     "n_matches": 24,
+     "evidence": "Confidentiality Agreement"
+    },
+    "OL34": {
+     "template_id": "T04",
+     "n_matches": 24,
+     "evidence": "Confidentiality Agreement"
+    },
+    "OL36": {
+     "template_id": "T11",
+     "n_matches": 16,
+     "evidence": "You are required to sign a \"Confidentiality Agreement\" with the Company on the day of joining."
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 6,
+     "evidence": "other documents containing such Confidential Information."
+    }
+   },
+   "it_analysable": {
+    "letters_with": 17,
+    "letters_total": 31,
+    "share": 0.55,
+    "varies": true,
+    "employers_with": 6,
+    "employers_total": 12,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 17,
+    "letters_total": 26,
+    "share": 0.65,
+    "varies": true,
+    "employers_with": 6,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 18,
+    "letters_total": 44,
+    "share": 0.41,
+    "varies": true,
+    "employers_with": 7,
+    "employers_total": 16,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 6,
+    "templates_total": 12,
+    "share": 0.5,
+    "templates": [
+     "T01",
+     "T03",
+     "T04",
+     "T06",
+     "T08",
+     "T11"
+    ]
+   }
+  },
+  "probation": {
+   "pattern": "\\bprobation",
+   "letters": {
+    "OL01": {
+     "template_id": "T01",
+     "n_matches": 3,
+     "evidence": "Probation"
+    },
+    "OL02": {
+     "template_id": "T02",
+     "n_matches": 2,
+     "evidence": "Probation"
+    },
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of 12 months from the date of your appointment."
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 3,
+     "evidence": "(a) The first one year of your employment are considered a probation period."
+    },
+    "OL18": {
+     "template_id": "T07",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of six months from your date of joining and subject to satisfactory performance your employment will be confirmed (vide written confirmation) at the end of six months."
+    },
+    "OL21": {
+     "template_id": "T08",
+     "n_matches": 6,
+     "evidence": "During probation period it will be credited to your personal bank account and after confirmation your salary account will be created with HDFC Bank as per rule."
+    },
+    "OL22": {
+     "template_id": "T07",
+     "n_matches": 4,
+     "evidence": "You will be on probation for a period of six months from your date of joining and subject to satisfactory performance your employment will be confirmed (vide written confirmation) at the end of six months."
+    },
+    "OL24": {
+     "template_id": "T09",
+     "n_matches": 2,
+     "evidence": "During your probation period of 12 months, which includes your training program, you will be entitled to an Annual Total Remuneration (ATR) of INR 401,988/-."
+    },
+    "OL26": {
+     "template_id": "T09",
+     "n_matches": 2,
+     "evidence": "During your probation period of 12 months, which includes your training program, you are entitled to an Annual Total Remuneration (ATR) of Rs.401,986/-."
+    },
+    "OL28": {
+     "template_id": "T09",
+     "n_matches": 2,
+     "evidence": "During your probation period of 12 months, which includes your training program, you are entitled to an Annual Total Remuneration (ATR) of Rs.401,986/-."
+    },
+    "OL30": {
+     "template_id": "T09",
+     "n_matches": 2,
+     "evidence": "During your probation period of 12 months, which includes your training program, you are entitled to an Annual Total Remuneration (ATR) of Rs.401,986/-."
+    },
+    "OL31": {
+     "template_id": "T09",
+     "n_matches": 2,
+     "evidence": "During your probation period of 12 months, which includes your training program, you are entitled to an Annual Total Remuneration (ATR) of Rs.401,986/-."
+    },
+    "OL36": {
+     "template_id": "T11",
+     "n_matches": 5,
+     "evidence": "2.3 Probation"
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 8,
+     "evidence": "You will be initially on probation period for six months."
+    }
+   },
+   "it_analysable": {
+    "letters_with": 20,
+    "letters_total": 31,
+    "share": 0.65,
+    "varies": true,
+    "employers_with": 7,
+    "employers_total": 12,
+    "employers_mixed": []
+   },
+   "it_full_letters": {
+    "letters_with": 19,
+    "letters_total": 26,
+    "share": 0.73,
+    "varies": true,
+    "employers_with": 7,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 22,
+    "letters_total": 44,
+    "share": 0.5,
+    "varies": true,
+    "employers_with": 9,
+    "employers_total": 16,
+    "employers_mixed": []
+   },
+   "it_templates": {
+    "templates_with": 7,
+    "templates_total": 12,
+    "share": 0.58,
+    "templates": [
+     "T01",
+     "T03",
+     "T06",
+     "T07",
+     "T08",
+     "T09",
+     "T11"
+    ]
+   }
+  },
+  "background_check": {
+   "pattern": "background (?:check|verification|screening)|reference check",
+   "letters": {
+    "OL01": {
+     "template_id": "T01",
+     "n_matches": 2,
+     "evidence": "Background Check"
+    },
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "processing my job application including background verification checks;"
+    },
+    "OL14": {
+     "template_id": "T04",
+     "n_matches": 8,
+     "evidence": "Your offer is subject to a positive background check."
+    },
+    "OL15": {
+     "template_id": "T04",
+     "n_matches": 8,
+     "evidence": "Your offer is subject to a positive background check."
+    },
+    "OL16": {
+     "template_id": "T05",
+     "n_matches": 2,
+     "evidence": "This is a provisional offer subject to your successful clearance to background check/reference check/your ongoing curriculum as applicable and pre-employment medical checks."
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 3,
+     "evidence": "(c) Background Checks."
+    },
+    "OL21": {
+     "template_id": "T08",
+     "n_matches": 2,
+     "evidence": "This offer of appointment is subject to reference and background checks to be conducted by the company or through designated third parties."
+    },
+    "OL23": {
+     "template_id": "T04",
+     "n_matches": 8,
+     "evidence": "Your offer is subject to a positive background check."
+    },
+    "OL24": {
+     "template_id": "T09",
+     "n_matches": 1,
+     "evidence": "This appointment is subject to satisfactory professional reference checks and you securing a minimum of 60% aggregate (all subjects taken into consideration) with no standing arrears in your Graduation/Post-Graduation."
+    },
+    "OL26": {
+     "template_id": "T09",
+     "n_matches": 1,
+     "evidence": "•This appointment is subject to satisfactory professional reference checks and you securing a minimum of 60% aggregate (all subjects taken into consideration) with no standing arrears in your Graduation/Post-Graduation."
+    },
+    "OL27": {
+     "template_id": "T10",
+     "n_matches": 5,
+     "evidence": "Background Verification"
+    },
+    "OL28": {
+     "template_id": "T09",
+     "n_matches": 1,
+     "evidence": "•This appointment is subject to satisfactory professional reference checks and you securing a minimum of 60% aggregate (all subjects taken into consideration) with no standing arrears in your Graduation/Post-Graduation."
+    },
+    "OL30": {
+     "template_id": "T09",
+     "n_matches": 1,
+     "evidence": "•This appointment is subject to satisfactory professional reference checks and you securing a minimum of 60% aggregate (all subjects taken into consideration) with no standing arrears in your Graduation/Post-Graduation."
+    },
+    "OL31": {
+     "template_id": "T09",
+     "n_matches": 1,
+     "evidence": "•This appointment is subject to satisfactory professional reference checks and you securing a minimum of 60% aggregate (all subjects taken into consideration) with no standing arrears in your Graduation/Post-Graduation."
+    },
+    "OL34": {
+     "template_id": "T04",
+     "n_matches": 6,
+     "evidence": "Your offer is subject to a positive background check."
+    },
+    "OL36": {
+     "template_id": "T11",
+     "n_matches": 5,
+     "evidence": "This offer of appointment is subject to positive feedback on your reference checks and conditional upon successful background checks (which may include criminal checks, verification of previous employment, education verification, credit check and appropriate identification verification) being conduc"
+    },
+    "OL38": {
+     "template_id": "T12",
+     "n_matches": 1,
+     "evidence": "by you during your selection process and if upon verification, at the time of appointment or at a later date, it is The company further reserves the right to conduct a third party background verification on the infomation supplied found that you have furnished wrong information, your services with t"
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 1,
+     "evidence": "PAST RECORD & BACKGROUND VERIFICATION lnae n e ro s d sn o ae e ou re found to have willfully suppressed any material information, you will be liable to removal from sevites te t ue t o t e nte te e te sable prosecution against you."
+    },
+    "OL49": {
+     "template_id": "T15",
+     "n_matches": 1,
+     "evidence": "Intel requires applicants to consent to and pass a background check."
+    }
+   },
+   "it_analysable": {
+    "letters_with": 26,
+    "letters_total": 31,
+    "share": 0.84,
+    "varies": true,
+    "employers_with": 11,
+    "employers_total": 12,
+    "employers_mixed": [
+     "LTI",
+     "TCS"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 24,
+    "letters_total": 26,
+    "share": 0.92,
+    "varies": true,
+    "employers_with": 10,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 27,
+    "letters_total": 44,
+    "share": 0.61,
+    "varies": true,
+    "employers_with": 12,
+    "employers_total": 16,
+    "employers_mixed": [
+     "LTI",
+     "TCS"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 11,
+    "templates_total": 12,
+    "share": 0.92,
+    "templates": [
+     "T01",
+     "T03",
+     "T04",
+     "T05",
+     "T06",
+     "T08",
+     "T09",
+     "T10",
+     "T11",
+     "T12",
+     "T15"
+    ]
+   }
+  },
+  "notice_period": {
+   "pattern": "notice period|\\b\\d+\\s*(?:\\(\\w+\\)\\s*)?(?:days|months)'?\\s*(?:written |prior )?notice|notice of \\d+|(?:days|months) (?:of )?(?:written |prior )?notice",
+   "letters": {
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Notice Period & Termination:"
+    },
+    "OL14": {
+     "template_id": "T04",
+     "n_matches": 7,
+     "evidence": "Accordingly, you will be required to sign the Overseas International Assignment Agreement/s and any other applicable related documents pertaining to the international assignment for which you are being placed In case of every international assignment that exceeds 30 days, you will be required to ser"
+    },
+    "OL15": {
+     "template_id": "T04",
+     "n_matches": 7,
+     "evidence": "Accordingly, you will be required to sign the Overseas International Assignment Agreement/s and any other applicable related documents pertaining to the international assignment for which you are being placed In case of every international assignment that exceeds 30 days, you will be required to ser"
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 6,
+     "evidence": "During the probation period, Amdocs may terminate your employment upon 30 days' prior notice."
+    },
+    "OL21": {
+     "template_id": "T08",
+     "n_matches": 4,
+     "evidence": "Your services can be terminated by either party by giving to the other, a notice of two months in writing, this point is valid after completion of work agreement (hereinafter referred to as 'Notice Period\")."
+    },
+    "OL23": {
+     "template_id": "T04",
+     "n_matches": 7,
+     "evidence": "Accordingly, you will be required to sign the Overseas International Assignment Agreement/s and any other applicable related documents pertaining to the international assignment for which you are being placed In case of every international assignment that exceeds 30 days, you will be required to ser"
+    },
+    "OL34": {
+     "template_id": "T04",
+     "n_matches": 7,
+     "evidence": "Accordingly, you will be required to sign the Overseas International Assignment Agreement/s and any other applicable related documents pertaining to the international assignment for which you are being placed In case of every international assignment that exceeds 30 days, you will be required to ser"
+    },
+    "OL36": {
+     "template_id": "T11",
+     "n_matches": 6,
+     "evidence": "During probation, your employment may be terminated by either party with one month notice in writing or payment of one month salary in lieu of notice period."
+    },
+    "OL38": {
+     "template_id": "T12",
+     "n_matches": 1,
+     "evidence": "On joining, you will be required to execute a Bond of INR 200,000, along with a surety, to serve the Company for aggregate marks a minimum period of 36 months (exclusive of notice period, if any)"
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 2,
+     "evidence": "During the Probation Period, you or Company may, terminate the employment by providing 1 month's prior notice (\"Probation Notice Period\") without assigning any reason, whatsoever,"
+    },
+    "OL49": {
+     "template_id": "T15",
+     "n_matches": 1,
+     "evidence": "This appointment may be terminated by either party by giving 60 days' notice to the other party in writing or by paying remuneration in lieu thereof."
+    }
+   },
+   "it_analysable": {
+    "letters_with": 18,
+    "letters_total": 31,
+    "share": 0.58,
+    "varies": true,
+    "employers_with": 7,
+    "employers_total": 12,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 17,
+    "letters_total": 26,
+    "share": 0.65,
+    "varies": true,
+    "employers_with": 6,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 19,
+    "letters_total": 44,
+    "share": 0.43,
+    "varies": true,
+    "employers_with": 8,
+    "employers_total": 16,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 7,
+    "templates_total": 12,
+    "share": 0.58,
+    "templates": [
+     "T03",
+     "T04",
+     "T06",
+     "T08",
+     "T11",
+     "T12",
+     "T15"
+    ]
+   }
+  },
+  "relocation_transfer": {
+   "pattern": "\\brelocat|\\btransfer(?:red)? (?:you )?(?:to|at|from)|place of (?:work|posting)|location of posting|any (?:other )?location|location change",
+   "letters": {
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "We provide support to our global customers through various Company locations in India to suit customer requirements by operating 24x7."
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 7,
+     "evidence": "You may be transferred to any other location, department, function, establishment, or branch of the Company or subsidiary, associate or affiliate company ,in such capacity as the Company may from time to time determine."
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "We provide support to our global customers through various Company locations in India to suit customer requirements by operating 24x7."
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 7,
+     "evidence": "You may be transferred to any other location, department, function, establishment, or branch of the Company or subsidiary, associate or affiliate company ,in such capacity as the Company may from time to time determine."
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 4,
+     "evidence": "We provide support to our global customers through various Company locations in India to suit customer requirements by operating 24x7."
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "We provide support to our global customers through various Company locations in India to suit customer requirements by operating 24x7."
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 7,
+     "evidence": "You may be transferred to any other location, department, function, establishment, or branch of the Company or subsidiary, associate or affiliate company ,in such capacity as the Company may from time to time determine."
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 7,
+     "evidence": "You may be transferred to any other location, department, function, establishment, or branch of the Company or subsidiary, associate or affiliate company ,in such capacity as the Company may from time to time determine."
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 7,
+     "evidence": "You may be transferred to any other location, department, function, establishment, or branch of the Company or subsidiary, associate or affiliate company ,in such capacity as the Company may from time to time determine."
+    },
+    "OL14": {
+     "template_id": "T04",
+     "n_matches": 2,
+     "evidence": "After you accept this offer, you will be given a joining letter indicating the details of your joining date and initial place of posting."
+    },
+    "OL15": {
+     "template_id": "T04",
+     "n_matches": 2,
+     "evidence": "After you accept this offer, you will be given a joining letter indicating the details of your joining date and initial place of posting."
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 4,
+     "evidence": "Amdocs may vary your position in accordance with its organizational needs, and may transfer or assign you to any affiliates, departments or subsidiaries of Amdocs, in any other location in India, or to any third parties."
+    },
+    "OL18": {
+     "template_id": "T07",
+     "n_matches": 2,
+     "evidence": "The date of joining and the location of posting will be purely based on business requirements of Capgemini."
+    },
+    "OL21": {
+     "template_id": "T08",
+     "n_matches": 3,
+     "evidence": "You are appointed to work in our office in Kolkata and depending on the business requirement you can be transferred to work at any other location within India or abroad."
+    },
+    "OL22": {
+     "template_id": "T07",
+     "n_matches": 2,
+     "evidence": "The date of joining and the location of posting will be purely based on business requirements of Capgemini."
+    },
+    "OL23": {
+     "template_id": "T04",
+     "n_matches": 2,
+     "evidence": "After you accept this offer, you will be given a joining letter indicating the details of your joining date and initial place of posting."
+    },
+    "OL34": {
+     "template_id": "T04",
+     "n_matches": 2,
+     "evidence": "After you accept this offer, you will be given a joining letter indicating the details of your joining date and initial place of posting."
+    },
+    "OL36": {
+     "template_id": "T11",
+     "n_matches": 6,
+     "evidence": "1.8 Relocation Expenses"
+    },
+    "OL38": {
+     "template_id": "T12",
+     "n_matches": 3,
+     "evidence": "Your job title will be Engineer Trainee Your contractual base will be Noida and your initial place of work will also be Noida."
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 1,
+     "evidence": "TRANSFER determine to any other location, department, establishment, factory or branch of the Company or Your services are liable to be transferred in such capacity as the Company may from time to time its affiliate, associate or subsidiary companies in India or abroad subject to the provision that "
+    },
+    "OL49": {
+     "template_id": "T15",
+     "n_matches": 3,
+     "evidence": "Management reserves the right at any time to alter, change, reassign or transfer you to other job positions (including from a management to non-management role, non-shift to shift or vice versa) and/or assign additional responsibilities."
+    }
+   },
+   "it_analysable": {
+    "letters_with": 20,
+    "letters_total": 31,
+    "share": 0.65,
+    "varies": true,
+    "employers_with": 8,
+    "employers_total": 12,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 19,
+    "letters_total": 26,
+    "share": 0.73,
+    "varies": true,
+    "employers_with": 7,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 21,
+    "letters_total": 44,
+    "share": 0.48,
+    "varies": true,
+    "employers_with": 9,
+    "employers_total": 16,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 8,
+    "templates_total": 12,
+    "share": 0.67,
+    "templates": [
+     "T03",
+     "T04",
+     "T06",
+     "T07",
+     "T08",
+     "T11",
+     "T12",
+     "T15"
+    ]
+   }
+  },
+  "bond_service": {
+   "pattern": "\\bbond\\b|service agreement|training agreement|minimum (?:period of )?service|liquidated damages|serve the company for",
+   "letters": {
+    "OL01": {
+     "template_id": "T01",
+     "n_matches": 2,
+     "evidence": "Non-Disclosure Agreement and Service Agreement"
+    },
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Training Agreement:"
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Training Agreement:"
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Training Agreement:"
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Training Agreement:"
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Training Agreement:"
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "Training Agreement:"
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Training Agreement:"
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Training Agreement:"
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Training Agreement:"
+    },
+    "OL14": {
+     "template_id": "T04",
+     "n_matches": 3,
+     "evidence": "Service Agreement"
+    },
+    "OL15": {
+     "template_id": "T04",
+     "n_matches": 3,
+     "evidence": "Service Agreement"
+    },
+    "OL23": {
+     "template_id": "T04",
+     "n_matches": 3,
+     "evidence": "Service Agreement"
+    },
+    "OL27": {
+     "template_id": "T10",
+     "n_matches": 2,
+     "evidence": "Service Agreement"
+    },
+    "OL34": {
+     "template_id": "T04",
+     "n_matches": 3,
+     "evidence": "Service Agreement"
+    },
+    "OL38": {
+     "template_id": "T12",
+     "n_matches": 2,
+     "evidence": "On joining, you will be required to execute a Bond of INR 200,000, along with a surety, to serve the Company for aggregate marks a minimum period of 36 months (exclusive of notice period, if any)"
+    }
+   },
+   "it_analysable": {
+    "letters_with": 16,
+    "letters_total": 31,
+    "share": 0.52,
+    "varies": true,
+    "employers_with": 5,
+    "employers_total": 12,
+    "employers_mixed": [
+     "LTI",
+     "TCS"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 15,
+    "letters_total": 26,
+    "share": 0.58,
+    "varies": true,
+    "employers_with": 4,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 16,
+    "letters_total": 44,
+    "share": 0.36,
+    "varies": true,
+    "employers_with": 5,
+    "employers_total": 16,
+    "employers_mixed": [
+     "LTI",
+     "TCS"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 5,
+    "templates_total": 12,
+    "share": 0.42,
+    "templates": [
+     "T01",
+     "T03",
+     "T04",
+     "T10",
+     "T12"
+    ]
+   }
+  },
+  "non_compete": {
+   "pattern": "non[- ]?compet|restrictive covenant|(?:shall|will) not (?:\\w+ ){0,6}(?:join|work for|engage with|be employed by) (?:\\w+ ){0,3}competitor|compet(?:ing|itor)s? (?:\\w+ ){0,5}(?:during|after|for a period)",
+   "letters": {
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "Non-Compete omn s r orn of ns r s n n s s ne on t ny during which process you will be handling sensitive information including but not limited to key customers of the Company, competitor information, customer sensitive information (Confidential Information')."
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "In your work for Wipro, you will be expected not to use or disclose any confidential information, including trade secrets, of any former employer or other person with whom you have an obligation of confidentiality and by signing below you affirm that you have no conflicting obligations or non-compet"
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "Non-Compete omn s o orn o cns r is n s n ons t nny during which process you will be handling sensitive information including but not limited to key customers of the Company, competitor information, customer sensitive information (Confidential Information')."
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "In your work for Wipro, you will be expected not to use or disclose any confidential information, including trade secrets, of any former employer or other person with whom you have an obligation of confidentiality and by signing below you affirm that you have no conflicting obligations or non-compet"
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "Non-Compete lomn s o orn o cns r is n s n ons t nny during which process you will be handling sensitive information including but not limited to key customers of the Company, competitor information, customer sensitive information (Confidential Information')."
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "In your work for Wipro, you will be expected not to use or disclose any confidential information, including trade secrets, of any former employer or other person with whom you have an obligation of confidentiality and by signing below you affirm that you have no conflicting obligations or non-compet"
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "In your work for Wipro, you will be expected not to use or disclose any confidential information, including trade secrets, of any former employer or other person with whom you have an obligation of confidentiality and by signing below you affirm that you have no conflicting obligations or non-compet"
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "In your work for Wipro, you will be expected not to use or disclose any confidential information, including trade secrets, of any former employer or other person with whom you have an obligation of confidentiality and by signing below you affirm that you have no conflicting obligations or non-compet"
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 2,
+     "evidence": "In your work for Wipro, you will be expected not to use or disclose any confidential information, including trade secrets, of any former employer or other person with whom you have an obligation of confidentiality and by signing below you affirm that you have no conflicting obligations or non-compet"
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 11,
+     "evidence": "▪ Exhibit A – Confidentiality, IP Assignment, Non-Competition and Non-Solicitation Agreement"
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 2,
+     "evidence": "14.NON-COMPETE&NON-SOLICITATION"
+    }
+   },
+   "it_analysable": {
+    "letters_with": 10,
+    "letters_total": 31,
+    "share": 0.32,
+    "varies": true,
+    "employers_with": 2,
+    "employers_total": 12,
+    "employers_mixed": []
+   },
+   "it_full_letters": {
+    "letters_with": 10,
+    "letters_total": 26,
+    "share": 0.38,
+    "varies": true,
+    "employers_with": 2,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 11,
+    "letters_total": 44,
+    "share": 0.25,
+    "varies": true,
+    "employers_with": 3,
+    "employers_total": 16,
+    "employers_mixed": []
+   },
+   "it_templates": {
+    "templates_with": 2,
+    "templates_total": 12,
+    "share": 0.17,
+    "templates": [
+     "T03",
+     "T06"
+    ]
+   }
+  },
+  "non_solicit": {
+   "pattern": "non[- ]?solicit|not (?:\\w+ ){0,4}solicit",
+   "letters": {
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one year from the cessation of your employment with the Company (irrespective of the circumstances of, or the reasons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one year from the cessation of your employment with the Company (irrespective of the circumstances of, or the reasons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one Yyesr r o n t r on n e r on ons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one year from the cessation of your employment with the Company (irrespective of the circumstances of, or the reasons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one Yyer r o n t r on n e r on ons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "on od ro np od r o rrr os o o o or ons r o n o n n o he reasons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one year from the cessation of your employment with the Company (irrespective of the circumstances of, or the reasons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one year from the cessation of your employment with the Company (irrespective of the circumstances of, or the reasons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Conflict of Interest Policy also refers to the need on your part, during your employment and for a period of one year from the cessation of your employment with the Company (irrespective of the circumstances of, or the reasons for, the cessation) not to solicit, induce or encourage:"
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 5,
+     "evidence": "▪ Exhibit A – Confidentiality, IP Assignment, Non-Competition and Non-Solicitation Agreement"
+    },
+    "OL21": {
+     "template_id": "T08",
+     "n_matches": 2,
+     "evidence": "Details of which will be mentioned in Non-Solicitation Agreement."
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 2,
+     "evidence": "14.NON-COMPETE&NON-SOLICITATION"
+    }
+   },
+   "it_analysable": {
+    "letters_with": 11,
+    "letters_total": 31,
+    "share": 0.35,
+    "varies": true,
+    "employers_with": 3,
+    "employers_total": 12,
+    "employers_mixed": []
+   },
+   "it_full_letters": {
+    "letters_with": 11,
+    "letters_total": 26,
+    "share": 0.42,
+    "varies": true,
+    "employers_with": 3,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 12,
+    "letters_total": 44,
+    "share": 0.27,
+    "varies": true,
+    "employers_with": 4,
+    "employers_total": 16,
+    "employers_mixed": []
+   },
+   "it_templates": {
+    "templates_with": 3,
+    "templates_total": 12,
+    "share": 0.25,
+    "templates": [
+     "T03",
+     "T06",
+     "T08"
+    ]
+   }
+  },
+  "recovery_clawback": {
+   "pattern": "(?:recover(?:y|ed|ing)?|refund(?:ed)?|repa(?:y|id|yment)|reimburse(?!ment)) (?:\\w+ ){0,8}?(?:training|bonus|joining|relocation|costs?|expenses|amount|stipend|salary in lieu|notice)|claw ?back|liable to (?:pay|compensate) (?:the )?company",
+   "letters": {
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Company reserves the right to pay or recover salary in lieu of notice period."
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Company reserves the right to pay or recover salary in lieu of notice period."
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Company reserves the right to pay or recover salary in lieu of notice period."
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Company reserves the right to pay or recover salary in lieu of notice period."
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Company reserves the right to pay or recover salary in lieu of notice period."
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Company reserves the right to pay or recover salary in lieu of notice period."
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Company reserves the right to pay or recover salary in lieu of notice period."
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 1,
+     "evidence": "The Company reserves the right to pay or recover salary in lieu of notice period."
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 2,
+     "evidence": "If you leave early without seeking such approval, or despite the fact that an approval was not granted, you shall reimburse to Amdocs an amount equivalent to your salary for the unexpired portion of the notice period, and by signing herein you irrevocably authorize Amdocs to offset or deduct such am"
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 1,
+     "evidence": "•• A joining Bonus of INR 30,000/- wi be granted to you after six months; subject to claw back on leaving before"
+    }
+   },
+   "it_analysable": {
+    "letters_with": 9,
+    "letters_total": 31,
+    "share": 0.29,
+    "varies": true,
+    "employers_with": 2,
+    "employers_total": 12,
+    "employers_mixed": [
+     "Wipro"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 9,
+    "letters_total": 26,
+    "share": 0.35,
+    "varies": true,
+    "employers_with": 2,
+    "employers_total": 11,
+    "employers_mixed": [
+     "Wipro"
+    ]
+   },
+   "all_analysable": {
+    "letters_with": 10,
+    "letters_total": 44,
+    "share": 0.23,
+    "varies": true,
+    "employers_with": 3,
+    "employers_total": 16,
+    "employers_mixed": [
+     "Wipro"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 2,
+    "templates_total": 12,
+    "share": 0.17,
+    "templates": [
+     "T03",
+     "T06"
+    ]
+   }
+  },
+  "ip_ownership": {
+   "pattern": "intellectual property|\\binventions?\\b|work product|copyright",
+   "letters": {
+    "OL02": {
+     "template_id": "T02",
+     "n_matches": 3,
+     "evidence": "Intellectual Property Right:"
+    },
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 3,
+     "evidence": "Assignment of Intellectual Property"
+    },
+    "OL14": {
+     "template_id": "T04",
+     "n_matches": 19,
+     "evidence": "As part of your acceptance of this appointment as an employee with TCS you are required to maintain strict confidentiality of the intellectual property rights protected information and other business information of TCS and its clients which may be revealed to you by TCS or which may in the course of"
+    },
+    "OL15": {
+     "template_id": "T04",
+     "n_matches": 19,
+     "evidence": "As part of your acceptance of this appointment as an employee with TCS you are required to maintain strict confidentiality of the intellectual property rights protected information and other business information of TCS and its clients which may be revealed to you by TCS or which may in the course of"
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 15,
+     "evidence": "You are employed under a relationship of trust and confidence, and in the course of your employment with Amdocs, you will have access to, come into possession of, become familiar with, or participate in the development or marketing of -- Amdocs' products or certain inventions, trade secrets and othe"
+    },
+    "OL23": {
+     "template_id": "T04",
+     "n_matches": 19,
+     "evidence": "As part of your acceptance of this appointment as an employee with TCS you are required to maintain strict confidentiality of the intellectual property rights protected information and other business information of TCS and its clients which may be revealed to you by TCS or which may in the course of"
+    },
+    "OL34": {
+     "template_id": "T04",
+     "n_matches": 19,
+     "evidence": "As part of your acceptance of this appointment as an employee with TCS you are required to maintain strict confidentiality of the intellectual property rights protected information and other business information of TCS and its clients which may be revealed to you by TCS or which may in the course of"
+    },
+    "OL36": {
+     "template_id": "T11",
+     "n_matches": 10,
+     "evidence": "You will be covered by DXC Technology Employee's Intellectual Property Policy, the Company's Standards of Business Conduct and other policies, procedures and other rules as applicable from time to time."
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 10,
+     "evidence": "8.COMPANY INFORMATION& INTELLECTUALPROPERTY a)You confirm and agree that there are no inventions or original works of authorship that were made wyt s n on enn h th o o th"
+    },
+    "OL49": {
+     "template_id": "T15",
+     "n_matches": 1,
+     "evidence": "Intellectual Property of other Employer(s)"
+    }
+   },
+   "it_analysable": {
+    "letters_with": 16,
+    "letters_total": 31,
+    "share": 0.52,
+    "varies": true,
+    "employers_with": 5,
+    "employers_total": 12,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 16,
+    "letters_total": 26,
+    "share": 0.62,
+    "varies": true,
+    "employers_with": 5,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 18,
+    "letters_total": 44,
+    "share": 0.41,
+    "varies": true,
+    "employers_with": 7,
+    "employers_total": 16,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 5,
+    "templates_total": 12,
+    "share": 0.42,
+    "templates": [
+     "T03",
+     "T04",
+     "T06",
+     "T11",
+     "T15"
+    ]
+   }
+  },
+  "moonlighting_outside_work": {
+   "pattern": "(?:other|alternative|outside|part[- ]time) (?:employment|occupation|work|business)|moonlight",
+   "letters": {
+    "OL14": {
+     "template_id": "T04",
+     "n_matches": 3,
+     "evidence": "Alternative Occupation / Employment"
+    },
+    "OL15": {
+     "template_id": "T04",
+     "n_matches": 3,
+     "evidence": "Alternative Occupation / Employment"
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 1,
+     "evidence": "You shall not engage in any other employment or business activities in any capacity (with or without compensation), unless you receive applicable approvals according to Amdocs Code of Ethics and Business Conduct, and subject to the terms of such approvals."
+    },
+    "OL21": {
+     "template_id": "T08",
+     "n_matches": 2,
+     "evidence": "Denial of moving to any other work location as demanded by the Company will be considered as breach of this Employment Agreement and this may lead to legal action against you by the Company which includes payment of penalty and even termination from the job."
+    },
+    "OL23": {
+     "template_id": "T04",
+     "n_matches": 3,
+     "evidence": "Alternative Occupation / Employment"
+    },
+    "OL34": {
+     "template_id": "T04",
+     "n_matches": 3,
+     "evidence": "Alternative Occupation / Employment"
+    },
+    "OL36": {
+     "template_id": "T11",
+     "n_matches": 3,
+     "evidence": "You will not take up any other work for remuneration (part time or otherwise) or work in an advisory capacity or be interested directly or indirectly in any other trade or business, without written permission from the Company."
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 3,
+     "evidence": "12.OTHER WORK"
+    }
+   },
+   "it_analysable": {
+    "letters_with": 7,
+    "letters_total": 31,
+    "share": 0.23,
+    "varies": true,
+    "employers_with": 4,
+    "employers_total": 12,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 7,
+    "letters_total": 26,
+    "share": 0.27,
+    "varies": true,
+    "employers_with": 4,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 8,
+    "letters_total": 44,
+    "share": 0.18,
+    "varies": true,
+    "employers_with": 5,
+    "employers_total": 16,
+    "employers_mixed": [
+     "TCS"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 4,
+    "templates_total": 12,
+    "share": 0.33,
+    "templates": [
+     "T04",
+     "T06",
+     "T08",
+     "T11"
+    ]
+   }
+  },
+  "termination": {
+   "pattern": "\\bterminat",
+   "letters": {
+    "OL02": {
+     "template_id": "T02",
+     "n_matches": 2,
+     "evidence": "Termination of Service:"
+    },
+    "OL03": {
+     "template_id": "T03",
+     "n_matches": 6,
+     "evidence": "Any employee of the Company to terminate their employment with the Company or to accept emt vt o wumpn n unn u o un un u n uion pursuant to your employment with the Company."
+    },
+    "OL04": {
+     "template_id": "T03",
+     "n_matches": 8,
+     "evidence": "Any employee of the Company to terminate their employment with the Company or to accept employment with any competitor, supplier or any customer with whom you have a connection pursuant to your employment with the Company."
+    },
+    "OL05": {
+     "template_id": "T03",
+     "n_matches": 6,
+     "evidence": "Any employee of the Company to terminate their employment with the Company or to accept emtn v w wumn i n u vn un u in uion pursuant to your employment with the Company."
+    },
+    "OL07": {
+     "template_id": "T03",
+     "n_matches": 8,
+     "evidence": "Any employee of the Company to terminate their employment with the Company or to accept employment with any competitor, supplier or any customer with whom you have a connection pursuant to your employment with the Company."
+    },
+    "OL08": {
+     "template_id": "T03",
+     "n_matches": 6,
+     "evidence": "Any employee of the Company to terminate their employment with the Company or to accept emtn v w wumn i n u vn un u in uion pursuant to your employment with the Company."
+    },
+    "OL10": {
+     "template_id": "T03",
+     "n_matches": 5,
+     "evidence": "Any customer or vendor of the Company to move his existing business with the Company to a third party or to terminate his business relationship with the Company."
+    },
+    "OL11": {
+     "template_id": "T03",
+     "n_matches": 8,
+     "evidence": "Any employee of the Company to terminate their employment with the Company or to accept employment with any competitor, supplier or any customer with whom you have a connection pursuant to your employment with the Company."
+    },
+    "OL12": {
+     "template_id": "T03",
+     "n_matches": 8,
+     "evidence": "Any employee of the Company to terminate their employment with the Company or to accept employment with any competitor, supplier or any customer with whom you have a connection pursuant to your employment with the Company."
+    },
+    "OL13": {
+     "template_id": "T03",
+     "n_matches": 8,
+     "evidence": "Any employee of the Company to terminate their employment with the Company or to accept employment with any competitor, supplier or any customer with whom you have a connection pursuant to your employment with the Company."
+    },
+    "OL14": {
+     "template_id": "T04",
+     "n_matches": 11,
+     "evidence": "If your performance is still found unsatisfactory, TCSL may terminate your traineeship forthwith."
+    },
+    "OL15": {
+     "template_id": "T04",
+     "n_matches": 11,
+     "evidence": "If your performance is still found unsatisfactory, TCSL may terminate your traineeship forthwith."
+    },
+    "OL17": {
+     "template_id": "T06",
+     "n_matches": 17,
+     "evidence": "The provisions of such undertaking shall survive the termination of this agreement for any reason."
+    },
+    "OL21": {
+     "template_id": "T08",
+     "n_matches": 10,
+     "evidence": "Denial of moving to any other work location as demanded by the Company will be considered as breach of this Employment Agreement and this may lead to legal action against you by the Company which includes payment of penalty and even termination from the job."
+    },
+    "OL23": {
+     "template_id": "T04",
+     "n_matches": 11,
+     "evidence": "If your performance is still found unsatisfactory, TCSL may terminate your traineeship forthwith."
+    },
+    "OL27": {
+     "template_id": "T10",
+     "n_matches": 1,
+     "evidence": "If any discrepancy is discovered after you have joined the Company or during background verification, you are liable to be terminated, apart from other legal action being initiated against you."
+    },
+    "OL34": {
+     "template_id": "T04",
+     "n_matches": 11,
+     "evidence": "If your performance is still found unsatisfactory, TCSL may terminate your traineeship forthwith."
+    },
+    "OL36": {
+     "template_id": "T11",
+     "n_matches": 7,
+     "evidence": "During probation, your employment may be terminated by either party with one month notice in writing or payment of one month salary in lieu of notice period."
+    },
+    "OL38": {
+     "template_id": "T12",
+     "n_matches": 1,
+     "evidence": "by you during your selection process and if upon verification, at the time of appointment or at a later date, it is The company further reserves the right to conduct a third party background verification on the infomation supplied found that you have furnished wrong information, your services with t"
+    },
+    "OL42": {
+     "template_id": "T14",
+     "n_matches": 9,
+     "evidence": "During your employment, if either you or Medtronic wishes to terminate the contract of appointment, two months' non nte e e tne e t e e te e e e e e eor the notice."
+    },
+    "OL49": {
+     "template_id": "T15",
+     "n_matches": 7,
+     "evidence": "Notice of Termination"
+    }
+   },
+   "it_analysable": {
+    "letters_with": 19,
+    "letters_total": 31,
+    "share": 0.61,
+    "varies": true,
+    "employers_with": 8,
+    "employers_total": 12,
+    "employers_mixed": [
+     "LTI",
+     "TCS"
+    ]
+   },
+   "it_full_letters": {
+    "letters_with": 18,
+    "letters_total": 26,
+    "share": 0.69,
+    "varies": true,
+    "employers_with": 7,
+    "employers_total": 11,
+    "employers_mixed": []
+   },
+   "all_analysable": {
+    "letters_with": 21,
+    "letters_total": 44,
+    "share": 0.48,
+    "varies": true,
+    "employers_with": 10,
+    "employers_total": 16,
+    "employers_mixed": [
+     "LTI",
+     "TCS"
+    ]
+   },
+   "it_templates": {
+    "templates_with": 8,
+    "templates_total": 12,
+    "share": 0.67,
+    "templates": [
+     "T03",
+     "T04",
+     "T06",
+     "T08",
+     "T10",
+     "T11",
+     "T12",
+     "T15"
+    ]
+   }
+  }
+ }
+}

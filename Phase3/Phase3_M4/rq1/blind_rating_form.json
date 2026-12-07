@@ -1,0 +1,106 @@
+{
+ "about": "Blind rating form (RQ1). A rater who did not build the bank scores each version V01 to V12 on three 1 to 5 scales. The rater must not see rq1/blinding_key.json. Versions are shuffled with seed 7. The manual versions do not exist yet, so the text for those rows is empty.",
+ "scales": {
+  "clarity": "1 unclear or ambiguous, 5 unambiguous for an annotator",
+  "legal_correctness": "1 wrong or unsupported, 5 correct and supported",
+  "usefulness": "1 would not help a party, 5 clearly helps a party act"
+ },
+ "rows": [
+  {
+   "version_id": "V01",
+   "question_text": null,
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V02",
+   "question_text": null,
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V03",
+   "question_text": null,
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V04",
+   "question_text": "Does this letter say how the employee's personal data may be used, or give the employee notice of it or ask for consent? Options: A) yes, it explains or asks consent for the use of personal data; N) the letter does not address personal data | Legal basis: Digital Personal Data Protection Act 2023, ss.4, 5 and 7(i): notice and a lawful basis are needed. The main obligations and penalties start on 13 May 2027, so an employer drafting letters now needs a notice or clause ready for that date.",
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V05",
+   "question_text": "Does this letter give the employer the right to transfer or relocate the employee? Options: A) yes, the employer may transfer or relocate the employee; N) the letter does not address transfer or relocation | Legal basis: Transfer is generally treated as an incident of service only when the contract allows it or the post is transferable; without an express clause the employer may have to rely on implied terms. Authority not retrieved; a reviewer confirms.",
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V06",
+   "question_text": "Can the employer withdraw or cancel the offer before joining at its own discretion or on broad grounds (business needs, documents, marks), without any liability to the employee? Options: A) yes, at its discretion or on broad grounds, with no liability; B) only on stated objective conditions such as a minimum academic score or a clean verification; N) the letter does not address withdrawal of the offer | Legal basis: An offer may be revoked before acceptance is communicated (Indian Contract Act s.5; not retrieved, a person confirms it). After acceptance and reliance, the employee may have a claim in damages, so the employer's freedom is narrower than the clause suggests.",
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V07",
+   "question_text": null,
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V08",
+   "question_text": null,
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V09",
+   "question_text": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard? Options: A) yes, it depends on the employer's opinion or on a standard that is not stated; B) yes, but against stated objective criteria such as a minimum assessment score; N) the letter does not make continuance or confirmation depend on training | Legal basis: A contractual condition; no statute regulates training-linked confirmation for most private-sector office employees. Terms that are grossly one-sided can be challenged as against public policy (Indian Contract Act s.23, carried over from Phase 2).",
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V10",
+   "question_text": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment? Options: A) yes, broadly: any purpose, third parties or other countries, not limited to the employment; B) limited to employment purposes and stated recipients; N) the letter does not address personal data | Legal basis: Digital Personal Data Protection Act 2023, ss.4, 5 and 7(i): processing needs consent with notice or a legitimate use, and processing for the purposes of employment is a legitimate use that is not a blanket licence. The main obligations start on 13 May 2027, so on 20 Nov 2026 the earlier regime still applies.",
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V11",
+   "question_text": "Can the employer withdraw the offer or end the employment if background, reference, education or medical verification is unsatisfactory, including after the employee has joined and with no time limit? Options: A) yes, at any time, including after joining, with no time limit or stated standard; B) only before joining, or within a stated period after joining; N) the letter does not address verification | Legal basis: A contractual condition; no statute regulates verification-linked termination for most private-sector office employees. Unreasonable open-ended terms can be challenged as against public policy (Indian Contract Act s.23, carried over).",
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  },
+  {
+   "version_id": "V12",
+   "question_text": null,
+   "clarity": null,
+   "legal_correctness": null,
+   "usefulness": null,
+   "comment": ""
+  }
+ ]
+}

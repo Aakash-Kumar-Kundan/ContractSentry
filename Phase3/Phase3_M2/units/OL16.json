@@ -1,0 +1,228 @@
+{
+ "letter_id": "OL16",
+ "employer": "NRI Fintech",
+ "template_id": "T05",
+ "masked_text_sha256": "0a0c0df3d9c533d2",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "Offer Letter-Version 1.7 dated 2-Apr-18 Page 1 of 2",
+   "start": 1284,
+   "end": 1335
+  },
+  {
+   "text": "Annexure - A",
+   "start": 1550,
+   "end": 1562
+  },
+  {
+   "text": "# As per provisions of The Gratuity Act, 1972",
+   "start": 2229,
+   "end": 2274
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "PS Srijan Corporate Park, Tower 1, 22nd Floor, Block EP & GP, Sector V, Salt Lake Electronics Complex Kolkata – 700 091, Phone : +91 33 6604 1000, 4048 1000 | CIN : U72900WB2001PTC093416",
+   "start": 0,
+   "end": 186,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": null,
+   "text": "Email: [EMAIL] [URL] [REF] September 9, 2020",
+   "start": 187,
+   "end": 231,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": null,
+   "text": "Mr. [CANDIDATE] [ADDRESS] [ADDRESS] Letter of Offer",
+   "start": 232,
+   "end": 283,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": null,
+   "text": "Dear [CANDIDATE]: This is with reference to the recent interview you had with us, we are pleased to extend you an offer for a position of \"Associate Software Engineer\" in our organization. Your date of joining with our organization will be August 2, 2021. For further details please refer to Annexure – A.",
+   "start": 284,
+   "end": 589,
+   "clause_labels": []
+  },
+  {
+   "id": "U005",
+   "heading": null,
+   "text": "This is a provisional offer subject to your successful clearance to background check/reference check/your ongoing curriculum as applicable and pre-employment medical checks.",
+   "start": 590,
+   "end": 763,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U006",
+   "heading": null,
+   "text": "This letter is not to be construed as your appointment letter, the detailed letter of Appointment will be issued to you on your date of joining to our office.",
+   "start": 764,
+   "end": 922,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": null,
+   "text": "This Offer is valid till September 18, 2020 and if you do not confirm the acceptance within the validity date, we have the right to withdraw the offer.",
+   "start": 923,
+   "end": 1074,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": null,
+   "text": "We welcome you to our organization and look forward to your contribution to the growth of the organization and yourself.",
+   "start": 1075,
+   "end": 1195,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": null,
+   "text": "[COLLEGE] Financial Technologies India Pvt. Ltd.",
+   "start": 1196,
+   "end": 1244,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": null,
+   "text": "[PERSON] Associate Vice President - HR PS Srijan Corporate Park, Tower 1, 22nd Floor, Block EP & GP, Sector V, Salt Lake Electronics Complex Kolkata – 700 091, Phone : +91 33 6604 1000, 4048 1000 | CIN : U72900WB2001PTC093416",
+   "start": 1245,
+   "end": 1522,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": "Offer Letter-Version 1.7 dated 2-Apr-18 Page 1 of 2",
+   "text": "Email: [EMAIL] [URL] [REF] Name : [CANDIDATE]",
+   "start": 1523,
+   "end": 1581,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": "Annexure - A",
+   "text": "Designation : Associate Software Engineer",
+   "start": 1582,
+   "end": 1623,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": "Annexure - A",
+   "text": "Details of the compensation : INR 500,010.00/-",
+   "start": 1624,
+   "end": 1670,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": "Annexure - A",
+   "text": "Particulars Per Month Annual Compensation",
+   "start": 1671,
+   "end": 1712,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "Annexure - A",
+   "text": "Basic pay 15,000.00 180,000.00 HRA 7,500.00",
+   "start": 1713,
+   "end": 1756,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "Annexure - A",
+   "text": "90,000.00 Special Allowance 9,188.00 110,256.00",
+   "start": 1757,
+   "end": 1804,
+   "clause_labels": []
+  },
+  {
+   "id": "U017",
+   "heading": "Annexure - A",
+   "text": "Special Flexi Bucket * 5,500.00 66,000.00",
+   "start": 1805,
+   "end": 1846,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "Annexure - A",
+   "text": "Monthly Performance Linked Bonus** 1,125.00",
+   "start": 1847,
+   "end": 1890,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "Annexure - A",
+   "text": "13,500.00 38,313.00 459,756.00 Company's Contribution to PF",
+   "start": 1891,
+   "end": 1950,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "Annexure - A",
+   "text": "21,600.00 LTA 10,000.00 Gratuity # 8,654.00",
+   "start": 1951,
+   "end": 1994,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "Annexure - A",
+   "text": "Annual Compensation INR 500,010.00 * Maximum Entitlement on submission of reimbursement bills for Books & Periodicals and Telephone used for the official purpose. .",
+   "start": 1995,
+   "end": 2159,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "Annexure - A",
+   "text": "** Subject to change depending on individual and Company Performance",
+   "start": 2160,
+   "end": 2228,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "# As per provisions of The Gratuity Act, 1972",
+   "text": "In addition to your Annual Compensation, you may be entitled to an Annual Performance Linked Bonus which may vary depending on your individual performance as well as company performance on the business achievements of the fiscal year.",
+   "start": 2275,
+   "end": 2509,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "# As per provisions of The Gratuity Act, 1972",
+   "text": "[COLLEGE] Financial Technologies India Pvt. Ltd.",
+   "start": 2510,
+   "end": 2558,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "# As per provisions of The Gratuity Act, 1972",
+   "text": "[PERSON] Associate Vice President - HR Offer Letter-Version 1.7 dated 2-Apr-18 Page 2 of 2",
+   "start": 2559,
+   "end": 2649,
+   "clause_labels": []
+  }
+ ]
+}

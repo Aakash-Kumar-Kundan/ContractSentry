@@ -1,0 +1,560 @@
+{
+ "method": "rules seed names from the header and salutation; spaCy NER finds more; accepted NER persons must pass shape, vocabulary, place and position tests; every seeded name is swept through the letter; fuzzy sweep for OCR damage",
+ "all_passed": true,
+ "letters": {
+  "OL01": {
+   "employer": "Zifo",
+   "template_id": "T01",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "ref": 1,
+    "person": 1,
+    "email": 0,
+    "url": 0,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "college": 0,
+    "candidate": 2,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 0
+  },
+  "OL03": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 2,
+    "url": 24,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 8,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 2
+  },
+  "OL04": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 3,
+    "url": 22,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 8,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 2
+  },
+  "OL05": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 2,
+    "url": 24,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 8,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL07": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 3,
+    "url": 22,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 8,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL08": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 2,
+    "url": 24,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 6,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 2
+  },
+  "OL10": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 3,
+    "url": 0,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 6,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL11": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 3,
+    "url": 22,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 8,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 2
+  },
+  "OL12": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 3,
+    "url": 22,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 8,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL13": {
+   "employer": "Wipro",
+   "template_id": "T03",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 3,
+    "url": 18,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 8,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 2
+  },
+  "OL14": {
+   "employer": "TCS",
+   "template_id": "T04",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "address": 5,
+    "ref": 1,
+    "person": 1,
+    "email": 1,
+    "url": 1,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "college": 2,
+    "candidate": 6,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 2
+  },
+  "OL15": {
+   "employer": "TCS",
+   "template_id": "T04",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "address": 5,
+    "ref": 1,
+    "person": 1,
+    "email": 1,
+    "url": 1,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "college": 2,
+    "candidate": 6,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL16": {
+   "employer": "NRI Fintech",
+   "template_id": "T05",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "address": 2,
+    "ref": 2,
+    "person": 2,
+    "email": 2,
+    "url": 2,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "college": 2,
+    "candidate": 5,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 2
+  },
+  "OL17": {
+   "employer": "Amdocs",
+   "template_id": "T06",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "address": 14,
+    "email": 0,
+    "url": 0,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "college": 0,
+    "candidate": 9,
+    "person": 0,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL18": {
+   "employer": "Capgemini",
+   "template_id": "T07",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 2,
+    "email": 1,
+    "url": 1,
+    "id": 1,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 4,
+    "college": 0,
+    "candidate": 4,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 0
+  },
+  "OL21": {
+   "employer": "CBNITS",
+   "template_id": "T08",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "address": 4,
+    "person": 2,
+    "email": 0,
+    "url": 2,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "college": 0,
+    "candidate": 3,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL22": {
+   "employer": "Capgemini",
+   "template_id": "T07",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 2,
+    "email": 1,
+    "url": 1,
+    "id": 1,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 4,
+    "college": 0,
+    "candidate": 4,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL23": {
+   "employer": "TCS",
+   "template_id": "T04",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "address": 5,
+    "ref": 1,
+    "person": 1,
+    "email": 1,
+    "url": 1,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "college": 2,
+    "candidate": 6,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL24": {
+   "employer": "Cognizant",
+   "template_id": "T09",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "college": 1,
+    "person": 1,
+    "email": 0,
+    "url": 1,
+    "id": 1,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "candidate": 4,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL26": {
+   "employer": "Cognizant",
+   "template_id": "T09",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "college": 2,
+    "person": 1,
+    "email": 0,
+    "url": 1,
+    "id": 1,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "candidate": 4,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL27": {
+   "employer": "LTI",
+   "template_id": "T10",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "ref": 1,
+    "college": 2,
+    "person": 1,
+    "email": 0,
+    "url": 0,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "candidate": 6,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 2
+  },
+  "OL30": {
+   "employer": "Cognizant",
+   "template_id": "T09",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "college": 2,
+    "person": 2,
+    "email": 0,
+    "url": 1,
+    "id": 1,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "candidate": 6,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 3
+  },
+  "OL31": {
+   "employer": "Cognizant",
+   "template_id": "T09",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "college": 2,
+    "person": 2,
+    "email": 0,
+    "url": 1,
+    "id": 1,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "candidate": 4,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 3
+  },
+  "OL34": {
+   "employer": "TCS",
+   "template_id": "T04",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "address": 5,
+    "ref": 1,
+    "person": 1,
+    "email": 1,
+    "url": 1,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 0,
+    "college": 2,
+    "candidate": 6,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 1
+  },
+  "OL36": {
+   "employer": "DXC Technology",
+   "template_id": "T11",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "email": 3,
+    "url": 0,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 1,
+    "dob": 0,
+    "phone": 0,
+    "college": 0,
+    "candidate": 4,
+    "person": 0,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 0
+  },
+  "OL38": {
+   "employer": "Sopra Steria",
+   "template_id": "T12",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "email": 0,
+    "url": 1,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 1,
+    "college": 0,
+    "candidate": 1,
+    "person": 0,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 0
+  },
+  "OL49": {
+   "employer": "Intel",
+   "template_id": "T15",
+   "survival_passed": true,
+   "findings": [],
+   "mask_counts": {
+    "person": 1,
+    "email": 0,
+    "url": 2,
+    "id": 0,
+    "pan": 0,
+    "aadhaar": 0,
+    "dob": 0,
+    "phone": 2,
+    "college": 0,
+    "candidate": 4,
+    "fuzzy": 0
+   },
+   "ner_persons_accepted": 0
+  }
+ }
+}

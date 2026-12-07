@@ -1,0 +1,1383 @@
+{
+ "letter_id": "OL36",
+ "employer": "DXC Technology",
+ "template_id": "T11",
+ "masked_text_sha256": "48d118e1a66b3d33",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "1 message",
+   "start": 39,
+   "end": 48
+  },
+  {
+   "text": "30 April 2020",
+   "start": 134,
+   "end": 147
+  },
+  {
+   "text": "30 April 2020",
+   "start": 1590,
+   "end": 1603
+  },
+  {
+   "text": "1 PAY and BENEFITS",
+   "start": 2094,
+   "end": 2112
+  },
+  {
+   "text": "1.1 Basic Salary",
+   "start": 2351,
+   "end": 2367
+  },
+  {
+   "text": "Flexible Benefit Plan (FBP)",
+   "start": 2465,
+   "end": 2493
+  },
+  {
+   "text": "Provident Fund",
+   "start": 2825,
+   "end": 2840
+  },
+  {
+   "text": "Gratuity",
+   "start": 3161,
+   "end": 3170
+  },
+  {
+   "text": "1.5 Variable Pay Program",
+   "start": 3276,
+   "end": 3300
+  },
+  {
+   "text": "1.6 Insurance",
+   "start": 4018,
+   "end": 4031
+  },
+  {
+   "text": "Leave",
+   "start": 4664,
+   "end": 4669
+  },
+  {
+   "text": "1.8 Relocation Expenses",
+   "start": 4915,
+   "end": 4938
+  },
+  {
+   "text": "2 GENERAL TERMS and CONDITIONS OF EMPLOYMENT",
+   "start": 5244,
+   "end": 5288
+  },
+  {
+   "text": "2.1.Your job classification detail is as listed below",
+   "start": 5289,
+   "end": 5343
+  },
+  {
+   "text": "Job Family: Software Engineering",
+   "start": 5388,
+   "end": 5420
+  },
+  {
+   "text": "Work Place",
+   "start": 5507,
+   "end": 5517
+  },
+  {
+   "text": "2.3 Probation",
+   "start": 5702,
+   "end": 5715
+  },
+  {
+   "text": "2.4 Transfer",
+   "start": 6189,
+   "end": 6201
+  },
+  {
+   "text": "2.5 Retirement",
+   "start": 6568,
+   "end": 6582
+  },
+  {
+   "text": "2.6 Notice for Separation/ Termination",
+   "start": 6790,
+   "end": 6828
+  },
+  {
+   "text": "2.7 Conflict of Interest",
+   "start": 8002,
+   "end": 8026
+  },
+  {
+   "text": "2.8 Standards of Business Conduct",
+   "start": 8395,
+   "end": 8428
+  },
+  {
+   "text": "2.9 Information Security",
+   "start": 8701,
+   "end": 8725
+  },
+  {
+   "text": "2.10 Non-Smoking Policy",
+   "start": 9213,
+   "end": 9237
+  },
+  {
+   "text": "2.11 General Conditions",
+   "start": 9335,
+   "end": 9358
+  },
+  {
+   "text": "Annexure II",
+   "start": 11422,
+   "end": 11433
+  },
+  {
+   "text": "1 a. House Rent Allowance",
+   "start": 11544,
+   "end": 11569
+  },
+  {
+   "text": "Maximum Limit: 50% Of Annual Basic",
+   "start": 11570,
+   "end": 11604
+  },
+  {
+   "text": "Supporting Documents: Lease Agreement",
+   "start": 11797,
+   "end": 11834
+  },
+  {
+   "text": "5d. Fuel and Maintenance Allowance: Balance of Total Entitlement less Chauffeur Allowance",
+   "start": 12888,
+   "end": 12977
+  },
+  {
+   "text": "Maximum Limit: 100% of FBP Declaration",
+   "start": 13496,
+   "end": 13534
+  },
+  {
+   "text": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "start": 13993,
+   "end": 14042
+  },
+  {
+   "text": "Q4 − January, February, March",
+   "start": 15283,
+   "end": 15312
+  },
+  {
+   "text": "Mandatory Documents List",
+   "start": 16018,
+   "end": 16042
+  },
+  {
+   "text": "1 Relieving letter from previous employer",
+   "start": 16575,
+   "end": 16616
+  },
+  {
+   "text": "No. of Copies: Two",
+   "start": 16617,
+   "end": 16635
+  },
+  {
+   "text": "No of Copies: Two",
+   "start": 16708,
+   "end": 16725
+  },
+  {
+   "text": "3 Salary details of previous Employment",
+   "start": 16726,
+   "end": 16765
+  },
+  {
+   "text": "No. of Copies: Two",
+   "start": 16766,
+   "end": 16784
+  },
+  {
+   "text": "No. of Copies: One",
+   "start": 16951,
+   "end": 16969
+  },
+  {
+   "text": "No. of Copies: One",
+   "start": 17030,
+   "end": 17048
+  },
+  {
+   "text": "No of Copies: One",
+   "start": 17120,
+   "end": 17137
+  },
+  {
+   "text": "10 NSR Registration Number",
+   "start": 17650,
+   "end": 17676
+  },
+  {
+   "text": "<<pls insert employee First Name, Second Name>>",
+   "start": 17830,
+   "end": 17877
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "DXC Technology Offer Letter for Campus DXC_India_CampusConnect <[EMAIL]>",
+   "start": 0,
+   "end": 82,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": "1 message",
+   "text": "Thu, Apr 30, 2020 at 8:49 PM To: [EMAIL] <[EMAIL]>",
+   "start": 83,
+   "end": 133,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": "30 April 2020",
+   "text": "Dear [CANDIDATE], We are pleased to extend to you an offer of employment with DXC Technology. This offer letter is in confirmation of the terms and conditions set forth for the position you are being considered for.",
+   "start": 148,
+   "end": 363,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": "30 April 2020",
+   "text": "This offer of appointment is subject to positive feedback on your reference checks and conditional upon successful background checks (which may include criminal checks, verification of previous employment, education verification, credit check and appropriate identification verification) being conducted either by DXC or an appropriate third party, and the results of such background checks being favorable in DXC's reasonable opinion. If this condition is not satisfied, then this offer of appointment will be void or will become void, on notice by DXC. If the terms & conditions are acceptable to you, kindly send us an acceptance mail at the earliest and confirm your date of joining.",
+   "start": 364,
+   "end": 1051,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U005",
+   "heading": "30 April 2020",
+   "text": "Along with this letter of employment we are also forwarding to you other relevant information for your perusal.",
+   "start": 1052,
+   "end": 1163,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": "30 April 2020",
+   "text": "At DXC Technology, we are greatly excited about the challenging and rewarding work environment. You will be an important part of the leading global information technology company and part of a culture that is driven to improve and outperform.",
+   "start": 1164,
+   "end": 1406,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": "30 April 2020",
+   "text": "To accept the offer of employment, please E−sign by providing your full name and unique identifier.",
+   "start": 1407,
+   "end": 1506,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": "30 April 2020",
+   "text": "We welcome you to join us in this exciting journey.",
+   "start": 1507,
+   "end": 1558,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": "30 April 2020",
+   "text": "Thanking You, Yours Sincerely, Dear [CANDIDATE],",
+   "start": 1559,
+   "end": 1621,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": "30 April 2020",
+   "text": "Welcome to DXC Technology! We are glad to have you with us and look forward to a long and mutually rewarding association.",
+   "start": 1622,
+   "end": 1743,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": "30 April 2020",
+   "text": "We have the pleasure in appointing you as an Associate Professional Software Engineer at EIT Services India Pvt. Ltd., a DXC Technology Company. Your date of appointment is effective your date of joining, which shall be communicated to you shortly along-with your joining location.",
+   "start": 1744,
+   "end": 2025,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": "30 April 2020",
+   "text": "Your appointment with DXC is on the following terms and conditions:",
+   "start": 2026,
+   "end": 2093,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": "1 PAY and BENEFITS",
+   "text": "Your Fixed Gross salary will be INR ₹342,857.00 per annum and Total Gross Salary inclusive of incentive compensation (at an indicative payment of 100%) will be INR ₹360,000.00*.",
+   "start": 2113,
+   "end": 2290,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": "1 PAY and BENEFITS",
+   "text": "*Subject to deduction of the statutory liabilities, if any.",
+   "start": 2291,
+   "end": 2350,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "1.1 Basic Salary",
+   "text": "You will be eligible for a Basic Salary. The amount towards the basic salary is INR ₹180,000.00.",
+   "start": 2368,
+   "end": 2464,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "Flexible Benefit Plan (FBP)",
+   "text": "You will be eligible to receive benefits under the Flexible Benefit Plan of the company and the maximum cost to company in providing such benefits shall not exceed the difference of amount between basic salary and total fixed salary. A broad guideline applicable to you is attached in Annexure (II) to help you determine the plan.",
+   "start": 2494,
+   "end": 2824,
+   "clause_labels": []
+  },
+  {
+   "id": "U017",
+   "heading": "Provident Fund",
+   "text": "You will participate in the Company's Provident Fund Scheme. The Company will contribute monthly an equivalent of 12% of your basic salary to the fund. This is inclusive of statutory remittance by the company towards employee pension scheme maintained with the Regional Provident Fund Commissioner, wherever applicable.",
+   "start": 2841,
+   "end": 3160,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "Gratuity",
+   "text": "You will be eligible for payment of Gratuity as per the provisions of the Payment of Gratuity Act, 1972.",
+   "start": 3171,
+   "end": 3275,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "1.5 Variable Pay Program",
+   "text": "You will be eligible to participate in one of the Company's discretionary Incentive Compensation Plans based on the job assigned to you. Your annual target Incentive (at a payment of 100%) for the job title upon joining is INR ₹17,143. This incentive can vary depending on individual, group and company performance, and can be nil if one or more of the said criteria are not met.",
+   "start": 3301,
+   "end": 3680,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "1.5 Variable Pay Program",
+   "text": "Incentive Compensation Plans will be administered as per the provisions of the respective plans, details of which can be asked to be shared after joining. Employees joining on or after 1st Jan until and including 31st March will not be eligible for any payout for the period from date of joining until 31st March in the year of joining.",
+   "start": 3681,
+   "end": 4017,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "1.6 Insurance",
+   "text": "The Company will provide Group Life Insurance, Personal Accident Insurance and Hospitalization Insurance Coverage for yourself. The annual premium equivalent to Rs 13,976 will be borne by the Company and is over and above your fixed gross salary, mentioned above. Your spouse and maximum up to 2 children will be covered as per Hospitalization Insurance Policy of the Company.",
+   "start": 4032,
+   "end": 4408,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "1.6 Insurance",
+   "text": "Additionally, if you come within the purview of the Employee State Insurance Act 1948, you will be eligible for coverage as per the said Act. Your share of contribution along with the company's share of contribution will be remitted, as per the said Act.",
+   "start": 4409,
+   "end": 4663,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "Leave",
+   "text": "You are entitled for 15 days of annual Leave per annum as per the Company's leave policy.",
+   "start": 4670,
+   "end": 4759,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "Leave",
+   "text": "In addition you will be entitled to a maximum of 12 working days of sick−cum−casual leave per annum. You may utilize your leave as per the company policy.",
+   "start": 4760,
+   "end": 4914,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "1.8 Relocation Expenses",
+   "text": "In the event of you having to relocate to your place of posting, you would be eligible for relocation expenses as per the Company Policy (to be claimed within 3 months of joining).",
+   "start": 4939,
+   "end": 5119,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U026",
+   "heading": "1.8 Relocation Expenses",
+   "text": "This amount is fully recoverable in the event you leave the Company within 12 months from your date of joining the company.",
+   "start": 5120,
+   "end": 5243,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U027",
+   "heading": "2.1.Your job classification detail is as listed below",
+   "text": "Job Function: Technology Applications Group",
+   "start": 5344,
+   "end": 5387,
+   "clause_labels": []
+  },
+  {
+   "id": "U028",
+   "heading": "Job Family: Software Engineering",
+   "text": "Job Title (Internal): Associate Professional Software Engineer",
+   "start": 5421,
+   "end": 5483,
+   "clause_labels": []
+  },
+  {
+   "id": "U029",
+   "heading": "Job Family: Software Engineering",
+   "text": "Salary Grade: 51007431 You are initially appointed to work in our office in Bangalore. You may be transferred or required to travel for the Company's business/training at the sole discretion of the Company.",
+   "start": 5484,
+   "end": 5701,
+   "clause_labels": []
+  },
+  {
+   "id": "U030",
+   "heading": "2.3 Probation",
+   "text": "You will be on probation for a period of six months from the date of joining. At the end of the probation period, subject to your satisfactory performance, your services will be",
+   "start": 5716,
+   "end": 5893,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U031",
+   "heading": "2.3 Probation",
+   "text": "deemed confirmed unless notified otherwise. The company reserves the right to extend the probation for a further period of three months. During probation, your employment may be terminated by either party with one month notice in writing or payment of one month salary in lieu of notice period.",
+   "start": 5894,
+   "end": 6188,
+   "clause_labels": [
+    "probation",
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U032",
+   "heading": "2.4 Transfer",
+   "text": "Though you have been engaged for a specific position, your services can be transferred by the company from one location to another, one department/entity to another. Your services can also be transferred to any of the company's subsidiary companies, associate companies, partners, affiliates etc. anywhere in India or abroad depending on the exigencies of business.",
+   "start": 6202,
+   "end": 6567,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U033",
+   "heading": "2.5 Retirement",
+   "text": "You will retire from the services of the company on the last date of the month in which you reach the age of sixty. The date of birth as recorded at the time of employment will be reckoned for this purpose.",
+   "start": 6583,
+   "end": 6789,
+   "clause_labels": []
+  },
+  {
+   "id": "U034",
+   "heading": "2.6 Notice for Separation/ Termination",
+   "text": "This offer of appointment is subject to reference and background checks to be conducted by the company or through designated third parties. If for any reason, the reference or background checks reveal any misrepresentation or any information detrimental to the interest of the company, the company shall be entitled to terminate your services with immediate effect, without notice.",
+   "start": 6829,
+   "end": 7210,
+   "clause_labels": [
+    "background_check",
+    "termination"
+   ]
+  },
+  {
+   "id": "U035",
+   "heading": "2.6 Notice for Separation/ Termination",
+   "text": "Your services can be terminated by either party by giving to the other, a notice of two months in writing (hereinafter referred to as 'Notice Period\"). The Company however, reserves its right to terminate your employment with immediate effect by giving you Salary for two months' in lieu of the Notice Period.",
+   "start": 7211,
+   "end": 7520,
+   "clause_labels": [
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U036",
+   "heading": "2.6 Notice for Separation/ Termination",
+   "text": "Your position with the company calls for mandatory compliance with the Notice Period, unless relaxed by the Company in writing. Your termination of employment without compliance with the Notice period shall be treated as a material breach of this contract and Company shall be entitled to insist on your mandatory performance of the Notice Period and /or claim damages equivalent to two month's Salary. Salary for the above purposes would constitute Basic Salary and 50% FBP only.",
+   "start": 7521,
+   "end": 8001,
+   "clause_labels": [
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U037",
+   "heading": "2.7 Conflict of Interest",
+   "text": "Your position with the Company calls for your whole time employment and you will devote yourself exclusively to the business of the Company. You will not take up any other work for remuneration (part time or otherwise) or work in an advisory capacity or be interested directly or indirectly in any other trade or business, without written permission from the Company.",
+   "start": 8027,
+   "end": 8394,
+   "clause_labels": [
+    "moonlighting_outside_work"
+   ]
+  },
+  {
+   "id": "U038",
+   "heading": "2.8 Standards of Business Conduct",
+   "text": "In addition to the Terms & Conditions contained herein above, your employment will be governed by the \"Standards of Business Conduct\" of the company. In case of violation of any of the Standards of Business Conduct your employment may be terminated with immediate effect.",
+   "start": 8429,
+   "end": 8700,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U039",
+   "heading": "2.9 Information Security",
+   "text": "All employees are expected to maintain the confidentiality and integrity of the information assets and comply with the Information Security Policies. Employees are expected to",
+   "start": 8726,
+   "end": 8901,
+   "clause_labels": []
+  },
+  {
+   "id": "U040",
+   "heading": "2.9 Information Security",
+   "text": "maintain confidentiality of information residing in mobile computing devices such as portable laptops, notebooks, palmtops, other transportable computers and storage media.",
+   "start": 8902,
+   "end": 9074,
+   "clause_labels": []
+  },
+  {
+   "id": "U041",
+   "heading": "2.9 Information Security",
+   "text": "Employees are responsible for maintaining information security outside the premises of organization and outside the normal working hours.",
+   "start": 9075,
+   "end": 9212,
+   "clause_labels": []
+  },
+  {
+   "id": "U042",
+   "heading": "2.10 Non-Smoking Policy",
+   "text": "Smoking is prohibited in the office premises other than the specifically assigned zones, if any.",
+   "start": 9238,
+   "end": 9334,
+   "clause_labels": []
+  },
+  {
+   "id": "U043",
+   "heading": "2.11 General Conditions",
+   "text": "I. Your working hours, weekly offs, periods of work, public holidays, leave rules etc. will be governed by the rules and regulations applicable to the Business unit to which you will be attached. You would be operating from any location and in any shift, including night shift, as may be advised by the Company keeping in mind business needs and deliverables to its customers.",
+   "start": 9359,
+   "end": 9735,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U044",
+   "heading": "2.11 General Conditions",
+   "text": "II. You will be governed by all the Company's rules and regulations that are in force now and also those, which may come into, force from time to time even if they are not individually notified to you in writing. The Company has sole and absolute right to change any of it's rules and regulations at any time to meet exigencies of business.",
+   "start": 9736,
+   "end": 10076,
+   "clause_labels": []
+  },
+  {
+   "id": "U045",
+   "heading": "2.11 General Conditions",
+   "text": "III. You are required to sign a \"Confidentiality Agreement\" with the Company on the day of joining.",
+   "start": 10077,
+   "end": 10176,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U046",
+   "heading": "2.11 General Conditions",
+   "text": "IV. You will be covered by DXC Technology Employee's Intellectual Property Policy, the Company's Standards of Business Conduct and other policies, procedures and other rules as applicable from time to time.",
+   "start": 10177,
+   "end": 10383,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U047",
+   "heading": "2.11 General Conditions",
+   "text": "V. The terms of the employment shall be governed by the laws of India.",
+   "start": 10384,
+   "end": 10454,
+   "clause_labels": []
+  },
+  {
+   "id": "U048",
+   "heading": "2.11 General Conditions",
+   "text": "VI. If you are absent from the designated office beyond a period of 3 working days without adequate authorization as per company policies, you shall be deemed to have abandoned employment on your own will.",
+   "start": 10455,
+   "end": 10660,
+   "clause_labels": []
+  },
+  {
+   "id": "U049",
+   "heading": "2.11 General Conditions",
+   "text": "Please sign and return the copy of this appointment letter as a token of your acceptance.",
+   "start": 10661,
+   "end": 10750,
+   "clause_labels": []
+  },
+  {
+   "id": "U050",
+   "heading": "2.11 General Conditions",
+   "text": "Thanking You, Yours Sincerely, I accept the above referred Pay and Benefits and the general terms and conditions of employment",
+   "start": 10751,
+   "end": 10877,
+   "clause_labels": []
+  },
+  {
+   "id": "U051",
+   "heading": "2.11 General Conditions",
+   "text": "_____________________________________________",
+   "start": 10878,
+   "end": 10923,
+   "clause_labels": []
+  },
+  {
+   "id": "U052",
+   "heading": "2.11 General Conditions",
+   "text": "[AADHAAR] Date: Candidate Physical Signature (to be completed first day of work):",
+   "start": 10924,
+   "end": 11005,
+   "clause_labels": []
+  },
+  {
+   "id": "U053",
+   "heading": "2.11 General Conditions",
+   "text": "I accept the above referred Pay and Benefits and the general terms and conditions of employment",
+   "start": 11006,
+   "end": 11101,
+   "clause_labels": []
+  },
+  {
+   "id": "U054",
+   "heading": "2.11 General Conditions",
+   "text": "_____________________________________________",
+   "start": 11102,
+   "end": 11147,
+   "clause_labels": []
+  },
+  {
+   "id": "U055",
+   "heading": "2.11 General Conditions",
+   "text": "First Name Middle Name Last Name ______________________________________________",
+   "start": 11148,
+   "end": 11227,
+   "clause_labels": []
+  },
+  {
+   "id": "U056",
+   "heading": "2.11 General Conditions",
+   "text": "Date ______________________________________________",
+   "start": 11228,
+   "end": 11279,
+   "clause_labels": []
+  },
+  {
+   "id": "U057",
+   "heading": "2.11 General Conditions",
+   "text": "Place Flexible Benefits Plan (FBP) Job Family: Software Engineering",
+   "start": 11280,
+   "end": 11495,
+   "clause_labels": []
+  },
+  {
+   "id": "U058",
+   "heading": "Annexure II",
+   "text": "Title: Associate Professional Software Engineer",
+   "start": 11496,
+   "end": 11543,
+   "clause_labels": []
+  },
+  {
+   "id": "U059",
+   "heading": "Maximum Limit: 50% Of Annual Basic",
+   "text": "Supporting Documents: Declaration & at least one receipt per quarter, as proof of rent, from landlord",
+   "start": 11605,
+   "end": 11706,
+   "clause_labels": []
+  },
+  {
+   "id": "U060",
+   "heading": "Maximum Limit: 50% Of Annual Basic",
+   "text": "1 b. Actual Rent paid towards Company Leased premises",
+   "start": 11707,
+   "end": 11760,
+   "clause_labels": []
+  },
+  {
+   "id": "U061",
+   "heading": "Maximum Limit: 50% Of Annual Basic",
+   "text": "Maximum Limit: 100% of Annual Basic LTA once a year (LTA will be exempt if availed by the employee twice in a block of four calendar years. The calendar years currently applicable are 2018 to 2021.) Maximum Limit: 20% of Annual Basic subject to a maximum of Rs. 200,000",
+   "start": 11761,
+   "end": 12068,
+   "clause_labels": []
+  },
+  {
+   "id": "U062",
+   "heading": "Supporting Documents: Lease Agreement",
+   "text": "Supporting Documents: Original Tickets /Boarding Pass and/or Cash Memos & Appropriate Leave",
+   "start": 12069,
+   "end": 12160,
+   "clause_labels": []
+  },
+  {
+   "id": "U063",
+   "heading": "Supporting Documents: Lease Agreement",
+   "text": "Children education allowance for maximum of 2 dependent children : (Per child per month Rs.100)",
+   "start": 12161,
+   "end": 12256,
+   "clause_labels": []
+  },
+  {
+   "id": "U064",
+   "heading": "Supporting Documents: Lease Agreement",
+   "text": "Maximum Limit: Rs. 2,400 per annum 01/05/2020",
+   "start": 12257,
+   "end": 12367,
+   "clause_labels": []
+  },
+  {
+   "id": "U065",
+   "heading": "Supporting Documents: Lease Agreement",
+   "text": "Children's Hostel Allowance for maximum of 2 dependent children (in case children are in a hostel):(Per child per month Rs.300)",
+   "start": 12368,
+   "end": 12495,
+   "clause_labels": []
+  },
+  {
+   "id": "U066",
+   "heading": "Supporting Documents: Lease Agreement",
+   "text": "Maximum Limit: Rs. 7,200 per annum 5a. Company Car Program",
+   "start": 12496,
+   "end": 12619,
+   "clause_labels": []
+  },
+  {
+   "id": "U067",
+   "heading": "Supporting Documents: Lease Agreement",
+   "text": "Lease rental as per vehicle of choice 5b. 40% of Transport Allowance or Rs. 3,60,000 per annum whichever is lesser 5c. Chauffeur Allowance is a sub limit of 40% of Transport Allowance or Rs. 3.6 lacs whichever is less with a maximum allowance of Rs.1,44,000 per annum",
+   "start": 12620,
+   "end": 12887,
+   "clause_labels": []
+  },
+  {
+   "id": "U068",
+   "heading": "5d. Fuel and Maintenance Allowance: Balance of Total Entitlement less Chauffeur Allowance",
+   "text": "Food Coupon Vouchers (Such vouchers are to be used for food expenses incurred at hotels/restaurants during the course of the workday)",
+   "start": 12978,
+   "end": 13111,
+   "clause_labels": []
+  },
+  {
+   "id": "U069",
+   "heading": "5d. Fuel and Maintenance Allowance: Balance of Total Entitlement less Chauffeur Allowance",
+   "text": "Maximum Limit: Rs.26,400 Supporting Documentation: As per program guidelines",
+   "start": 13112,
+   "end": 13188,
+   "clause_labels": []
+  },
+  {
+   "id": "U070",
+   "heading": "5d. Fuel and Maintenance Allowance: Balance of Total Entitlement less Chauffeur Allowance",
+   "text": "Bonus/Exgratia − For those earning basic salary up to Rs. 21, 000/−pm, advance Bonus is paid towards payment of bonus, payable under the Payment of Bonus Act, 1965.",
+   "start": 13189,
+   "end": 13353,
+   "clause_labels": []
+  },
+  {
+   "id": "U071",
+   "heading": "5d. Fuel and Maintenance Allowance: Balance of Total Entitlement less Chauffeur Allowance",
+   "text": "Transport Allowance through Payroll − Balance of the above items paid with the Salary after appropriate tax deductions at the end of the year",
+   "start": 13354,
+   "end": 13495,
+   "clause_labels": []
+  },
+  {
+   "id": "U072",
+   "heading": "Maximum Limit: 100% of FBP Declaration",
+   "text": "Telephone Reimbursement: Telephone and/or Broadband expenses up to INR 1,500 per month",
+   "start": 13535,
+   "end": 13621,
+   "clause_labels": []
+  },
+  {
+   "id": "U073",
+   "heading": "Maximum Limit: 100% of FBP Declaration",
+   "text": "Maximum Limit: INR 18,000 per annum * Employees are liable to provide proof in the event of an evaluation by Income tax authorities",
+   "start": 13622,
+   "end": 13818,
+   "clause_labels": []
+  },
+  {
+   "id": "U074",
+   "heading": "Maximum Limit: 100% of FBP Declaration",
+   "text": "* Employees can purchase a vehicle with max ex−showroom price + Accessories of INR 9,00,000. The tenure of the lease is 3 years. Please refer to the policy for more details.",
+   "start": 13819,
+   "end": 13992,
+   "clause_labels": []
+  },
+  {
+   "id": "U075",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "Employees will be eligible to select a package of benefits for one year from the menu of benefits annexed to this scheme. The selection of benefits must be done and communicated to the Payroll group. All new employees are expected to do the same within two weeks of joining the company.",
+   "start": 14043,
+   "end": 14329,
+   "clause_labels": []
+  },
+  {
+   "id": "U076",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "The year for the purpose of this plan will be 1st April to 31st March.",
+   "start": 14330,
+   "end": 14400,
+   "clause_labels": []
+  },
+  {
+   "id": "U077",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "The menu of benefits finalized cannot be changed by the employee during the period of that financial year. Exception to this will be made under following circumstances.",
+   "start": 14401,
+   "end": 14569,
+   "clause_labels": []
+  },
+  {
+   "id": "U078",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "Transfer of the employee from one city to another.",
+   "start": 14570,
+   "end": 14620,
+   "clause_labels": []
+  },
+  {
+   "id": "U079",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "Change of grade/level.",
+   "start": 14621,
+   "end": 14643,
+   "clause_labels": []
+  },
+  {
+   "id": "U080",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "Change of residential accommodation.",
+   "start": 14644,
+   "end": 14680,
+   "clause_labels": []
+  },
+  {
+   "id": "U081",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "Unusually high expenses incurred by the employee for hospitalization of either self, spouse or dependent children and parents",
+   "start": 14681,
+   "end": 14806,
+   "clause_labels": []
+  },
+  {
+   "id": "U082",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "While selection of the menu of benefits and spending the same, the employee must ensure that he/she should not draw more than:",
+   "start": 14807,
+   "end": 14933,
+   "clause_labels": []
+  },
+  {
+   "id": "U083",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "25% of the annual kitty in Q1 25% of the annual kitty in Q2 & balance of Q1, if any",
+   "start": 14934,
+   "end": 15017,
+   "clause_labels": []
+  },
+  {
+   "id": "U084",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "25% of the annual kitty in Q3 & balance of Q1, Q2, if any",
+   "start": 15018,
+   "end": 15075,
+   "clause_labels": []
+  },
+  {
+   "id": "U085",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "25% of the annual kitty in Q4 & balance of Q1,Q2,Q3, if any",
+   "start": 15076,
+   "end": 15135,
+   "clause_labels": []
+  },
+  {
+   "id": "U086",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "For the purposes of the plan, the quarters will be as follows:",
+   "start": 15136,
+   "end": 15198,
+   "clause_labels": []
+  },
+  {
+   "id": "U087",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "Q1 − April, May, June Q2 − July, August, September",
+   "start": 15199,
+   "end": 15249,
+   "clause_labels": []
+  },
+  {
+   "id": "U088",
+   "heading": "Guidelines governing Flexible Benefits Plan (FBP)",
+   "text": "Q3 − October, November, December Any unutilized amount in the kitty as on 31st March will be paid along with the April salary and tax recovered appropriately.",
+   "start": 15250,
+   "end": 15438,
+   "clause_labels": []
+  },
+  {
+   "id": "U089",
+   "heading": "Q4 − January, February, March",
+   "text": "In the event of separation of an employee from the services of the company, only pro−rata amount of the kitty will be allowed to be utilized by the employee for the period of actual employment during that year.",
+   "start": 15439,
+   "end": 15649,
+   "clause_labels": []
+  },
+  {
+   "id": "U090",
+   "heading": "Q4 − January, February, March",
+   "text": "The company will recover tax from the salary every month as per the tax laws in force in respect of benefits selected by the employee.",
+   "start": 15650,
+   "end": 15784,
+   "clause_labels": []
+  },
+  {
+   "id": "U091",
+   "heading": "Q4 − January, February, March",
+   "text": "The maximum value prescribed in the menu of benefits is the upper limit, beyond which the company will not permit reimbursements except in the case of 3(d) referred above. The employee, however, has a choice to opt for lesser value.",
+   "start": 15785,
+   "end": 16017,
+   "clause_labels": []
+  },
+  {
+   "id": "U092",
+   "heading": "Mandatory Documents List",
+   "text": "You are required to submit the following documents, prior to your Joining Date These documents will be verified with originals and hence, please make sure to bring the originals with you.",
+   "start": 16043,
+   "end": 16230,
+   "clause_labels": []
+  },
+  {
+   "id": "U093",
+   "heading": "Mandatory Documents List",
+   "text": "Please note Originals are required only for verification and will be returned back immediately Please carry a printout of this letter when submitting the joining documents.",
+   "start": 16231,
+   "end": 16403,
+   "clause_labels": []
+  },
+  {
+   "id": "U094",
+   "heading": "Mandatory Documents List",
+   "text": "Please carry a copy of your 'Annualized Compensation & Benefits statement' along with the Terms and Conditions of your Offer Letter when submitting the joining documents.",
+   "start": 16404,
+   "end": 16574,
+   "clause_labels": []
+  },
+  {
+   "id": "U095",
+   "heading": "No. of Copies: Two",
+   "text": "2 Letters supporting Employment viz., Offer letter, Service Certificate",
+   "start": 16636,
+   "end": 16707,
+   "clause_labels": []
+  },
+  {
+   "id": "U096",
+   "heading": "No. of Copies: Two",
+   "text": "4 Education Certificates or Mark sheets with Provisional Certificates 10th to Highest Degree No of Copies: Two",
+   "start": 16785,
+   "end": 16895,
+   "clause_labels": []
+  },
+  {
+   "id": "U097",
+   "heading": "No. of Copies: Two",
+   "text": "5 Copy of PAN card/Application ID for PAN card applied",
+   "start": 16896,
+   "end": 16950,
+   "clause_labels": []
+  },
+  {
+   "id": "U098",
+   "heading": "No. of Copies: One",
+   "text": "6 Age Proof Copy of Passport or Pan card or Driving license",
+   "start": 16970,
+   "end": 17029,
+   "clause_labels": []
+  },
+  {
+   "id": "U099",
+   "heading": "No. of Copies: One",
+   "text": "7 Photo identity proof Copy of PAN Card or Passport or Driving license",
+   "start": 17049,
+   "end": 17119,
+   "clause_labels": []
+  },
+  {
+   "id": "U100",
+   "heading": "No of Copies: One",
+   "text": "8 Address Proof to open bank account for salary credit Copy of Rental Agreement or Driving license or Voter's ID If you want to give Bangalore address for all communication in Citibank account form, please bring a copy of address proof that has your name No of Copies: One",
+   "start": 17138,
+   "end": 17410,
+   "clause_labels": []
+  },
+  {
+   "id": "U101",
+   "heading": "No of Copies: One",
+   "text": "9 Four passport size color photographs. Please note that 1 passport size photograph should specifically have a Navy Blue background. It is standard as per Company policy. No other types of photographs would be accepted.",
+   "start": 17411,
+   "end": 17630,
+   "clause_labels": []
+  },
+  {
+   "id": "U102",
+   "heading": "No of Copies: One",
+   "text": "No of Copies: Four 11 Note down your parents' dates of birth for nomination in PF, Gratuity",
+   "start": 17631,
+   "end": 17749,
+   "clause_labels": []
+  },
+  {
+   "id": "U103",
+   "heading": "10 NSR Registration Number",
+   "text": "Agreement Regarding Confidential Information and Proprietary Developments India",
+   "start": 17750,
+   "end": 17829,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U104",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Consideration and Relationship to Employment. As a condition of my employment with DXC or one of its subsidiaries, successors, assigns, or affiliates (referred to collectively as, \"Company\"), in return for Company's agreement that I will be provided certain confidential and proprietary information, training, and/or customer contacts to assist me in my duties in such employment, I knowingly agree to restrictions provided for below that will apply during and after my employment by Company. I understand, however, that nothing relating to this Agreement will be interpreted as a contract or commitment whereby Company is deemed to promise continuing employment for a specified duration.",
+   "start": 17878,
+   "end": 18566,
+   "clause_labels": []
+  },
+  {
+   "id": "U105",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Confidential Information. This Agreement concerns trade secrets, confidential business and technical information, and know−how not generally known to the public (hereinafter \"Confidential Information\") which is acquired or produced by me in connection with my employment by Company. Confidential Information may include, without limitation, information on Company organizations, staffing, finance, structure, information of employee performance, compensation of others, research and development, manufacturing and marketing, files, keys, certificates, passwords and other computer information, as well as information that Company receives from others under an obligation of confidentiality. I agree to abide by the Company Confidential Information Policy and specifically agree that with regard to Company Confidential Information:",
+   "start": 18567,
+   "end": 19398,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U106",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(a) to use such information only in the performance of Company duties;",
+   "start": 19399,
+   "end": 19469,
+   "clause_labels": []
+  },
+  {
+   "id": "U107",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(b) to hold such information in confidence and trust; and",
+   "start": 19470,
+   "end": 19527,
+   "clause_labels": []
+  },
+  {
+   "id": "U108",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(c) to use all reasonable precautions to assure that such information is not disclosed to unauthorized persons or used in an unauthorized manner, both during and after my employment with Company. I further agree that any organizational information or staffing information learned by me in connection with my employment by Company is the Confidential Information of Company, and I agree that I will not share such information with any recruiters or any other employers, either during or subsequent to my employment with Company; further, I agree that I will not use or permit use of such as a means to recruit or solicit other Company employees away from Company (either for myself or for others).",
+   "start": 19528,
+   "end": 20224,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U109",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Proprietary Developments. This Agreement also concerns inventions and discoveries (whether or not patentable), designs, works of authorship, mask works, improvements, data, processes, computer programs and software (hereinafter called \"Proprietary Developments\") that are conceived or made by me alone or with others while I am employed by Company and that relate to the research and development or the business of Company, or that result from work performed by me for Company, or that are developed, in whole or in part, using Company's equipment, supplies, facilities or trade secrets information. Such Proprietary Developments are the sole property of Company, and I hereby assign and transfer all rights in such Proprietary Developments to Company.",
+   "start": 20225,
+   "end": 20977,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U110",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "I also agree that any works of authorship created by me shall be deemed to be \"works made for hire.\" I further agree for all Proprietary Developments:",
+   "start": 20978,
+   "end": 21128,
+   "clause_labels": []
+  },
+  {
+   "id": "U111",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(a) to disclose them promptly to Company;",
+   "start": 21129,
+   "end": 21170,
+   "clause_labels": []
+  },
+  {
+   "id": "U112",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(b) to sign any assignment document to formally perfect and confirm my assignment of title to Company;",
+   "start": 21171,
+   "end": 21273,
+   "clause_labels": []
+  },
+  {
+   "id": "U113",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(c) to assign any right of recovery for past damages to Company; and (d) to execute any other documents deemed necessary by Company to obtain, record and perfect patent, copyright, mask works and/or trade secret protection in all countries, in Company's name and at Company's expense. I understand that Company may delegate these rights. I agree that, if requested, my disclosure, assignment, execution and cooperation duties will be provided to the entity designated by Company.",
+   "start": 21274,
+   "end": 21753,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U114",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "This Agreement does not apply to an invention for which no equipment, supplies, facility or trade secret information of the employer was used and which was developed entirely on the employee's own time, unless (a) the invention relates (i) to the business of the employer or (ii) to the employer's actual or demonstrably anticipated research or development, or (b) the invention results from any work performed by the employee for the employer.",
+   "start": 21754,
+   "end": 22198,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U115",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Respect for Rights of Former Employers. I agree to honor any valid disclosure or use restrictions on information or intellectual property known to me and received from any former employers or any other parties prior to my employment by Company. I agree that without prior written consent of such former employers or other parties, I will not knowingly use any such information in connection with my Company work or work product, and I will not bring onto the premises of Company any such information in whatever tangible or readable form.",
+   "start": 22199,
+   "end": 22737,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U116",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Work Product. The product of all work performed by me during and within the scope of my Company employment including, without limitation, any files, presentations, reports, documents, drawings, computer programs, devices and models, will be the sole property of Company. I understand that Company has the sole right to use, sell, license, publish or otherwise disseminate or transfer rights in such work product.",
+   "start": 22738,
+   "end": 23150,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U117",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Company Property. I will not remove any Company property from Company premises without Company's permission. Upon the end of my employment with Company, I will return all Company property to Company unless Company's written permission to keep it is obtained.",
+   "start": 23151,
+   "end": 23409,
+   "clause_labels": []
+  },
+  {
+   "id": "U118",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Protective Covenants. I acknowledge that a simple agreement not to disclose or use Company's Confidential Information or Proprietary Developments after my employment by Company ends would be inadequate, standing alone, to protect Company's legitimate business interests because some activities by a former employee who had held a position like mine would, by their nature, compromise such Confidential Information and Proprietary Developments as well as the goodwill and customer relationships that Company will pay me to develop for Company during my employment by Company. I recognize that activities that violate Company's rights in this regard, whether or not intentional, are often undetectable by Company until it is too late to obtain any effective remedy, and that such activities will cause irreparable injury to Company.",
+   "start": 23410,
+   "end": 24240,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U119",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "To prevent this kind of irreparable harm and to protect Company's trade secrets, I agree that during my employment and for a period of twelve months following the end of my employment with Company, I will abide by the following Protective Covenants:",
+   "start": 24241,
+   "end": 24490,
+   "clause_labels": []
+  },
+  {
+   "id": "U120",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(a) No Solicitation of Customers. I will not (in person or through assistance to others) knowingly participate in soliciting or communicating with or accepting any order from any customer of Company for the benefit of a Competing Line of Business if I either had business−related contact with that customer or received Confidential Information about that customer in the last two years of my employment at Company;",
+   "start": 24491,
+   "end": 24905,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U121",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(b) No Solicitation of Company Employees. I will not (in person or through assistance to others) knowingly participate in soliciting or communicating with an Company Employee for the purpose of persuading or helping the Company Employee to end or reduce his or her employment relationship with Company if I either worked with that Company Employee or received Confidential Information about that Company Employee in the last two years of my employment with Company; and",
+   "start": 24906,
+   "end": 25375,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U122",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "(c) No Solicitation of Company Suppliers. I will not (in person or through assistance to others) knowingly participate in soliciting or communicating with an Company Supplier for the purpose of persuading or helping the Company Supplier to end or modify to Company's detriment an existing business relationship with Company if I either worked with that Company Supplier or received Confidential Information about that Company Supplier in the last two years of my employment with Company. As used here, \"Competing Line of Business\" includes a business that involves a product or service offered or to be offered by anyone other than Company that would replace or compete with any product or service offered or to be offered by Company or its related corporations (unless Company and its related corporations are no longer engaged in or planning to engage in that line of business).",
+   "start": 25376,
+   "end": 26256,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U123",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "\"Company Employee\" means an individual employed by or retained as a consultant to Company or its related corporations. \"Company Supplier\" means an individual, corporation, other business entity or separately operated business unit of an entity that regularly provides goods or services to Company or its related corporations, including without limitation any OEM, ODM or subcontractor.",
+   "start": 26257,
+   "end": 26642,
+   "clause_labels": [
+    "moonlighting_outside_work"
+   ]
+  },
+  {
+   "id": "U124",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Enforcement. I make these agreements to avoid any future dispute between myself and Company regarding specific restrictions on my post−employment conduct that will be reasonable, necessary and enforceable to protect Company's Confidential Information and Proprietary Developments and other legitimate business interests. The Protective Covenants are ancillary to the other terms of this Agreement and my employment relationship with Company. This Agreement benefits both me and Company because, among other things, it provides finality and predictability for both me and the company regarding enforceable boundaries on my future conduct. Accordingly, I agree that this Agreement and the restrictions in it should be enforced under common law rules favoring the enforcement of such agreements.",
+   "start": 26643,
+   "end": 27435,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U125",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "For these reasons, I agree that I will not pursue any legal action to set aside or avoid application of the Protective Covenants. This Agreement will survive the end of my employment with Company and shall, likewise, continue to apply and be valid notwithstanding any change in my duties, responsibilities, position, or title.",
+   "start": 27436,
+   "end": 27762,
+   "clause_labels": []
+  },
+  {
+   "id": "U126",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Relief; Extension. I understand that if I violate this Agreement (particularly the Protective Covenants), Company will be entitled to (i) injunctive relief by temporary restraining order, temporary injunction, and/or permanent injunction, (ii) recovery of attorneys' fees and costs incurred by Company in obtaining such relief where allowed by law, and (iii) any other legal and equitable relief to which Company may be entitled.",
+   "start": 27763,
+   "end": 28192,
+   "clause_labels": []
+  },
+  {
+   "id": "U127",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Injunctive relief will not exclude other remedies that might apply. If I am found to have violated any restrictions in the Protective Covenants, then the time period for such restrictions will be extended by one day for each day that I am found to have violated them, up to a maximum extension equal to the time period originally prescribed for the restrictions.",
+   "start": 28193,
+   "end": 28555,
+   "clause_labels": []
+  },
+  {
+   "id": "U128",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Severability; Authority for Revision; Assignment; Governing Law. The provisions of this Agreement will be separately construed. If any provision contained in this Agreement is determined to be void, illegal or unenforceable, in whole or in part, then",
+   "start": 28556,
+   "end": 28806,
+   "clause_labels": []
+  },
+  {
+   "id": "U129",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "the other provisions contained herein will remain in full force and effect as if the provision so determined had not been contained herein. If the restrictions provided in this Agreement are deemed unenforceable as written, the parties expressly authorize the court to revise, delete, or add to such restrictions to the extent necessary to enforce the intent of the parties and to provide Company's goodwill, Confidential Information, Proprietary Developments and other business interests with effective protection. In the event the restrictions provided in this Agreement are deemed unenforceable and cannot be reformed to make them enforceable, then any prior agreements that I have made with Company relating to confidential information or proprietary developments shall not be deemed to have been superseded or otherwise affected by this Agreement, but instead shall remain in effect.",
+   "start": 28807,
+   "end": 29695,
+   "clause_labels": [
+    "confidentiality",
+    "moonlighting_outside_work"
+   ]
+  },
+  {
+   "id": "U130",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "The title and paragraph headings in this Agreement are provided for convenience of reference only, and shall not be considered in determining its meaning, intent or applicability. This Agreement will inure to the benefit of the parties' heirs, successors and assigns. This Agreement, including but not limited to the Protective Covenants, may be assigned by Company to a subsequent employer, successor or assign without the need for further authorization or agreement from me. This Agreement will be governed by the laws of the country and/or state identified as my work location in which I work at the time of its enforcement.",
+   "start": 29696,
+   "end": 30323,
+   "clause_labels": []
+  },
+  {
+   "id": "U131",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Acceptance by Company. A counterpart of this Agreement has been manually executed by a duly authorized representative to indicate Company's acceptance of the terms hereof and Company's covenant to perform its obligations hereunder (including, without limitation, Company's agreement that I will be provided certain confidential and proprietary information, training, and/or customer contacts to assist me in my duties). Such acceptance on behalf of Company is conditioned upon my reciprocal agreement to such terms. I acknowledge the sufficiency of Company's acceptance of the terms hereof to establish the mutual rights and responsibilities defined herein.",
+   "start": 30324,
+   "end": 30981,
+   "clause_labels": []
+  },
+  {
+   "id": "U132",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Acceptance by Employee. By placing my signature below, I confirm that I have read and fully understood the terms of this Agreement, and have been at liberty to seek legal advice on the same prior to my acceptance of such terms.",
+   "start": 30982,
+   "end": 31209,
+   "clause_labels": []
+  },
+  {
+   "id": "U133",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "FOR Company FOR Employee Name : Date : DXC Technology India Private Limited (formerly CSC Technologies India Private Limited) - Unit 13, Block 2, SDF Buildings, MEPZ SEZ, Tambaram, Chennai 600 045, Tamil Nadu. Registered in India, CIN: U72900TN2015FTC102489.",
+   "start": 31210,
+   "end": 31468,
+   "clause_labels": []
+  },
+  {
+   "id": "U134",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "DXC Technology Company -- This message is transmitted to you by or on behalf of DXC Technology Company or one of its affiliates. It is intended exclusively for the addressee. The substance of this message, along with any attachments, may contain proprietary, confidential or privileged information or information that is otherwise legally exempt from disclosure. Any unauthorized review, use, disclosure or distribution is prohibited. If you are not the intended recipient of this message, you are not authorized to read, print, retain, copy or disseminate any part of this message. If you have received this message in error, please destroy and delete all copies and notify the sender by return e-mail.",
+   "start": 31469,
+   "end": 32172,
+   "clause_labels": []
+  },
+  {
+   "id": "U135",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "Regardless of content, this e-mail shall not operate to bind DXC Technology Company or any of its affiliates to any order or other contract unless pursuant to explicit written agreement or government initiative expressly permitting the use of e-mail for such purpose.",
+   "start": 32173,
+   "end": 32440,
+   "clause_labels": []
+  },
+  {
+   "id": "U136",
+   "heading": "<<pls insert employee First Name, Second Name>>",
+   "text": "01/05/2020",
+   "start": 32441,
+   "end": 32451,
+   "clause_labels": []
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "letter_id": "OL38",
+ "employer": "Sopra Steria",
+ "template_id": "T12",
+ "masked_text_sha256": "a32e6cab80574e2a",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "soprasteria Steria (India) Limited Ground to 8\" Floor, Building 4.",
+   "start": 0,
+   "end": 66,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": null,
+   "text": "Seaview Developers Pvt. Ltd. IT/ITES SEZ",
+   "start": 67,
+   "end": 107,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": null,
+   "text": "Plot No. 20 & 21, Sector 135, Gautam Buddh Nagar, Noida (UP) 201 304, India",
+   "start": 108,
+   "end": 183,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": null,
+   "text": "T.[PHONE] [URL] Subject: Letter of Intent",
+   "start": 184,
+   "end": 225,
+   "clause_labels": []
+  },
+  {
+   "id": "U005",
+   "heading": null,
+   "text": "Dear [CANDIDATE] D Congratulations!",
+   "start": 226,
+   "end": 261,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": null,
+   "text": "With reference to your interview with us, we are pleased to inform you that you have been selected for an employment with Steria (India) Limited, a part of Sopra Steria Group (\"Sopra Steria\" or \"Company\").",
+   "start": 262,
+   "end": 467,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": null,
+   "text": "suol e t se i oo o a oo st t o oi o oe io This is an indicative offer and we expect to release the formal appointment letter upon your joining our organization joining.",
+   "start": 468,
+   "end": 636,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": null,
+   "text": "The brief terms of employment are mentioned below. The detailed terms and conditions document will form part of your Appointment letter.",
+   "start": 637,
+   "end": 773,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": null,
+   "text": "Your compensation would be INR 400000 per annum. Break-up of the Annual Salary will be given to you in your 1. Your job title will be Engineer Trainee Your contractual base will be Noida and your initial place of work will also be Noida. However, the Company Appointment Letter at the time of joining reserves the right to change your place of work to any location, within its Group companies, in India or Europe h yoo ui ie oi i oo e t s Pio se e so depending upon business requirements",
+   "start": 774,
+   "end": 1261,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U010",
+   "heading": null,
+   "text": "On joining, you will be required to execute a Bond of INR 200,000, along with a surety, to serve the Company for aggregate marks a minimum period of 36 months (exclusive of notice period, if any)",
+   "start": 1262,
+   "end": 1457,
+   "clause_labels": [
+    "notice_period",
+    "bond_service"
+   ]
+  },
+  {
+   "id": "U011",
+   "heading": null,
+   "text": "The Company reserves the right to change/modify/cance! the terms and conditions of employment, as it deems fit, including changes that may be required to comply with tax, employment and other legislation, or as a consequence of changes to administration procedures.",
+   "start": 1458,
+   "end": 1723,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": null,
+   "text": "by you during your selection process and if upon verification, at the time of appointment or at a later date, it is The company further reserves the right to conduct a third party background verification on the infomation supplied found that you have furnished wrong information, your services with the Company will be liable for termination.",
+   "start": 1724,
+   "end": 2066,
+   "clause_labels": [
+    "background_check",
+    "termination"
+   ]
+  },
+  {
+   "id": "U013",
+   "heading": null,
+   "text": "The validity of this offer is subject to your joining us on or before July - September 2020.",
+   "start": 2067,
+   "end": 2159,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": null,
+   "text": "Please sign the duplicate copy of this Letter of Intent and return it to us as way of acknowledgement and acceptance of its terms.",
+   "start": 2160,
+   "end": 2290,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": null,
+   "text": "We look forward to your joining our organization at the earliest.",
+   "start": 2291,
+   "end": 2356,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": null,
+   "text": "Regards, For Steria (India) Limited",
+   "start": 2357,
+   "end": 2392,
+   "clause_labels": []
+  }
+ ]
+}

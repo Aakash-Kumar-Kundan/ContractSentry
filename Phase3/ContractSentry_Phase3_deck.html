@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContractSentry Phase 3</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M10 4.5h19.5L39 14v29.5H10z' fill='%23fff' stroke='%2318243A' stroke-width='2.5'/%3E%3Crect x='15.8' y='24.3' width='19.4' height='6.4' fill='%23FFE38A'/%3E%3Crect x='12.2' y='23.6' width='2.3' height='7.8' fill='%23A4282B'/%3E%3C/svg%3E">
+<style>
+/* Chambers palette (Phase3_M8/brand/README.md) */
+:root{
+  --ink:#18243A; --paper:#FFFFFF; --desk:#E6EAF0; --red:#A4282B; --hl:#FFE38A;
+  --statute:#24548F; --plum:#6E3B7E; --slate:#5A6577; --rule:#C8D0DB;
+  --red-soft:#F7E6E6; --tag:#EEF1F5; --note:#FAFBFC; --green:#2E6B4F; --amber:#8A5A00; --amber-soft:#FFF6DB;
+  --serif:Cambria,Georgia,"Times New Roman",serif;
+  --sans:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  --e:cubic-bezier(.2,.7,.2,1);
+  --s:1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--desk);color:var(--ink);font-family:var(--sans);overflow:hidden}
+.stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform:translate(-50%,-50%) scale(var(--s));}
+.slide{position:absolute;inset:0;padding:52px 72px 70px;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s .45s;display:flex;flex-direction:column}
+.slide.active{opacity:1;visibility:visible;transition:opacity .45s ease}
+h1,h2,h3,.serif,.num{font-family:var(--serif);font-variant-numeric:lining-nums tabular-nums}
+h2{font-size:40px;line-height:1.12;font-weight:700;letter-spacing:-.01em;max-width:1050px}
+h3{font-size:22px;font-weight:700;margin-bottom:8px}
+.sub{font-size:20px;color:var(--slate);margin-top:10px;max-width:980px;line-height:1.45}
+.body{flex:1;display:flex;gap:40px;margin-top:30px;min-height:0}
+.col{flex:1;min-width:0}
+p,li{font-size:19px;line-height:1.5}
+ul{list-style:none}
+ul.ticks li{padding-left:22px;position:relative;margin-bottom:10px}
+ul.ticks li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:2px;background:var(--red)}
+small,.small{font-size:15px;color:var(--slate);line-height:1.45}
+.mono{font-family:Consolas,"Cascadia Mono",monospace;font-size:.92em}
+.paper{background:var(--paper);border:1px solid var(--rule);border-radius:4px;box-shadow:0 1px 0 var(--rule),0 18px 40px -24px rgba(24,36,58,.35);padding:26px 30px;position:relative}
+.note{background:var(--note);border-left:4px solid var(--red);padding:14px 18px;border-radius:0 4px 4px 0}
+.note.blue{border-color:var(--statute)} .note.amber{border-color:var(--amber);background:var(--amber-soft)}
+.take{margin-top:auto;font-size:21px;font-family:var(--serif);border-top:1px solid var(--rule);padding-top:14px}
+.take b{color:var(--red)}
+.k{color:var(--red);font-weight:700}
+.g{color:var(--green);font-weight:700}
+.chip{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--tag);border:1px solid var(--rule);font-size:15px;margin:0 6px 8px 0}
+.chip.e{background:#E9EFF7;border-color:#B9C9DF;color:var(--statute)}
+.chip.r{background:#F1EAF3;border-color:#D5C2DA;color:var(--plum)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:14px;padding:3px 9px 3px 4px;border-radius:999px;background:var(--tag);border:1px solid var(--rule);margin:4px 6px 0 0;white-space:nowrap}
+.tag i{font-style:normal;font-size:11px;font-weight:700;color:#fff;border-radius:999px;padding:3px 7px}
+.tag.st i{background:var(--statute)} .tag.cs i{background:var(--plum)}
+.margin{position:absolute;left:12px;width:4px;border-radius:2px;background:var(--red)}
+
+/* ---- motion: everything below only plays on the active slide ---- */
+.a{opacity:0}
+.active .a{animation:rise .7s var(--e) both;animation-delay:calc(var(--d,0) * 140ms + 120ms)}
+.active .a.left{animation-name:fromleft}
+.active .a.pop{animation-name:pop}
+.active .a.fade{animation-name:fade}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fromleft{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+/* highlighter sweep */
+.hl{background-image:linear-gradient(var(--hl),var(--hl));background-repeat:no-repeat;background-position:0 70%;background-size:0% 78%;padding:0 2px}
+.active .hl{animation:sweep .9s var(--e) both;animation-delay:calc(var(--d,0) * 140ms + 200ms)}
+@keyframes sweep{to{background-size:100% 78%}}
+/* margin marks grow */
+.active .margin{animation:mark .5s var(--e) both;animation-delay:calc(var(--d,0) * 140ms + 200ms);transform-origin:top}
+@keyframes mark{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+/* horizontal bars */
+.hbar{position:relative;height:30px;background:var(--tag);border-radius:3px}
+.hbar>i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--v) * 1%);background:var(--c,var(--ink));border-radius:3px;transform-origin:left}
+.active .hbar>i{animation:growx 1.1s var(--e) both;animation-delay:calc(var(--d,0) * 140ms + 250ms)}
+@keyframes growx{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.whisk{position:absolute;top:50%;height:2px;background:var(--ink);left:calc(var(--lo) * 1%);width:calc((var(--hi) - var(--lo)) * 1%);opacity:0}
+.whisk::before,.whisk::after{content:"";position:absolute;top:-8px;width:2px;height:18px;background:var(--ink)}
+.whisk::before{left:0} .whisk::after{right:0}
+.active .whisk{animation:fade .5s ease both;animation-delay:calc(var(--d,0) * 140ms + 1300ms)}
+/* vertical bars */
+.vbar{position:absolute;bottom:0;width:26px;background:var(--c);height:calc(var(--v) * 1%);transform-origin:bottom;border-radius:2px 2px 0 0}
+.active .vbar{animation:growy 1s var(--e) both;animation-delay:calc(var(--d,0) * 110ms + 250ms)}
+@keyframes growy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+/* strike-and-replace for masking */
+.mk{position:relative;white-space:nowrap}
+.mk s{text-decoration:none;position:relative;color:var(--ink)}
+.mk s::after{content:"";position:absolute;left:-2px;right:-2px;top:52%;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left}
+.mk b{display:inline-block;font-weight:700;color:#fff;background:var(--ink);border-radius:3px;padding:2px 8px;font-size:.84em;margin-left:6px;opacity:0;transform:translateY(-6px)}
+.active .mk s{animation:dim .4s ease both;animation-delay:calc(var(--d,0) * 450ms + 900ms)}
+.active .mk s::after{animation:growx .4s ease both;animation-delay:calc(var(--d,0) * 450ms + 600ms)}
+.active .mk b{animation:drop .45s var(--e) both;animation-delay:calc(var(--d,0) * 450ms + 950ms)}
+@keyframes dim{to{color:#9AA3B1}}
+@keyframes drop{to{opacity:1;transform:none}}
+.kept{outline:2px solid var(--green);outline-offset:2px;border-radius:2px;outline-color:transparent}
+.active .kept{animation:keep .6s ease both;animation-delay:3.4s}
+@keyframes keep{to{outline-color:var(--green)}}
+
+/* controls */
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:14px;padding:10px 18px;font-size:14px;color:var(--slate);z-index:5}
+.bar button{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:6px 14px;cursor:pointer}
+.bar button:hover{border-color:var(--ink)}
+.bar button:focus-visible,.calc button:focus-visible{outline:3px solid var(--statute);outline-offset:2px}
+.progress{flex:1;height:3px;background:var(--rule);border-radius:2px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--red);width:0;transition:width .4s var(--e)}
+.foot{position:absolute;left:72px;bottom:26px;font-size:13px;color:var(--slate);display:flex;align-items:center;gap:8px}
+.foot svg{width:18px;height:18px}
+
+/* slide-specific */
+.title-slide{justify-content:center;padding-left:110px}
+.title-slide h1{font-size:76px;letter-spacing:-.02em;line-height:1}
+.logo-big{width:120px;height:120px;margin-bottom:26px}
+.logo-big path,.logo-big rect{stroke-dasharray:200;stroke-dashoffset:0}
+.active .logo-big .draw{animation:draw 1.4s ease both}
+@keyframes draw{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+.active .logo-big .fillin{animation:fade .5s ease both;animation-delay:calc(var(--d,0) * 160ms + 900ms)}
+.flow{display:flex;align-items:center;gap:10px}
+.flow .step{flex:1;text-align:center;padding:16px 10px;background:var(--paper);border:1px solid var(--rule);border-radius:6px}
+.flow .step .num{font-size:40px;font-weight:700;display:block}
+.flow .arrow{color:var(--slate);font-size:24px}
+.unit{display:flex;gap:12px;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--rule);font-size:17px}
+.unit .id{font-family:Consolas,monospace;font-size:14px;background:var(--ink);color:#fff;border-radius:3px;padding:3px 8px;flex:none}
+.unit .hd{font-weight:700;flex:none}
+.grid31{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}
+.cell{height:50px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:17px}
+.cell.e{background:#E9EFF7;color:var(--statute);border:1px solid #B9C9DF}
+.cell.r{background:#F1EAF3;color:var(--plum);border:1px solid #D5C2DA}
+.pipe{position:relative;margin-top:40px}
+.pipe .row{display:flex;gap:14px;position:relative;z-index:1}
+.pipe .st{flex:1;background:var(--paper);border:2px solid var(--rule);border-radius:8px;padding:16px 12px;min-height:150px}
+.pipe .st .n{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--slate)}
+.pipe .st b{display:block;font-size:18px;margin:4px 0 6px}
+.pipe .st span{font-size:14.5px;color:var(--slate);line-height:1.4;display:block}
+.active .pipe .st{animation:light .35s ease both;animation-delay:calc(var(--d) * 600ms + 500ms)}
+@keyframes light{to{border-color:var(--red);box-shadow:0 10px 24px -16px rgba(164,40,43,.6)}}
+.active .pipe .st .n{animation:redtxt .35s ease both;animation-delay:calc(var(--d) * 600ms + 500ms)}
+@keyframes redtxt{to{color:var(--red)}}
+.track{position:relative;height:4px;background:var(--rule);margin:22px 0 0;border-radius:2px}
+.track .fillbar{position:absolute;left:0;top:0;bottom:0;background:var(--red);width:100%;transform-origin:left;transform:scaleX(0)}
+.active .track .fillbar{animation:growx 4.2s linear both;animation-delay:.5s}
+.track .dot{position:absolute;top:-8px;left:0;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--hl);border:3px solid var(--ink)}
+.active .track .dot{animation:travel 4.2s linear both;animation-delay:.5s}
+@keyframes travel{from{left:0}to{left:100%}}
+.groups{display:flex;gap:14px;margin-top:10px}
+.groups div{font-size:15px;color:var(--slate);border-top:2px solid var(--ink);padding-top:6px}
+.formula{font-family:var(--serif);font-size:34px;text-align:center;padding:18px 0}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 6px}
+.frac>span:first-child{border-bottom:2px solid var(--ink);padding:0 8px}
+.calc{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.calc button{font:inherit;font-size:17px;padding:7px 14px;border-radius:6px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer}
+.calc button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.wout{font-family:var(--serif);font-size:44px;font-weight:700;color:var(--red);min-width:110px}
+.stack>div{border:1px solid var(--rule);border-radius:6px;padding:12px 16px;margin-bottom:10px;background:var(--paper);font-size:17px}
+.stack .lt{border-left:5px solid var(--statute)}
+.json{background:var(--ink);color:#E6EAF0;border-radius:6px;padding:16px 18px;font-family:Consolas,monospace;font-size:15.5px;line-height:1.55;white-space:pre}
+.json .s{color:var(--hl)} .json .kk{color:#9EC1EE}
+.ladder li{display:flex;gap:14px;align-items:center;padding:10px 14px;border:1px solid var(--rule);border-radius:6px;margin-bottom:9px;background:var(--paper);font-size:17px}
+.ladder li .badge{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;background:var(--slate);font-family:var(--serif)}
+.ladder li.ok .badge{background:var(--green)} .ladder li.flag .badge{background:var(--amber)} .ladder li.bad .badge{background:var(--red)}
+.parse{display:grid;grid-template-columns:auto auto 1fr;gap:8px 12px;align-items:center;font-size:17px}
+.parse .in{background:var(--hl);padding:2px 8px;border-radius:3px;font-family:var(--serif)}
+.parse .out{font-family:var(--serif);font-weight:700}
+.tiles{display:flex;gap:18px}
+.tile{flex:1;background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:18px 20px}
+.tile .num{font-size:52px;font-weight:700;line-height:1}
+.tile p{font-size:16px;color:var(--slate);margin-top:8px;line-height:1.4}
+.chart{position:relative;height:290px;border-bottom:2px solid var(--ink);margin:10px 10px 0 44px}
+.chart .gl{position:absolute;left:0;right:0;border-top:1px dashed var(--rule);font-size:12px;color:var(--slate)}
+.chart .gl span{position:absolute;left:-36px;top:-9px}
+.chart .grp{position:absolute;bottom:0;height:100%;width:60px}
+.chart .lab{position:absolute;bottom:-28px;width:120px;margin-left:-30px;text-align:center;font-size:14px}
+.legend{display:flex;gap:18px;font-size:15px;margin-top:40px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:2px;vertical-align:-2px;margin-right:6px}
+table.t{border-collapse:collapse;font-size:17px;width:100%}
+table.t th,table.t td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left}
+table.t th{color:var(--slate);font-weight:600;font-size:15px}
+table.t td.n{font-family:var(--serif);font-weight:700;text-align:right}
+.meter{height:16px;background:var(--tag);border-radius:8px;overflow:hidden;margin-top:8px}
+.meter i{display:block;height:100%;width:58%;background:var(--red);transform-origin:left}
+.active .meter i{animation:growx 1.4s var(--e) both;animation-delay:2.2s}
+.lock{width:150px;height:170px}
+.lock .shackle{transform:translateY(-22px)}
+.active .lock .shackle{animation:shut .6s cubic-bezier(.5,-.4,.6,1.4) both;animation-delay:1.1s}
+@keyframes shut{from{transform:translateY(-22px)}to{transform:translateY(0)}}
+.who td:first-child{width:36%}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:999px;color:#fff}
+.pill.p{background:var(--green)} .pill.ag{background:var(--statute)} .pill.no{background:var(--slate)}
+img.shot{width:100%;border:1px solid var(--rule);border-radius:6px;box-shadow:0 18px 40px -24px rgba(24,36,58,.45)}
+
+@media (prefers-reduced-motion: reduce){
+  .a,.hl,.margin,.hbar>i,.whisk,.vbar,.mk s,.mk s::after,.mk b,.kept,.pipe .st,.pipe .st .n,.track .fillbar,.track .dot,.meter i,.lock .shackle,.logo-big *{animation-duration:1ms!important;animation-delay:0s!important}
+  .slide{transition:none}
+}
+@media print{
+  html,body{overflow:visible;background:#fff}
+  .stage{position:static;transform:none}
+  .slide{position:relative;opacity:1;visibility:visible;width:1280px;height:720px;page-break-after:always;background:var(--desk)}
+  .slide *{animation-duration:1ms!important;animation-delay:0s!important}
+  .bar{display:none}
+  @page{size:1280px 720px;margin:0}
+}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+
+<!-- 1 Title -->
+<section class="slide title-slide" data-print>
+  <svg class="logo-big" viewBox="0 0 48 48" aria-hidden="true">
+    <path class="draw" d="M10 4.5h19.5L39 14v29.5H10z" fill="#FFFFFF" stroke="#18243A" stroke-width="2.2" stroke-linejoin="round"/>
+    <path class="draw" d="M29.5 4.5V14H39" fill="#E6EAF0" stroke="#18243A" stroke-width="2.2" stroke-linejoin="round"/>
+    <rect class="fillin a" style="--d:1" x="15.5" y="18.5" width="15" height="2.4" rx="1.2" fill="#5A6577"/>
+    <rect class="fillin a" style="--d:2" x="15.8" y="24.3" width="19.4" height="6.4" rx="1.2" fill="#FFE38A"/>
+    <rect class="fillin a" style="--d:3" x="17.3" y="26.3" width="16.2" height="2.4" rx="1.2" fill="#18243A"/>
+    <rect class="fillin a" style="--d:4" x="12.2" y="23.6" width="2.3" height="7.8" rx="1.15" fill="#A4282B"/>
+    <rect class="fillin a" style="--d:5" x="15.5" y="34.5" width="18" height="2.4" rx="1.2" fill="#5A6577"/>
+  </svg>
+  <h1 class="a" style="--d:3">ContractSentry</h1>
+  <p class="serif a" style="--d:5;font-size:32px;margin-top:18px;max-width:900px;line-height:1.3">Reading Indian employment offer letters for <span class="hl" style="--d:9">party-specific risk</span></p>
+  <p class="a" style="--d:7;font-size:20px;color:var(--slate);margin-top:30px">Phase 3, milestones M1 to M8</p>
+  <p class="a" style="--d:8;font-size:20px;margin-top:6px"><b>Khushi V, Mehak, Akash and Sairaj Bhise</b></p>
+  <p class="a small" style="--d:9;margin-top:4px">DATA802, Natural Language Processing and Law. 21 November 2026</p>
+</section>
+
+<!-- 2 Problem -->
+<section class="slide">
+  <h2 class="a">A graduate signs clauses they rarely read as a lawyer would</h2>
+  <div class="body">
+    <div class="col" style="flex:1.05">
+      <div class="paper a" style="--d:1;padding-left:40px">
+        <p class="small" style="margin-bottom:10px">Illustrative offer letter clauses</p>
+        <div style="position:relative;margin-bottom:14px"><span class="margin" style="--d:4;left:-26px;top:2px;height:52px"></span><p style="font-family:var(--serif);font-size:18px">You will serve a <span class="hl" style="--d:4">notice period of 90 days</span>; the Company may end your employment with 30 days' notice.</p></div>
+        <div style="position:relative;margin-bottom:14px"><span class="margin" style="--d:6;left:-26px;top:2px;height:52px"></span><p style="font-family:var(--serif);font-size:18px">If you leave within one year, you will <span class="hl" style="--d:6">repay Rs. 75,000/- towards training costs</span>.</p></div>
+        <div style="position:relative;margin-bottom:14px"><span class="margin" style="--d:8;left:-26px;top:2px;height:52px"></span><p style="font-family:var(--serif);font-size:18px">For six months after separation you <span class="hl" style="--d:8">will not accept employment from a client</span> you worked with.</p></div>
+        <div style="position:relative"><span class="margin" style="--d:10;left:-26px;top:2px;height:52px"></span><p style="font-family:var(--serif);font-size:18px">The offer may be withdrawn on <span class="hl" style="--d:10">any other criteria specified by the Company</span>.</p></div>
+      </div>
+    </div>
+    <div class="col">
+      <ul class="ticks">
+        <li class="a" style="--d:3">Campus hiring in India issues thousands of near-identical offer letters every year.</li>
+        <li class="a" style="--d:5">Their clauses decide whether a graduate can resign, what they owe for leaving early, and whether a former employer can restrain their next job.</li>
+        <li class="a" style="--d:7">Contract datasets such as CUAD and LEDGAR hold commercial agreements, not employment letters; we found no public Indian offer-letter dataset.</li>
+        <li class="a" style="--d:9">Earlier phases showed the bottleneck: writing and maintaining the question bank by hand.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="take a" style="--d:11">Phase 3 reads each letter with a frozen bank of questions, checks every answer against the letter's own words, and scores risk <b>for each party</b>.</p>
+</section>
+
+<!-- 3 RQs -->
+<section class="slide">
+  <h2 class="a">Four research questions</h2>
+  <div class="body" style="flex-direction:column;gap:14px">
+    <div class="paper a left" style="--d:1;display:flex;gap:22px;align-items:center;padding:18px 24px;opacity:.7"><span class="num" style="font-size:34px;font-weight:700;color:var(--slate)">RQ1</span><p>Does assisted drafting of the question bank beat manual drafting?</p></div>
+    <div class="paper a left" style="--d:2;display:flex;gap:22px;align-items:center;padding:18px 24px"><span class="num" style="font-size:34px;font-weight:700;color:var(--red)">RQ2</span><p>Does bank-guided reading answer the questions better than keyword rules and a trained classifier?</p></div>
+    <div class="paper a left" style="--d:3;display:flex;gap:22px;align-items:center;padding:18px 24px"><span class="num" style="font-size:34px;font-weight:700;color:var(--red)">RQ3</span><p>Is the model's evidence real, and do cheap checks catch wrong answers?</p></div>
+    <div class="paper a left" style="--d:4;display:flex;gap:22px;align-items:center;padding:18px 24px"><span class="num" style="font-size:34px;font-weight:700;color:var(--red)">RQ4</span><p>Do weighted party scores rank templates closer to an expert reading than unweighted ones?</p></div>
+  </div>
+</section>
+
+<!-- 4 Data -->
+<section class="slide">
+  <h2 class="a">M1: from a 289-page compilation to 12 templates</h2>
+  <p class="sub a" style="--d:1">A public NAAC/DVV compilation of campus offer letters. Letters from one employer share a template, so the real sample is the template.</p>
+  <div class="flow" style="margin-top:28px">
+    <div class="step a pop" style="--d:2"><span class="num" data-to="289" data-d="2">289</span><small>pages</small></div><span class="arrow a fade" style="--d:3">&#8594;</span>
+    <div class="step a pop" style="--d:4"><span class="num" data-to="51" data-d="4">51</span><small>documents</small></div><span class="arrow a fade" style="--d:5">&#8594;</span>
+    <div class="step a pop" style="--d:6"><span class="num" data-to="27" data-d="6">27</span><small>letters kept (26 full)</small></div><span class="arrow a fade" style="--d:7">&#8594;</span>
+    <div class="step a pop" style="--d:8"><span class="num" data-to="12" data-d="8">12</span><small>templates</small></div>
+  </div>
+  <div class="body" style="margin-top:26px">
+    <div class="col paper a" style="--d:9">
+      <h3>Development: 10 letters, 6 templates</h3>
+      <span class="chip a pop" style="--d:10">T04 TCS</span><span class="chip a pop" style="--d:10">T06 Amdocs</span><span class="chip a pop" style="--d:11">T07 Capgemini</span><span class="chip a pop" style="--d:11">T10 LTI</span><span class="chip a pop" style="--d:12">T11 DXC</span><span class="chip a pop" style="--d:12">T15 Intel</span>
+    </div>
+    <div class="col paper a" style="--d:10">
+      <h3>Test: 17 letters, 6 templates</h3>
+      <span class="chip a pop" style="--d:11">T01 Zifo</span><span class="chip a pop" style="--d:11">T03 Wipro (9)</span><span class="chip a pop" style="--d:12">T05 NRI Fintech</span><span class="chip a pop" style="--d:12">T08 CBNITS</span><span class="chip a pop" style="--d:13">T09 Cognizant</span><span class="chip a pop" style="--d:13">T12 Sopra Steria</span>
+      <p class="small">Four of the nine Wipro letters are OCR scans (about 20% garbled units); the other five are digital letters of the same template, so the two groups can be compared.</p>
+    </div>
+  </div>
+  <p class="take a" style="--d:14">The split is <b>by template, never by letter</b>, so no test template is ever seen during development.</p>
+</section>
+
+<!-- 5 Masking -->
+<section class="slide">
+  <h2 class="a">M2: personal data is removed before any model reads a letter</h2>
+  <div class="body">
+    <div class="col" style="flex:1.15">
+      <div class="paper a" style="--d:1">
+        <p class="small" style="margin-bottom:12px">Illustrative sentence, masked step by step</p>
+        <p style="font-family:var(--serif);font-size:21px;line-height:2.05">Dear <span class="mk" style="--d:0"><s>Ananya Rao</s><b>[CANDIDATE]</b></span>, we are pleased to offer you the post of Project Engineer at <span class="kept">Wipro</span> with an annual salary of <span class="kept">Rs. 3,50,000</span>. Please write to <span class="mk" style="--d:1"><s>ananya.rao@mail.com</s><b>[EMAIL]</b></span> or call <span class="mk" style="--d:2"><s>+91 98765 43210</s><b>[PHONE]</b></span>. PAN <span class="mk" style="--d:3"><s>ABCDE1234F</s><b>[PAN]</b></span>, resident of <span class="mk" style="--d:4"><s>12 Lake Road, Pune</s><b>[ADDRESS]</b></span>.</p>
+      </div>
+      <p class="small a" style="--d:18;margin-top:12px"><span style="color:var(--green);font-weight:700">Green outline:</span> employer names and money amounts are kept, because they carry the terms.</p>
+    </div>
+    <div class="col">
+      <ul class="ticks">
+        <li class="a" style="--d:3"><b>Regular expressions</b> catch e-mails, URLs, Indian phone numbers, PAN, Aadhaar, dates of birth and college names.</li>
+        <li class="a" style="--d:5"><b>spaCy NER</b> (<span class="mono">en_core_web_md</span>) adds people, places and organisations.</li>
+        <li class="a" style="--d:7"><b>Address blocks</b> are cut up to a configured stop phrase.</li>
+        <li class="a" style="--d:9">A <b>survival check</b> confirms no occurrence of a found name is left: <span class="g">27 of 27 passed</span>. It cannot catch a name the masker never found.</li>
+        <li class="a" style="--d:11">Unmasked files live in a separate private package, outside the working folder.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6 Segmentation -->
+<section class="slide">
+  <h2 class="a">M2: each letter becomes numbered units the model can cite</h2>
+  <div class="body">
+    <div class="col" style="flex:1.2">
+      <div class="paper a" style="--d:1;padding:16px 24px">
+        <div class="unit a left" style="--d:2"><span class="id">U034</span><span class="hd">Confidentiality:</span><span>In your work for Wipro, you will be expected not to use or disclose any confidential information...</span></div>
+        <div class="unit a left" style="--d:3"><span class="id">U035</span><span class="hd">Assignment of Intellectual Property:</span><span>...you shall disclose and assign to Wipro...</span></div>
+        <div class="unit a left" style="--d:4"><span class="id">U036</span><span class="hd">Non-Compete:</span><span>In the course of your employment with the Company you will be providing services to customers...</span></div>
+        <div class="unit a left" style="--d:5"><span class="id">U037</span><span class="hd">Non-Compete:</span><span>You confirm that for a period of six (6) months after separation...</span></div>
+        <div class="unit a left" style="--d:6;border:0"><span class="id">U038</span><span class="hd">General:</span><span>This offer of appointment is subject to the precondition that you have not provided us with any false declaration...</span></div>
+      </div>
+      <p class="small a" style="--d:7;margin-top:10px">Masked letter OL04, text shortened. Units keep their section heading. Running headers and page numbers are dropped; broken sentences are joined back.</p>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;gap:14px">
+      <div class="tile a pop" style="--d:3"><span class="num" data-to="2819" data-d="3">2,819</span><p>numbered units across 27 letters</p></div>
+      <div class="tile a pop" style="--d:5"><span class="num" data-to="863" data-d="5">863</span><p>section headings found by layout rules</p></div>
+      <div class="tile a pop" style="--d:7"><span class="num" data-to="158" data-d="7">158</span><p>lines of page furniture removed</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 Inventory -->
+<section class="slide">
+  <h2 class="a">M3: what kinds of clauses do these letters contain?</h2>
+  <p class="sub a" style="--d:1">An unsupervised clause inventory on the development letters only.</p>
+  <div class="flow" style="margin-top:26px;gap:8px">
+    <div class="step a pop" style="--d:2"><span class="num" data-to="1048" data-d="2">1,048</span><small>development units</small></div><span class="arrow a fade" style="--d:3">&#8594;</span>
+    <div class="step a pop" style="--d:4"><span class="num" data-to="574" data-d="4">574</span><small>unique units</small></div><span class="arrow a fade" style="--d:5">&#8594;</span>
+    <div class="step a pop" style="--d:6"><span class="num" style="font-size:26px;padding:7px 0">TF-IDF</span><small>1 to 2 word grams</small></div><span class="arrow a fade" style="--d:7">&#8594;</span>
+    <div class="step a pop" style="--d:8"><span class="num" style="font-size:26px;padding:7px 0">SVD 80</span><small>dimensions</small></div><span class="arrow a fade" style="--d:9">&#8594;</span>
+    <div class="step a pop" style="--d:10"><span class="num" data-to="45" data-d="10">45</span><small>clusters, average linkage, cosine</small></div><span class="arrow a fade" style="--d:11">&#8594;</span>
+    <div class="step a pop" style="--d:12;border-color:var(--red)"><span class="num" style="color:var(--red)" data-to="13" data-d="12">13</span><small>clause types</small></div>
+  </div>
+  <div style="margin-top:30px">
+    <span class="chip a pop" style="--d:13">Non-solicitation and non-compete</span><span class="chip a pop" style="--d:13">Bond and cost recovery</span><span class="chip a pop" style="--d:14">Notice and termination</span><span class="chip a pop" style="--d:14">Confidentiality and IP</span><span class="chip a pop" style="--d:15">General terms, governing law</span><span class="chip a pop" style="--d:15">Probation, training, confirmation</span><span class="chip a pop" style="--d:16">Relocation and transfer</span><span class="chip a pop" style="--d:16">Outside employment</span><span class="chip a pop" style="--d:17">Background verification</span><span class="chip a pop" style="--d:17">Conditions and offer withdrawal</span><span class="chip a pop" style="--d:18">Data privacy consent</span><span class="chip a pop" style="--d:18">Code of conduct</span><span class="chip a pop" style="--d:19">Acceptance and joining deadline</span>
+  </div>
+  <p class="take a" style="--d:20">The inventory tells the bank <b>what to ask about</b>. The cluster names were proposed by Claude and not confirmed by a team member.</p>
+</section>
+
+<!-- 8 Bank -->
+<section class="slide">
+  <h2 class="a">M4: question bank 0.1, 31 questions, frozen by hash</h2>
+  <div class="body">
+    <div class="col" style="flex:1.1">
+      <div class="grid31" id="grid31"></div>
+      <div class="legend" style="margin-top:18px">
+        <span class="a" style="--d:12"><i style="background:#B9C9DF"></i><b style="color:var(--statute)">19</b> protect the employee (E01 to E19)</span>
+        <span class="a" style="--d:13"><i style="background:#D5C2DA"></i><b style="color:var(--plum)">12</b> protect the employer (R01 to R12)</span>
+      </div>
+      <p class="small a" style="--d:14;margin-top:14px">Employer questions are mostly framed as missing protections: silence on confidentiality, governing law or background checks is the risk.</p>
+    </div>
+    <div class="col paper a" style="--d:3;align-self:flex-start">
+      <h3>What each question carries</h3>
+      <ul class="ticks">
+        <li class="a" style="--d:4">Instructions for the reader</li>
+        <li class="a" style="--d:5">Options, one marked risky (<b>hidden from the model</b>)</li>
+        <li class="a" style="--d:6">Values to extract, such as months or rupees</li>
+        <li class="a" style="--d:7">Keyword rules (used by the baseline)</li>
+        <li class="a" style="--d:8">A legal basis with citations, law as of 20 Nov 2026, when the four labour codes were in force</li>
+        <li class="a" style="--d:9">Severity S and binds-after-exit E, which give its weight</li>
+      </ul>
+      <p class="small a" style="--d:10">Validated against a JSON schema; frozen as hash <span class="mono">a7e27eb2ff0ea5da</span>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9 Pipeline -->
+<section class="slide">
+  <h2 class="a">The pipeline in seven stages</h2>
+  <p class="sub a" style="--d:1">Stages 1 to 3 run once for the corpus. Stages 4 to 7 run for every letter.</p>
+  <div class="pipe">
+    <div class="row">
+      <div class="st" style="--d:0"><span class="n">1</span><b>Read and mask</b><span>RapidOCR for pages with no text layer; personal data replaced</span></div>
+      <div class="st" style="--d:1"><span class="n">2</span><b>Segment</b><span>Numbered units under their headings</span></div>
+      <div class="st" style="--d:2"><span class="n">3</span><b>Build the bank</b><span>Once, then frozen; 31 questions</span></div>
+      <div class="st" style="--d:3"><span class="n">4</span><b>Reason</b><span>Gemini answers all 31 questions with quotes</span></div>
+      <div class="st" style="--d:4"><span class="n">5</span><b>Check</b><span>Quotes, values and consistency verified</span></div>
+      <div class="st" style="--d:5"><span class="n">6</span><b>Score</b><span>Weighted risk for each party</span></div>
+      <div class="st" style="--d:6"><span class="n">7</span><b>Review and report</b><span>Failed checks go to a person</span></div>
+    </div>
+    <div class="track"><i class="fillbar"></i><i class="dot"></i></div>
+    <div class="groups"><div style="flex:3">once per corpus (M1 to M4)</div><div style="flex:4">per letter (M5 to M8)</div></div>
+  </div>
+  <p class="take a" style="--d:30">A general model reads an <b>unseen template</b> with no task-specific training: the bank does the specialising.</p>
+</section>
+
+<!-- 10 Weighting -->
+<section class="slide">
+  <h2 class="a">Turning answers into a risk score for each party</h2>
+  <div class="body">
+    <div class="col">
+      <div class="paper a" style="--d:1">
+        <div class="formula">w<sub>q</sub> = <span class="frac"><span>S<sub>q</sub> + E<sub>q</sub></span><span>4</span></span></div>
+        <p class="small"><b>S</b> severity: 1 paperwork; 2 unequal or costly terms with a limit; 3 money at stake or freedom to work restricted. <b>E</b> = 1 if it binds after the job ends.</p>
+      </div>
+      <div class="paper a" style="--d:3;margin-top:16px">
+        <div class="formula" style="font-size:30px">R(p) = 100 &middot; <span class="frac"><span>&Sigma; w<sub>q</sub> P<sub>q</sub> L<sub>q</sub></span><span>&Sigma; w<sub>q</sub></span></span></div>
+        <p class="small"><b>P</b> = 1 when the answer is the risky option. <b>L</b> in [0.4, 1] scales by how far the law is likely to uphold the clause. The unweighted score sets every w = 1.</p>
+      </div>
+    </div>
+    <div class="col paper a" style="--d:5">
+      <h3>Try it: the weight of one question</h3>
+      <p class="small" style="margin-bottom:8px">Severity S</p>
+      <div class="calc" id="calcS"><button aria-pressed="false" data-s="1">1 paperwork</button><button aria-pressed="true" data-s="2">2 costly terms</button><button aria-pressed="false" data-s="3">3 money or freedom</button></div>
+      <p class="small" style="margin:16px 0 8px">Binds after the job ends? (E)</p>
+      <div class="calc" id="calcE"><button aria-pressed="false" data-e="0">No, E = 0</button><button aria-pressed="true" data-e="1">Yes, E = 1</button></div>
+      <div style="display:flex;align-items:baseline;gap:14px;margin-top:22px"><span class="small">Weight w</span><span class="wout" id="wout">0.75</span></div>
+      <div class="meter" style="margin-top:4px"><i id="wbar" style="width:75%;animation:none"></i></div>
+      <p class="small" style="margin-top:14px">Example: a post-employment non-compete has S = 3, E = 1, so w = 1, the heaviest weight.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11 Reasoning -->
+<section class="slide">
+  <h2 class="a">M5: one call reads the whole letter and answers all 31 questions</h2>
+  <div class="body">
+    <div class="col stack">
+      <div class="a left" style="--d:1"><b>Rules</b>: answer only from the letter; choose the none option when it is silent; copy quotes exactly.</div>
+      <div class="a left lt" style="--d:3"><b>The whole masked letter first</b><br><span class="mono" style="font-size:15px">[U037] Non-Compete: You confirm that for a period of six (6) months after separation...</span></div>
+      <div class="a left" style="--d:5"><b>Then all 31 questions</b>, each with its options and the values to extract</div>
+      <div class="a left" style="--d:7;border-color:var(--ink)"><b>Gemini 3.5 Flash-Lite</b>: one run per letter, temperature 0, low thinking, 17 calls for the test set</div>
+    </div>
+    <div class="col">
+      <div class="json a fade" style="--d:8">{
+  <span class="kk">"E01"</span>: {
+    <span class="kk">"option"</span>: <span class="s">"A"</span>,
+    <span class="kk">"values"</span>: {<span class="kk">"restraint_months"</span>: 6},
+    <span class="kk">"evidence"</span>: [{
+      <span class="kk">"unit_id"</span>: <span class="s">"U037"</span>,
+      <span class="kk">"quote"</span>: <span class="s">"for a period of six (6) months
+                after separation"</span>}],
+    <span class="kk">"reason"</span>: <span class="s">"...restricts the employee from
+      accepting employment with a customer or
+      client for six months post-separation."</span>
+  }, ...
+}</div>
+      <p class="small a" style="--d:10;margin-top:12px">The API rejects a strict response schema for 31 questions, so replies come in JSON mode and the checker validates them. This is the model's real answer for OL04, question E01, from the scored run (shape simplified).</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12 Checks -->
+<section class="slide">
+  <h2 class="a">M5: every answer is checked against the letter's own words</h2>
+  <div class="body">
+    <div class="col">
+      <h3 class="a" style="--d:1">Is the quote really in the cited unit?</h3>
+      <ul class="ladder">
+        <li class="ok a left" style="--d:2"><span class="badge">1</span>Exact match in the cited unit: accepted</li>
+        <li class="ok a left" style="--d:3"><span class="badge">2</span>Match after normalising case, quotes, dashes and the rupee sign</li>
+        <li class="flag a left" style="--d:4"><span class="badge">3</span>Found in another unit: id corrected and flagged</li>
+        <li class="flag a left" style="--d:5"><span class="badge">4</span>Fuzzy match, ratio 90 or more: flagged, never silently accepted</li>
+        <li class="bad a left" style="--d:6"><span class="badge">5</span>Not found: sent to review</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3 class="a" style="--d:7">Indian money and durations become numbers</h3>
+      <div class="parse paper" style="padding:18px 22px">
+        <span class="in a" style="--d:8">Rs. 3,36,877</span><span class="a fade" style="--d:9">&#8594;</span><span class="out a" style="--d:9">336,877 rupees</span>
+        <span class="in a" style="--d:10">20 lakh</span><span class="a fade" style="--d:11">&#8594;</span><span class="out a" style="--d:11">2,000,000 rupees</span>
+        <span class="in a" style="--d:12">75,000/-</span><span class="a fade" style="--d:13">&#8594;</span><span class="out a" style="--d:13">75,000 rupees</span>
+        <span class="in a" style="--d:14">one (1) year</span><span class="a fade" style="--d:15">&#8594;</span><span class="out a" style="--d:15">12 months</span>
+        <span class="in a" style="--d:16">90 days</span><span class="a fade" style="--d:17">&#8594;</span><span class="out a" style="--d:17">90 days</span>
+      </div>
+      <p class="small a" style="--d:18;margin-top:12px">Each value must appear inside its quote, and a rule per question checks that the option agrees with the values. Any failed check routes the answer to human review.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 13 Labels -->
+<section class="slide">
+  <h2 class="a">M6: reference labels, made by Claude agents under a written protocol</h2>
+  <div class="flow" style="margin-top:28px;gap:8px">
+    <div class="step a pop" style="--d:1"><span class="num" data-to="13" data-d="1">13</span><small>letters labelled in full, 403 rows</small></div><span class="arrow a fade" style="--d:2">&#8594;</span>
+    <div class="step a pop" style="--d:3"><span class="num" data-to="331" data-d="3">331</span><small>rows propagated where evidence recurs word for word</small></div><span class="arrow a fade" style="--d:4">&#8594;</span>
+    <div class="step a pop" style="--d:5"><span class="num" data-to="103" data-d="5">103</span><small>rows sent back and labelled individually (90 from scanned Wipro)</small></div><span class="arrow a fade" style="--d:6">&#8594;</span>
+    <div class="step a pop" style="--d:7"><span class="num" data-to="4" data-d="7">4</span><small>rows unreadable in the scan, excluded</small></div>
+  </div>
+  <div class="tiles" style="margin-top:24px">
+    <div class="tile a" style="--d:8"><span class="num"><span data-to="94.5" data-dec="1" data-d="8">94.5</span>%</span><p>agreement of a second, independent agent pass on the 7 test reference letters of 217 rows (Cohen's &kappa; = 0.90). 14 rows adjudicated by a third agent: 12 on the option, 2 on values only.</p></div>
+    <div class="tile a" style="--d:10"><span class="num">58 / 60</span><p>blind agent re-annotation of a stratified sample: 96.7% (Wilson 95% interval 88.6 to 99.1%), &kappa; = 0.95.</p></div>
+  </div>
+  <div class="note amber a" style="--d:12;margin-top:18px"><p style="font-size:17px"><b>Read every result as agreement with agent-made, provisional labels.</b> The human 60-row audit and expert ranking were not done. Agreement between agents measures consistency within one model family, not accuracy.</p></div>
+</section>
+
+<!-- 14 Freeze -->
+<section class="slide">
+  <h2 class="a">M7: the pipeline was frozen, then the test set was scored once</h2>
+  <div class="body" style="align-items:center">
+    <div style="flex:none;width:260px;display:flex;justify-content:center">
+      <svg class="lock a pop" style="--d:1" viewBox="0 0 120 140" aria-hidden="true">
+        <path class="shackle" d="M32 62V42a28 28 0 0 1 56 0v20" fill="none" stroke="#18243A" stroke-width="10" stroke-linecap="round"/>
+        <rect x="14" y="60" width="92" height="72" rx="10" fill="#A4282B"/>
+        <circle cx="60" cy="90" r="9" fill="#FFE38A"/><rect x="56" y="94" width="8" height="20" rx="3" fill="#FFE38A"/>
+      </svg>
+    </div>
+    <div class="col">
+      <table class="t">
+        <tr class="a" style="--d:2"><th>Frozen item</th><th>Value</th></tr>
+        <tr class="a" style="--d:3"><td>Model and settings</td><td>Gemini 3.5 Flash-Lite, k = 1, temperature 0, combined mode</td></tr>
+        <tr class="a" style="--d:4"><td>Prompt hash</td><td class="mono">d0dba7233c7e</td></tr>
+        <tr class="a" style="--d:5"><td>Runner and checker code hash</td><td class="mono">cb6a88d6e2b8</td></tr>
+        <tr class="a" style="--d:6"><td>Bank hash</td><td class="mono">a7e27eb2ff0ea5da</td></tr>
+      </table>
+      <ul class="ticks" style="margin-top:18px">
+        <li class="a" style="--d:7">Test letters open only with two separate switches; every access is logged.</li>
+        <li class="a" style="--d:8">Scoring compares the run with the freeze and refuses any difference.</li>
+        <li class="a" style="--d:9">A marker after the first scoring blocks a second one (scored 21 Nov 2026).</li>
+      </ul>
+    </div>
+  </div>
+  <p class="take a" style="--d:10">Nothing was tuned on test letters. The development pass was also skipped for quota, so the result is that of an <b>untuned pipeline</b>.</p>
+</section>
+
+<!-- 15 RQ2 -->
+<section class="slide">
+  <h2 class="a">RQ2: the bank-guided model agrees with the labels most often</h2>
+  <p class="sub a" style="--d:1">Agreement with the agent-made labels on 17 test letters (523 rows), with 95% intervals from 1,000 bootstrap resamples of the six test templates.</p>
+  <div style="margin-top:30px;display:grid;grid-template-columns:260px 1fr 90px;gap:22px 18px;align-items:center">
+    <b class="a" style="--d:2">Bank-guided model</b><div class="hbar" style="--v:77.8;--c:var(--red);--d:2"><i></i><span class="whisk" style="--lo:63.4;--hi:82.3;--d:2"></span></div><span class="num a" style="--d:2;font-size:30px;font-weight:700;color:var(--red)"><span data-to="77.8" data-dec="1" data-d="2">77.8</span>%</span>
+    <b class="a" style="--d:4">Keyword rules</b><div class="hbar" style="--v:60.8;--c:var(--slate);--d:4"><i></i><span class="whisk" style="--lo:51.9;--hi:80.7;--d:4"></span></div><span class="num a" style="--d:4;font-size:30px;font-weight:700"><span data-to="60.8" data-dec="1" data-d="4">60.8</span>%</span>
+    <b class="a" style="--d:6">TF-IDF trained on dev labels</b><div class="hbar" style="--v:49.3;--c:var(--rule);--d:6"><i></i><span class="whisk" style="--lo:33.8;--hi:80.7;--d:6"></span></div><span class="num a" style="--d:6;font-size:30px;font-weight:700"><span data-to="49.3" data-dec="1" data-d="6">49.3</span>%</span>
+  </div>
+  <div class="body" style="margin-top:28px;gap:20px">
+    <div class="tile a" style="--d:12"><span class="num" style="font-size:36px">80.7%</span><p>risky vs not risky, model (keyword 69.8%, TF-IDF 57.0%)</p></div>
+    <div class="tile a" style="--d:13"><span class="num" style="font-size:36px">57.5%</span><p>values extracted correctly; only the model extracts values</p></div>
+    <div class="tile a" style="--d:14"><span class="num" style="font-size:36px">+17.0 / +28.5</span><p>points ahead; the paired 95% ranges still include zero (&minus;15.1 to +29.7; &minus;17.2 to +47.5)</p></div>
+  </div>
+  <p class="take a" style="--d:15">The model leads, but <b>with six templates the lead is not statistically established</b>.</p>
+</section>
+
+<!-- 16 Templates + OCR -->
+<section class="slide">
+  <h2 class="a">Agreement by template: scanned Wipro letters score about ten points lower</h2>
+  <div class="body">
+    <div class="col" style="flex:1.3">
+      <div style="display:grid;grid-template-columns:230px 1fr 70px;gap:12px 14px;align-items:center;font-size:17px">
+        <span class="a" style="--d:1">T12 Sopra Steria (scanned)</span><div class="hbar" style="--v:90.3;--d:1"><i></i></div><b class="num a" style="--d:1">90.3</b>
+        <span class="a" style="--d:2">T01 Zifo</span><div class="hbar" style="--v:83.9;--d:2"><i></i></div><b class="num a" style="--d:2">83.9</b>
+        <span class="a" style="--d:3">T03 Wipro, all 9</span><div class="hbar" style="--v:82.2;--d:3"><i></i></div><b class="num a" style="--d:3">82.2</b>
+        <span class="a" style="--d:4;padding-left:22px;color:var(--statute)">digital (5)</span><div class="hbar" style="--v:86.5;--c:var(--statute);--d:4"><i></i></div><b class="num a" style="--d:4;color:var(--statute)">86.5</b>
+        <span class="a" style="--d:5;padding-left:22px;color:var(--amber)">scanned twins (4)</span><div class="hbar" style="--v:76.7;--c:var(--amber);--d:5"><i></i></div><b class="num a" style="--d:5;color:var(--amber)">76.7</b>
+        <span class="a" style="--d:6">T09 Cognizant</span><div class="hbar" style="--v:75.0;--d:6"><i></i></div><b class="num a" style="--d:6">75.0</b>
+        <span class="a" style="--d:7">T08 CBNITS (scanned)</span><div class="hbar" style="--v:71.0;--d:7"><i></i></div><b class="num a" style="--d:7">71.0</b>
+        <span class="a" style="--d:8">T05 NRI Fintech</span><div class="hbar" style="--v:38.7;--c:var(--red);--d:8"><i></i></div><b class="num a" style="--d:8;color:var(--red)">38.7</b>
+      </div>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;gap:14px">
+      <div class="note blue a" style="--d:10"><p style="font-size:17px"><b>Same clauses, different text quality.</b> Digital Wipro letters 86.5%, scanned Wipro letters 76.7%. Different letters of one template, so not a controlled test; scanned T12 still scores highest.</p></div>
+      <div class="note a" style="--d:12"><p style="font-size:17px"><b>T05 is a format failure, not a reading failure.</b> One reply returned 18 of 31 answers in a malformed shape, scored as wrong.</p></div>
+      <div class="note amber a" style="--d:14"><p style="font-size:17px">Employer-side questions reach <b>87.1%</b>; employee-side <b>72.0%</b>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 17 RQ3 -->
+<section class="slide">
+  <h2 class="a">RQ3: the evidence is mostly real, but the checks don't find wrong answers</h2>
+  <div class="tiles" style="margin-top:26px">
+    <div class="tile a" style="--d:1"><span class="num"><span data-to="95.3" data-dec="1" data-d="1">95.3</span>%</span><p>of 527 answers were valid JSON</p></div>
+    <div class="tile a" style="--d:3"><span class="num"><span data-to="79.6" data-dec="1" data-d="3">79.6</span>%</span><p>of 289 quotes found word for word in the cited unit (13 fuzzy, 46 not found)</p></div>
+    <div class="tile a" style="--d:5"><span class="num"><span data-to="77.8" data-dec="1" data-d="5">77.8</span>%</span><p>of 315 rows cite a unit that the reference also cites</p></div>
+  </div>
+  <h3 class="a" style="--d:7;margin-top:30px">Share of answers that agree with the labels</h3>
+  <div style="display:grid;grid-template-columns:330px 1fr 80px;gap:14px 16px;align-items:center;margin-top:6px">
+    <span class="a" style="--d:8">Sent to review by the checks (58 of 498 parsed, labelled answers)</span><div class="hbar" style="--v:94.8;--c:var(--amber);--d:8"><i></i></div><b class="num a" style="--d:8;font-size:24px">94.8%</b>
+    <span class="a" style="--d:10">Accepted by the checks (440)</span><div class="hbar" style="--v:80.0;--c:var(--green);--d:10"><i></i></div><b class="num a" style="--d:10;font-size:24px">80.0%</b>
+  </div>
+  <p class="take a" style="--d:14">Flagged answers were <b>more</b> often right: most were correct answers whose quote joined two real passages with "...", which the checker cannot match. The checks test the form of the evidence, not the answer.</p>
+</section>
+
+<!-- 18 RQ4 -->
+<section class="slide">
+  <h2 class="a">RQ4: on the model's answers weighting changes no ranking; the scores still separate who carries the risk</h2>
+  <div class="body">
+    <div class="col" style="flex:1.25">
+      <p class="small a" style="--d:1">Weighted party risk score R(p) by test template, from the model's answers</p>
+      <div class="chart">
+        <div class="gl" style="bottom:100%"><span>100</span></div><div class="gl" style="bottom:50%"><span>50</span></div><div class="gl" style="bottom:0"><span>0</span></div>
+        <div class="grp" style="left:4%"><i class="vbar" style="--v:8.0;--c:var(--ink);--d:1;left:0"></i><i class="vbar" style="--v:61.3;--c:var(--plum);--d:2;left:30px"></i><span class="lab">T01 Zifo</span></div>
+        <div class="grp" style="left:20.5%"><i class="vbar" style="--v:62.4;--c:var(--ink);--d:3;left:0"></i><i class="vbar" style="--v:14.2;--c:var(--plum);--d:4;left:30px"></i><span class="lab">T03 Wipro</span></div>
+        <div class="grp" style="left:37%"><i class="vbar" style="--v:0;--c:var(--ink);--d:5;left:0"></i><i class="vbar" style="--v:89.5;--c:var(--plum);--d:6;left:30px"></i><span class="lab">T05 NRI</span></div>
+        <div class="grp" style="left:53.5%"><i class="vbar" style="--v:44.4;--c:var(--ink);--d:7;left:0"></i><i class="vbar" style="--v:32.3;--c:var(--plum);--d:8;left:30px"></i><span class="lab">T08 CBNITS</span></div>
+        <div class="grp" style="left:70%"><i class="vbar" style="--v:5.8;--c:var(--ink);--d:9;left:0"></i><i class="vbar" style="--v:62.4;--c:var(--plum);--d:10;left:30px"></i><span class="lab">T09 Cognizant</span></div>
+        <div class="grp" style="left:86.5%"><i class="vbar" style="--v:18.4;--c:var(--ink);--d:11;left:0"></i><i class="vbar" style="--v:58.1;--c:var(--plum);--d:12;left:30px"></i><span class="lab">T12 Sopra</span></div>
+      </div>
+      <div class="legend"><span><i style="background:var(--ink)"></i>Employee at risk</span><span><i style="background:var(--plum)"></i>Employer unprotected</span></div>
+    </div>
+    <div class="col">
+      <table class="t a" style="--d:6">
+        <tr><th>Spearman with the template ranking (n = 6)</th><th>Employee</th><th>Employer</th></tr>
+        <tr><td>Weighted, model answers</td><td class="n">0.94</td><td class="n">0.77</td></tr>
+        <tr><td>Unweighted, model answers</td><td class="n">0.94</td><td class="n">0.77</td></tr>
+        <tr><td>Weighted, reference labels</td><td class="n">0.77</td><td class="n">1.00</td></tr>
+        <tr><td>Unweighted, reference labels</td><td class="n">0.94</td><td class="n">0.85</td></tr>
+      </table>
+      <ul class="ticks" style="margin-top:14px">
+        <li class="a small" style="--d:12">On the model's answers, none of 54 one-step weight changes alters the ranking. On the reference labels, weighting does move it (0.94 to 0.77; 0.85 to 1.00).</li>
+        <li class="a small" style="--d:13">The human legal reviewer's factors lower employee scores slightly and change no rank.</li>
+        <li class="a small" style="--d:14">The ranking compared against was made by an agent, not a human expert. With n = 6, &rho; needs about 0.89 to be significant at 0.05, so 0.77 is not.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 19 Worked example -->
+<section class="slide">
+  <h2 class="a">A worked example: letter OL04, unit U037</h2>
+  <div class="body">
+    <div class="col" style="flex:1.2">
+      <div class="paper a" style="--d:1;padding-left:44px">
+        <span class="margin" style="--d:5;top:30px;height:120px"></span>
+        <p class="small" style="margin-bottom:8px">[U037] Non-Compete</p>
+        <p style="font-family:var(--serif);font-size:22px;line-height:1.6">"You confirm that <span class="hl" style="--d:4">for a period of six (6) months after separation</span> of your employment from the Company ... you will not accept any offer of employment from a customer or client with whom you have interacted."</p>
+        <div style="margin-top:14px"><span class="tag st a pop" style="--d:9"><i>IC</i>Indian Contract Act, 1872, s. 27</span><span class="tag cs a pop" style="--d:10"><i>SC</i>Superintendence Co. v. Krishan Murgai (1980)</span><span class="tag cs a pop" style="--d:11"><i>SC</i>Percept D'Mark v. Zaheer Khan (2006)</span></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="note a" style="--d:6"><p style="font-size:18px"><b>E01, post-employment non-compete: risky.</b> Value extracted: <b>6 months</b>. Quote found word for word.</p></div>
+      <div class="note blue a" style="--d:8;margin-top:12px"><p style="font-size:18px"><b>L = 0.4.</b> Section 27 makes post-employment restraints void: the clause is risky to sign but unlikely to be enforced.</p></div>
+      <div class="paper a" style="--d:12;margin-top:12px;padding:16px 20px">
+        <p class="small">Employee score for this letter: 13 of 19 employee questions point to a risk</p>
+        <p class="num" style="font-size:44px;font-weight:700;color:var(--red)"><span data-to="58" data-d="12">58</span><span style="font-size:22px;color:var(--slate)"> / 100</span></p>
+        <div class="meter"><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 20 Errors -->
+<section class="slide">
+  <h2 class="a">Three kinds of error dominate</h2>
+  <div class="body" style="gap:22px">
+    <div class="col paper a" style="--d:1"><span class="num" style="font-size:44px;font-weight:700;color:var(--red)">1</span><h3>Formatting</h3><p>Without a response schema, one reply returned values as an object instead of a list for 18 questions; 7 answers in another letter lacked an evidence list.</p><p class="small" style="margin-top:10px">Fix: robust output parsing.</p></div>
+    <div class="col paper a" style="--d:3"><span class="num" style="font-size:44px;font-weight:700;color:var(--red)">2</span><h3>Spliced quotes</h3><p>46 quotes were not found in the letter: 45 of them join two real passages with "...". All 46 answers agree with the labels.</p><p class="small" style="margin-top:10px">Fix: check each part of a spliced quote separately, or ask for one quote per passage.</p></div>
+    <div class="col paper a" style="--d:5"><span class="num" style="font-size:44px;font-weight:700;color:var(--red)">3</span><h3>Ambiguous questions</h3><p>8 of the 14 adjudicated disagreements turned on wording: does training count as probation (E11)? Which notice is standard (E04)? Is "any other criteria" open-ended (E16)? Does an offer lapse by itself (E19)?</p><p class="small" style="margin-top:10px">Fix: candidates for bank 0.2.</p></div>
+  </div>
+</section>
+
+<!-- 21 Demo -->
+<section class="slide">
+  <h2 class="a">M8: a demo anyone can open offline</h2>
+  <div class="body">
+    <div class="col" style="flex:1.4"><img class="shot a" style="--d:1" src="ieee_paper/fig_demo.png" alt="The ContractSentry demo on letter OL04 for the employee: verdict, score bar, marked-up letter and margin notes with citation tags"></div>
+    <div class="col">
+      <ul class="ticks">
+        <li class="a" style="--d:3">One HTML page built from the saved answers: no server, no model call.</li>
+        <li class="a" style="--d:5">The masked letter as a page: quoted words <span class="hl" style="--d:5">highlighted</span>, a red margin mark by each cited clause.</li>
+        <li class="a" style="--d:7">Notes in plain language for the chosen party, with the letter's own values. The page says it is a research measure, not legal advice.</li>
+        <li class="a" style="--d:9">Citation tags link to primary texts: official India Code and Supreme Court pages, and judgments on Indian Kanoon (a free case-law database): <span class="tag st"><i>IC</i>India Code</span> <span class="tag cs"><i>SC</i>Supreme Court</span> <span class="tag cs"><i>IK</i>Indian Kanoon</span></li>
+      </ul>
+      <p class="small a" style="--d:11;margin-top:10px">File: <span class="mono">Phase3_M8/demo/demo.html</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 22 Who did what -->
+<section class="slide">
+  <h2 class="a">Who did what</h2>
+  <table class="t who" style="margin-top:22px">
+    <tr class="a" style="--d:1"><th>Task</th><th>Done by</th><th>Note</th></tr>
+    <tr class="a" style="--d:2"><td>Design, decisions, running the project</td><td><span class="pill p">team</span></td><td>Khushi V, Mehak, Akash, Sairaj Bhise</td></tr>
+    <tr class="a" style="--d:3"><td>Legal review of 8 questions (E07 to E13, R05)</td><td><span class="pill p">person</span></td><td>Reviewer K.V.; used in the RQ4 supplement</td></tr>
+    <tr class="a" style="--d:4"><td>Code, masking, inventory, runs, evaluation, demo</td><td><span class="pill ag">Claude Code</span></td><td>Directed by the team; 50 unit tests</td></tr>
+    <tr class="a" style="--d:5"><td>Labels, adjudication, 60-row audit</td><td><span class="pill ag">Claude agents</span></td><td>Written protocol; provisional</td></tr>
+    <tr class="a" style="--d:6"><td>Hierarchy ratings, legal pre-check of all 31, template ranking</td><td><span class="pill ag">Claude agents</span></td><td>Model judgments, not human ones</td></tr>
+    <tr class="a" style="--d:7"><td>RQ1 study, human audit, expert ranking, development pass, k = 3 runs, ablation runs</td><td><span class="pill no">not done</span></td><td>Audit and expert ranking skipped by the team's decision; no annotators for RQ1; quota for the rest</td></tr>
+  </table>
+</section>
+
+<!-- 23 Limitations -->
+<section class="slide">
+  <h2 class="a">Limitations</h2>
+  <div class="body" style="gap:30px">
+    <ul class="ticks col">
+      <li class="a" style="--d:1"><b>Small sample.</b> 12 templates, 6 in the test set: intervals are wide and the baseline comparison is underpowered.</li>
+      <li class="a" style="--d:2"><b>Agent-made labels.</b> No result is measured against human-made labels; the only human input is a legal review of 8 questions.</li>
+      <li class="a" style="--d:3"><b>One model, one run per letter.</b> The three-run arm and the no-bank and no-headings ablations were not run.</li>
+    </ul>
+    <ul class="ticks col">
+      <li class="a" style="--d:4"><b>One call for all questions.</b> Answers may influence one another.</li>
+      <li class="a" style="--d:5"><b>Old letters, new law.</b> Letters date from 2019 to 2022, before the labour codes took effect.</li>
+      <li class="a" style="--d:6"><b>Legal bases.</b> 23 of 31 have no human review.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 24 Conclusion -->
+<section class="slide">
+  <h2 class="a">Conclusion</h2>
+  <p class="serif a" style="--d:1;font-size:27px;line-height:1.45;margin-top:22px;max-width:1080px">A frozen question bank with cited legal bases lets a general model read <span class="hl" style="--d:3">unseen offer letters</span> and return answers a reader can verify: each risky clause shows the words it rests on and the law behind the question.</p>
+  <div class="body" style="gap:24px;margin-top:26px">
+    <div class="col paper a" style="--d:4"><h3>What we found</h3><ul class="ticks"><li style="font-size:17px">77.8% agreement with agent-made labels on unseen templates; ahead of both baselines, but not significantly with six templates</li><li style="font-size:17px">The checks confirm quotes, not answers</li><li style="font-size:17px">Errors point to clean text and robust parsing as the next fixes</li></ul></div>
+    <div class="col paper a" style="--d:6"><h3>What comes next</h3><ul class="ticks"><li style="font-size:17px">Human audit of labels and legal review of every basis</li><li style="font-size:17px">More templates; a timed study for RQ1</li><li style="font-size:17px">Repeated runs with agreement-based review; bank 0.2</li></ul></div>
+  </div>
+  <p class="small a" style="--d:8;margin-top:16px">Research measure, not legal advice. Khushi V, Mehak, Akash and Sairaj Bhise. DATA802, Natural Language Processing and Law.</p>
+</section>
+
+<div class="foot" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M10 4.5h19.5L39 14v29.5H10z" fill="#fff" stroke="#18243A" stroke-width="2.5"/><rect x="15.8" y="24.3" width="19.4" height="6.4" fill="#FFE38A"/><rect x="12.2" y="23.6" width="2.3" height="7.8" fill="#A4282B"/></svg>ContractSentry Phase 3</div>
+</div>
+
+<nav class="bar" aria-label="Slide controls">
+  <button id="prev" aria-label="Previous slide">Previous</button>
+  <button id="next" aria-label="Next slide">Next</button>
+  <span id="count" aria-live="polite">1 / 24</span>
+  <div class="progress"><i id="prog"></i></div>
+  <button id="replay" aria-label="Replay this slide's animation">Replay</button>
+  <button id="full" aria-label="Full screen">Full screen</button>
+</nav>
+
+<script>
+(function(){
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur = 0;
+
+  // Question-bank grid: 19 employee cells then 12 employer cells, each popping in turn
+  var g = document.getElementById('grid31');
+  for (var n = 1; n <= 31; n++) {
+    var c = document.createElement('div'), emp = n <= 19, k = emp ? n : n - 19;
+    c.className = 'cell a pop ' + (emp ? 'e' : 'r');
+    c.style.setProperty('--d', (n * 0.35 + 1).toFixed(2));
+    c.textContent = (emp ? 'E' : 'R') + (k < 10 ? '0' : '') + k;
+    if (n === 20) c.style.gridColumnStart = 1;   // employer questions start on a fresh row
+    g.appendChild(c);
+  }
+
+  // Fit the 1280x720 stage to the window
+  function fit(){ document.documentElement.style.setProperty('--s', Math.min(innerWidth / 1280, (innerHeight - 50) / 720)); }
+  addEventListener('resize', fit); fit();
+
+  // Count numbers up from 0 on the active slide
+  function fmt(v, dec){ return v.toLocaleString('en-IN', {minimumFractionDigits: dec, maximumFractionDigits: dec}); }
+  function counters(s){
+    s.querySelectorAll('[data-to]').forEach(function(el){
+      var to = +el.dataset.to, dec = +(el.dataset.dec || 0), delay = (+el.dataset.d || 0) * 140 + 200;
+      if (reduce) { el.textContent = fmt(to, dec); return; }
+      el.textContent = fmt(0, dec);
+      setTimeout(function(){
+        var t0 = performance.now();
+        (function step(t){
+          var p = Math.min(1, (t - t0) / 1100), e = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmt(to * e, dec);
+          if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(to, dec);
+        })(t0);
+      }, delay);
+    });
+  }
+
+  function go(n){
+    n = Math.max(0, Math.min(slides.length - 1, n));
+    slides[cur].classList.remove('active');
+    cur = n;
+    var s = slides[cur];
+    void s.offsetWidth;               // reflow so the slide's animations restart
+    s.classList.add('active');
+    counters(s);
+    document.getElementById('count').textContent = (cur + 1) + ' / ' + slides.length;
+    document.getElementById('prog').style.width = ((cur + 1) / slides.length * 100) + '%';
+    try { history.replaceState(null, '', '#' + (cur + 1)); } catch (e) {}
+  }
+  function replay(){ var s = slides[cur]; s.classList.remove('active'); void s.offsetWidth; s.classList.add('active'); counters(s); }
+
+  document.getElementById('prev').onclick = function(){ go(cur - 1); };
+  document.getElementById('next').onclick = function(){ go(cur + 1); };
+  document.getElementById('replay').onclick = replay;
+  document.getElementById('full').onclick = function(){
+    if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function(){});
+  };
+  addEventListener('keydown', function(e){
+    if (e.target.closest && e.target.closest('.calc')) { if (e.key === ' ' || e.key === 'Enter') return; }
+    if (['ArrowRight', 'PageDown', ' '].indexOf(e.key) > -1) { e.preventDefault(); go(cur + 1); }
+    else if (['ArrowLeft', 'PageUp'].indexOf(e.key) > -1) { e.preventDefault(); go(cur - 1); }
+    else if (e.key === 'Home') go(0);
+    else if (e.key === 'End') go(slides.length - 1);
+    else if (e.key === 'r' || e.key === 'R') replay();
+    else if (e.key === 'f' || e.key === 'F') document.getElementById('full').click();
+  });
+  var x0 = null;
+  addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive: true});
+  addEventListener('touchend', function(e){
+    if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1));
+  });
+
+  // Weight calculator: w = (S + E) / 4
+  var S = 2, E = 1;
+  function calc(){
+    var w = (S + E) / 4;
+    document.getElementById('wout').textContent = w.toFixed(2);
+    document.getElementById('wbar').style.width = (w * 100) + '%';
+  }
+  document.querySelectorAll('#calcS button').forEach(function(b){ b.onclick = function(){
+    S = +b.dataset.s; document.querySelectorAll('#calcS button').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); calc(); }; });
+  document.querySelectorAll('#calcE button').forEach(function(b){ b.onclick = function(){
+    E = +b.dataset.e; document.querySelectorAll('#calcE button').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); calc(); }; });
+  document.getElementById('wbar').style.transition = 'width .4s cubic-bezier(.2,.7,.2,1)';
+
+  var start = parseInt(location.hash.slice(1), 10);
+  go(isNaN(start) ? 0 : start - 1);
+})();
+</script>
+</body>
+</html>

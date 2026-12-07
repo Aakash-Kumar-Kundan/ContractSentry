@@ -1,0 +1,544 @@
+{
+ "letter_id": "OL49",
+ "employer": "Intel",
+ "template_id": "T15",
+ "masked_text_sha256": "38f013a4caf13418",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "Regd. Office",
+   "start": 0,
+   "end": 13
+  },
+  {
+   "text": "CIN: U85110KA1997PTC021606",
+   "start": 178,
+   "end": 204
+  },
+  {
+   "text": "KOLKATA",
+   "start": 232,
+   "end": 239
+  },
+  {
+   "text": "APPOINTMENT",
+   "start": 753,
+   "end": 764
+  },
+  {
+   "text": "Position",
+   "start": 765,
+   "end": 773
+  },
+  {
+   "text": "Job Grade",
+   "start": 997,
+   "end": 1006
+  },
+  {
+   "text": "COMMENCEMENT DATE",
+   "start": 1061,
+   "end": 1078
+  },
+  {
+   "text": "12-Aug-19",
+   "start": 1079,
+   "end": 1088
+  },
+  {
+   "text": "WORKING HOURS",
+   "start": 1233,
+   "end": 1246
+  },
+  {
+   "text": "PAY AND BENEFITS",
+   "start": 1323,
+   "end": 1339
+  },
+  {
+   "text": "Annual Base Pay Package",
+   "start": 1340,
+   "end": 1363
+  },
+  {
+   "text": "Target Annual Performance Bonus",
+   "start": 1492,
+   "end": 1523
+  },
+  {
+   "text": "Quarterly Profit Bonus",
+   "start": 1925,
+   "end": 1947
+  },
+  {
+   "text": "FOCAL Review",
+   "start": 2126,
+   "end": 2138
+  },
+  {
+   "text": "Domestic Transition Bonus",
+   "start": 2325,
+   "end": 2350
+  },
+  {
+   "text": "Stock Participation Plan (SPP)",
+   "start": 2411,
+   "end": 2441
+  },
+  {
+   "text": "LEAVE",
+   "start": 2571,
+   "end": 2576
+  },
+  {
+   "text": "ANNUAL & SICK LEAVE",
+   "start": 2577,
+   "end": 2596
+  },
+  {
+   "text": "12 working days per year (sick leave).",
+   "start": 2669,
+   "end": 2707
+  },
+  {
+   "text": "BENEFITS",
+   "start": 2844,
+   "end": 2852
+  },
+  {
+   "text": "GENERAL",
+   "start": 3014,
+   "end": 3021
+  },
+  {
+   "text": "Notice of Termination",
+   "start": 3022,
+   "end": 3043
+  },
+  {
+   "text": "Transfer Clause",
+   "start": 3400,
+   "end": 3415
+  },
+  {
+   "text": "Intel's Code of Conduct",
+   "start": 4701,
+   "end": 4724
+  },
+  {
+   "text": "Declaration",
+   "start": 5558,
+   "end": 5569
+  },
+  {
+   "text": "Declaration & Acknowledgement",
+   "start": 7838,
+   "end": 7868
+  },
+  {
+   "text": "Personal Data",
+   "start": 7953,
+   "end": 7966
+  },
+  {
+   "text": "UNDERSTANDING YOUR COMPENSATION (SPECIAL ALLOWANCE)",
+   "start": 9093,
+   "end": 9144
+  },
+  {
+   "text": "Grade",
+   "start": 9785,
+   "end": 9790
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": "Regd. Office",
+   "text": "Intel Technology India Pvt. Ltd.",
+   "start": 14,
+   "end": 46,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": "Regd. Office",
+   "text": "Tel: [PHONE] #23-56P, Outer Ring Road Fax: [PHONE]",
+   "start": 47,
+   "end": 97,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": "Regd. Office",
+   "text": "Devarabeesanahalli, Varthur Hobli Bellandur Post",
+   "start": 98,
+   "end": 152,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": "Regd. Office",
+   "text": "Bangalore 560 103, India 29-Jul-18 [CANDIDATE] NATH",
+   "start": 153,
+   "end": 231,
+   "clause_labels": []
+  },
+  {
+   "id": "U005",
+   "heading": "KOLKATA",
+   "text": "IND Dear [CANDIDATE], Congratulations! You have successfully made it through Intel's selection process and Intel is pleased to extend an offer of employment to you on the following terms and conditions.",
+   "start": 240,
+   "end": 442,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": "KOLKATA",
+   "text": "Please note that this offer is made subject to the India Immigration Department approving your Work Permit/Visa authorization for employment with Intel Technology India Pvt. Ltd, if you are a foreign national or a non permanent resident of India, and the issue of a US government export license (if required).",
+   "start": 443,
+   "end": 752,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": "Position",
+   "text": "You will be appointed as System Validation Engineer to be based in India, Karnataka.",
+   "start": 774,
+   "end": 858,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": "Position",
+   "text": "You shall perform such duties as may from time to time be assigned to you and shall comply with all reasonable directions by the company.",
+   "start": 859,
+   "end": 996,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": "Job Grade",
+   "text": "Full-time, Exempt, Technical, Non Commission, Grade 3",
+   "start": 1007,
+   "end": 1060,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": "12-Aug-19",
+   "text": "In the event that your actual commencement date is different from the above, the date recorded in Intel's HR System shall be regarded as final.",
+   "start": 1089,
+   "end": 1232,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": "WORKING HOURS",
+   "text": "Mondays to Fridays: 8:00 am - 5:00 pm (Lunch: 1 hour 12:00 noon to 1:00 pm)",
+   "start": 1247,
+   "end": 1322,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": "Annual Base Pay Package",
+   "text": "You will be paid total base pay of Rs. 855,340 per annum. Attached is the detailed compensation sheet.",
+   "start": 1364,
+   "end": 1466,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": "Annual Base Pay Package",
+   "text": "Private and Confidential You will be eligible for an Annual Performance Bonus (APB) with an initial target of Rs. 8,724.47. The actual APB will be calculated pursuant to criteria established by the Intel group as modified by the Company from time to time at its sole discretion. If you join on the 1st to 15th of the month, APB eligibility will start on the 1st of the month; else it will start on 1st of the following month.",
+   "start": 1467,
+   "end": 1924,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": "Quarterly Profit Bonus",
+   "text": "You will be eligible for a Quarterly Profit Bonus (QPB) that will be paid in accordance with the QPB policy, as modified by the Company from time to time at its sole discretion.",
+   "start": 1948,
+   "end": 2125,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "FOCAL Review",
+   "text": "Salary reviews and increases are given during Intel's regular FOCAL review schedule in April of each year. Your Next Focal Salary review will be conducted as per Intel Focal guidelines.",
+   "start": 2139,
+   "end": 2324,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "Domestic Transition Bonus",
+   "text": "You will be eligible for a one time payment of Rs. 100,000.",
+   "start": 2351,
+   "end": 2410,
+   "clause_labels": []
+  },
+  {
+   "id": "U017",
+   "heading": "Stock Participation Plan (SPP)",
+   "text": "You are eligible to participate in the Employee Stock Participation Plan (SPP), subject to the prevailing rules and regulations.",
+   "start": 2442,
+   "end": 2570,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "ANNUAL & SICK LEAVE",
+   "text": "20 working days per year annual leave (weekends/holidays not included).",
+   "start": 2597,
+   "end": 2668,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "12 working days per year (sick leave).",
+   "text": "Leave is based on calendar year and will be allocated on a pro rata basis depending on the employee's date of joining the organization.",
+   "start": 2708,
+   "end": 2843,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "BENEFITS",
+   "text": "As an Intel India employee, you will enjoy all applicable benefits provided by India Labour Law and Intel's prevailing employee benefits policies and practices.",
+   "start": 2853,
+   "end": 3013,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "Notice of Termination",
+   "text": "This appointment may be terminated by either party by giving 60 days' notice to the other party in writing or by paying remuneration in lieu thereof.",
+   "start": 3044,
+   "end": 3193,
+   "clause_labels": [
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U022",
+   "heading": "Notice of Termination",
+   "text": "The Company reserves the right to terminate your service at any time without notice should you be guilty of misdemeanor, misconduct, negligence or any breach of the terms and conditions of your employment.",
+   "start": 3194,
+   "end": 3399,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U023",
+   "heading": "Transfer Clause",
+   "text": "Management reserves the right at any time to alter, change, reassign or transfer you to other job positions (including from a management to non-management role, non-shift to shift or vice versa) and/or assign additional responsibilities. This includes the right to assign (temporarily or permanently) and/or transfer you into any company owned by Intel Corporation, its subsidiaries and/or other Intel separate legal entities in any location.",
+   "start": 3416,
+   "end": 3858,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U024",
+   "heading": "Transfer Clause",
+   "text": "You are required to work as you may be directed from time to time and you will be subjected to transfer within the organization to any location at the absolute discretion of the Management.",
+   "start": 3859,
+   "end": 4048,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U025",
+   "heading": "Transfer Clause",
+   "text": "Intellectual Property of other Employer(s)",
+   "start": 4049,
+   "end": 4091,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U026",
+   "heading": "Transfer Clause",
+   "text": "Intel has extended this offer to you based upon your general knowledge, background, experience and skills and abilities and not because of your knowledge of your current employer's or any previous employer's trade secrets or other company specific information.",
+   "start": 4092,
+   "end": 4352,
+   "clause_labels": []
+  },
+  {
+   "id": "U027",
+   "heading": "Transfer Clause",
+   "text": "As a condition of employment at Intel, you agree not to disclose or use confidential or proprietary information or any trade secrets of any current or prior employer. In this regard, you should be extremely careful not to bring to Intel any documents or other materials in tangible form belonging to or acquired from any current or prior employer.",
+   "start": 4353,
+   "end": 4700,
+   "clause_labels": []
+  },
+  {
+   "id": "U028",
+   "heading": "Intel's Code of Conduct",
+   "text": "You hereby confirm that you have received a copy of Intel's Code of Conduct (COCs) along- with this letter. You agree that you shall be responsible to familiarize yourself with and follow Intel's COCs at all times during your employment with Intel. Non Compliance of COCs by you may lead to disciplinary action up to and including termination.",
+   "start": 4725,
+   "end": 5068,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U029",
+   "heading": "Intel's Code of Conduct",
+   "text": "[PERSON] Intel has a worldwide human resources database of information relating to its employees. By signing this letter/agreement you consent to Intel transferring and storing information relating to you in a central database in the U.S.A. or at such other location as Intel may from time to time decide. For its part, Intel will ensure that in transferring and storing such data you will continue to enjoy the same rights of data protections are afforded to you by applicable local law.",
+   "start": 5069,
+   "end": 5557,
+   "clause_labels": []
+  },
+  {
+   "id": "U030",
+   "heading": "Declaration",
+   "text": "You hereby confirm and declare that you are not related to or connected with any director of the Company and your appointment, if made, will not be subject to section 188 of the Companies Act, 2013.",
+   "start": 5570,
+   "end": 5768,
+   "clause_labels": []
+  },
+  {
+   "id": "U031",
+   "heading": "Declaration",
+   "text": "During the period of your employment, you will be governed by the prevailing employee handbook of your site, Intel's operating policies and procedures, notices and new regulations as there may be, which are issued and or amended with cause, from time to time, available at the following link:",
+   "start": 5769,
+   "end": 6061,
+   "clause_labels": []
+  },
+  {
+   "id": "U032",
+   "heading": "Declaration",
+   "text": "This offer is contingent upon final verification of your employment and salary history. Intel requires applicants to consent to and pass a background check. This offer is conditional on satisfactory completion of this requirement. Any false information provided in support of your application for employment will result in termination of employment without any compensation.",
+   "start": 6068,
+   "end": 6442,
+   "clause_labels": [
+    "background_check",
+    "termination"
+   ]
+  },
+  {
+   "id": "U033",
+   "heading": "Declaration",
+   "text": "This offer of employment is subject to your successful completion of your stated level of academic achievement. If you are a college or university graduate and are awaiting the results of your final examinations, you must provide Intel with an official academic transcript / certificate that prove that you have passed your final examinations and/or have successfully completed your stated level of academic achievement within two (2) months from your commencement date. Failure to pass your examinations or failure to provide this official academic transcript / certificate will result in termination of your employment. Intel also requires applicants to consent to and pass a background investigation.",
+   "start": 6443,
+   "end": 7146,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U034",
+   "heading": "Declaration",
+   "text": "Please also find attached herewith the Employee Agreement form in duplicate which you shall be required to sign at the time of joining.",
+   "start": 7147,
+   "end": 7282,
+   "clause_labels": []
+  },
+  {
+   "id": "U035",
+   "heading": "Declaration",
+   "text": "This offer is valid for 15 business days from the date stated above, after which we will consider the offer null and void. Any changes you make to this offer letter without prior agreement with your hiring manager will make the changes themselves null and void and will not be enforceable. Kindly sign this letter and return the same (one set) to us signifying your acceptance of our offer.",
+   "start": 7283,
+   "end": 7673,
+   "clause_labels": []
+  },
+  {
+   "id": "U036",
+   "heading": "Declaration",
+   "text": "We are pleased to have you join us as a member of our staff and are looking forward to a challenging and rewarding association.",
+   "start": 7674,
+   "end": 7801,
+   "clause_labels": []
+  },
+  {
+   "id": "U037",
+   "heading": "Declaration",
+   "text": "Authorized Signatory Vasanthi Naidu I, [CANDIDATE] NATH, accept the above mentioned terms and conditions of employment.",
+   "start": 7802,
+   "end": 7952,
+   "clause_labels": []
+  },
+  {
+   "id": "U038",
+   "heading": "Personal Data",
+   "text": "I am aware of and hereby consent to the collection and processing of any personal data or information including employment necessary \"sensitive data\" (relevantly, financial information such as bank account details, physical, mental or psychological health information or medical records and history) for the purpose of delivering my compensation and benefits in accordance with the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011. I also consent to the transfer of such data to authorized third parties, contractors or vendors who are engaged to administer Intel's payroll or benefits administration. I understand the collection and processing of my personal data will comply with all relevant data protection laws and regulations.",
+   "start": 7967,
+   "end": 8775,
+   "clause_labels": []
+  },
+  {
+   "id": "U039",
+   "heading": "Personal Data",
+   "text": "By signing this letter, I confirm that all personal information provided to Intel is correct and that I do not have any criminal convictions. I also understand that failure to disclose accurate information will render me liable for disciplinary action up to and including termination of my employment.",
+   "start": 8776,
+   "end": 9077,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U040",
+   "heading": "Personal Data",
+   "text": "Signature/Date Dear [CANDIDATE], A Special Allowance will be paid pro-rata to employees on a monthly basis to compensate for additional resultant tax due to the absence of certain tax saving salary components.",
+   "start": 9078,
+   "end": 9339,
+   "clause_labels": []
+  },
+  {
+   "id": "U041",
+   "heading": "UNDERSTANDING YOUR COMPENSATION (SPECIAL ALLOWANCE)",
+   "text": "The Special Allowance as indicated below would be the same for all employees in a grade.",
+   "start": 9340,
+   "end": 9428,
+   "clause_labels": []
+  },
+  {
+   "id": "U042",
+   "heading": "UNDERSTANDING YOUR COMPENSATION (SPECIAL ALLOWANCE)",
+   "text": "The Special Allowance amount is subject to revision on a yearly basis considering prevailing Income Tax legislation and other relevent factors. Intel reserves the right to vary, reduce, or eliminate the allowance at its discretion.",
+   "start": 9429,
+   "end": 9660,
+   "clause_labels": []
+  },
+  {
+   "id": "U043",
+   "heading": "UNDERSTANDING YOUR COMPENSATION (SPECIAL ALLOWANCE)",
+   "text": "As per your Grade the annual Special Allowance amount (INR) for the current payroll financial year (Apr-Mar) is as follows:",
+   "start": 9661,
+   "end": 9784,
+   "clause_labels": []
+  },
+  {
+   "id": "U044",
+   "heading": "Grade",
+   "text": "Special Allowance for Employees (INR) 22,674",
+   "start": 9791,
+   "end": 9835,
+   "clause_labels": []
+  },
+  {
+   "id": "U045",
+   "heading": "Grade",
+   "text": "Authorized Signatory Vasanthi Naidu Signature:",
+   "start": 9836,
+   "end": 9882,
+   "clause_labels": []
+  },
+  {
+   "id": "U046",
+   "heading": "Grade",
+   "text": "Date:",
+   "start": 9883,
+   "end": 9888,
+   "clause_labels": []
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "milestone": "2 (stages 1 and 2)",
+ "letters": 27,
+ "all_masking_checks_passed": true,
+ "review_findings": {},
+ "masking": {
+  "replacements_by_type": {
+   "ref": 8,
+   "person": 30,
+   "email": 35,
+   "url": 195,
+   "id": 6,
+   "pan": 0,
+   "aadhaar": 1,
+   "dob": 0,
+   "phone": 29,
+   "college": 19,
+   "candidate": 152,
+   "fuzzy": 0,
+   "address": 40
+  },
+  "note": "pay, dates, durations and company names are kept; amounts are verified unchanged by the survival check"
+ },
+ "segmentation": {
+  "units_total": 2819,
+  "headings_total": 863,
+  "page_furniture_lines_dropped": 158,
+  "units_with_a_provisional_clause_label": 457,
+  "units_without_heading": 132,
+  "longest_unit_chars": 894,
+  "min_text_coverage": 0.965
+ },
+ "size_for_the_model": {
+  "masked_chars_total": 607147,
+  "approx_tokens_total": 151786,
+  "longest_letter": "OL11",
+  "longest_letter_approx_tokens": 9592,
+  "development_letters": 10,
+  "test_letters": 17,
+  "note": "about 4 characters per token; a rough guide, count with the model's own tokenizer before the first run"
+ },
+ "known_limitations": [
+  "the four scanned Wipro letters (OL03, OL05, OL08, OL10) are read by OCR and about 20% of their units (32 to 38 of about 160) contain garbled text, including parts of the non-compete clause; the five digital Wipro letters (OL04, OL07, OL11, OL12, OL13) are clean. OCR at 300 dpi instead of 200 did not help (tested on one page)",
+  "headings are found by layout rules; a few signature lines and numbered sentences are taken for headings, and table row labels can be missed",
+  "clause labels are the provisional milestone 1 keyword rules (version 0.1) and are revised at milestone 3",
+  "NER is spaCy en_core_web_md; Indian names are recognised less reliably, which is why names are seeded from the header and salutation and swept through the letter",
+  "single-word person names that appear only in running text are not caught by NER; the survival check reports any likely person left in a masked letter for a person to review",
+  "phone numbers are always masked; company office addresses are kept because they are not personal data",
+  "grep for '@' also matches 'HRA @60% of basic' in the Cognizant letters (OL26, OL30, OL31); that is not an e-mail",
+  "a college or institute is masked wherever a capitalised name before Institute, College, University or Polytechnic appears; a college written without such a word, or in lower case, would not be caught (the survival check reports any capitalised match left)"
+ ],
+ "files": {
+  "masked/": "masked text per letter (safe to send to the model)",
+  "units/": "numbered units with heading, offsets and provisional clause labels, per letter",
+  "reports/mask_report.json": "per-letter masking counts and survival-check results",
+  "reports/mask_audit.LOCAL_ONLY.json": "the strings that were removed, for the team's own review: contains personal data, never send or share",
+  "reports/segment_stats.json": "unit statistics per letter",
+  "config/offer_letter/": "masking settings and the provisional clause rules (the only files that change for another document type)",
+  "code/": "mask.py, segment.py, run_m2.py; run: python run_m2.py <path to the milestone 1 folder>"
+ },
+ "version": "v3 (19 Nov 2026): v2 plus (1) a whole-letter college and institute sweep, found when clustering showed the student's college still named in the body of OL14, OL15, OL16, OL23, OL27 and OL34, and (2) a date-of-birth rule that now requires a real date, because the first rule ate the words 'at the t' of the retirement clause in OL21 and OL36; a check now flags any placeholder glued to a word"
+}

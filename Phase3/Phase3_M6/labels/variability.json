@@ -1,0 +1,807 @@
+{
+ "definition": "V = 1 - share of templates giving the most common template answer; evaluable_on_test needs at least 2 distinct answers across the test templates",
+ "per_question": {
+  "E01": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.5,
+    "answers": {
+     "B": 2,
+     "A": 1,
+     "N": 3
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "A": 1,
+     "B": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 7,
+    "A": 9,
+    "B": 1
+   }
+  },
+  "E02": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "A": 1,
+     "B": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 7,
+    "A": 9,
+    "B": 1
+   }
+  },
+  "E03": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 4,
+     "N": 2
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "N": 3,
+     "A": 3
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 6,
+    "A": 11
+   }
+  },
+  "E04": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.5,
+    "answers": {
+     "B": 3,
+     "N": 2,
+     "A": 1
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "B": 1,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 7,
+    "B": 8,
+    "A": 1
+   }
+  },
+  "E05": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "B": 1,
+     "A": 1,
+     "N": 4
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 8,
+    "B": 3,
+    "A": 6
+   }
+  },
+  "E06": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 1,
+    "V": 0.0,
+    "answers": {
+     "A": 6
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "N": 2,
+     "A": 4
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 2,
+    "A": 15
+   }
+  },
+  "E07": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "A": 5,
+     "N": 1
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "N": 3,
+     "A": 3
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 3,
+    "A": 14
+   }
+  },
+  "E08": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "A": 1,
+     "B": 1
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 12,
+    "B": 4,
+    "A": 1
+   }
+  },
+  "E09": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 1,
+    "V": 0.0,
+    "answers": {
+     "A": 6
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 4,
+     "N": 2
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "A": 15,
+    "N": 2
+   }
+  },
+  "E10": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "B": 3,
+     "N": 3
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "B": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 16,
+    "B": 1
+   }
+  },
+  "E11": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 4,
+     "N": 2
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.667,
+    "answers": {
+     "B": 2,
+     "A": 2,
+     "N": 2
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "B": 5,
+    "A": 9,
+    "N": 2
+   }
+  },
+  "E12": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "A": 3,
+     "N": 3
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 11,
+    "A": 6
+   }
+  },
+  "E13": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 1,
+    "V": 0.0,
+    "answers": {
+     "A": 6
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "N": 3,
+     "A": 3
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 6,
+    "A": 11
+   }
+  },
+  "E14": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "B": 3,
+     "N": 3
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "B": 2
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 7,
+    "B": 9,
+    "A": 1
+   }
+  },
+  "E15": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "A": 5,
+     "N": 1
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "N": 1,
+     "A": 4,
+     "B": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 1,
+    "A": 15,
+    "B": 1
+   }
+  },
+  "E16": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 2,
+     "B": 4
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.5,
+    "answers": {
+     "N": 1,
+     "A": 3,
+     "B": 2
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 1,
+    "B": 8,
+    "A": 8
+   }
+  },
+  "E17": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.667,
+    "answers": {
+     "B": 2,
+     "A": 2,
+     "N": 2
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 8,
+    "A": 9
+   }
+  },
+  "E18": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 4,
+     "N": 2
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "B": 1,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 6,
+    "B": 9,
+    "A": 2
+   }
+  },
+  "E19": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "A": 4,
+     "B": 1,
+     "N": 1
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.5,
+    "answers": {
+     "N": 3,
+     "B": 2,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 13,
+    "B": 2,
+    "A": 2
+   }
+  },
+  "R01": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.5,
+    "answers": {
+     "B": 2,
+     "A": 1,
+     "N": 3
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "A": 1,
+     "B": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 7,
+    "A": 9,
+    "B": 1
+   }
+  },
+  "R02": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 1,
+    "V": 0.0,
+    "answers": {
+     "A": 6
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 4,
+     "N": 2
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "A": 15,
+    "N": 2
+   }
+  },
+  "R03": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 2,
+     "N": 4
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 8,
+    "A": 9
+   }
+  },
+  "R04": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "B": 4,
+     "N": 2
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "B": 2
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 7,
+    "B": 9
+   }
+  },
+  "R05": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.667,
+    "answers": {
+     "B": 2,
+     "A": 2,
+     "N": 2
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 3,
+    "V": 0.5,
+    "answers": {
+     "N": 3,
+     "B": 2,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 6,
+    "B": 10,
+    "A": 1
+   }
+  },
+  "R06": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 4,
+     "N": 2
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "A": 2
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 7,
+    "A": 9
+   }
+  },
+  "R07": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "A": 3,
+     "N": 3
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 16,
+    "A": 1
+   }
+  },
+  "R08": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 2,
+     "N": 4
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 8,
+    "A": 9
+   }
+  },
+  "R09": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 1,
+    "V": 0.0,
+    "answers": {
+     "A": 6
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "N": 3,
+     "A": 3
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 6,
+    "A": 11
+   }
+  },
+  "R10": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.5,
+    "answers": {
+     "A": 3,
+     "N": 3
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "N": 4,
+     "A": 2
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 7,
+    "A": 10
+   }
+  },
+  "R11": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "A": 5,
+     "N": 1
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 1,
+     "A": 5
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 1,
+    "A": 16
+   }
+  },
+  "R12": {
+   "development": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.333,
+    "answers": {
+     "A": 4,
+     "N": 2
+    }
+   },
+   "test": {
+    "templates": 6,
+    "distinct_template_answers": 2,
+    "V": 0.167,
+    "answers": {
+     "N": 5,
+     "A": 1
+    }
+   },
+   "evaluable_on_test": true,
+   "test_letter_level_answers": {
+    "N": 8,
+    "A": 9
+   }
+  }
+ },
+ "not_evaluable_on_test": []
+}

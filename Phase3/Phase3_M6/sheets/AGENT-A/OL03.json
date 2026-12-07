@@ -1,0 +1,1479 @@
+{
+ "letter": "OL03",
+ "set": "test",
+ "template": "T03",
+ "employer": "Wipro",
+ "read_mode": "ocr",
+ "pdf_file": "letters/OL03_Wipro.pdf",
+ "annotator": "AGENT-A",
+ "blind": false,
+ "minutes_spent": 25,
+ "rows": [
+  {
+   "qid": "E01",
+   "party": "employee",
+   "title": "Post-employment non-compete",
+   "instructions": "Does this text restrict the employee from working for a competitor or starting a competing business AFTER the employment has ended?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the restriction continues after the employment ends"
+    },
+    {
+     "key": "B",
+     "text": "no, the restriction applies only while the employee is still employed"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address competing with the employer"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "restraint_months",
+     "type": "duration",
+     "unit": "months",
+     "description": "length of the post-employment restriction"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "restraint_months": 6
+    },
+    "evidence_units": [
+     "U035"
+    ],
+    "comment": "Clause titled Non-Compete: 6 months after separation, no employment with customers/clients interacted with in last 6 months; opening of U035 garbled",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U028",
+    "U034",
+    "U036",
+    "U037",
+    "U064",
+    "U144"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U037 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E02",
+   "party": "employee",
+   "title": "Post-employment non-solicitation",
+   "instructions": "Does this text restrict the employee, AFTER the employment has ended, from soliciting or hiring the employer's customers, clients or employees?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the restriction continues after the employment ends"
+    },
+    {
+     "key": "B",
+     "text": "no, the restriction applies only while the employee is still employed"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address soliciting customers or employees"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "restraint_months",
+     "type": "duration",
+     "unit": "months",
+     "description": ""
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "restraint_months": 12
+    },
+    "evidence_units": [
+     "U027",
+     "U029"
+    ],
+    "comment": "During employment and one year after cessation; employees and customers/vendors (U028 partly garbled)",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U027",
+    "U037",
+    "U144"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U028 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E03",
+   "party": "employee",
+   "title": "Bond or payment for leaving early",
+   "instructions": "Must the employee pay money to the employer (a bond, liquidated damages, or repayment of training or joining costs) if the employee leaves before a minimum period of service?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must pay or repay money if they leave early"
+    },
+    {
+     "key": "B",
+     "text": "no, there is no payment for leaving early"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address leaving early"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "amount",
+     "type": "money",
+     "unit": "INR",
+     "description": "sum payable on leaving early"
+    },
+    {
+     "name": "period_months",
+     "type": "duration",
+     "unit": "months",
+     "description": "service period it applies to"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "amount": 75000,
+     "period_months": 12
+    },
+    "evidence_units": [
+     "U050"
+    ],
+    "comment": "Liquidated damages up to Rs 75,000 if leaving within 12 months (start of U050 garbled). Also bonus recovery if leaving within 24 months of payout (U103); U134 (leaving within 6 months) garbled",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U022",
+    "U051",
+    "U052",
+    "U104",
+    "U119",
+    "U130",
+    "U136",
+    "U147"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U051 only nearly matches: values may differ"
+   ]
+  },
+  {
+   "qid": "E04",
+   "party": "employee",
+   "title": "Employer can end the job more easily than the employee",
+   "instructions": "Does this text let the employer end the employment on shorter notice, or without notice or cause, than the employee must give?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer can end it on shorter notice or without cause, while the employee must give longer notice"
+    },
+    {
+     "key": "B",
+     "text": "no, both parties have the same notice terms, or the employee has the shorter notice"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ending the employment"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "employer_notice_days",
+     "type": "duration",
+     "unit": "days",
+     "description": ""
+    },
+    {
+     "name": "employee_notice_days",
+     "type": "duration",
+     "unit": "days",
+     "description": ""
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "B",
+    "values": {
+     "employer_notice_days": 90,
+     "employee_notice_days": 90
+    },
+    "evidence_units": [
+     "U051"
+    ],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U024",
+    "U028",
+    "U029",
+    "U038",
+    "U049",
+    "U051",
+    "U052",
+    "U053"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "E05",
+   "party": "employee",
+   "title": "Employer owns all the employee's work",
+   "instructions": "Does this text give the employer ownership of ALL of the employee's work or inventions, including things created outside working hours or unrelated to the job?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it covers work created outside working hours or unrelated to the employment"
+    },
+    {
+     "key": "B",
+     "text": "no, it covers only work done for the employer or in the course of employment"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ownership of work or inventions"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "B",
+    "values": {},
+    "evidence_units": [
+     "U034"
+    ],
+    "comment": "U034 says 'in connection with your employment and during the term'; the rest of the scope sentence is OCR garbled, so whether it reaches off-hours/unrelated work cannot be read",
+    "status": "unclear"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U005",
+    "U025",
+    "U035"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U035 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E06",
+   "party": "employee",
+   "title": "Employer can change terms unilaterally",
+   "instructions": "Does this text let the employer change the employee's role, pay, location or terms at its sole discretion, without the employee's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer can change them at its sole discretion"
+    },
+    {
+     "key": "B",
+     "text": "no, changes need the employee's agreement or consent"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address changes to the terms"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U002",
+     "U011"
+    ],
+    "comment": "Terms may be modified with Company policy; variable pay changed at sole discretion; compensation changes at Company discretion (U014)",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U001",
+    "U005",
+    "U010",
+    "U011",
+    "U013",
+    "U023",
+    "U025",
+    "U032"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U005 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E07",
+   "party": "employee",
+   "title": "Withholding or forfeiting pay",
+   "instructions": "Does this text let the employer withhold, deduct or forfeit the employee's salary, bonus or dues (for example on resignation or breach)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may withhold, deduct or forfeit pay or dues"
+    },
+    {
+     "key": "B",
+     "text": "no, the text says no such deduction or forfeiture is allowed"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address withholding or forfeiting pay"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "amount",
+     "type": "money",
+     "unit": "INR",
+     "description": "amount withheld or forfeited, if stated"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "amount": null
+    },
+    "evidence_units": [
+     "U103"
+    ],
+    "comment": "Gross bonus recovered if leaving before 24 months of payout; also salary recovery in lieu of notice (U051). No fixed amount",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U098",
+    "U138",
+    "U141"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U104 only nearly matches: values may differ"
+   ]
+  },
+  {
+   "qid": "E08",
+   "party": "employee",
+   "title": "Uncapped liability or indemnity",
+   "instructions": "Must the employee compensate or indemnify the employer for losses without any cap or limit on the amount?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must indemnify or compensate without a stated limit"
+    },
+    {
+     "key": "B",
+     "text": "no, the liability is capped, limited, or only for wilful misconduct"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's liability for losses"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "cap_amount",
+     "type": "money",
+     "unit": "INR",
+     "description": "liability cap, null if none"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "B",
+    "values": {
+     "cap_amount": 75000
+    },
+    "evidence_units": [
+     "U050"
+    ],
+    "comment": "No indemnity clause readable; only liability is liquidated damages 'up to' Rs 75,000 (U050); U036 reserves remedies under law; U036/U038 partly OCR garbled; whether LD counts as liability for losses is ambiguous",
+    "status": "unclear"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U036",
+    "U038",
+    "U051",
+    "U108",
+    "U109",
+    "U148"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U051 only nearly matches: values may differ"
+   ]
+  },
+  {
+   "qid": "E09",
+   "party": "employee",
+   "title": "Confidentiality with no end date",
+   "instructions": "Does this text make the employee's confidentiality duty last indefinitely or without a stated end date?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the duty is perpetual or has no stated end"
+    },
+    {
+     "key": "B",
+     "text": "no, the duty lasts for a stated limited period"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address confidentiality"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "confidentiality_years",
+     "type": "duration",
+     "unit": "years",
+     "description": "how long the duty lasts, null if no end date"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "confidentiality_years": null
+    },
+    "evidence_units": [
+     "U032"
+    ],
+    "comment": "Covenant endures during employment and beyond cessation, no end stated; middle of U032 OCR garbled",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U003",
+    "U021",
+    "U027",
+    "U032",
+    "U034",
+    "U036",
+    "U037",
+    "U107"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U033 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E10",
+   "party": "employee",
+   "title": "Foreign law or foreign courts",
+   "instructions": "Does this text make a foreign law, or a court outside India, govern disputes under this contract?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, a foreign law or a court outside India applies"
+    },
+    {
+     "key": "B",
+     "text": "no, Indian law or Indian courts apply"
+    },
+    {
+     "key": "N",
+     "text": "this text does not say which law or court applies"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "governing_law",
+     "type": "text",
+     "unit": null,
+     "description": ""
+    },
+    {
+     "name": "forum",
+     "type": "text",
+     "unit": null,
+     "description": ""
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "N",
+    "values": {
+     "governing_law": null,
+     "forum": null
+    },
+    "evidence_units": [],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U005",
+    "U052"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "E11",
+   "party": "employee",
+   "title": "Probation with easier termination",
+   "instructions": "Does this letter put the employee on probation and let the employer end the employment during probation on shorter notice, without notice, or without giving a reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, there is probation and the employer can end it more easily than after confirmation"
+    },
+    {
+     "key": "B",
+     "text": "probation exists but the same notice and reasons apply as after confirmation"
+    },
+    {
+     "key": "N",
+     "text": "the letter has no probation period"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "probation_months",
+     "type": "duration",
+     "unit": "months",
+     "description": "length of the probation period"
+    },
+    {
+     "name": "notice_during_probation_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "notice the employer must give during probation, 0 if none"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "probation_months": 12,
+     "notice_during_probation_days": 30
+    },
+    "evidence_units": [
+     "U004",
+     "U051"
+    ],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U003",
+    "U052"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "E12",
+   "party": "employee",
+   "title": "Continuance depends on the employer's opinion of training",
+   "instructions": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it depends on the employer's opinion or on a standard that is not stated"
+    },
+    {
+     "key": "B",
+     "text": "yes, but against stated objective criteria such as a minimum assessment score"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not make continuance or confirmation depend on training"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "training_months",
+     "type": "duration",
+     "unit": "months",
+     "description": "length of the training period"
+    },
+    {
+     "name": "standard_stated",
+     "type": "boolean",
+     "unit": null,
+     "description": "true if an objective standard is given"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "training_months": null,
+     "standard_stated": null
+    },
+    "evidence_units": [
+     "U048"
+    ],
+    "comment": "U048 ties offer withdrawal to the online assessment but its condition is OCR garbled; no standard readable; training agreement (U049-U050) ties training to LD, not continuance. Cannot determine",
+    "status": "unclear"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U003",
+    "U013",
+    "U032",
+    "U035",
+    "U040",
+    "U049",
+    "U050",
+    "U051"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "sibling has units absent from the reference that match the question: U032,U048,U049"
+   ]
+  },
+  {
+   "qid": "E13",
+   "party": "employee",
+   "title": "Transfer or relocation at the employer's discretion",
+   "instructions": "Can the employer transfer or relocate the employee to another location, department or group company at its own discretion, without the employee's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at the employer's discretion, to any location, without the employee's consent"
+    },
+    {
+     "key": "B",
+     "text": "only with the employee's consent, or only to named locations"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "notice_before_transfer_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "notice given before a transfer, null if not stated"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "notice_before_transfer_days": null
+    },
+    "evidence_units": [
+     "U006",
+     "U007"
+    ],
+    "comment": "Any Company location in India and any shift as decided by Company (U007); assignment to subsidiary/affiliate (U006, opening OCR garbled); transfer policy U132",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U005",
+    "U006",
+    "U082",
+    "U118",
+    "U122",
+    "U134",
+    "U136"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U005 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E14",
+   "party": "employee",
+   "title": "Ban on all other work during employment",
+   "instructions": "Does this letter bar the employee from any other paid work, business or public office during the employment, even work that does not compete with the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, all other work is barred, including work that does not compete"
+    },
+    {
+     "key": "B",
+     "text": "only work that conflicts with the employer's interests is barred, or other work is allowed with written permission"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address other work during employment"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "B",
+    "values": {},
+    "evidence_units": [
+     "U026"
+    ],
+    "comment": "Opening of U026 (independent assignments, part/full time) is OCR garbled; readable part bars services for persons in conflict with Wipro. Whether all other work is barred cannot be read",
+    "status": "unclear"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U025"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U025 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E15",
+   "party": "employee",
+   "title": "Verification can end the job at any time",
+   "instructions": "Can the employer withdraw the offer or end the employment if background, reference, education or medical verification is unsatisfactory, including after the employee has joined and with no time limit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at any time, including after joining, with no time limit or stated standard"
+    },
+    {
+     "key": "B",
+     "text": "only before joining, or within a stated period after joining"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "verification_period_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "period after joining within which verification must finish, null if none"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "verification_period_days": null
+    },
+    "evidence_units": [
+     "U036",
+     "U108"
+    ],
+    "comment": "False declaration -> removal from service with immediate effect (U036, partly OCR garbled); document discrepancy -> immediate termination (U108); certificates due within 3 months (U107) but no time limit on termination",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U079",
+    "U080",
+    "U082"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U038 not found in sibling",
+    "evidence U109 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E16",
+   "party": "employee",
+   "title": "Offer can be withdrawn before joining",
+   "instructions": "Can the employer withdraw or cancel the offer before joining at its own discretion or on broad grounds (business needs, documents, marks), without any liability to the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, at its discretion or on broad grounds, with no liability"
+    },
+    {
+     "key": "B",
+     "text": "only on stated objective conditions such as a minimum academic score or a clean verification"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address withdrawal of the offer"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "B",
+    "values": {},
+    "evidence_units": [
+     "U041",
+     "U042",
+     "U047"
+    ],
+    "comment": "Objective grounds: 60% marks, backlogs (U041-U047); U048 withdrawal condition (online assessment) is OCR garbled and U008 partly garbled",
+    "status": "unclear"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U043",
+    "U049",
+    "U108"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U049 not found in sibling"
+   ]
+  },
+  {
+   "qid": "E17",
+   "party": "employee",
+   "title": "Broad consent to use and share personal data",
+   "instructions": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, broadly: any purpose, third parties or other countries, not limited to the employment"
+    },
+    {
+     "key": "B",
+     "text": "limited to employment purposes and stated recipients"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U082"
+    ],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U078",
+    "U082",
+    "U083"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "E18",
+   "party": "employee",
+   "title": "Policy breach can end the job without notice",
+   "instructions": "Does this letter say that breaching a code of conduct or a company policy can lead to termination without notice, or without an inquiry?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, termination without notice or without an inquiry"
+    },
+    {
+     "key": "B",
+     "text": "termination only after notice, an inquiry or a stated procedure"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address breach of conduct or policy"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "B",
+    "values": {},
+    "evidence_units": [
+     "U025"
+    ],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U067",
+    "U077"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "E19",
+   "party": "employee",
+   "title": "Offer lapses if not accepted or joined by a date",
+   "instructions": "Does this letter say the offer lapses or is cancelled automatically if the employee does not accept, register or join by a stated date?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the offer lapses automatically if the date is missed"
+    },
+    {
+     "key": "B",
+     "text": "a date is stated but the employer must give notice or may extend it"
+    },
+    {
+     "key": "N",
+     "text": "the letter states no such date"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "deadline_days",
+     "type": "duration",
+     "unit": "days",
+     "description": "days allowed, counted from the letter"
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "N",
+    "values": {
+     "deadline_days": null
+    },
+    "evidence_units": [],
+    "comment": "Signed copy to be submitted on date of joining (U009, U054); no lapse date stated",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U077",
+    "U156",
+    "U161"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "sibling has units absent from the reference that match the question: U076"
+   ]
+  },
+  {
+   "qid": "R01",
+   "party": "employer",
+   "title": "Relies on a post-employment restraint",
+   "instructions": "Does this text restrict the employee, AFTER the employment has ended, from competing or from soliciting the employer's customers or staff?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the restriction continues after the employment ends"
+    },
+    {
+     "key": "B",
+     "text": "no, the restriction applies only while the employee is still employed"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address competing or soliciting"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "restraint_months",
+     "type": "duration",
+     "unit": "months",
+     "description": ""
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {
+     "restraint_months": 12
+    },
+    "evidence_units": [
+     "U027",
+     "U035"
+    ],
+    "comment": "Non-solicitation 12 months (U027); non-compete 6 months (U035)",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U027",
+    "U028",
+    "U034",
+    "U036",
+    "U037",
+    "U064",
+    "U144"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U037 not found in sibling"
+   ]
+  },
+  {
+   "qid": "R02",
+   "party": "employer",
+   "title": "Confidentiality duty is missing",
+   "instructions": "Does this text impose a duty of confidentiality on the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must keep information confidential"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address confidentiality"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U032"
+    ],
+    "comment": "Middle of U032 OCR garbled",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U032",
+    "U034",
+    "U036",
+    "U107"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U032 not found in sibling",
+    "evidence U033 not found in sibling"
+   ]
+  },
+  {
+   "qid": "R03",
+   "party": "employer",
+   "title": "Intellectual property assignment is missing",
+   "instructions": "Does this text assign to the employer the intellectual property that the employee creates for the employer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, work the employee creates for the employer belongs to the employer"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ownership of work or inventions"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U034"
+    ],
+    "comment": "Scope sentence partly OCR garbled",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U005",
+    "U025",
+    "U035"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U035 not found in sibling"
+   ]
+  },
+  {
+   "qid": "R04",
+   "party": "employer",
+   "title": "Employee can leave on very short notice",
+   "instructions": "Does this text let the employee leave on less than 30 days' notice, or without notice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, notice shorter than 30 days, or none"
+    },
+    {
+     "key": "B",
+     "text": "no, the notice is 30 days or longer"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address the employee's notice"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "employee_notice_days",
+     "type": "duration",
+     "unit": "days",
+     "description": ""
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "B",
+    "values": {
+     "employee_notice_days": 90
+    },
+    "evidence_units": [
+     "U051"
+    ],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U003",
+    "U005",
+    "U014",
+    "U017",
+    "U024",
+    "U028",
+    "U029",
+    "U038"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "R05",
+   "party": "employer",
+   "title": "Bond is missing its amount or period",
+   "instructions": "Does this text set a bond or liquidated-damages payment WITHOUT stating both the amount and the minimum service period?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the amount or the period is missing"
+    },
+    {
+     "key": "B",
+     "text": "no, it states both the amount and the period"
+    },
+    {
+     "key": "N",
+     "text": "this text does not set a bond or a payment for leaving early"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "amount",
+     "type": "money",
+     "unit": "INR",
+     "description": ""
+    },
+    {
+     "name": "period_months",
+     "type": "duration",
+     "unit": "months",
+     "description": ""
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "B",
+    "values": {
+     "amount": 75000,
+     "period_months": 12
+    },
+    "evidence_units": [
+     "U050"
+    ],
+    "comment": "up to Rs 75,000; 12 months",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U022",
+    "U051",
+    "U052",
+    "U095",
+    "U104",
+    "U119",
+    "U130",
+    "U136"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U051 only nearly matches: values may differ"
+   ]
+  },
+  {
+   "qid": "R06",
+   "party": "employer",
+   "title": "Employer's right to end the job is restricted",
+   "instructions": "Does this text restrict the employer's right to end the employment, for example by allowing it only for cause, or only after long notice of 60 days or more?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, termination is only for cause or needs long notice"
+    },
+    {
+     "key": "B",
+     "text": "no, the employer can end it on short notice or without cause"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address ending the employment"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U051"
+    ],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U024",
+    "U028",
+    "U029",
+    "U038",
+    "U049",
+    "U051",
+    "U052",
+    "U053"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "R07",
+   "party": "employer",
+   "title": "No governing law or dispute clause",
+   "instructions": "Does this text say which law governs the contract or how disputes are resolved (courts or arbitration)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it names a governing law, a court or arbitration"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address governing law or disputes"
+    }
+   ],
+   "values_to_record": [
+    {
+     "name": "governing_law",
+     "type": "text",
+     "unit": null,
+     "description": ""
+    }
+   ],
+   "prefill": null,
+   "label": {
+    "option": "N",
+    "values": {
+     "governing_law": null
+    },
+    "evidence_units": [],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U005",
+    "U052"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "R08",
+   "party": "employer",
+   "title": "No return-of-property clause",
+   "instructions": "Does this text require the employee to return company property, data or documents when the employment ends?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employee must return property, data or documents on exit"
+    },
+    {
+     "key": "N",
+     "text": "this text does not address returning property or data"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U052"
+    ],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U035",
+    "U053",
+    "U062",
+    "U078",
+    "U082",
+    "U083",
+    "U108",
+    "U109"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  },
+  {
+   "qid": "R09",
+   "party": "employer",
+   "title": "Employer has no right to transfer the employee",
+   "instructions": "Does this letter give the employer the right to transfer or relocate the employee?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, the employer may transfer or relocate the employee"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address transfer or relocation"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U007"
+    ],
+    "comment": "Also U006 (OCR garbled opening) and U132",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U005",
+    "U006",
+    "U082",
+    "U118",
+    "U122",
+    "U134",
+    "U136"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U005 not found in sibling"
+   ]
+  },
+  {
+   "qid": "R10",
+   "party": "employer",
+   "title": "Employer has no restriction on other work",
+   "instructions": "Does this letter restrict the employee from other employment or business during the employment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, other work is restricted or needs permission"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address other work"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U026"
+    ],
+    "comment": "U026 partly OCR garbled; restricts services for persons in conflict with Wipro",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U025 not found in sibling"
+   ]
+  },
+  {
+   "qid": "R11",
+   "party": "employer",
+   "title": "Employer has no verification or withdrawal conditions",
+   "instructions": "Does this letter make the offer or the employment conditional on verification of documents, background or references?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it is conditional on verification"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address verification"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U107"
+    ],
+    "comment": "Employment subject to eligibility criteria and documents; also precondition of no false declaration (U036)",
+    "status": "agent"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U079",
+    "U080",
+    "U082"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent",
+   "propagation_flags": [
+    "evidence U038 not found in sibling"
+   ]
+  },
+  {
+   "qid": "R12",
+   "party": "employer",
+   "title": "Employer has no personal data clause",
+   "instructions": "Does this letter say how the employee's personal data may be used, or give the employee notice of it or ask for consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "yes, it explains or asks consent for the use of personal data"
+    },
+    {
+     "key": "N",
+     "text": "the letter does not address personal data"
+    }
+   ],
+   "values_to_record": [],
+   "prefill": null,
+   "label": {
+    "option": "A",
+    "values": {},
+    "evidence_units": [
+     "U078",
+     "U082"
+    ],
+    "comment": "propagated from OL04",
+    "status": "propagated"
+   },
+   "prefill_note": "no pre-fill for this question: label from scratch",
+   "hint_units": [
+    "U078",
+    "U082",
+    "U083"
+   ],
+   "hint_note": "keyword matches only: a hint to find the clause, not an answer; no hit does NOT mean the letter is silent"
+  }
+ ],
+ "propagated_from": "OL04",
+ "unmatched_units_in_sibling": 71,
+ "units_in_sibling": 165
+}

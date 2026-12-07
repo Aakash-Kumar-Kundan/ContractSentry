@@ -1,0 +1,100 @@
+{
+ "about": "Brief for the MANUAL drafter (RQ1). A person who did not take part in the assisted drafting drafts each question below from scratch, using only this brief and the milestone 3 clusters, WITHOUT looking at the bank's version. Log minutes per question with code/timing.py (mode manual).",
+ "schema": "schema/question_bank.schema.json (the 'question' definition)",
+ "legal_library": "sources/legal_library.json",
+ "to_draft": [
+  {
+   "id": "E12",
+   "party": "employee",
+   "clause_type": "probation_training_and_confirmation",
+   "title_hint": "write your own title",
+   "fields_to_fill": [
+    "title",
+    "instructions",
+    "options (with risky flags and none option last)",
+    "extract",
+    "risk_rule",
+    "legal.basis and legal.effect and legal.factor with library ids",
+    "intimation"
+   ]
+  },
+  {
+   "id": "E15",
+   "party": "employee",
+   "clause_type": "background_verification_and_documents",
+   "title_hint": "write your own title",
+   "fields_to_fill": [
+    "title",
+    "instructions",
+    "options (with risky flags and none option last)",
+    "extract",
+    "risk_rule",
+    "legal.basis and legal.effect and legal.factor with library ids",
+    "intimation"
+   ]
+  },
+  {
+   "id": "E16",
+   "party": "employee",
+   "clause_type": "conditions_precedent_and_offer_withdrawal",
+   "title_hint": "write your own title",
+   "fields_to_fill": [
+    "title",
+    "instructions",
+    "options (with risky flags and none option last)",
+    "extract",
+    "risk_rule",
+    "legal.basis and legal.effect and legal.factor with library ids",
+    "intimation"
+   ]
+  },
+  {
+   "id": "E17",
+   "party": "employee",
+   "clause_type": "data_privacy_consent",
+   "title_hint": "write your own title",
+   "fields_to_fill": [
+    "title",
+    "instructions",
+    "options (with risky flags and none option last)",
+    "extract",
+    "risk_rule",
+    "legal.basis and legal.effect and legal.factor with library ids",
+    "intimation"
+   ]
+  },
+  {
+   "id": "R09",
+   "party": "employer",
+   "clause_type": "relocation_and_transfer",
+   "title_hint": "write your own title",
+   "fields_to_fill": [
+    "title",
+    "instructions",
+    "options (with risky flags and none option last)",
+    "extract",
+    "risk_rule",
+    "legal.basis and legal.effect and legal.factor with library ids",
+    "intimation"
+   ]
+  },
+  {
+   "id": "R12",
+   "party": "employer",
+   "clause_type": "data_privacy_consent",
+   "title_hint": "write your own title",
+   "fields_to_fill": [
+    "title",
+    "instructions",
+    "options (with risky flags and none option last)",
+    "extract",
+    "risk_rule",
+    "legal.basis and legal.effect and legal.factor with library ids",
+    "intimation"
+   ]
+  }
+ ],
+ "drafted_by": null,
+ "minutes_per_question": null,
+ "status": "not started: needs a human drafter"
+}

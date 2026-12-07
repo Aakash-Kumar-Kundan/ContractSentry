@@ -1,0 +1,268 @@
+{
+ "letter_id": "OL22",
+ "employer": "Capgemini",
+ "template_id": "T07",
+ "masked_text_sha256": "4d6b5f994d59c0a6",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "Upon joining Capgemini,",
+   "start": 2380,
+   "end": 2403
+  },
+  {
+   "text": "Head - Fresher Hiring",
+   "start": 3851,
+   "end": 3872
+  },
+  {
+   "text": "ANNEXURE 1",
+   "start": 3939,
+   "end": 3949
+  },
+  {
+   "text": "Analyst and A4",
+   "start": 3962,
+   "end": 3976
+  },
+  {
+   "text": "Head - Fresher Hiring",
+   "start": 4600,
+   "end": 4621
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "Capgemini Technology Services India Limited",
+   "start": 0,
+   "end": 43,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": null,
+   "text": "(Formerly known as IGATE Global Solutions Limited)",
+   "start": 44,
+   "end": 94,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": null,
+   "text": "IT 1, IT 2, Airol MIDC, Thane - Belapur Road,",
+   "start": 95,
+   "end": 140,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": null,
+   "text": "Navi Mumbai ? 400708, Maharashtra, India.",
+   "start": 141,
+   "end": 182,
+   "clause_labels": []
+  },
+  {
+   "id": "U005",
+   "heading": null,
+   "text": "Tel: [PHONE] | Fax: [PHONE] [URL] Superset ID : [ID]",
+   "start": 183,
+   "end": 235,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": null,
+   "text": "Letter of Intent (''LOI'') Dear [CANDIDATE],",
+   "start": 236,
+   "end": 280,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": null,
+   "text": "With reference to your interview conducted by us, we are pleased to inform that you have been shortlisted for the position of Analyst and A4 with Capgemini Technology Services India Limited., (hereinafter referred to as \"Capgemini\").",
+   "start": 281,
+   "end": 514,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": null,
+   "text": "In this regard, we are proposing compensation package and benefits, the details of which are set forth in Annexure 1 to this letter.",
+   "start": 515,
+   "end": 647,
+   "clause_labels": []
+  },
+  {
+   "id": "U009",
+   "heading": null,
+   "text": "The final Employment Offer Letter shall be subject to your successful completion of all curricular requirements as laid down by the University/ Institute for award of the degree/ diploma and the minimum passing percentage/ grade/ rank/ class as determined by Capgemini.",
+   "start": 648,
+   "end": 917,
+   "clause_labels": []
+  },
+  {
+   "id": "U010",
+   "heading": null,
+   "text": "The location of your initial reporting and training and the date of your joining would be communicated to you in due course of time post successful completion of your pre-joining trainings and final semester degree/ diploma examination.",
+   "start": 918,
+   "end": 1154,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": null,
+   "text": "The date of joining and the location of posting will be purely based on business requirements of Capgemini. Capgemini solely reserves the right to make any changes to the date of joining and the location of posting during the course of your training and employment with Capgemini.",
+   "start": 1155,
+   "end": 1435,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U012",
+   "heading": null,
+   "text": "Upon accepting this LoI, you will be provided access to the ADAPT (Accelerated Digital Aid for Pre-onboarding Talent) eLearning platform which allows you to learn and master the concepts and skills required to be industry ready. The learning will be a self-paced journey inclusive of assignments, assessments and webinars as deemed appropriate by Capgemini and the successful completion of the same is a prerequisite for joining Capgemini.",
+   "start": 1436,
+   "end": 1875,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": null,
+   "text": "It is very essential that you effectively leverage this platform to complete the courses and clear",
+   "start": 1876,
+   "end": 1974,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": null,
+   "text": "the assignments and assessments. The progress made by you in this learning journey would not only help you in getting on-boarded on priority but also help you to be trained for advanced skills relevant to your career at Capgemini. We also encourage you to learn beyond the prescribed course curriculum and acquire industry recognized certifications to accelerate your career in this competitive industry.",
+   "start": 1975,
+   "end": 2379,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "Upon joining Capgemini,",
+   "text": "You are expected to enter into an employment agreement with Capgemini which shall contain details including the scope, terms and conditions of your employment and the contractual obligation with Capgemini.",
+   "start": 2404,
+   "end": 2609,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "Upon joining Capgemini,",
+   "text": "You will be on probation for a period of six months from your date of joining and subject to satisfactory performance your employment will be confirmed (vide written confirmation) at the end of six months.",
+   "start": 2610,
+   "end": 2815,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U017",
+   "heading": "Upon joining Capgemini,",
+   "text": "During your probation you may be required to undergo classroom trainings for such duration as deemed necessary by Capgemini and your performance will be evaluated periodically during such training period",
+   "start": 2816,
+   "end": 3019,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U018",
+   "heading": "Upon joining Capgemini,",
+   "text": "Capgemini reserves the right to decide the continuance of your further training and your employment depending on your performance in its opinion.",
+   "start": 3020,
+   "end": 3165,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "Upon joining Capgemini,",
+   "text": "The terms of this Letter of Intent shall remain confidential and are not to be disclosed to any third party.",
+   "start": 3166,
+   "end": 3274,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "Upon joining Capgemini,",
+   "text": "You may note that this letter should neither be construed as an offer of employment from Capgemini nor should it in any manner confirm our intent to make you an offer of employment.",
+   "start": 3275,
+   "end": 3456,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "Upon joining Capgemini,",
+   "text": "We may, at any time, at our discretion, revoke this Letter of Intent.",
+   "start": 3457,
+   "end": 3526,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "Upon joining Capgemini,",
+   "text": "We would request you to go through the above terms, and let us know if they are acceptable to you, within seven days of the issuance of this letter.",
+   "start": 3527,
+   "end": 3675,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "Upon joining Capgemini,",
+   "text": "We look forward to hearing from you. Should you have any query, please do not hesitate to contact [EMAIL]",
+   "start": 3676,
+   "end": 3781,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "Upon joining Capgemini,",
+   "text": "Thanking you, Yours Sincerely, For & On Behalf of Capgemini",
+   "start": 3782,
+   "end": 3841,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "Upon joining Capgemini,",
+   "text": "[PERSON] This is a system generated document and does not need a signature",
+   "start": 3842,
+   "end": 3938,
+   "clause_labels": []
+  },
+  {
+   "id": "U026",
+   "heading": "ANNEXURE 1",
+   "text": "[CANDIDATE] You will be under probation for six (6) months from your date of joining Capgemini. During this period, your all-inclusive annual target compensation (on a cost to company basis) will be INR 3,00,000/- (Rupees Three Lakh only). Subsequent to your successful completion of training and probation, your all-inclusive annual target compensation (on a cost to company basis) will be revised to INR 3,80,000/- (Rupees Three Lakh and Eighty Thousand only). Your compensation shall be paid on a monthly basis, in arrears. The Company shall deduct tax at source at the time of making payment.",
+   "start": 3950,
+   "end": 4561,
+   "clause_labels": [
+    "probation"
+   ]
+  },
+  {
+   "id": "U027",
+   "heading": "Analyst and A4",
+   "text": "For & On Behalf of Capgemini [PERSON] Regd Office: Pune Hinjewadi Regd. Office No. 14, Rajiv Gandhi Infotech Park, Hinjewadi Phase III, MIDC SEZ, Village Man, Taluka Mulshi, Pune - 411057, Maharashtra, India. Tel: [PHONE] | Fax: [PHONE] | CIN:",
+   "start": 4562,
+   "end": 4827,
+   "clause_labels": []
+  },
+  {
+   "id": "U028",
+   "heading": "Head - Fresher Hiring",
+   "text": "U85110PN1993PLC145950 Page 3 of 3",
+   "start": 4828,
+   "end": 4861,
+   "clause_labels": []
+  }
+ ]
+}

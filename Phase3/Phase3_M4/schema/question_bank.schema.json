@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ContractSentry Phase 3 question bank",
+  "description": "A bank is built once per document type. Everything about the document type lives here and in the legal library; the code does not change. 'weight' and 'tier' are derived from 'hierarchy' by hierarchy.py and are never typed by hand.",
+  "type": "object",
+  "required": ["bank_id", "doc_type", "version", "frozen", "questions"],
+  "properties": {
+    "bank_id": {"type": "string"}, "doc_type": {"type": "string"}, "version": {"type": "string"},
+    "frozen": {"type": "boolean"}, "bank_hash": {"type": ["string", "null"]},
+    "human_review_complete": {"type": "boolean"},
+    "review_status": {"type": "string"},
+    "clause_types": {"type": "array", "items": {"type": "string"}},
+    "questions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/question"}}
+  },
+  "$defs": {
+    "option": {"type": "object", "required": ["key", "text", "risky"], "properties": {"key": {"type": "string", "pattern": "^[A-Z]$"}, "text": {"type": "string", "minLength": 3}, "risky": {"type": "boolean"}}},
+    "extract": {"type": "object", "required": ["name", "type"], "properties": {"name": {"type": "string"}, "type": {"enum": ["money", "duration", "date", "text", "boolean", "count"]}, "unit": {"type": "string"}, "description": {"type": "string"}}},
+    "scored": {"type": "object", "required": ["value", "reason"], "properties": {"value": {}, "reason": {"type": "string", "minLength": 5}}},
+    "question": {
+      "type": "object",
+      "required": ["id", "title", "party", "doc_type", "clause_type", "instructions", "options", "none_key", "risk_mode", "risk_rule", "extract", "hierarchy", "weight", "tier", "legal", "keywords", "rules", "intimation", "provenance"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[ER][0-9]{2}$"},
+        "title": {"type": "string"}, "party": {"enum": ["employee", "employer"]}, "doc_type": {"type": "string"}, "clause_type": {"type": "string"},
+        "instructions": {"type": "string", "minLength": 20},
+        "options": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/option"}},
+        "none_key": {"type": "string"}, "risk_mode": {"enum": ["present_variant", "absent"]},
+        "risk_rule": {"type": "string"},
+        "extract": {"type": "array", "items": {"$ref": "#/$defs/extract"}},
+        "hierarchy": {"type": "object", "required": ["severity", "binds_after_exit", "enforceability", "variability"],
+                       "properties": {"severity": {"$ref": "#/$defs/scored"}, "binds_after_exit": {"$ref": "#/$defs/scored"}, "enforceability": {"$ref": "#/$defs/scored"}, "variability": {"$ref": "#/$defs/scored"}}},
+        "weight": {"enum": [0.25, 0.5, 0.75, 1.0]}, "tier": {"enum": [1, 2, 3]},
+        "legal": {"type": "object", "required": ["type", "basis", "effect", "factor", "law_as_of", "citations", "checks", "human_reviewed"],
+                   "properties": {"type": {"enum": ["statute", "doctrine", "none"]}, "basis": {"type": "string", "minLength": 20}, "effect": {"type": "string"}, "factor": {"type": "number", "minimum": 0.4, "maximum": 1.0},
+                                   "law_as_of": {"type": "string"}, "predecessor_note": {"type": "string"}, "citations": {"type": "array"}, "checks": {"type": "array"}, "human_reviewed": {"type": "boolean"}}},
+        "keywords": {"type": "array", "items": {"type": "string"}}, "rules": {"type": "object"},
+        "examples": {"type": "array"}, "intimation": {"type": "string", "minLength": 20}, "core": {"type": "boolean"}, "cuad_categories": {"type": "array"},
+        "provenance": {"type": "object", "required": ["origin", "drafted_by", "reviewed_by", "bank_version", "minutes"],
+                        "properties": {"origin": {"enum": ["phase2_reused", "phase2_updated", "phase3_new"]}, "drafted_by": {"type": "string"}, "reviewed_by": {"type": "array"}, "bank_version": {"type": "string"}, "minutes": {"type": ["number", "null"]}}}
+      }
+    }
+  }
+}

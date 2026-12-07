@@ -1,0 +1,19 @@
+qid,party,title,n,n_risky,auroc,brier,answer_accuracy,evidence_hit@1
+E01,employee,Post-employment non-compete,30,11,0.981,0.045,0.967,1.0
+E02,employee,Post-employment non-solicitation,30,12,1.0,0.022,1.0,1.0
+E03,employee,Bond or payment for leaving early,30,16,1.0,0.032,0.933,1.0
+E04,employee,Employer can end the job more easily than the employee,30,2,0.286,0.066,0.9,1.0
+E05,employee,Employer owns all the employee's work,30,18,1.0,0.006,1.0,1.0
+E06,employee,Employer can change terms unilaterally,30,8,1.0,0.008,1.0,1.0
+E07,employee,Withholding or forfeiting pay,30,10,1.0,0.007,1.0,1.0
+E08,employee,Uncapped liability or indemnity,30,8,1.0,0.006,1.0,1.0
+E09,employee,Confidentiality with no end date,30,10,0.815,0.066,0.933,0.941
+E10,employee,Foreign law or foreign courts,30,10,1.0,0.005,1.0,1.0
+R01,employer,Relies on a post-employment restraint,30,19,1.0,0.022,0.967,0.966
+R02,employer,Confidentiality duty is missing,30,13,0.932,0.068,0.933,0.941
+R03,employer,Intellectual property assignment is missing,30,6,1.0,0.019,1.0,1.0
+R04,employer,Employee can leave on very short notice,30,4,1.0,0.002,0.967,1.0
+R05,employer,Bond is missing its amount or period,30,8,1.0,0.014,0.967,1.0
+R06,employer,Employer's right to end the job is restricted,30,16,1.0,0.009,0.9,1.0
+R07,employer,No governing law or dispute clause,30,9,1.0,0.018,1.0,1.0
+R08,employer,No return-of-property clause,30,10,1.0,0.005,1.0,1.0

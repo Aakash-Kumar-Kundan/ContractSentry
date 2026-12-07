@@ -1,0 +1,308 @@
+{
+ "about": "MODEL second-pass legal check (Claude agents, 2026-11-21). NOT a human legal review; human_review_complete stays false.",
+ "decisions": {
+  "confirmed": 5,
+  "changed": 26,
+  "rejected": 0
+ },
+ "factor_changed": [
+  "E05",
+  "E06",
+  "E07",
+  "E08",
+  "E10",
+  "E11",
+  "E14",
+  "E15",
+  "E17",
+  "R01",
+  "R10"
+ ],
+ "source_checked_false": [
+  "E16",
+  "R06",
+  "R07",
+  "R08"
+ ],
+ "rows": [
+  {
+   "qid": "E01",
+   "m4_precheck": "SUPPORTED",
+   "decision": "changed",
+   "factor_m4": 0.4,
+   "factor_new": 0.4,
+   "source_checked": true,
+   "provisions_fetched": "6/6"
+  },
+  {
+   "qid": "E02",
+   "m4_precheck": "SUPPORTED_WITH_CAVEAT",
+   "decision": "changed",
+   "factor_m4": 0.6,
+   "factor_new": 0.6,
+   "source_checked": true,
+   "provisions_fetched": "4/4"
+  },
+  {
+   "qid": "E03",
+   "m4_precheck": "CARRIED_OVER",
+   "decision": "changed",
+   "factor_m4": 0.8,
+   "factor_new": 0.8,
+   "source_checked": true,
+   "provisions_fetched": "7/7"
+  },
+  {
+   "qid": "E04",
+   "m4_precheck": "UPDATED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "6/8"
+  },
+  {
+   "qid": "E05",
+   "m4_precheck": "CARRIED_OVER",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 0.9,
+   "source_checked": true,
+   "provisions_fetched": "4/4"
+  },
+  {
+   "qid": "E06",
+   "m4_precheck": "CARRIED_OVER",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 0.8,
+   "source_checked": true,
+   "provisions_fetched": "4/4"
+  },
+  {
+   "qid": "E07",
+   "m4_precheck": "UPDATED",
+   "decision": "changed",
+   "factor_m4": 0.7,
+   "factor_new": 0.6,
+   "source_checked": true,
+   "provisions_fetched": "7/7"
+  },
+  {
+   "qid": "E08",
+   "m4_precheck": "CARRIED_OVER",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 0.8,
+   "source_checked": true,
+   "provisions_fetched": "6/6"
+  },
+  {
+   "qid": "E09",
+   "m4_precheck": "ABSENCE_CLAIM",
+   "decision": "confirmed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "4/5"
+  },
+  {
+   "qid": "E10",
+   "m4_precheck": "CARRIED_OVER",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 0.9,
+   "source_checked": true,
+   "provisions_fetched": "3/3"
+  },
+  {
+   "qid": "E11",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 0.9,
+   "source_checked": true,
+   "provisions_fetched": "4/5"
+  },
+  {
+   "qid": "E12",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "4/5"
+  },
+  {
+   "qid": "E13",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "1/2"
+  },
+  {
+   "qid": "E14",
+   "m4_precheck": "SUPPORTED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 0.9,
+   "source_checked": true,
+   "provisions_fetched": "2/2"
+  },
+  {
+   "qid": "E15",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 0.9,
+   "source_checked": true,
+   "provisions_fetched": "4/4"
+  },
+  {
+   "qid": "E16",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 0.8,
+   "factor_new": 0.8,
+   "source_checked": false,
+   "provisions_fetched": "3/4"
+  },
+  {
+   "qid": "E17",
+   "m4_precheck": "SUPPORTED_NOT_YET_IN_FORCE",
+   "decision": "changed",
+   "factor_m4": 0.8,
+   "factor_new": 0.9,
+   "source_checked": true,
+   "provisions_fetched": "7/8"
+  },
+  {
+   "qid": "E18",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 0.8,
+   "factor_new": 0.8,
+   "source_checked": true,
+   "provisions_fetched": "4/5"
+  },
+  {
+   "qid": "E19",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "1/2"
+  },
+  {
+   "qid": "R01",
+   "m4_precheck": "SUPPORTED",
+   "decision": "changed",
+   "factor_m4": 0.8,
+   "factor_new": 0.4,
+   "source_checked": true,
+   "provisions_fetched": "4/4"
+  },
+  {
+   "qid": "R02",
+   "m4_precheck": "ABSENCE_CLAIM",
+   "decision": "confirmed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "3/4"
+  },
+  {
+   "qid": "R03",
+   "m4_precheck": "CARRIED_OVER",
+   "decision": "confirmed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "4/4"
+  },
+  {
+   "qid": "R04",
+   "m4_precheck": "UPDATED",
+   "decision": "confirmed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "3/4"
+  },
+  {
+   "qid": "R05",
+   "m4_precheck": "CARRIED_OVER",
+   "decision": "changed",
+   "factor_m4": 0.7,
+   "factor_new": 0.7,
+   "source_checked": true,
+   "provisions_fetched": "4/4"
+  },
+  {
+   "qid": "R06",
+   "m4_precheck": "UPDATED",
+   "decision": "confirmed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": false,
+   "provisions_fetched": "2/3"
+  },
+  {
+   "qid": "R07",
+   "m4_precheck": "CARRIED_OVER",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": false,
+   "provisions_fetched": "3/4"
+  },
+  {
+   "qid": "R08",
+   "m4_precheck": "ABSENCE_CLAIM",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": false,
+   "provisions_fetched": "5/6"
+  },
+  {
+   "qid": "R09",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "1/1"
+  },
+  {
+   "qid": "R10",
+   "m4_precheck": "SUPPORTED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 0.9,
+   "source_checked": true,
+   "provisions_fetched": "2/2"
+  },
+  {
+   "qid": "R11",
+   "m4_precheck": "AGENT_PROPOSED_UNVERIFIED",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "3/3"
+  },
+  {
+   "qid": "R12",
+   "m4_precheck": "SUPPORTED_NOT_YET_IN_FORCE",
+   "decision": "changed",
+   "factor_m4": 1.0,
+   "factor_new": 1.0,
+   "source_checked": true,
+   "provisions_fetched": "7/8"
+  }
+ ]
+}

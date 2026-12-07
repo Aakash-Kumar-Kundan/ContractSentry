@@ -1,0 +1,349 @@
+{
+  "about": "Legal source library for the offer-letter question bank. Paraphrases, source pointers and exact legal text are maintained here. This copy integrates reviewed research for questions E07-E13 dated 2026-11-21. Existing milestone provenance flags were preserved; later research is dated in retrieved_on and described in notes. Any verbatim_text_todo identifies text still requiring exact transcription or verification before submission.",
+  "accessed": "2026-11-21",
+  "entries": [
+    {
+      "id": "L01",
+      "instrument": "Indian Contract Act 1872",
+      "provision": "s.27",
+      "kind": "statute",
+      "what_it_says_paraphrase": "An agreement that restrains someone from a lawful profession, trade or business is void, apart from the goodwill-sale exception.",
+      "law_status_on_2026_11_20": "in force (unchanged)",
+      "source_urls": [
+        "https://www.legal500.com/intelligence/india/employment-and-hr/enforceability-of-post-employment-obligations-in-india",
+        "https://blog.ipleaders.in/overview-of-section-27-of-indian-contract-act-1872/",
+        "https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf",
+        "https://www.indiacode.nic.in/handle/123456789/12845"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-21",
+      "verbatim_text": "27. Agreement in restraint of trade, void.—Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.\nException 1.—Saving of agreement not to carry on business of which good-will is sold.—One who sells the good-will of a business may agree with the buyer to refrain from carrying on a similar business, within specified local limits, so long as the buyer, or any person deriving title to the good-will from him, carries on a like business therein, provided that such limits appear to the Court reasonable, regard being had to the nature of the business.",
+      "verbatim_text_todo": "Section 27 text transcribed from the official India Code Act PDF. Relevant judgment passages for L02-L04 remain to be added as verbatim excerpts if the guide requires excerpts from every case.",
+      "notes": "Updated 2026-11-21 for E09 research. Primary statutory text is included from the official India Code Indian Contract Act PDF. E09 research distinguishes a narrowly framed confidentiality duty protecting genuine confidential information/trade secrets from a post-employment restraint that may engage s.27. Do not treat s.27 as automatically invalidating all confidentiality clauses. Case sources and caveats are recorded in L02-L04."
+    },
+    {
+      "id": "L02",
+      "instrument": "Niranjan Shankar Golikari v Century Spinning and Mfg Co (SC 1967)",
+      "provision": "judgment",
+      "kind": "case",
+      "what_it_says_paraphrase": "A covenant stopping an employee from working for a competitor during the term of employment is not a restraint of trade under s.27 and can be enforced.",
+      "law_status_on_2026_11_20": "good law, widely cited",
+      "source_urls": [
+        "https://www.legal500.com/intelligence/india/employment-and-hr/enforceability-of-post-employment-obligations-in-india",
+        "https://www.mondaq.com/india/employee-rights-labour-relations/1777186/post-employment-non-compete-clauses-the-reasonableness-standard",
+        "https://indiankanoon.org/doc/452434/"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "Added direct judgment text source on 2026-11-21: Supreme Court, Niranjan Shankar Golikari v. Century Spinning and Mfg. Co. Ltd. (17 Jan 1967). The case concerns a negative covenant during the contracted employment period and confidentiality; it does not establish that every post-employment restriction is valid. Exact relevant judgment excerpt still needs to be pasted if required by the guide."
+    },
+    {
+      "id": "L03",
+      "instrument": "Superintendence Company of India v Krishan Murgai (SC 1980, 1980 AIR 1717)",
+      "provision": "judgment",
+      "kind": "case",
+      "what_it_says_paraphrase": "A covenant in a service agreement that operates after the employment ends is a restraint of trade and void under s.27; reasonableness of time or area does not save it.",
+      "law_status_on_2026_11_20": "good law, widely cited",
+      "source_urls": [
+        "https://api.sci.gov.in/jonew/judis/4508.pdf",
+        "https://wipolex-resources-eu-central-1-358922420655.s3.amazonaws.com/edocs/lexdocs/judgments/en/in/in026-jen.pdf"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "Primary Supreme Court judgment PDF linked. Retain the source-review caveat from the research: confirm the exact ratio and whether the Court decided the s.27 question itself, rather than relying only on a headnote or later treatment. Exact relevant judgment excerpt still pending."
+    },
+    {
+      "id": "L04",
+      "instrument": "Percept D'Mark (India) v Zaheer Khan (SC 2006)",
+      "provision": "judgment",
+      "kind": "case",
+      "what_it_says_paraphrase": "Reiterates that post-termination restrictive covenants fall foul of s.27.",
+      "law_status_on_2026_11_20": "good law, cited in secondary sources",
+      "source_urls": [
+        "https://manupatra.ai/assets/pdf/AI%20Analysis%20-%20Examine%20the%20enforceability%20of%20post-employment%20non-compete%20and%20nonsolicitation.pdf",
+        "https://indiankanoon.org/doc/571375/"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "Added direct text of the Supreme Court judgment, Percept D'Mark (India) Pvt. Ltd. v. Zaheer Khan (22 Mar 2006), as a judgment-text source. It addresses s.27 and a post-contract right-of-first-refusal clause. Exact relevant judgment excerpt still pending."
+    },
+    {
+      "id": "L05",
+      "instrument": "Code on Wages 2019",
+      "provision": "s.17",
+      "kind": "statute",
+      "what_it_says_paraphrase": "Fixes the time limit for paying wages (daily, weekly, fortnightly, monthly, and on separation); the appropriate Government may set other limits.",
+      "law_status_on_2026_11_20": "in force from 21 Nov 2025 (remaining provisions); replaces Payment of Wages Act 1936",
+      "source_urls": [
+        "https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf",
+        "https://tilakmarg.com/acts/code-on-wages-2019-chapter-iii-payment-of-wages/"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": "17. (1) The employer shall pay or cause to be paid wages to the employees, engaged on—\n(i) daily basis, at the end of the shift;\n(ii) weekly basis, on the last working day of the week, that is to say, before the weekly holiday;\n(iii) fortnightly basis, before the end of the second day after the end of the fortnight;\n(iv) monthly basis, before the expiry of the seventh day of the succeeding month.\n\n(2) Where an employee has been—\n(i) removed or dismissed from service; or\n(ii) retrenched or has resigned from service, or became unemployed due to closure of the establishment,\nthe wages payable to him shall be paid within two working days of his removal, dismissal, retrenchment or, as the case may be, his resignation.\n\n(3) Notwithstanding anything contained in sub-section (1) or sub-section (2), the appropriate Government may, provide any other time limit for payment of wages where it considers reasonable having regard to the circumstances under which the wages are to be paid.\n\n(4) Nothing contained in sub-section (1) or sub-section (2) shall affect any time limit for payment of wages provided in any other law for the time being in force.",
+      "verbatim_text_todo": null,
+      "notes": ""
+    },
+    {
+      "id": "L06",
+      "instrument": "Code on Wages 2019",
+      "provision": "ss.18 to 24",
+      "kind": "statute",
+      "what_it_says_paraphrase": "Wages may be reduced only by deductions the Code authorises: fines (s.19), absence (s.20), damage or loss (s.21), services (s.22), advances (s.23), loans (s.24); total deductions are capped in a wage period.",
+      "law_status_on_2026_11_20": "in force from 21 Nov 2025",
+      "source_urls": [
+        "https://tilakmarg.com/?p=5183",
+        "https://PRSINDIA.org/files/bills_acts/bills_parliament/2019/Code on Wages, 2019.pdf"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": "18. (1) Notwithstanding anything contained in any other law for the time being in force, there shall be no deductions from the wages of the employee, except those as are authorised under this Code.\n\nExplanation.—For the purposes of this sub-section,—\n(a) any payment made by an employee to the employer or his agent shall be deemed to be a deduction from his wages;\n(b) any loss of wages to an employee, for a good and sufficient cause, resulting from—\n(i) the withholding of increment or promotion, including the stoppage of an increment; or\n(ii) the reduction to a lower post or time-scale; or\n(iii) the suspension,\nshall not be deemed to be a deduction from wages in a case where the provisions made by the employer for such purposes are satisfying the requirements specified in the notification issued by the appropriate Government in this behalf.\n\n(2) Deductions from the wages of an employee shall be made in accordance with the provisions of this Code, and may be made only for the following purposes, namely:—\n(a) fines imposed on him;\n(b) deductions for his absence from duty;\n(c) deductions for damage to or loss of goods expressly entrusted to the employee for custody; or for loss of money for which he is required to account, where such damage or loss is directly attributable to his neglect or default;\n(d) deductions for house-accommodation supplied by the employer or by appropriate Government or any housing board set up under any law for the time being in force, whether the Government or such board is the employer or not, or any other authority engaged in the business of subsidising house-accommodation which may be specified in this behalf by the appropriate Government by notification;\n(e) deductions for such amenities and services supplied by the employer as the appropriate Government or any officer specified by it in this behalf may, by general or special order, authorise and such deduction shall not exceed an amount equivalent to the value of such amenities and services.\nExplanation.—For the purposes of this clause, the expression \"services\" does not include the supply of tools and raw materials required for the purposes of employment;\n(f) deductions for recovery of—\n(i) advances of whatever nature (including advances for travelling allowance or conveyance allowance), and the interest due in respect thereof, or for adjustment of overpayment of wages;\n(ii) loans made from any fund constituted for the welfare of labour, as may be prescribed by the appropriate Government, and the interest due in respect thereof;\n(g) deductions for recovery of loans granted for house-building or other purposes approved by the appropriate Government and the interest due in respect thereof;\n(h) deductions of income-tax or any other statutory levy levied by the Central Government or State Government and payable by the employee or deductions required to be made by order of a court or other authority competent to make such order;\n(i) deductions for subscription to, and for repayment of advances from any social security fund or scheme constituted by law including provident fund or pension fund or health insurance scheme or fund known by any other name;\n(j) deductions for payment of co-operative society subject to such conditions as the appropriate Government may impose;\n(k) deductions made, with the written authorisation of the employee, for payment of the fees and contribution payable by him for the membership of any Trade Union registered under the Trade Unions Act, 1926;\n(l) deductions for recovery of losses sustained by the railway administration on account of acceptance by the employee of counterfeit or base coins or mutilated or forged currency notes;\n(m) deductions for recovery of losses sustained by the railway administration on account of the failure of the employee to invoice, to bill, to collect or to account for the appropriate charges due to the railway administration whether in respect of fares, freight, demurrage, wharfage and cranage or in respect of sale of food in catering establishments or in respect of commodities in grain shops or otherwise;\n(n) deductions for recovery of losses sustained by the railway administration on account of any rebates or refunds incorrectly granted by the employee where such loss is directly attributable to his neglect or default;\n(o) deductions, made with the written authorisation of the employee, for contribution to the Prime Minister’s National Relief Fund or to such other fund as the Central Government may, by notification, specify.\n\n(3) Notwithstanding anything contained in this Code and subject to the provisions of any other law for the time being in force, the total amount of deductions which may be made under sub-section (2) in any wage period from the wages of an employee shall not exceed fifty per cent. of such wages.\n\n(4) Where the total deductions authorised under sub-section (2) exceed fifty per cent. of the wages, the excess may be recovered in such manner, as may be prescribed.\n\n(5) Where any deduction is made by the employer from the wages of an employee under this section but not deposited in the account of the trust or Government fund or any other account, as required under the provisions of the law for the time being in force, such employee shall not be held responsible for such default of the employer.\n\n19. (1) No fine shall be imposed on any employee save in respect of those acts and omissions on his part as the employer, with the previous approval of the appropriate Government or of such authority as may be prescribed, may have specified by notice under sub-section (2).\n(2) A notice specifying such acts and omissions shall be exhibited in such manner as may be prescribed, on the premises in which the employment is carried on.\n(3) No fine shall be imposed on any employee until such employee has been given an opportunity of showing cause against the fine or otherwise than in accordance with such procedure as may be prescribed for the imposition of fines.\n(4) The total amount of fine which may be imposed in any one wage-period on any employee shall not exceed an amount equal to three per cent. of the wages payable to him in respect of that wage-period.\n(5) No fine shall be imposed on any employee who is under the age of fifteen years.\n(6) No fine imposed on any employee shall be recovered from him by instalments or after the expiry of ninety days from the day on which it was imposed.\n(7) Every fine shall be deemed to have been imposed on the day of the act or omission in respect of which it was imposed.\n(8) All fines and all realisations thereof shall be recorded in a register to be kept in such manner and form as may be prescribed; and all such realisations shall be applied only to such purposes beneficial to the persons employed in the establishment as are approved by the prescribed authority.\n\n20. (1) Deductions may be made under clause (b) of sub-section (2) of section 18 only on account of the absence of an employee from the place or places where by the terms of his employment, he is required to work, such absence being for the whole or any part of the period during which he is so required to work.\n(2) The amount of such deduction shall in no case bear to the wages payable to the employed person in respect of the wage-period for which the deduction is made in a larger proportion than the period for which he was absent bears to the total period within such wage-period during which by the terms of his employment he was required to work:\nProvided that, subject to any rules made in this behalf by the appropriate Government, if ten or more employed persons acting in concert absent themselves without due notice (that is to say without giving the notice which is required under the terms of their contracts of employment) and without reasonable cause, such deduction from any such person may include such amount not exceeding his wages for eight days as may by any such terms be due to the employer in lieu of due notice.\nExplanation.—For the purposes of this section, an employee shall be deemed to be absent from the place where he is required to work if, although present in such place, he refuses, in pursuance of a stay-in strike or for any other cause which is not reasonable in the circumstances, to carry out his work.\n\n21. (1) A deduction under clause (c) or clause (n) of sub-section (2) of section 18 for damage or loss shall not exceed the amount of the damage or loss caused to the employer by negligence or default of the employee.\n(2) A deduction shall not be made under sub-section (1) until the employee has been given an opportunity of showing cause against the deduction or otherwise than in accordance with such procedure as may be prescribed for the making of such deductions.\n(3) All such deductions and all realisations thereof shall be recorded in a register to be kept in such form as may be prescribed.\n\n22. A deduction under clause (d) or clause (e) of sub-section (2) of section 18 shall not be made from the wages of an employee, unless the house-accommodation amenity or service has been accepted by him as a term of employment or otherwise and such deduction shall not exceed an amount equivalent to the value of the house-accommodation amenity or service supplied and shall be subject to such conditions as the appropriate Government may impose.\n\n23. Deductions under clause (f) of sub-section (2) of section 18 for recovery of advances given to an employee shall be subject to the following conditions, namely:—\n(a) recovery of advance of money given to an employee before the employment began shall be made from the first payment of wages to him in respect of a complete wage-period but no recovery shall be made of such advances given for travelling expenses;\n(b) recovery of advance of money given to an employee after the employment began shall be subject to such conditions as may be prescribed;\n(c) recovery of advances of wages to an employee not already earned shall be subject to such conditions as may be prescribed.\n\n24. Deductions under clause (g) of sub-section (2) of section 18 for recovery of loans granted to an employee, regulating the extent to which such loans may be granted and the rate of interest payable thereon, shall be such as may be prescribed.\n\n25. The provisions of this Chapter shall not apply to the Government establishments unless the appropriate Government, by notification, applies such provisions to the Government establishments specified in the said notification.\n\n60. Any contract or agreement whereby an employee relinquishes the right to any amount or the right to bonus due to him under this Code shall be null and void in so far as it purports to remove or reduce the liability of any person to pay such amount under this Code.\n\n61. The provisions of this Code shall have effect notwithstanding anything inconsistent therewith contained in any other law for the time being in force or in the terms of any award, agreement, settlement or contract of service.",
+      "verbatim_text_todo": null,
+      "notes": "The 50% cap on total deductions is stated in a secondary source (taxtmi.com); a person confirms it from the Code."
+    },
+    {
+      "id": "L07",
+      "instrument": "Four labour codes: commencement and repeals",
+      "provision": "notifications of 21 Nov 2025",
+      "kind": "commencement",
+      "what_it_says_paraphrase": "The Code on Wages 2019 provisions not earlier in force took effect on 21 Nov 2025 (earlier provisions: 18 Dec 2020); Payment of Wages Act 1936, Minimum Wages Act 1948, Payment of Bonus Act 1965 and Equal Remuneration Act 1976 repealed.",
+      "law_status_on_2026_11_20": "in force",
+      "source_urls": [
+        "https://www.scconline.com/blog/post/2025/11/26/enforcement-dates-of-labour-codes-legal-news/amp"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": "S.O. 5322(E).—In exercise of the powers conferred by sub-section (3) of section 1 of the Code on Wages, 2019 (29 of 2019), the Central Government hereby appoints the 21st day of November, 2025 as the date on which the following provisions of the said Code, shall come into force, namely:—\n(1) sections 1 to 41;\n(2) sub-sections (4) to (9) of section 42;\n(3) sections 43 to 66;\n(4) sub-section (1) and clauses (a) to (r) and (u) to (zc) of sub-section (2) and sub-sections (3) to (5) of section 67;\n(5) section 68;\n(6) section 69, except the provisions of the Code mentioned at serial number 3 of S.O. 4604 (E), dated the 18th December, 2020.",
+      "verbatim_text_todo": null,
+      "notes": ""
+    },
+    {
+      "id": "L08",
+      "instrument": "Industrial Relations Code 2020",
+      "provision": "commencement and repeals",
+      "kind": "commencement",
+      "what_it_says_paraphrase": "In force from 21 Nov 2025; repeals the Trade Unions Act 1926, the Industrial Employment (Standing Orders) Act 1946 and the Industrial Disputes Act 1947.",
+      "law_status_on_2026_11_20": "in force",
+      "source_urls": [
+        "https://webiis08.mondaq.com/india/employee-rights-labour-relations/1715314/labour-law-reform-takes-effect-quick-primer-for-employers"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "Whether a given IT employee is a 'worker' under the Code is not established here; most IT staff are likely outside the definition. A person confirms."
+    },
+    {
+      "id": "L09",
+      "instrument": "Code on Social Security 2020",
+      "provision": "commencement and repeals",
+      "kind": "commencement",
+      "what_it_says_paraphrase": "Subsumes nine earlier Acts, including the Payment of Gratuity Act 1972 and the Maternity Benefit Act 1961.",
+      "law_status_on_2026_11_20": "in force from 21 Nov 2025 (central rules also notified)",
+      "source_urls": [
+        "https://bharatlawhouse.in/?p=32255"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": ""
+    },
+    {
+      "id": "L10",
+      "instrument": "Digital Personal Data Protection Act 2023",
+      "provision": "ss.4, 5, 7(i)",
+      "kind": "statute",
+      "what_it_says_paraphrase": "Personal data may be processed for a lawful purpose on the basis of consent or for certain legitimate uses; consent requests need prior notice; s.7(i) lists processing for the purposes of employment or to safeguard the employer from loss or liability as a legitimate use, which is not a blanket licence.",
+      "law_status_on_2026_11_20": "enacted; the core provisions are NOT yet in force on 20 Nov 2026",
+      "source_urls": [
+        "https://www.mondaq.com/india/privacy-protection/1842994/can-employers-monitor-employee-devices-emails-and-communications-under-indias-dpdp-act",
+        "https://www.mondaq.com/india/privacy-protection/1759134/"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": ""
+    },
+    {
+      "id": "L11",
+      "instrument": "DPDP Act and Rules 2025: commencement",
+      "provision": "notifications of 13 Nov 2025",
+      "kind": "commencement",
+      "what_it_says_paraphrase": "Rules notified 13 Nov 2025; phased: institutional provisions 13 Nov 2025, consent managers 13 Nov 2026, main obligations (notice, consent, legitimate uses) 13 May 2027.",
+      "law_status_on_2026_11_20": "phased; main obligations start 13 May 2027",
+      "source_urls": [
+        "https://www.mondaq.com/india/privacy-protection/1759134/",
+        "https://www.azbpartners.com/?p=87811"
+      ],
+      "retrieved_in_milestone_4": true,
+      "retrieved_on": "2026-11-20",
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "Until then the earlier regime (the IT Act and its SPDI Rules 2011) is understood to apply; not retrieved here, so a person confirms."
+    },
+    {
+      "id": "L12",
+      "instrument": "Indian Contract Act 1872",
+      "provision": "s.23",
+      "kind": "statute",
+      "what_it_says_paraphrase": "An agreement is void if its object or consideration is unlawful, including when it is opposed to public policy.",
+      "law_status_on_2026_11_20": "in force (carried over)",
+      "source_urls": [
+        "https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf",
+        "https://www.indiacode.nic.in/handle/123456789/12845"
+      ],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": "2026-11-21",
+      "verbatim_text": "23. What considerations and objects are lawful, and what not.—The consideration or object of an agreement is lawful, unless—\nit is forbidden by law; or\nis of such a nature that, if permitted, it would defeat the provisions of any law; or\nis fraudulent; or\ninvolves or implies injury to the person or property of another; or\nthe Court regards it as immoral, or opposed to public policy.\n\nIn each of these cases, the consideration or object of an agreement is said to be unlawful. Every agreement of which the object or consideration is unlawful is void.",
+      "verbatim_text_todo": "Section 23 text transcribed from the official India Code Indian Contract Act PDF. Illustrations are omitted; include them only if needed for the question's analysis.",
+      "notes": "Official India Code Indian Contract Act PDF checked on 2026-11-21. Section 23 addresses unlawful consideration/object and public policy generally; it does not independently establish that an employer's training-linked confirmation condition is invalid, unfair, or arbitrary. For E12, use only as the general unlawful-object/public-policy provision and avoid treating 'grossly one-sided' as a standalone automatic test. The provision does not itself set training or probation confirmation standards."
+    },
+    {
+      "id": "L13",
+      "instrument": "Indian Contract Act 1872",
+      "provision": "s.28",
+      "kind": "statute",
+      "what_it_says_paraphrase": "An agreement that restricts a party from enforcing rights through ordinary legal proceedings, or limits the time for doing so, is void, with exceptions.",
+      "law_status_on_2026_11_20": "in force (carried over)",
+      "source_urls": [
+        "https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf",
+        "https://www.indiacode.nic.in/handle/123456789/12845"
+      ],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": "2026-11-21",
+      "verbatim_text": "28. Agreements in restraint of legal proceedings, void.—Every agreement,—\n(a) by which any party thereto is restricted absolutely from enforcing his rights under or in respect of any contract, by the usual legal proceedings in the ordinary tribunals, or which limits the time within which he may thus enforce his rights; or\n(b) which extinguishes the rights of any party thereto, or discharges any party thereto, from any liability, under or in respect of any contract on the expiry of a specified period so as to restrict any party from enforcing his rights,\nis void to the extent.\nException 1.—Saving of contract to refer to arbitration dispute that may arise.—This section shall not render illegal a contract, by which two or more persons agree that any dispute which may arise between them in respect of any subject or class of subjects shall be referred to arbitration, and that only the amount awarded in such arbitration shall be recoverable in respect of the dispute so referred.\nException 2.—Saving of contract to refer questions that have already arisen.—Nor shall this section render illegal any contract in writing, by which two or more persons agree to refer to arbitration any question between them which has already arisen, or affect any provision of any law in force for the time being as to references to arbitration.",
+      "verbatim_text_todo": "Section 28 transcribed from official India Code Indian Contract Act PDF. If relying on Exception 3 (bank/financial institution guarantee), include that exact text separately; it is not reproduced here.",
+      "notes": "Updated for E10 on 2026-11-21. Section 28 does not automatically invalidate every choice-of-court clause. The E10 review relies on the distinction between an absolute bar on legal proceedings and a clear exclusive-jurisdiction clause selecting a court that already has jurisdiction. Official Act text added; judgment sources and analysis are in L18 notes."
+    },
+    {
+      "id": "L14",
+      "instrument": "Indian Contract Act 1872",
+      "provision": "s.62",
+      "kind": "statute",
+      "what_it_says_paraphrase": "Parties may rescind or alter a contract by agreement.",
+      "law_status_on_2026_11_20": "in force (carried over)",
+      "source_urls": [],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": null,
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "Carried over; not re-retrieved."
+    },
+    {
+      "id": "L15",
+      "instrument": "Indian Contract Act 1872",
+      "provision": "s.74",
+      "kind": "statute",
+      "what_it_says_paraphrase": "Where a sum is named as payable on breach, the injured party gets reasonable compensation not exceeding that sum; courts can reduce a penal amount.",
+      "law_status_on_2026_11_20": "in force (carried over)",
+      "source_urls": [],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": null,
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "Carried over; not re-retrieved."
+    },
+    {
+      "id": "L16",
+      "instrument": "Indian Contract Act 1872",
+      "provision": "ss.124 to 125",
+      "kind": "statute",
+      "what_it_says_paraphrase": "Contract of indemnity and the indemnity-holder's rights.",
+      "law_status_on_2026_11_20": "in force (carried over)",
+      "source_urls": [],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": "2026-11-21",
+      "verbatim_text": "124. “Contract of indemnity” defined.—A contract by which one party promises to save the other from loss caused to him by the conduct of the promisor himself, or by the conduct of any other person, is called a “contract of indemnity”.\n\nIllustration\n\nA contracts to indemnify B against the consequences of any proceedings which C may take against B in respect of a certain sum of 200 rupees. This is a contract of indemnity.\n\n125. Rights of indemnity-holder when sued.—The promisee in a contract of indemnity, acting within the scope of his authority, is entitled to recover from the promisor—\n\n(1) all damages which he may be compelled to pay in any suit in respect of any matter to which the promise to indemnify applies;\n(2) all costs which he may be compelled to pay in any such suit if, in bringing or defending it, he did not contravene the orders of the promisor, and acted as it would have been prudent for him to act in the absence of any contract of indemnity, or if the promisor authorized him to bring or defend the suit;\n(3) all sums which he may have paid under the terms of any compromise of any such suit, if the compromise was not contrary to the orders of the promisor, and was one which it would have been prudent for the promisee to make in the absence of any contract of indemnity, or if the promisor authorized him to compromise the suit.\n\nRelated provisions reviewed (official India Code text):\n\n23. What considerations and objects are lawful, and what not.—The consideration or object of an agreement is lawful, unless— it is forbidden by law; or is of such a nature that if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy. In each of these cases, the consideration or object of an agreement is said to be unlawful. Every agreement of which the object or consideration is unlawful is void.\n\n73. Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.\n\nCompensation for failure to discharge obligation resembling those created by contract.—When an obligation resembling those created by contract has been incurred and has not been discharged, any person injured by the failure to discharge it is entitled to receive the same compensation from the party in default, as if such person had contracted to discharge it and had broken his contract.\n\nExplanation.—In estimating the loss or damage arising from a breach of contract, the means which existed of remedying the inconvenience caused by the non-performance of the contract must be taken into account.",
+      "verbatim_text_todo": null,
+      "notes": "Carried over; not re-retrieved."
+    },
+    {
+      "id": "L17",
+      "instrument": "Copyright Act 1957",
+      "provision": "s.17(c)",
+      "kind": "statute",
+      "what_it_says_paraphrase": "The employer is first owner of a work made by an employee in the course of employment under a contract of service, absent an agreement to the contrary.",
+      "law_status_on_2026_11_20": "in force (carried over)",
+      "source_urls": [],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": null,
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "Carried over; not re-retrieved."
+    },
+    {
+      "id": "L18",
+      "instrument": "Arbitration and Conciliation Act 1996",
+      "provision": "general",
+      "kind": "statute",
+      "what_it_says_paraphrase": "Framework for an agreed arbitration forum.",
+      "law_status_on_2026_11_20": "in force (carried over)",
+      "source_urls": [
+        "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_3_46_00004_199626_1517807323919&filename=a1996-26.pdf&type=actfile"
+      ],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": "2026-11-21",
+      "verbatim_text": "7. Arbitration agreement.—(1) In this Part, “arbitration agreement” means an agreement by the parties to submit to arbitration all or certain disputes which have arisen or which may arise between them in respect of a defined legal relationship, whether contractual or not.\n(2) An arbitration agreement may be in the form of an arbitration clause in a contract or in the form of a separate agreement.\n(3) An arbitration agreement shall be in writing.\n(4) An arbitration agreement is in writing if it is contained in—\n(a) a document signed by the parties;\n(b) an exchange of letters, telex, telegrams or other means of telecommunication including communication through electronic means which provide a record of the agreement; or",
+      "verbatim_text_todo": "Section 7 transcribed from the official India Code Arbitration and Conciliation Act PDF. Sections 44, 45 and 48 are referenced in the E10 research notes but their exact text is not reproduced here; add those provisions if the final legal review relies on their wording.",
+      "notes": "Carried over; not re-retrieved."
+    },
+    {
+      "id": "L19",
+      "instrument": "Indian Contract Act 1872",
+      "provision": "s.5",
+      "kind": "statute",
+      "what_it_says_paraphrase": "A proposal may be revoked before the acceptance is communicated to the proposer.",
+      "law_status_on_2026_11_20": "in force (proposed by the drafting agent from general knowledge)",
+      "source_urls": [],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": null,
+      "verbatim_text": null,
+      "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+      "notes": "NOT retrieved and not in the Phase 2 sheet: a person must retrieve and confirm before E16 relies on it."
+    },
+    {
+      "id": "L20",
+      "instrument": "Karnataka Shops and Commercial Establishments Act, 1961 (Karnataka example; state coverage must be confirmed)",
+      "provision": "ss.3 and 39; E12/E13 applicability not determined",
+      "kind": "statute",
+      "what_it_says_paraphrase": "Section 3 contains exemptions/coverage rules. Section 39(1) generally protects a covered employee with at least six months' continuous service from removal/dismissal without reasonable cause and one month's notice or pay in lieu, subject to the misconduct enquiry proviso; s.39(7) preserves longer notice or more favourable benefits. This is not a general transfer provision.",
+      "law_status_on_2026_11_20": "Karnataka Act in force; applicability depends on employer/establishment and exemptions",
+      "source_urls": [
+        "https://www.indiacode.nic.in/bitstream/123456789/7609/1/8_of_1962_%28e%29.pdf",
+        "https://www.indiacode.nic.in/handle/123456789/7609",
+        "https://dawnhrs.com/blog/wp-content/uploads/2026/10/KSCE-Bill-2026.pdf",
+        "https://api.sci.gov.in/supremecourt/2023/50146/50146_2023_7_1501_59845_Judgement_28-Feb-2025.pdf",
+        "https://indiankanoon.org/doc/5710644/"
+      ],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": "2026-11-21",
+      "verbatim_text": "39. Notice of dismissal.—(1) No employer shall remove or dismiss an employee who has put in service under him continuously for a period of not less than six months, except for a reasonable cause and unless and until one month's previous notice or pay in lieu thereof has been given to him:\nProvided that where misconduct of an employee is brought on record with proof at an enquiry held for the purpose, he shall not be entitled to the notice or pay in lieu of such notice.\n(7) If under any other law or under the terms of an award, agreement or contract of service, any employee is entitled to a longer period of notice or to more favourable benefits that are provided in sub-section (1) or sub-section (3) the provisions of the said sub-sections shall have effect as if such period of notice and such benefits had been enacted in this Act.",
+      "verbatim_text_todo": "Section 39(1) and (7) transcribed from the official India Code scan link; verify wording against the scan before submission because the PDF is a scanned Act. Section 3 exemption text is not reproduced. The Sarita Choudhary judgment is cited in E11 notes but its relevant paragraphs are not reproduced. No primary transfer-case excerpt has been added for E13.",
+      "notes": "Updated on 2026-11-21 using the Karnataka Shops and Commercial Establishments Act, 1961, India Code PDF/record, and Supreme Court Sarita Choudhary v. High Court of Madhya Pradesh, 2025 INSC 289 (official judgment link; a judgment-text mirror is also listed). Karnataka is only the state example used in E11 research. Confirm the actual employer's state, establishment coverage and s.3 exemptions before applying it. E11: Sarita Choudhary concerned judicial officers; it is not a direct rule for every private-sector probationer. E12: s.39 does not specifically govern training-linked confirmation. E13: s.39 is not a transfer authority; the corrected transfer basis is conditional on contract/service rules/standing orders and no specific primary transfer judgment has been added to this entry yet."
+    },
+    {
+      "id": "L21",
+      "instrument": "Industrial Relations Code 2020",
+      "provision": "ss.2(zr), 28(1), First Schedule item 1",
+      "kind": "statute",
+      "what_it_says_paraphrase": "The Code defines 'worker' with exclusions, including managerial/administrative employees and specified supervisory employees. Chapter IV on standing orders applies to industrial establishments with 300 or more workers; the First Schedule includes classification of workers as permanent, temporary, apprentices, probationers, badlis, or fixed-term employees.",
+      "law_status_on_2026_11_20": "in force",
+      "source_urls": [
+        "https://www.indiacode.nic.in/bitstream/123456789/22040/1/a35_of_2020.pdf"
+      ],
+      "retrieved_in_milestone_4": false,
+      "retrieved_on": "2026-11-21",
+      "verbatim_text": "Section 28(1): The provisions of this Chapter shall apply to every industrial establishment wherein three hundred or more than three hundred workers, are employed, or were employed on any day of the preceding twelve months.\n\nFirst Schedule, item 1: Classification of workers, whether permanent, temporary, apprentices, probationers, badlis or fixed term employment.",
+      "verbatim_text_todo": "Relevant excerpts transcribed from the official India Code Industrial Relations Code PDF; section 2(zr) definition/exclusions were checked in the same official PDF. Include full definition only if needed for a particular coverage determination.",
+      "notes": "Checked against the official India Code Act PDF on 2026-11-21. This supports that covered standing orders may address probationer classification; it does not specifically prescribe subjective training-linked confirmation criteria or apply to every private-sector office employee. Determine establishment threshold and whether the individual meets the statutory definition of 'worker' before applying."
+    }
+  ]
+}

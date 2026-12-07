@@ -1,0 +1,531 @@
+[
+ {
+  "letter": "OL01",
+  "qid": "E03",
+  "template": "T01",
+  "read_mode": "digital",
+  "AGENT-A": {
+   "option": "N",
+   "values": {
+    "amount": null,
+    "period_months": 24
+   },
+   "evidence_units": [],
+   "comment": "Service Agreement for 2 years must be signed (U006) but no payment for leaving early is stated in the letter.",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "N",
+   "values": {
+    "amount": null,
+    "period_months": null
+   },
+   "evidence_units": [],
+   "comment": "U006 requires signing a 2-year Service Agreement but no payment or bond terms are in the letter",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "values differ",
+  "final": {
+   "option": "N",
+   "values": {
+    "amount": null,
+    "period_months": null
+   },
+   "evidence_units": [],
+   "note": "Followed AGENT-B: U006 only requires signing a 2-year Service Agreement; no payment, bond amount or repayment for leaving early is stated, so period_months is left null rather than 24."
+  }
+ },
+ {
+  "letter": "OL01",
+  "qid": "E09",
+  "template": "T01",
+  "read_mode": "digital",
+  "AGENT-A": {
+   "option": "A",
+   "values": {
+    "confidentiality_years": null
+   },
+   "evidence_units": [
+    "U006"
+   ],
+   "comment": "Only a reference to a Non-Disclosure Agreement to be signed; '(for a period of 2 years' may apply to the NDA as well as the Service Agreement (unclosed parenthesis).",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "B",
+   "values": {
+    "confidentiality_years": 2
+   },
+   "evidence_units": [
+    "U006"
+   ],
+   "comment": "U006 'NDA and Service Agreement (for a period of 2 years'; unclear whether 2 years applies to the NDA; NDA terms not in letter",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "A",
+   "values": {
+    "confidentiality_years": null
+   },
+   "evidence_units": [
+    "U006"
+   ],
+   "note": "AMBIGUOUS: U006 only requires signing an NDA whose terms are not in the letter; the unclosed '(for a period of 2 years' most naturally attaches to the Service Agreement, so no end date is stated for confidentiality. Followed AGENT-A."
+  }
+ },
+ {
+  "letter": "OL01",
+  "qid": "E15",
+  "template": "T01",
+  "read_mode": "digital",
+  "AGENT-A": {
+   "option": "N",
+   "values": {
+    "verification_period_days": null
+   },
+   "evidence_units": [],
+   "comment": "U011 reserves the right to conduct background reference checks for all employees but says nothing about withdrawal or termination on an unsatisfactory result.",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "A",
+   "values": {
+    "verification_period_days": null
+   },
+   "evidence_units": [
+    "U011"
+   ],
+   "comment": "reserves right to background checks for all employees (no time limit); consequence of a bad check not stated",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "N",
+   "values": {
+    "verification_period_days": null
+   },
+   "evidence_units": [],
+   "note": "AMBIGUOUS: U011 reserves the right to background checks but states no withdrawal or termination on an unsatisfactory result, so the letter does not address verification as a ground to end the offer or job. Followed AGENT-A, consistent with R11."
+  }
+ },
+ {
+  "letter": "OL01",
+  "qid": "R05",
+  "template": "T01",
+  "read_mode": "digital",
+  "AGENT-A": {
+   "option": "N",
+   "values": {
+    "amount": null,
+    "period_months": 24
+   },
+   "evidence_units": [],
+   "comment": "2-year Service Agreement mentioned (U006) with no amount and no payment term; whether it is a bond is not stated.",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "N",
+   "values": {
+    "amount": null,
+    "period_months": null
+   },
+   "evidence_units": [],
+   "comment": "2-year Service Agreement mentioned (U006) without any payment terms",
+   "status": "agent"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "values differ",
+  "final": {
+   "option": "N",
+   "values": {
+    "amount": null,
+    "period_months": null
+   },
+   "evidence_units": [],
+   "note": "Followed AGENT-B: the 2-year Service Agreement in U006 sets no payment, so the letter sets no bond; values null for the not-addressed option."
+  }
+ },
+ {
+  "letter": "OL01",
+  "qid": "R11",
+  "template": "T01",
+  "read_mode": "digital",
+  "AGENT-A": {
+   "option": "N",
+   "values": {},
+   "evidence_units": [],
+   "comment": "Background checks reserved (U011) but offer not made conditional on them.",
+   "status": "agent"
+  },
+  "AGENT-B": {
+   "option": "A",
+   "values": {},
+   "evidence_units": [
+    "U011"
+   ],
+   "comment": "right to conduct background reference checks; not expressly a condition of the offer",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "N",
+   "values": {},
+   "evidence_units": [],
+   "note": "Followed AGENT-A: U011 only reserves the right to conduct background checks; neither the offer nor the employment is made conditional on them."
+  }
+ },
+ {
+  "letter": "OL04",
+  "qid": "E08",
+  "template": "T03",
+  "read_mode": "digital",
+  "AGENT-A": {
+   "option": "B",
+   "values": {
+    "cap_amount": 75000
+   },
+   "evidence_units": [
+    "U051"
+   ],
+   "comment": "No general indemnity; only liability is liquidated damages capped 'up to' Rs 75,000 for leaving early. Unclear whether this counts as liability for losses.",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "N",
+   "values": {
+    "cap_amount": null
+   },
+   "evidence_units": [],
+   "comment": "No indemnity/loss clause. Liquidated damages for early exit are capped at Rs 75,000 (U051) - could be read as B.",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "N",
+   "values": {
+    "cap_amount": null
+   },
+   "evidence_units": [],
+   "note": "AMBIGUOUS: followed AGENT-B; whole letter read, no indemnity or liability-for-losses clause. The capped liquidated damages in U051 are a payment for leaving early (E03), not compensation for losses."
+  }
+ },
+ {
+  "letter": "OL04",
+  "qid": "E16",
+  "template": "T03",
+  "read_mode": "digital",
+  "AGENT-A": {
+   "option": "B",
+   "values": {},
+   "evidence_units": [
+    "U043",
+    "U044",
+    "U049"
+   ],
+   "comment": "Withdrawal on stated 60% marks, backlogs, malpractice; but U007 also allows 'any other criteria specified by the Company'. The question lists marks/documents as broad grounds while option B treats minimum score as objective.",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "A",
+   "values": {},
+   "evidence_units": [
+    "U007",
+    "U043",
+    "U049"
+   ],
+   "comment": "Withdrawal on min. 60% marks/backlogs (objective, B-like) but U007 adds 'any other criteria specified by the Company'; options list marks under both A and B.",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "A",
+   "values": {},
+   "evidence_units": [
+    "U007",
+    "U043",
+    "U049"
+   ],
+   "note": "AMBIGUOUS: followed AGENT-B; withdrawal rests on 60% marks/backlogs (U043-U048) and malpractice (U049), but U007 also makes the offer subject to 'any other criteria specified by the Company', an open-ended ground, and the question lists marks under broad grounds."
+  }
+ },
+ {
+  "letter": "OL21",
+  "qid": "E01",
+  "template": "T08",
+  "read_mode": "ocr",
+  "AGENT-A": {
+   "option": "B",
+   "values": {
+    "restraint_months": null
+   },
+   "evidence_units": [
+    "U034"
+   ],
+   "comment": "OCR letter. Other-work bar during employment only; start of U034 garbled. No post-employment non-compete.",
+   "status": "agent"
+  },
+  "AGENT-B": {
+   "option": "N",
+   "values": {
+    "restraint_months": null
+   },
+   "evidence_units": [],
+   "comment": "No post-employment non-compete in the text; separate Non-Solicitation Agreement (U031, U040) not included. U034 start garbled (OCR) but readable part concerns other work during employment.",
+   "status": "agent"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "B",
+   "values": {
+    "restraint_months": null
+   },
+   "evidence_units": [
+    "U034"
+   ],
+   "note": "Followed AGENT-A: the readable part of U034 bars other work or interest in any other trade or business during employment; nothing restricts competition after it ends (the Non-Solicitation Agreement in U031/U040 is not included)."
+  }
+ },
+ {
+  "letter": "OL21",
+  "qid": "E04",
+  "template": "T08",
+  "read_mode": "ocr",
+  "AGENT-A": {
+   "option": "A",
+   "values": {
+    "employer_notice_days": 60,
+    "employee_notice_days": 60
+   },
+   "evidence_units": [
+    "U029",
+    "U031",
+    "U032"
+   ],
+   "comment": "OCR letter. Mutual 2 months' notice 'valid after completion of work agreement', but employee cannot exit before 2.6 years while employer may terminate on broad harm grounds (U032) or immediately (U028, U035).",
+   "status": "agent"
+  },
+  "AGENT-B": {
+   "option": "B",
+   "values": {
+    "employer_notice_days": 60,
+    "employee_notice_days": 60
+   },
+   "evidence_units": [
+    "U029"
+   ],
+   "comment": "Either party two months after 'work agreement' completed; employer can also terminate immediately for background-check issues (U028), harm (U032), conduct (U035); employee cannot exit before 2.6 years (U031).",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "A",
+   "values": {
+    "employer_notice_days": 60,
+    "employee_notice_days": 60
+   },
+   "evidence_units": [
+    "U029",
+    "U031",
+    "U032"
+   ],
+   "note": "AMBIGUOUS: notice is mutual two months (U029), but the employee cannot exit before 2.6 years (U031) while the employer may terminate on broad 'harm' grounds (U032) or immediately (U028, U035). Followed AGENT-A."
+  }
+ },
+ {
+  "letter": "OL21",
+  "qid": "E08",
+  "template": "T08",
+  "read_mode": "ocr",
+  "AGENT-A": {
+   "option": "A",
+   "values": {
+    "cap_amount": null
+   },
+   "evidence_units": [
+    "U042",
+    "U024"
+   ],
+   "comment": "OCR letter. Recovery of hiring costs and unspecified 'penalty'; no cap stated. Not an express indemnity.",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "B",
+   "values": {
+    "cap_amount": null
+   },
+   "evidence_units": [
+    "U030"
+   ],
+   "comment": "No indemnity; damages for notice breach limited to two months' salary; but 'any possible legal action' (U033) and penalty (U024) unquantified.",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "A",
+   "values": {
+    "cap_amount": null
+   },
+   "evidence_units": [
+    "U024",
+    "U042"
+   ],
+   "note": "AMBIGUOUS: followed AGENT-A; the notice-breach damages are capped at two months' salary (U030), but U042 recovers unquantified hiring and training costs and U024 imposes an unquantified penalty, with no limit stated."
+  }
+ },
+ {
+  "letter": "OL21",
+  "qid": "E16",
+  "template": "T08",
+  "read_mode": "ocr",
+  "AGENT-A": {
+   "option": "B",
+   "values": {},
+   "evidence_units": [
+    "U028"
+   ],
+   "comment": "OCR letter. Offer subject to reference/background checks.",
+   "status": "agent"
+  },
+  "AGENT-B": {
+   "option": "A",
+   "values": {},
+   "evidence_units": [
+    "U028"
+   ],
+   "comment": "Offer subject to reference/background checks; broad ground ('information detrimental to the interest'); worded as termination rather than withdrawal.",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "A",
+   "values": {},
+   "evidence_units": [
+    "U028"
+   ],
+   "note": "Followed AGENT-B: U028 lets the company end the offer/appointment if checks reveal 'any information detrimental to the interest of the company', which is a broad, subjective ground rather than an objective condition."
+  }
+ },
+ {
+  "letter": "OL21",
+  "qid": "E19",
+  "template": "T08",
+  "read_mode": "ocr",
+  "AGENT-A": {
+   "option": "B",
+   "values": {
+    "deadline_days": null
+   },
+   "evidence_units": [
+    "U004"
+   ],
+   "comment": "OCR letter. Joining on or before 1 July 2021, may be postponed; no lapse stated.",
+   "status": "agent"
+  },
+  "AGENT-B": {
+   "option": "N",
+   "values": {
+    "deadline_days": null
+   },
+   "evidence_units": [],
+   "comment": "Joining on or before 1 July 2021 (may postpone) but no lapse stated.",
+   "status": "agent"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "B",
+   "values": {
+    "deadline_days": null
+   },
+   "evidence_units": [
+    "U004"
+   ],
+   "note": "Followed AGENT-A: U004 states joining 'on or before 1st July 2021' but says it may be postponed and states no lapse; deadline_days 169 is computed from the letter date 13/01/2021 to 01/07/2021. [Coordinator: computed deadline_days removed — option B means no lapse, and neither annotator recorded a value.]"
+  }
+ },
+ {
+  "letter": "OL21",
+  "qid": "R06",
+  "template": "T08",
+  "read_mode": "ocr",
+  "AGENT-A": {
+   "option": "B",
+   "values": {},
+   "evidence_units": [
+    "U032"
+   ],
+   "comment": "OCR letter. Employer may terminate for any action causing harm, and immediately in U028/U035, despite 2 months' notice in U029.",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "A",
+   "values": {},
+   "evidence_units": [
+    "U029"
+   ],
+   "comment": "Two months' (60 days) notice either party; immediate termination for cause also allowed (U028, U032, U035).",
+   "status": "agent"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "A",
+   "values": {},
+   "evidence_units": [
+    "U029"
+   ],
+   "note": "AMBIGUOUS: followed AGENT-B; termination without cause needs two months' (60 days) notice (U029), and the immediate grounds (U028, U032, U035) are for cause, though U032's 'harm' ground is very broad."
+  }
+ },
+ {
+  "letter": "OL24",
+  "qid": "E19",
+  "template": "T09",
+  "read_mode": "digital",
+  "AGENT-A": {
+   "option": "B",
+   "values": {
+    "deadline_days": 90
+   },
+   "evidence_units": [
+    "U010"
+   ],
+   "comment": "Offer valid 3 months, withdrawn if no response, but extension possible at Cognizant's sole discretion; fits both A and B.",
+   "status": "unclear"
+  },
+  "AGENT-B": {
+   "option": "A",
+   "values": {
+    "deadline_days": 90
+   },
+   "evidence_units": [
+    "U010"
+   ],
+   "comment": "valid 3 months (~90 days), then 'shall stand withdrawn'; extension at Cognizant's sole discretion",
+   "status": "unclear"
+  },
+  "model_prefill_option": null,
+  "reason_in_queue": "option differs",
+  "final": {
+   "option": "A",
+   "values": {
+    "deadline_days": 90
+   },
+   "evidence_units": [
+    "U010"
+   ],
+   "note": "AMBIGUOUS: followed AGENT-B; U010 says the offer is valid 3 months and 'shall stand withdrawn and will be considered as void' if no response, an automatic lapse; extension is only at Cognizant's sole discretion, which does not stop the lapse."
+  }
+ }
+]

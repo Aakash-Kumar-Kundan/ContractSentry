@@ -1,0 +1,12 @@
+# Milestones 2 to 4 (verification) and milestone 5 (Gemini). Python 3.10 or newer. No GPU needed.
+numpy
+scipy
+scikit-learn
+jsonschema
+rapidfuzz
+spacy
+pymupdf          # only needed to re-run milestone 1 from the PDFs (PRIVATE package)
+rapidocr         # only needed to re-run milestone 1 OCR
+google-genai     # milestone 5: the Gemini API client
+# then: python -m spacy download en_core_web_md
+# optional, milestone 3 embedding check only: sentence-transformers

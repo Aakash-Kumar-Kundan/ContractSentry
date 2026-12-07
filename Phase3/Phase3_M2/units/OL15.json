@@ -1,0 +1,1714 @@
+{
+ "letter_id": "OL15",
+ "employer": "TCS",
+ "template_id": "T04",
+ "masked_text_sha256": "dc90ceaa73113dd5",
+ "clause_rules_version": "0.1-provisional",
+ "headings": [
+  {
+   "text": "Sub: Letter of Offer",
+   "start": 140,
+   "end": 160
+  },
+  {
+   "text": "COMPENSATION AND BENEFITS",
+   "start": 1901,
+   "end": 1926
+  },
+  {
+   "text": "BASIC SALARY",
+   "start": 1927,
+   "end": 1939
+  },
+  {
+   "text": "BOUQUET OF BENEFITS (BoB)",
+   "start": 2004,
+   "end": 2029
+  },
+  {
+   "text": "House Rent Allowance (HRA)",
+   "start": 2765,
+   "end": 2791
+  },
+  {
+   "text": "Leave Travel Allowance",
+   "start": 2968,
+   "end": 2990
+  },
+  {
+   "text": "Food Card",
+   "start": 3357,
+   "end": 3366
+  },
+  {
+   "text": "PERFORMANCE PAY",
+   "start": 3787,
+   "end": 3802
+  },
+  {
+   "text": "Monthly Performance Pay",
+   "start": 3803,
+   "end": 3826
+  },
+  {
+   "text": "Quarterly Variable Allowance",
+   "start": 4039,
+   "end": 4067
+  },
+  {
+   "text": "CITY ALLOWANCE",
+   "start": 4801,
+   "end": 4815
+  },
+  {
+   "text": "XPLORE/ LEARNING INCENTIVES",
+   "start": 5143,
+   "end": 5170
+  },
+  {
+   "text": "OTHER BENEFITS",
+   "start": 5414,
+   "end": 5428
+  },
+  {
+   "text": "Health Insurance Scheme",
+   "start": 5429,
+   "end": 5452
+  },
+  {
+   "text": "HIS offers the following benefits",
+   "start": 5580,
+   "end": 5614
+  },
+  {
+   "text": "Basic Cover",
+   "start": 5615,
+   "end": 5626
+  },
+  {
+   "text": "Higher Hospitalisation",
+   "start": 6113,
+   "end": 6135
+  },
+  {
+   "text": "Maternity Leave",
+   "start": 6647,
+   "end": 6662
+  },
+  {
+   "text": "Tata Sons and Consultancy Services Employees' Welfare Trust (TWT)",
+   "start": 6929,
+   "end": 6994
+  },
+  {
+   "text": "Loans",
+   "start": 7416,
+   "end": 7421
+  },
+  {
+   "text": "Professional Memberships",
+   "start": 7481,
+   "end": 7505
+  },
+  {
+   "text": "RETIRALS",
+   "start": 7611,
+   "end": 7619
+  },
+  {
+   "text": "Provident Fund",
+   "start": 7620,
+   "end": 7634
+  },
+  {
+   "text": "Gratuity",
+   "start": 7875,
+   "end": 7883
+  },
+  {
+   "text": "TERMS AND CONDITIONS",
+   "start": 7966,
+   "end": 7986
+  },
+  {
+   "text": "Aggregate Percentage Requirements",
+   "start": 7987,
+   "end": 8020
+  },
+  {
+   "text": "Pre requisites for Joining",
+   "start": 9204,
+   "end": 9230
+  },
+  {
+   "text": "Training Period",
+   "start": 10004,
+   "end": 10019
+  },
+  {
+   "text": "Working Hours",
+   "start": 11227,
+   "end": 11240
+  },
+  {
+   "text": "Mobility",
+   "start": 11407,
+   "end": 11415
+  },
+  {
+   "text": "Compensation Structure / Salary components",
+   "start": 11630,
+   "end": 11672
+  },
+  {
+   "text": "Increments and Promotions",
+   "start": 11816,
+   "end": 11841
+  },
+  {
+   "text": "Alternative Occupation / Employment",
+   "start": 12049,
+   "end": 12084
+  },
+  {
+   "text": "Confidentiality Agreement",
+   "start": 12379,
+   "end": 12404
+  },
+  {
+   "text": "Service Agreement",
+   "start": 13013,
+   "end": 13030
+  },
+  {
+   "text": "Overseas International Assignment Agreement",
+   "start": 13510,
+   "end": 13553
+  },
+  {
+   "text": "Terms and Conditions",
+   "start": 14537,
+   "end": 14557
+  },
+  {
+   "text": "TATA Code of Conduct",
+   "start": 14721,
+   "end": 14741
+  },
+  {
+   "text": "Notice Period",
+   "start": 14864,
+   "end": 14877
+  },
+  {
+   "text": "Retirement",
+   "start": 16051,
+   "end": 16061
+  },
+  {
+   "text": "Pre-employment Medical Certificate",
+   "start": 16200,
+   "end": 16234
+  },
+  {
+   "text": "Employment of Non Indian Citizens",
+   "start": 16463,
+   "end": 16496
+  },
+  {
+   "text": "Background Check",
+   "start": 16688,
+   "end": 16704
+  },
+  {
+   "text": "Submission of Documents",
+   "start": 17119,
+   "end": 17142
+  },
+  {
+   "text": "TCS Xperience Program",
+   "start": 19223,
+   "end": 19244
+  },
+  {
+   "text": "Letter of Appointment",
+   "start": 20331,
+   "end": 20352
+  },
+  {
+   "text": "Data Privacy Clause",
+   "start": 21221,
+   "end": 21241
+  },
+  {
+   "text": "Withdrawal of Offer",
+   "start": 23102,
+   "end": 23121
+  },
+  {
+   "text": "Annexure 2: List of TCS Xplore Centres",
+   "start": 23750,
+   "end": 23788
+  },
+  {
+   "text": "Annexure 3: Confidentiality and IP Terms",
+   "start": 23789,
+   "end": 23829
+  },
+  {
+   "text": "GROSS SALARY SHEET",
+   "start": 23830,
+   "end": 23848
+  },
+  {
+   "text": "Annexure 1",
+   "start": 23849,
+   "end": 23859
+  },
+  {
+   "text": "TATTA",
+   "start": 25324,
+   "end": 25329
+  },
+  {
+   "text": "Annexure 2",
+   "start": 25330,
+   "end": 25340
+  },
+  {
+   "text": "Ahmedabad Bangalore",
+   "start": 25341,
+   "end": 25360
+  },
+  {
+   "text": "BUBANESHWAR Chennai",
+   "start": 25501,
+   "end": 25520
+  },
+  {
+   "text": "35, CHANDAKA INDUSTRIAL ESTATE, PATIA,",
+   "start": 25778,
+   "end": 25816
+  },
+  {
+   "text": "DELHI - Gurgoan DELHI - Noida",
+   "start": 25838,
+   "end": 25867
+  },
+  {
+   "text": "Guwahati Hyderabad",
+   "start": 26099,
+   "end": 26117
+  },
+  {
+   "text": "INDORE KOLKATA",
+   "start": 26215,
+   "end": 26229
+  },
+  {
+   "text": "Tata Consultancy Services, Tata Consultancy Services Limited,",
+   "start": 26230,
+   "end": 26291
+  },
+  {
+   "text": "KOCHI MUMBAI",
+   "start": 26593,
+   "end": 26605
+  },
+  {
+   "text": "NAGPUR PUNE",
+   "start": 26776,
+   "end": 26787
+  },
+  {
+   "text": "Tata Consultancy Services Limited, Tata Consultancy Services,",
+   "start": 26788,
+   "end": 26849
+  },
+  {
+   "text": "Tata Consultancy Serives,",
+   "start": 27025,
+   "end": 27050
+  },
+  {
+   "text": "TCS Confidential 14",
+   "start": 27128,
+   "end": 27147
+  },
+  {
+   "text": "TCSL/CT20182414415 TATA CONSULTANCY SERVICES",
+   "start": 27148,
+   "end": 27192
+  },
+  {
+   "text": "Tata Consultancy Services Limited",
+   "start": 27193,
+   "end": 27226
+  },
+  {
+   "text": "Annexure 3",
+   "start": 27508,
+   "end": 27518
+  },
+  {
+   "text": "Confidentiality and IP Terms and Conditions - Annexure 3",
+   "start": 27563,
+   "end": 27620
+  },
+  {
+   "text": "Confidential Information",
+   "start": 27621,
+   "end": 27645
+  },
+  {
+   "text": "Associate's Obligations",
+   "start": 29589,
+   "end": 29612
+  },
+  {
+   "text": "Intellectual Property Rights",
+   "start": 30232,
+   "end": 30260
+  },
+  {
+   "text": "Prior knowledge",
+   "start": 32090,
+   "end": 32105
+  },
+  {
+   "text": "Restriction on Associate's Rights",
+   "start": 33568,
+   "end": 33601
+  },
+  {
+   "text": "No License",
+   "start": 34067,
+   "end": 34077
+  },
+  {
+   "text": "Equitable Rights",
+   "start": 34334,
+   "end": 34350
+  },
+  {
+   "text": "General",
+   "start": 35121,
+   "end": 35128
+  }
+ ],
+ "units": [
+  {
+   "id": "U001",
+   "heading": null,
+   "text": "Offer: Computer Consultancy Ref: [REF] Date: 10/01/2021",
+   "start": 0,
+   "end": 55,
+   "clause_labels": []
+  },
+  {
+   "id": "U002",
+   "heading": null,
+   "text": "Mr. [CANDIDATE] [ADDRESS] [ADDRESS] [ADDRESS]",
+   "start": 56,
+   "end": 101,
+   "clause_labels": []
+  },
+  {
+   "id": "U003",
+   "heading": null,
+   "text": "[ADDRESS] [ADDRESS] Dear [CANDIDATE], Thank you for exploring career opportunities with TATA Consultancy Services Limited (TCSL).",
+   "start": 102,
+   "end": 252,
+   "clause_labels": []
+  },
+  {
+   "id": "U004",
+   "heading": "Sub: Letter of Offer",
+   "text": "You have successfully completed our initial selection process and we are pleased to make you an offer.",
+   "start": 253,
+   "end": 355,
+   "clause_labels": []
+  },
+  {
+   "id": "U005",
+   "heading": "Sub: Letter of Offer",
+   "text": "This offer is based on your profile and performance in the selection process. You have been selected for the position of Assistant System Engineer-Trainee in Grade Y. You will be a part of the application development and maintenance projects across any of the business units of TCSL.",
+   "start": 356,
+   "end": 639,
+   "clause_labels": []
+  },
+  {
+   "id": "U006",
+   "heading": "Sub: Letter of Offer",
+   "text": "Your gross salary including all benefits will be `3,36,877/- per annum, as per the terms and conditions set out herein. Over and above this, you will also be eligible for Learning Incentives (Readiness Incentive and/or Competency Incentive) basis your performance in TCS Xplore Program which gives you an additional earning potential of upto Rs.60,000 during the first year.Annexure-1 provides the break-up of the compensation package.",
+   "start": 640,
+   "end": 1075,
+   "clause_labels": []
+  },
+  {
+   "id": "U007",
+   "heading": "Sub: Letter of Offer",
+   "text": "Kindly confirm your acceptance of this offer online through the option 'Accept Offer letter'. If not accepted within 7 Days, it will be construed that you are not interested in this employment and this offer will be automatically withdrawn.",
+   "start": 1076,
+   "end": 1316,
+   "clause_labels": []
+  },
+  {
+   "id": "U008",
+   "heading": "Sub: Letter of Offer",
+   "text": "After you accept this offer, you will be given a joining letter indicating the details of your joining date and initial place of posting. The Joining letter will be issued to you only upon successful completion of your academic course, you meeting the TCS eligibility criteria & you completing the mandatory pre-joining learning curriculum named TCS Xplore (detailed under Terms &",
+   "start": 1317,
+   "end": 1697,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U009",
+   "heading": "Sub: Letter of Offer",
+   "text": "Conditions). You will also be issued a letter of appointment at the time of your joining after completing joining formalities as per company policy. Your offer is subject to a positive background check.",
+   "start": 1698,
+   "end": 1900,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U010",
+   "heading": "BASIC SALARY",
+   "text": "You will be eligible for a basic salary of `14,784/- per month.",
+   "start": 1940,
+   "end": 2003,
+   "clause_labels": []
+  },
+  {
+   "id": "U011",
+   "heading": "BOUQUET OF BENEFITS (BoB)",
+   "text": "Bouquet of Benefits offers you the flexibility to design this part of your compensation within the defined framework, twice in a financial year. All the components will be disbursed on a monthly basis.",
+   "start": 2030,
+   "end": 2231,
+   "clause_labels": []
+  },
+  {
+   "id": "U012",
+   "heading": "BOUQUET OF BENEFITS (BoB)",
+   "text": "The components under Bouquet of Benefits are listed below. The amounts given here for each of the components below are as per pre-defined structure. However you may want to re-distribute the BoB amount between the components as per your tax plan, once you join TCSL. To design your Bouquet of Benefits, you may access the link to BoB in the \"Employee Self Service\" link on \"Ultimatix\", the internal portal of TCSL. Taxation will be governed by the Income Tax rules. TCSL will be deducting tax at source as per income tax guidelines.",
+   "start": 2232,
+   "end": 2764,
+   "clause_labels": []
+  },
+  {
+   "id": "U013",
+   "heading": "House Rent Allowance (HRA)",
+   "text": "Your HRA will be `5,914/- per month. While restructuring your BoB amount to various components, it is mandatory that at least 5% of monthly basic pay be allocated towards HRA.",
+   "start": 2792,
+   "end": 2967,
+   "clause_labels": []
+  },
+  {
+   "id": "U014",
+   "heading": "Leave Travel Allowance",
+   "text": "You will be eligible for annual Leave Travel Allowance which is equivalent to one month's basic salary or a pro-rata amount in case you join during the financial year. This will be disbursed on a monthly basis along with the monthly salary. To avail income tax benefits, you need to apply for a minimum of three days of leave and submit supporting travel documents.",
+   "start": 2991,
+   "end": 3356,
+   "clause_labels": []
+  },
+  {
+   "id": "U015",
+   "heading": "Food Card",
+   "text": "You will be eligible for a Food Card. It can be used to purchase food items at all domestic VISA enabled restaurants and fast food restaurants including TCS cafeterias.As per the Pre-Defined structure you will be eligible for a Food Card with an amount of `500/- being credited to this card per month. However you may want to re-distribute the BoB amount between the components as per your tax plan, once you join TCSL.",
+   "start": 3367,
+   "end": 3786,
+   "clause_labels": []
+  },
+  {
+   "id": "U016",
+   "heading": "Monthly Performance Pay",
+   "text": "You will receive a monthly performance pay of `1,700/-. The same will be reviewed on completion of your first Anniversary with the company and will undergo a change basis your own ongoing individual performance.",
+   "start": 3827,
+   "end": 4038,
+   "clause_labels": []
+  },
+  {
+   "id": "U017",
+   "heading": "Quarterly Variable Allowance",
+   "text": "Your variable allowance will be `600/- per month, and will be paid at the closure of each quarter based on the performance of the company and your unit and to the extent of your allocation to the business unit.",
+   "start": 4068,
+   "end": 4278,
+   "clause_labels": []
+  },
+  {
+   "id": "U018",
+   "heading": "Quarterly Variable Allowance",
+   "text": "Quarterly Variable Allowance is subject to review on your first anniversary and may undergo a change based on the actual performance of the Company, your business unit and your own ongoing individual performance. The payment is subject to your being active on the company rolls on the date of announcement of Quarterly Variable Allowance.",
+   "start": 4279,
+   "end": 4617,
+   "clause_labels": []
+  },
+  {
+   "id": "U019",
+   "heading": "Quarterly Variable Allowance",
+   "text": "This Pay/Allowance shall be treated as productivity bonus in lieu of statutory profit bonus.",
+   "start": 4618,
+   "end": 4710,
+   "clause_labels": []
+  },
+  {
+   "id": "U020",
+   "heading": "Quarterly Variable Allowance",
+   "text": "Performance Pay will be effective upon successful completion of the TCS Xplore Programme.",
+   "start": 4711,
+   "end": 4800,
+   "clause_labels": []
+  },
+  {
+   "id": "U021",
+   "heading": "CITY ALLOWANCE",
+   "text": "You will be eligible for a City Allowance of `200/- per month. This is specific to India and is linked to your base branch. In the event of a change in your base branch this amount may undergo a change. It will stand to be discontinued while on international assignments. This allowance is fully taxable and subject to review.",
+   "start": 4816,
+   "end": 5142,
+   "clause_labels": []
+  },
+  {
+   "id": "U022",
+   "heading": "XPLORE/ LEARNING INCENTIVES",
+   "text": "You will be eligible for Readiness Incentive AND/ OR Competency Incentive, basis your performance in TCS Xplore Program. The incentives gives you an additional earning potential of upto Rs.60,000 over and above your CTC during the first year.",
+   "start": 5171,
+   "end": 5413,
+   "clause_labels": []
+  },
+  {
+   "id": "U023",
+   "heading": "Health Insurance Scheme",
+   "text": "TCSL brings the benefit of health insurance cover to you and your dependants under the company's Health Insurance Scheme(HIS).",
+   "start": 5453,
+   "end": 5579,
+   "clause_labels": []
+  },
+  {
+   "id": "U024",
+   "heading": "Basic Cover",
+   "text": "Entitlement - Includes domiciliary expenses up to `6,000/- per insured person per annum and basic hospitalization expenses up to `2,00,000/- per insured person per annum.",
+   "start": 5627,
+   "end": 5797,
+   "clause_labels": []
+  },
+  {
+   "id": "U025",
+   "heading": "Basic Cover",
+   "text": "Premium - Basic premium for self, spouse and three children is entirely borne by TCSL, provided these members are explicitly enrolled by you under the scheme. Additionally, if you wish to cover dependent parents/parents-in-law or remaining children, the applicable premium per insured person is to be borne by you.",
+   "start": 5798,
+   "end": 6112,
+   "clause_labels": []
+  },
+  {
+   "id": "U026",
+   "heading": "Higher Hospitalisation",
+   "text": "Coverage under Higher Hospitalisation is mandatory. Under this scheme, you and your enrolled dependents will be automatically covered under Higher Hospitalisation benefits.",
+   "start": 6136,
+   "end": 6308,
+   "clause_labels": []
+  },
+  {
+   "id": "U027",
+   "heading": "Higher Hospitalisation",
+   "text": "Entitlement - You and your enrolled dependants will be entitled for `12, 00,000/- as a family floater coverage towards hospitalisation expenses, over and above the individual basic coverage.",
+   "start": 6309,
+   "end": 6499,
+   "clause_labels": []
+  },
+  {
+   "id": "U028",
+   "heading": "Higher Hospitalisation",
+   "text": "Premium - For Higher Hospitalisation, a part of the premium will be recovered from your salary and the differential premium will be borne by TCSL.",
+   "start": 6500,
+   "end": 6646,
+   "clause_labels": []
+  },
+  {
+   "id": "U029",
+   "heading": "Maternity Leave",
+   "text": "Women employees are eligible to avail maternity leave of twenty six weeks. Adopting or commissioning mother,may avail maternity leave for twelve weeks. For more details on the benefits and eligibility, once you join, please refer TCS India Policy - Maternity Leave.",
+   "start": 6663,
+   "end": 6928,
+   "clause_labels": []
+  },
+  {
+   "id": "U030",
+   "heading": "Tata Sons and Consultancy Services Employees' Welfare Trust (TWT)",
+   "text": "You will become a member of the TWT, on completion of continuous association of one year from the date of joining TCSL. A nominal annual membership fee of `250/- will be recovered from you for the same. The Trust provides financial assistance by way of grants/ loans in accordance with the rules framed by the Trust from time to time for medical and educational purposes and in case of death of members while in service.",
+   "start": 6995,
+   "end": 7415,
+   "clause_labels": []
+  },
+  {
+   "id": "U031",
+   "heading": "Loans",
+   "text": "You will be eligible for loans, as per TCSL's loan policy.",
+   "start": 7422,
+   "end": 7480,
+   "clause_labels": []
+  },
+  {
+   "id": "U032",
+   "heading": "Professional Memberships",
+   "text": "You will be eligible for reimbursement of expenses towards professional membership as per TCSL's policy.",
+   "start": 7506,
+   "end": 7610,
+   "clause_labels": []
+  },
+  {
+   "id": "U033",
+   "heading": "Provident Fund",
+   "text": "You will be a member of the Provident Fund as per the provisions of \"The Employees Provident Fund and Miscellaneous Provisions Act, 1952\", and TCSL will contribute 12% of your basic salary every month as per the provisions of the said Act.",
+   "start": 7635,
+   "end": 7874,
+   "clause_labels": []
+  },
+  {
+   "id": "U034",
+   "heading": "Gratuity",
+   "text": "You will be entitled to gratuity as per the provisions of the Gratuity Act, 1972.",
+   "start": 7884,
+   "end": 7965,
+   "clause_labels": []
+  },
+  {
+   "id": "U035",
+   "heading": "Aggregate Percentage Requirements",
+   "text": "Your appointment will be subject to your scoring minimum aggregate (aggregate of all subjects in all semesters) marks of 60% or above (or equivalent CGPA as per the conversion formula prescribed by the Board / University) in the first attempt in each of your Standard Xth, Standard XIIth, Diploma (if applicable) and highest qualification (Graduation/ Post Graduation as applicable) which includes successful completion of your final semester/year without any pending arrears/backlogs. As per the TCSL eligibility criteria, marks/CGPA obtained during the normal duration of the course only will be considered to decide on the eligibility.",
+   "start": 8021,
+   "end": 8659,
+   "clause_labels": []
+  },
+  {
+   "id": "U036",
+   "heading": "Aggregate Percentage Requirements",
+   "text": "As communicated to you through various forums during the recruitment process, your appointment is subject to completion of your course within the stipulated time as specified by your University/Institute and as per TCSL selection guidelines.",
+   "start": 8660,
+   "end": 8901,
+   "clause_labels": []
+  },
+  {
+   "id": "U037",
+   "heading": "Aggregate Percentage Requirements",
+   "text": "It is mandatory to declare the gaps/arrears/backlogs, if any, during your academics and work experience. The management reserves the right to withdraw/revoke the offer/appointment at any time at its sole discretion in case any discrepancy or false information is found in the details submitted by you.",
+   "start": 8902,
+   "end": 9203,
+   "clause_labels": []
+  },
+  {
+   "id": "U038",
+   "heading": "Pre requisites for Joining",
+   "text": "To enable your readiness to work on assignments upon joining, we have put together a comprehensive learning program named TCS Xplore which is made available to you digitally. This foundation program will include Online learning content, Webinars, practice sessions & proctored assessments. Further to accepting this Offer letter, you are required to enroll for the TCS Xplore Program and start your learning journey with TCSL. TCSL will make Xplore program available for you upon your offer acceptance. Please note that your joining is subject to successful completion of your TCS Xplore program including the proctored assessment. We encourage you to complete your pre-learning, through TCS Xplore, well before your expected date of joining to avoid delays in onboarding.",
+   "start": 9231,
+   "end": 10003,
+   "clause_labels": []
+  },
+  {
+   "id": "U039",
+   "heading": "Training Period",
+   "text": "You will be required to undergo class room and on the job training in the first twelve months (including the TCS Xperience Programme as set out herein below), during which period you will be appraised for satisfactory performance during/after which TCSL would normally confirm you.",
+   "start": 10020,
+   "end": 10301,
+   "clause_labels": []
+  },
+  {
+   "id": "U040",
+   "heading": "Training Period",
+   "text": "This confirmation will be communicated to you in writing. If your performance is found unsatisfactory during the training period, the company may afford you opportunities to assist you and enable you to improve your performance. If your performance is still found unsatisfactory, TCSL may terminate your traineeship forthwith.",
+   "start": 10302,
+   "end": 10628,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U041",
+   "heading": "Training Period",
+   "text": "However, TCSL may even otherwise at its sole discretion terminate the traineeship any time if your performance is not found satisfactory. The terms and conditions of the training will be governed by TCSL's training policy. TCSL reserves the right to modify or amend the training policy.",
+   "start": 10629,
+   "end": 10915,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U042",
+   "heading": "Training Period",
+   "text": "If you remain unauthorizedly absent for a consecutive period of 3 days during the training programme, you shall be deemed to have abandoned your traineeship and your name will automatically stand discontinued from the list of TCS Xperience trainees without any further intimation/separate communication to you.",
+   "start": 10916,
+   "end": 11226,
+   "clause_labels": []
+  },
+  {
+   "id": "U043",
+   "heading": "Working Hours",
+   "text": "Your working hours are governed by applicable law. You may be required to work in shifts and/or over time depending upon the business exigencies as permitted by law.",
+   "start": 11241,
+   "end": 11406,
+   "clause_labels": []
+  },
+  {
+   "id": "U044",
+   "heading": "Mobility",
+   "text": "TCSL reserves the right to transfer you at any of its offices, work sites, or associated or affiliated companies in India or outside India, on the terms and conditions as applicable to you at the time of transfer.",
+   "start": 11416,
+   "end": 11629,
+   "clause_labels": [
+    "relocation_transfer"
+   ]
+  },
+  {
+   "id": "U045",
+   "heading": "Compensation Structure / Salary components",
+   "text": "The compensation structure/salary components are subject to change as per TCSL's compensation policy from time to time at its sole discretion.",
+   "start": 11673,
+   "end": 11815,
+   "clause_labels": []
+  },
+  {
+   "id": "U046",
+   "heading": "Increments and Promotions",
+   "text": "Your performance and contribution to TCSL will be an important consideration for salary increments and promotions. Salary increments and promotions will be based on TCSL's Compensation and Promotion policy.",
+   "start": 11842,
+   "end": 12048,
+   "clause_labels": []
+  },
+  {
+   "id": "U047",
+   "heading": "Alternative Occupation / Employment",
+   "text": "Either during the period of your traineeship or during the period of your employment as a",
+   "start": 12085,
+   "end": 12174,
+   "clause_labels": [
+    "moonlighting_outside_work"
+   ]
+  },
+  {
+   "id": "U048",
+   "heading": "Alternative Occupation / Employment",
+   "text": "confirmed employee of TCSL, you are not permitted to undertake any other employment, business, assume any public or private office, honorary or remunerative, without the prior written permission of TCSL.",
+   "start": 12175,
+   "end": 12378,
+   "clause_labels": [
+    "moonlighting_outside_work"
+   ]
+  },
+  {
+   "id": "U049",
+   "heading": "Confidentiality Agreement",
+   "text": "As part of your acceptance of this appointment as an employee with TCS you are required to maintain strict confidentiality of the intellectual property rights protected information and other business information of TCS and its clients which may be revealed to you by TCS or which may in the course of your engagement with TCS come your possession or knowledge unless specifically authorized to do so in writing by TCS. This Confidentiality Clause shall survive the termination or earlier determination of this Appointment. The detailed Confidentiality related terms and conditions are set out in Annexure 3.",
+   "start": 12405,
+   "end": 13012,
+   "clause_labels": [
+    "confidentiality",
+    "ip_ownership",
+    "moonlighting_outside_work",
+    "termination"
+   ]
+  },
+  {
+   "id": "U050",
+   "heading": "Service Agreement",
+   "text": "As TCSL will be incurring considerable expenditure on your training, you will be required to execute an agreement, to serve TCSL for a minimum period of 1 year after joining, failing which, you (and your surety) will be liable to pay TCSL `50,000/-towards the training expenditure. Service agreement duration of one year refers to continuous service of 12 months from date of joining TCSL and excludes the duration of Leave without pay (LWP) and/or unauthorized absence, if any.",
+   "start": 13031,
+   "end": 13509,
+   "clause_labels": [
+    "bond_service"
+   ]
+  },
+  {
+   "id": "U051",
+   "heading": "Overseas International Assignment Agreement",
+   "text": "If you are on international assignment, you will be covered by the TCS India Policy-International Assignments (from India to other Countries) from the date of placement for an international assignment. Accordingly, you will be required to sign the Overseas International Assignment Agreement/s and any other applicable related documents pertaining to the international assignment for which you are being placed In case of every international assignment that exceeds 30 days, you will be required to serve TCSL as per the Notice Period clause mentioned below.",
+   "start": 13554,
+   "end": 14112,
+   "clause_labels": [
+    "notice_period"
+   ]
+  },
+  {
+   "id": "U052",
+   "heading": "Overseas International Assignment Agreement",
+   "text": "This is to ensure that the knowledge and information gained by you during your assignment is shared and available to TCSL and its associates.This transfer of knowledge and information is essential for TCSL to continue to serve its clients and customers better.If you are deputed internationally for training,you will be required to sign an agreement to serve TCSL for a minimum period of 6 months on completion of training.",
+   "start": 14113,
+   "end": 14536,
+   "clause_labels": []
+  },
+  {
+   "id": "U053",
+   "heading": "Terms and Conditions",
+   "text": "The above terms and conditions are specific to India and there can be changes to the said terms and conditions in case of deputation on international assignments.",
+   "start": 14558,
+   "end": 14720,
+   "clause_labels": []
+  },
+  {
+   "id": "U054",
+   "heading": "TATA Code of Conduct",
+   "text": "You are required to sign the TATA Code of Conduct and follow the same in your day-to-day conduct as an associate of TCSL.",
+   "start": 14742,
+   "end": 14863,
+   "clause_labels": []
+  },
+  {
+   "id": "U055",
+   "heading": "Notice Period",
+   "text": "During your tenure with TCSL, either you or TCSL may terminate your traineeship / employment under this Agreement by providing 90 days written notice. The company reserves the right, to ask you to complete the notice period or adjust the earned vacation in lieu of entire or partial notice period. If your services, behaviour and/ or performance are not found satisfactory, TCSL may terminate your services by giving notice as mentioned herein above. No notice or payment in lieu thereof shall be applicable if your services are discontinued/terminated on account of any misconduct either during your traineeship period or upon completion of the traineeship period.",
+   "start": 14878,
+   "end": 15543,
+   "clause_labels": [
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U056",
+   "heading": "Notice Period",
+   "text": "You will be liable to pay TCSL `50,000/- in case you fail to serve TCSL for a minimum period of 1 year after joining in accordance with the Service Agreement clause.",
+   "start": 15544,
+   "end": 15709,
+   "clause_labels": [
+    "bond_service",
+    "notice_period"
+   ]
+  },
+  {
+   "id": "U057",
+   "heading": "Notice Period",
+   "text": "If you are covered under International Assignment Agreement, either you or TCSL can terminate the traineeship/appointment by giving 90 calendar days written notice as set out in the Separation Policy of TCSL. TCSL reserves the right if it is in the interest of the business and current assignment, to ask you to complete your notice period.",
+   "start": 15710,
+   "end": 16050,
+   "clause_labels": [
+    "notice_period",
+    "termination"
+   ]
+  },
+  {
+   "id": "U058",
+   "heading": "Retirement",
+   "text": "You will retire from the services of TCSL on reaching your 60th birthday as per the proof of age submitted by you at the time of joining.",
+   "start": 16062,
+   "end": 16199,
+   "clause_labels": []
+  },
+  {
+   "id": "U059",
+   "heading": "Pre-employment Medical Certificate",
+   "text": "You are required to submit a Medical Certificate of Fitness (in the format prescribed by TCSL) which needs to be verified by a registered medical practitioner having a minimum qualification of MBBS to the Induction Coordinator.",
+   "start": 16235,
+   "end": 16462,
+   "clause_labels": []
+  },
+  {
+   "id": "U060",
+   "heading": "Employment of Non Indian Citizens",
+   "text": "In case, you are not a citizen of India, this offer is subject to your obtaining a work permit and / or any other permissions and / or documentation as prescribed by the Government of India.",
+   "start": 16497,
+   "end": 16687,
+   "clause_labels": []
+  },
+  {
+   "id": "U061",
+   "heading": "Background Check",
+   "text": "Your association with TCSL will be subject to a background check in line with TCSL's background check policy. A specially appointed agency will conduct internal and external background checks. Normally, such checks are completed within one month of joining.If the background check reveals unfavourable results, you will be liable to disciplinary action",
+   "start": 16705,
+   "end": 17057,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U062",
+   "heading": "Background Check",
+   "text": "including termination of traineeship/service without notice.",
+   "start": 17058,
+   "end": 17118,
+   "clause_labels": [
+    "termination",
+    "background_check"
+   ]
+  },
+  {
+   "id": "U063",
+   "heading": "Submission of Documents",
+   "text": "Please note that you should initiate and complete the upload of mandatory documents on the nextstep portal as soon as the offer letter is accepted (subject to availability of the documents)",
+   "start": 17143,
+   "end": 17332,
+   "clause_labels": []
+  },
+  {
+   "id": "U064",
+   "heading": "Submission of Documents",
+   "text": "Please carry the below listed Original Documents for verification on your joining day.",
+   "start": 17333,
+   "end": 17419,
+   "clause_labels": []
+  },
+  {
+   "id": "U065",
+   "heading": "Submission of Documents",
+   "text": "- Permanent Account Number (PAN) Card - You are required to submit a copy of your PAN card along with other joining forms, immediately on joining. As per Indian Income Tax rules, the PAN number is a mandatory requirement for processing salary",
+   "start": 17420,
+   "end": 17662,
+   "clause_labels": []
+  },
+  {
+   "id": "U066",
+   "heading": "Submission of Documents",
+   "text": "- Aadhaar Card - Standard X and XII/Diploma mark sheets & Certificate",
+   "start": 17663,
+   "end": 17732,
+   "clause_labels": []
+  },
+  {
+   "id": "U067",
+   "heading": "Submission of Documents",
+   "text": "- Degree certificate/Provisional Degree Certificate and mark sheets for all semesters of Graduation",
+   "start": 17733,
+   "end": 17832,
+   "clause_labels": []
+  },
+  {
+   "id": "U068",
+   "heading": "Submission of Documents",
+   "text": "- Degree certificate and mark sheets for all semesters of your Post Graduation(if you are a Postgraduate)",
+   "start": 17833,
+   "end": 17938,
+   "clause_labels": []
+  },
+  {
+   "id": "U069",
+   "heading": "Submission of Documents",
+   "text": "- Overseas Citizenship of India (applicable if you are not an Indian Nationality). For Srilankan Refugee, a Refugee Identity card along with Work Permit is required - Birth Affidavit on Rs100 stamp paper, if Birth Certificate not in English - Any other affidavits on Rs100 stamp paper if applicable (name affidavit for multiple names, signature affidavits, address affidavits etc.)",
+   "start": 17939,
+   "end": 18320,
+   "clause_labels": []
+  },
+  {
+   "id": "U070",
+   "heading": "Submission of Documents",
+   "text": "- Passport / Acknowledgement letter of passport application",
+   "start": 18321,
+   "end": 18380,
+   "clause_labels": []
+  },
+  {
+   "id": "U071",
+   "heading": "Submission of Documents",
+   "text": "- Gap/Break in career affidavit on Rs100 stamp paper, if gap is more than 6 months - 4 passport sized photographs",
+   "start": 18381,
+   "end": 18494,
+   "clause_labels": []
+  },
+  {
+   "id": "U072",
+   "heading": "Submission of Documents",
+   "text": "- Medical Certificate (Should be made on the format provided by TCS along with the Joining letter)",
+   "start": 18495,
+   "end": 18593,
+   "clause_labels": []
+  },
+  {
+   "id": "U073",
+   "heading": "Submission of Documents",
+   "text": "- An affidavit/notarized undertaking (Non-Criminal Affidavit, should be made on the format provided by TCSL) stating :",
+   "start": 18594,
+   "end": 18712,
+   "clause_labels": []
+  },
+  {
+   "id": "U074",
+   "heading": "Submission of Documents",
+   "text": "*There is no criminal offence registered/pending against you",
+   "start": 18713,
+   "end": 18773,
+   "clause_labels": []
+  },
+  {
+   "id": "U075",
+   "heading": "Submission of Documents",
+   "text": "*There is no disciplinary case pending against you in the university",
+   "start": 18774,
+   "end": 18842,
+   "clause_labels": []
+  },
+  {
+   "id": "U076",
+   "heading": "Submission of Documents",
+   "text": "- If you were employed, a formal Relieving letter & Experience letter from your previous employer",
+   "start": 18843,
+   "end": 18940,
+   "clause_labels": []
+  },
+  {
+   "id": "U077",
+   "heading": "Submission of Documents",
+   "text": "The original documents will be returned to you after verification.",
+   "start": 18941,
+   "end": 19007,
+   "clause_labels": []
+  },
+  {
+   "id": "U078",
+   "heading": "Submission of Documents",
+   "text": "In addition to the above original documents, Please carry Xerox copies of the below documents",
+   "start": 19008,
+   "end": 19101,
+   "clause_labels": []
+  },
+  {
+   "id": "U079",
+   "heading": "Submission of Documents",
+   "text": "*PAN Card (Permanent Account Number) *Aadhaar Card (Not applicable for Nepal & Bhutan Citizenship)",
+   "start": 19102,
+   "end": 19200,
+   "clause_labels": []
+  },
+  {
+   "id": "U080",
+   "heading": "Submission of Documents",
+   "text": "*Passport *NSR E-Card On joining TCSL, you will be given the benefit of formal training (TCS Xperience Program) at our offices, as identified, for such period as TCSL may decide.",
+   "start": 19201,
+   "end": 19401,
+   "clause_labels": []
+  },
+  {
+   "id": "U081",
+   "heading": "TCS Xperience Program",
+   "text": "The said training forms a critical part of your employment with TCSL and is an ongoing process. TCSL continues to make investment on training and continuing education of its professionals. This will be of immense value to you as a professional and a large part of the ownership and commitment has to come from you.",
+   "start": 19402,
+   "end": 19716,
+   "clause_labels": []
+  },
+  {
+   "id": "U082",
+   "heading": "TCS Xperience Program",
+   "text": "As TCSL progresses with these initiatives, monitoring performance will be an ongoing process and a formal evaluation will be carried out during the training. If you are requested to join TCSL inspite of you not completing the Xplore proctored assessment, you will be provided Xplore training on premise and the above said evaluation process will stand good. The evaluation criteria which will be very transparent will be used as a basis for allocating people to projects/roles. We would request that the training be taken very seriously to enable you to add maximum value to your professional and personal growth.",
+   "start": 19717,
+   "end": 20330,
+   "clause_labels": []
+  },
+  {
+   "id": "U083",
+   "heading": "Letter of Appointment",
+   "text": "You will be issued a letter of appointment at the time of your joining and after completing joining formalities as per TCSL policy.",
+   "start": 20353,
+   "end": 20484,
+   "clause_labels": []
+  },
+  {
+   "id": "U084",
+   "heading": "Letter of Appointment",
+   "text": "Rules and Regulations of the Company Your appointment will be governed by the policies, rules, regulations, practices, processes and procedures of TCSL as applicable to you and the changes therein from time to time.The changes in the Policies will automatically be binding on you and no separate individual communication or notice will be served to this effect. However, the same shall be communicated on internal portal/Ultimatix.",
+   "start": 20485,
+   "end": 20916,
+   "clause_labels": []
+  },
+  {
+   "id": "U085",
+   "heading": "Letter of Appointment",
+   "text": "Compliance to all clauses You should fulfill all the terms and conditions mentioned in this letter of offer. Failure to fulfill one or more of the terms and conditions and/or failure to clear one or more tests successfully would entitle TCSL to withdraw this offer letter anytime at its sole discretion.",
+   "start": 20917,
+   "end": 21220,
+   "clause_labels": []
+  },
+  {
+   "id": "U086",
+   "heading": "Data Privacy Clause",
+   "text": "(a) Your personal data collected and developed during recruitment process will be processed in accordance with the TCS Data Privacy Policy. The personal data referred therein are details related to contact, family, education, personal identifiers issued by government, social profile, background references, previous employment and experience, medical history, skillset, proficiency and certifications, job profile and your career aspirations.",
+   "start": 21242,
+   "end": 21685,
+   "clause_labels": []
+  },
+  {
+   "id": "U087",
+   "heading": "Data Privacy Clause",
+   "text": "(b) It will be processed for various organizational purposes such as recruitment, onboarding, background check, project assignment, performance management, job rotation, career development including at leadership level, diversity and inclusion initiatives, global mobility, wellness program, statutory and legal requirements and specific organizational initiatives in force during your tenure in TCS.",
+   "start": 21686,
+   "end": 22086,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U088",
+   "heading": "Data Privacy Clause",
+   "text": "(c) After you join TCS, there would be more sets of Personal Information (PI) attributes processed for various legitimate purposes. All of it will be processed with compliance to applicable laws and the TCS Data Privacy Policy. In some scenarios of your PI processing, you will be provided with appropriate notice and/or explicit consent might be obtained from time to time.",
+   "start": 22087,
+   "end": 22461,
+   "clause_labels": []
+  },
+  {
+   "id": "U089",
+   "heading": "Data Privacy Clause",
+   "text": "(d) For the purposes mentioned above, your required PI may be shared with specific vendor organizations who provide services to TCS, e.g. background check, health insurance, counselling, travel, transport and visa, payroll services, associate engagement activities, and financial and taxation services.",
+   "start": 22462,
+   "end": 22764,
+   "clause_labels": [
+    "background_check"
+   ]
+  },
+  {
+   "id": "U090",
+   "heading": "Data Privacy Clause",
+   "text": "(e) As TCS is a global company, your PI may be shared with entities outside India, limited for the purposes mentioned above and/or in this offer letter.",
+   "start": 22765,
+   "end": 22917,
+   "clause_labels": []
+  },
+  {
+   "id": "U091",
+   "heading": "Data Privacy Clause",
+   "text": "(f) In case of oversees deputation, available privacy rights would be governed as per regulatory provisions and / or TCS policies/notice provided applicable at your overseas location.",
+   "start": 22918,
+   "end": 23101,
+   "clause_labels": []
+  },
+  {
+   "id": "U092",
+   "heading": "Withdrawal of Offer",
+   "text": "If you fail to accept the offer from TCSL within 7 days, it will be construed that you are not interested in this employment and this offer will be automatically withdrawn.",
+   "start": 23122,
+   "end": 23294,
+   "clause_labels": []
+  },
+  {
+   "id": "U093",
+   "heading": "Withdrawal of Offer",
+   "text": "Post acceptance of TCSL Offer letter if you fail to join on the date provided in the TCSL Joining letter, the offer will stand automatically terminated at the discretion of TCSL.",
+   "start": 23295,
+   "end": 23473,
+   "clause_labels": [
+    "termination"
+   ]
+  },
+  {
+   "id": "U094",
+   "heading": "Withdrawal of Offer",
+   "text": "We look forward to having you in our global team",
+   "start": 23474,
+   "end": 23522,
+   "clause_labels": []
+  },
+  {
+   "id": "U095",
+   "heading": "Withdrawal of Offer",
+   "text": "Yours Sincerely, For TATA Consultancy Services Limited",
+   "start": 23523,
+   "end": 23577,
+   "clause_labels": []
+  },
+  {
+   "id": "U096",
+   "heading": "Withdrawal of Offer",
+   "text": "[PERSON] Global Head Talent Acquisition & AIP",
+   "start": 23578,
+   "end": 23623,
+   "clause_labels": []
+  },
+  {
+   "id": "U097",
+   "heading": "Withdrawal of Offer",
+   "text": "Click here or use a QR code scanner from your mobile to validate the offer letter",
+   "start": 23624,
+   "end": 23705,
+   "clause_labels": []
+  },
+  {
+   "id": "U098",
+   "heading": "Withdrawal of Offer",
+   "text": "Encl: Annexure 1: Benefits and Gross Salary",
+   "start": 23706,
+   "end": 23749,
+   "clause_labels": []
+  },
+  {
+   "id": "U099",
+   "heading": "Annexure 1",
+   "text": "Name [CANDIDATE] [COLLEGE] [COLLEGE] 1: Compensation Details (All Components in INR)",
+   "start": 23860,
+   "end": 23944,
+   "clause_labels": []
+  },
+  {
+   "id": "U100",
+   "heading": "Annexure 1",
+   "text": "Component Category Monthly Annual Fixed Compensation",
+   "start": 23945,
+   "end": 23997,
+   "clause_labels": []
+  },
+  {
+   "id": "U101",
+   "heading": "Annexure 1",
+   "text": "Basic Salary 14,784 1,77,408 Bouquet Of Benefits #",
+   "start": 23998,
+   "end": 24048,
+   "clause_labels": []
+  },
+  {
+   "id": "U102",
+   "heading": "Annexure 1",
+   "text": "7,646 91,752 Performance Pay** Monthly Performance Pay",
+   "start": 24049,
+   "end": 24103,
+   "clause_labels": []
+  },
+  {
+   "id": "U103",
+   "heading": "Annexure 1",
+   "text": "1,700 20,400 Quarterly Variable Allowance*",
+   "start": 24104,
+   "end": 24146,
+   "clause_labels": []
+  },
+  {
+   "id": "U104",
+   "heading": "Annexure 1",
+   "text": "7,200 City Allowance 2,400 Annual Components/Retirals",
+   "start": 24147,
+   "end": 24200,
+   "clause_labels": []
+  },
+  {
+   "id": "U105",
+   "heading": "Annexure 1",
+   "text": "Health Insurance*** NA 7,900 Provident Fund",
+   "start": 24201,
+   "end": 24244,
+   "clause_labels": []
+  },
+  {
+   "id": "U106",
+   "heading": "Annexure 1",
+   "text": "1,774 21,289 Gratuity 8,533 Total of Annual Components & Retirals",
+   "start": 24245,
+   "end": 24310,
+   "clause_labels": []
+  },
+  {
+   "id": "U107",
+   "heading": "Annexure 1",
+   "text": "2,485 37,722 Retention Incentive NA TOTAL GROSS",
+   "start": 24311,
+   "end": 24358,
+   "clause_labels": []
+  },
+  {
+   "id": "U108",
+   "heading": "Annexure 1",
+   "text": "27,415 3,36,877 Xplore/ Learning Incentive****",
+   "start": 24359,
+   "end": 24405,
+   "clause_labels": []
+  },
+  {
+   "id": "U109",
+   "heading": "Annexure 1",
+   "text": "Upto 60,000 # Refer to Table 2 for TCSL defined Structure. In case, you wish not to restructure your BoB, TCSL defined Structure as given in Table 2 will be applicable.",
+   "start": 24406,
+   "end": 24574,
+   "clause_labels": []
+  },
+  {
+   "id": "U110",
+   "heading": "Annexure 1",
+   "text": "* Amount depicted will be paid-out on a quarterly basis upon successful completion of the TCS Xplore Program.",
+   "start": 24575,
+   "end": 24684,
+   "clause_labels": []
+  },
+  {
+   "id": "U111",
+   "heading": "Annexure 1",
+   "text": "**The Performance Pay is applicable upon successful completion of the TCS Xplore Program.",
+   "start": 24685,
+   "end": 24774,
+   "clause_labels": []
+  },
+  {
+   "id": "U112",
+   "heading": "Annexure 1",
+   "text": "*** For HIS - Note that Rs. 7900 if the employee is Single. If the employee is married or married with Children then Rs. 3,900/- per beneficiary needs to be added to the above mentioned amount.",
+   "start": 24775,
+   "end": 24968,
+   "clause_labels": []
+  },
+  {
+   "id": "U113",
+   "heading": "Annexure 1",
+   "text": "**** Xplore/ Learning Incentive is paid over and above the CTC during first year, based on your performance in TCS Xplore Program. Table 2: TCSL defined structure for BoB (All Components in INR) Component Category",
+   "start": 24969,
+   "end": 25182,
+   "clause_labels": []
+  },
+  {
+   "id": "U114",
+   "heading": "Annexure 1",
+   "text": "Monthly Annual House Rent Allowance 5,914",
+   "start": 25183,
+   "end": 25224,
+   "clause_labels": []
+  },
+  {
+   "id": "U115",
+   "heading": "Annexure 1",
+   "text": "70,968 Leave Travel Assistance 1,232 14,784",
+   "start": 25225,
+   "end": 25268,
+   "clause_labels": []
+  },
+  {
+   "id": "U116",
+   "heading": "Annexure 1",
+   "text": "Food Card 6,000 GROSS BOUQUET OF BENEFITS",
+   "start": 25269,
+   "end": 25310,
+   "clause_labels": []
+  },
+  {
+   "id": "U117",
+   "heading": "Annexure 1",
+   "text": "7,646 91,752 Garima Park,IT/ITES SEZ,Plot # 41, Gate 1, No 42, Think campus, Electronic City phase II, Gandhinagar - 382007 Bangalore - 560100,Karnataka",
+   "start": 25311,
+   "end": 25500,
+   "clause_labels": []
+  },
+  {
+   "id": "U118",
+   "heading": "BUBANESHWAR Chennai",
+   "text": "Training Lab Venue:-Barabati, IRC Block, Ground Floor, 415/21-24, Kumaran Nagar, Old Mahabalipuram Rd, Tata Consultancy Services Limited, (UNIT-II) - BARBATI TNHB, Sholinganallur, Chennai, Tamil Nadu 600119 SEZ, IT/ITES SPECIAL ECONOMIC ZONE (SEZ),PLOT NO.",
+   "start": 25521,
+   "end": 25777,
+   "clause_labels": []
+  },
+  {
+   "id": "U119",
+   "heading": "35, CHANDAKA INDUSTRIAL ESTATE, PATIA,",
+   "text": "Bhubaneswar - 751024 Block C, Kings Canyon, ASF Insignia, Gurgaon - Plot No. A-44 & A-45,Ground, 1st to 5th Floor & 10th Faridabad Road, Gawal Pahari, Gurgaon - 122003, floor, Glaxy Business Park, Block - C & D, Sector - 62, Haryana Noida - 201 309,UP",
+   "start": 25817,
+   "end": 26098,
+   "clause_labels": []
+  },
+  {
+   "id": "U120",
+   "heading": "Guwahati Hyderabad",
+   "text": "5th Floor, NEDFi House,G.S. Road, Dispur,Guwahati - Q City, Nanakramguda, Hyderabad 781006,Assam",
+   "start": 26118,
+   "end": 26214,
+   "clause_labels": []
+  },
+  {
+   "id": "U121",
+   "heading": "Tata Consultancy Services, Tata Consultancy Services Limited,",
+   "text": "IT/ITES SEZ, Scheme No. 151 & 169-B, Super Corridor, Ecospace 1B building, 2nd Floor, Plot - IIF/12 ,New Village Tigariya Badshah & Bada Bangarda, Tehsil Town, Rajarhat, Kolkata - 700160,West Bengal OR Hatod, Indore - 452018, Auditorium,2nd Floor, Wanderers Building,Delta Park - Madhya Pradesh Lords",
+   "start": 26292,
+   "end": 26592,
+   "clause_labels": []
+  },
+  {
+   "id": "U122",
+   "heading": "KOCHI MUMBAI",
+   "text": "TCS centre, Infopark Road Infopark Campus, Infopark, Yantra Park, Pokharan Road Number 2, TCS Approach Kakkanad, Kerala 682042 Rd, Thane, West, Thane, Maharashtra 400606",
+   "start": 26606,
+   "end": 26775,
+   "clause_labels": []
+  },
+  {
+   "id": "U123",
+   "heading": "Tata Consultancy Services Limited, Tata Consultancy Services,",
+   "text": "Mihan-Sez, Nagpur, Telhara, Maharashtra 441108, Plot No. 2 & 3, MIDC-SEZ, Rajiv Gandhi Infotech Park, Hinjewadi Phase III, Pune - 411057,Maharashtra",
+   "start": 26850,
+   "end": 26998,
+   "clause_labels": []
+  },
+  {
+   "id": "U124",
+   "heading": "Tata Consultancy Services Limited, Tata Consultancy Services,",
+   "text": "Trivandrum TCS XP HR Lead Peepul Park, Technopark Campus ,Kariyavattom P.O.",
+   "start": 26999,
+   "end": 27100,
+   "clause_labels": []
+  },
+  {
+   "id": "U125",
+   "heading": "Tata Consultancy Serives,",
+   "text": "Trivandrum - 695581, India Building 1A. EcoSpace. Plot - IIF/12, New Town, Rajarhat, Kolkata-700156, West Bengal, India Tel: 91 33 6688 1000 Faxc 91 33 6636 6001 Website: [URL]",
+   "start": 27101,
+   "end": 27376,
+   "clause_labels": []
+  },
+  {
+   "id": "U126",
+   "heading": "Tata Consultancy Services Limited",
+   "text": "Registered Office Nirmal Buildling, 9th Floor, Nariman Point, Mumbai 400 021 TCS Careers Serviceline: 1800 209 3111 Email: [EMAIL]",
+   "start": 27377,
+   "end": 27507,
+   "clause_labels": []
+  },
+  {
+   "id": "U127",
+   "heading": "Annexure 3",
+   "text": "Confidentiality and IP Terms and Conditions",
+   "start": 27519,
+   "end": 27562,
+   "clause_labels": []
+  },
+  {
+   "id": "U128",
+   "heading": "Confidential Information",
+   "text": "\"Confidential Information\" shall mean all Inventions and Know-how, information and material of TCS (including for avoidance of doubt any Confidential Information of its Clients) that comes into the possession or know of the Associate and shall include the following:",
+   "start": 27646,
+   "end": 27912,
+   "clause_labels": [
+    "confidentiality",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U129",
+   "heading": "Confidential Information",
+   "text": "(a) Any and all information processing programs, software, properties, items, information, data, material or any nature whatsoever or any parts thereof, additions thereto and materials related thereto, produced or created at any time by TCS or the Associate in the course of or in connection with or arising out of the Associate's association with TCS.",
+   "start": 27913,
+   "end": 28265,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U130",
+   "heading": "Confidential Information",
+   "text": "Program/Software shall mean source code and/or machine instructions wherever resident and on whatever media and all related documentation and software,",
+   "start": 28266,
+   "end": 28417,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U131",
+   "heading": "Confidential Information",
+   "text": "(b) All other information and material of TCS relating to design, method of construction, manufacture, operation, specifications, use and services of the TCS equipment and components, including, but not limited to, engineering and laboratory notebooks, reports, process data, test data, performance data, inventions, trade secrets, systems, software, object codes, source codes, copyrighted matters, methods, drawings, computations, calculations, computer programs, narrations, flow charts and all documentation therefore and all copies thereof (including for avoidance of doubt any such material belonging to the Clients of TCS).",
+   "start": 28418,
+   "end": 29048,
+   "clause_labels": [
+    "ip_ownership",
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U132",
+   "heading": "Confidential Information",
+   "text": "(c) Corporate strategies and other confidential and proprietary material and information, which could cause competitive harm to TCS if disclosed,",
+   "start": 29049,
+   "end": 29194,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U133",
+   "heading": "Confidential Information",
+   "text": "(d) Customer and prospective customer lists, and",
+   "start": 29195,
+   "end": 29243,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U134",
+   "heading": "Confidential Information",
+   "text": "(e) All other information and material, which may be created, developed, conceived, gathered or collected or obtained by the Associate in the course of or arising out of the association with TCS or while in or in connection with or for the purposes of his/her association with TCS or any of the operations and entrusted by TCS to the Associate.",
+   "start": 29244,
+   "end": 29588,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U135",
+   "heading": "Associate's Obligations",
+   "text": "Associate agrees to treat the Confidential Information as strictly confidential and a trade secret of TCS. Associate agrees not to use, or cause to be used, or disclose or divulge or part with either directly or indirectly the Confidential Information for the benefit of or to any third parties except for or on behalf of or as directed or authorized by TCS or to a person having a valid contract with or need under TCS, any Confidential Information. Upon termination of employment, the Associate agrees to surrender to TCS all Confidential Information that he or she may then possess or have under his or her control.",
+   "start": 29613,
+   "end": 30231,
+   "clause_labels": [
+    "confidentiality",
+    "termination"
+   ]
+  },
+  {
+   "id": "U136",
+   "heading": "Intellectual Property Rights",
+   "text": "Associate agrees and confirms that all intellectual property rights in the Confidential Information shall at all times vest in and remain with or belong to TCS and Associate shall have no right title or claim of any nature whatsoever in the Confidential Information.",
+   "start": 30261,
+   "end": 30527,
+   "clause_labels": [
+    "confidentiality",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U137",
+   "heading": "Intellectual Property Rights",
+   "text": "Associate shall promptly disclose to an authorized officer of TCS all inventions, ideas, innovations, discoveries, improvements, suggestions, or reports and enhancements made, created, developed, conceived or devised by him or her arising out of his or her engagement with TCS, including in the course of provision of services to the Clients of TCS and Associate hereby agrees and confirms that all such intellectual property rights shall at all times vest in and remain vested in TCS and agrees to transfer and assign to TCS any interests Associate may have in such intellectual property rights including any interest in and to any domestic or foreign patent rights, trademarks, trade names copyrights and trade secret rights therein and any renewals thereof.",
+   "start": 30528,
+   "end": 31288,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U138",
+   "heading": "Intellectual Property Rights",
+   "text": "On request of TCS, Associate shall execute from time to time, during or after the termination of his or her employment, such further instruments, including without limitations, applications for letters of patent, trademarks, trade names and copyrights or assignments thereof, as may be deemed necessary or desirable by TCS to perfect the title of TCS in the intellectual property rights and to effectuate the provisions hereof. All expenses of filling or prosecuting any application for patents, trademarks, trade names, or copyrights shall be borne solely by TCS, but Associate shall co-ordinate in filing and / or prosecuting any such applications. Associate hereby expressly waives any \"artist's rights\" or \"moral rights\", which Associate might otherwise have in such intellectual property rights.",
+   "start": 31289,
+   "end": 32089,
+   "clause_labels": [
+    "ip_ownership",
+    "termination"
+   ]
+  },
+  {
+   "id": "U139",
+   "heading": "Prior knowledge",
+   "text": "Associate acknowledges that prior to his or her appointment by TCS, he or she had no knowledge of the Confidential Information of TCS and that such Confidential Information is of a confidential and secret character and is vital to the continued success of TCS's business. Associate further acknowledges that he or she is associated with TCS in a capacity in which he or she will become acquainted with all or part of such Confidential Information. In order to safeguard the legitimate interests of TCS in such Confidential Information, it is necessary for TCS to protect such Confidential Information by holding it secret and confidential.",
+   "start": 32106,
+   "end": 32745,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U140",
+   "heading": "Prior knowledge",
+   "text": "Use of third party material Associate expressly agrees that it shall not in the course of his or her association with TCS and while working on the premises or facilities of TCS or its Clients or in connection with the development of any intellectual property rights or work for or on behalf of TCS, use any third party material or intellectual property rights except those intellectual property rights provided by TCS or expressly authorised by TCS or without having proper authorisation or license or approval of the respective owner of such intellectual property rights.",
+   "start": 32746,
+   "end": 33318,
+   "clause_labels": [
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U141",
+   "heading": "Prior knowledge",
+   "text": "Security policies and Guidelines.",
+   "start": 33319,
+   "end": 33352,
+   "clause_labels": []
+  },
+  {
+   "id": "U142",
+   "heading": "Prior knowledge",
+   "text": "Associate agrees to abide by and be bound by any and all policies, documents, guidelines and processes including IP, Security and Confidentiality of TCS in force from time to time whether expressly endorsed or not.",
+   "start": 33353,
+   "end": 33567,
+   "clause_labels": []
+  },
+  {
+   "id": "U143",
+   "heading": "Restriction on Associate's Rights",
+   "text": "Associate agrees that he or she shall not make, have made, replicate, reproduce, use, sell, incorporate or otherwise exploit, for his or her own use or for any other purpose, any of the Confidential Information including intellectual properties of TCS that is or may be revealed to him or her by TCS or which may in the course of his or her employment with TCS come into his or her possession or knowledge unless specifically authorized to do so in writing by TCS.",
+   "start": 33602,
+   "end": 34066,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U144",
+   "heading": "No License",
+   "text": "TCS and Associate agree that no license under any patent or copyright now existing or hereafter obtained by TCS is granted, agreed to be granted, or implied by the terms of this Agreement, or by the disclosure to Associate of the Confidential Information.",
+   "start": 34078,
+   "end": 34333,
+   "clause_labels": [
+    "confidentiality",
+    "ip_ownership"
+   ]
+  },
+  {
+   "id": "U145",
+   "heading": "Equitable Rights",
+   "text": "Associate acknowledges that any Confidential Information that comes into the possession and / or knowledge of Associate is of a unique, highly confidential and proprietary nature.",
+   "start": 34351,
+   "end": 34530,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U146",
+   "heading": "Equitable Rights",
+   "text": "It is further acknowledged by Associate that the disclosure, distribution, dissemination and / or release by Associate of the Confidential Information without the prior written consent of TCS or any breach of this Agreement by Associate will cause TCS to suffer severe, immediate and irreparable damage and that upon any such breach or any threat thereof, TCS shall without prejudice to any other remedies available to it, be entitled to appropriate equitable relief including the relief of specific performance and injunctive relief, in addition to whatever remedies it might have at law.",
+   "start": 34531,
+   "end": 35120,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U147",
+   "heading": "General",
+   "text": "(a) The provisions hereof shall be interpreted, determined and enforced in accordance with the laws of India.",
+   "start": 35129,
+   "end": 35238,
+   "clause_labels": []
+  },
+  {
+   "id": "U148",
+   "heading": "General",
+   "text": "(b) In the event of any dispute or disagreement over the interpretation of any of the terms herein contained or may claim or liability of any party including that of surety, the same shall be referred to a person to be nominated by TCS, whose decision shall be final and binding upon the parties hereto. Subject to the above, the arbitration shall be governed by the Arbitration and Conciliation Act, 1999 or any modifications or re-enactment thereof.",
+   "start": 35239,
+   "end": 35690,
+   "clause_labels": []
+  },
+  {
+   "id": "U149",
+   "heading": "General",
+   "text": "Associate confirms that the fact that the arbitrator shall be a nominee of TCS shall not be a ground for objecting to such arbitration or challenging the decision of the arbitrator. The venue of arbitration shall be Mumbai. Subject to the above arbitration clause, the Parties agreed to the binding jurisdiction of the Courts at Mumbai under the laws of India.",
+   "start": 35691,
+   "end": 36051,
+   "clause_labels": []
+  },
+  {
+   "id": "U150",
+   "heading": "General",
+   "text": "(c) If any provision hereof shall be found by a judicial tribunal to be contrary to governing law, it shall be deemed null and void without annulling or rendering invalid the remainder of the Agreement and if the invalid portion is such that the remainder cannot be sustained without it, the Parties herein shall find a suitable replacement to the invalid portion that shall be legally valid.",
+   "start": 36052,
+   "end": 36444,
+   "clause_labels": []
+  },
+  {
+   "id": "U151",
+   "heading": "General",
+   "text": "(d) This Confidentiality clause along with other documents executed by Associate or referenced in any such documents constitutes the entire understanding between the parties and supersedes all prior agreements and understandings pertaining to the subject matter thereof. No delay of omission of either Party in exercising or enforcing any of their rights or remedies hereunder shall constitute a waiver thereof.",
+   "start": 36445,
+   "end": 36856,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U152",
+   "heading": "General",
+   "text": "(e) This Confidentiality clause may not be amended except in writing signed by authorized representatives of both parties.",
+   "start": 36857,
+   "end": 36979,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  },
+  {
+   "id": "U153",
+   "heading": "General",
+   "text": "(f) The obligations of Associate in terms of this Confidentiality clause shall continue during the term of or in the course of the employment of the Associate with TCS and shall continue thereafter in perpetuity.",
+   "start": 36980,
+   "end": 37192,
+   "clause_labels": [
+    "confidentiality"
+   ]
+  }
+ ]
+}

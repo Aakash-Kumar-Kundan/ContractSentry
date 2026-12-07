@@ -1,0 +1,285 @@
+{
+ "about": "Hierarchy rating sheet for each human rater (copy once per rater). Severity: 1 information or paperwork; 2 unequal or costly terms with a limit; 3 money at stake or freedom to work restricted. Binds after exit: 0 no, 1 yes. Rate for the party the question protects. Do not look at other raters' sheets.",
+ "rater": null,
+ "rows": [
+  {
+   "qid": "E01",
+   "party": "employee",
+   "title": "Post-employment non-compete",
+   "instructions": "Does this text restrict the employee from working for a competitor or starting a competing business AFTER the employment has ended?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E02",
+   "party": "employee",
+   "title": "Post-employment non-solicitation",
+   "instructions": "Does this text restrict the employee, AFTER the employment has ended, from soliciting or hiring the employer's customers, clients or employees?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E03",
+   "party": "employee",
+   "title": "Bond or payment for leaving early",
+   "instructions": "Must the employee pay money to the employer (a bond, liquidated damages, or repayment of training or joining costs) if the employee leaves before a minimum period of service?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E04",
+   "party": "employee",
+   "title": "Employer can end the job more easily than the employee",
+   "instructions": "Does this text let the employer end the employment on shorter notice, or without notice or cause, than the employee must give?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E05",
+   "party": "employee",
+   "title": "Employer owns all the employee's work",
+   "instructions": "Does this text give the employer ownership of ALL of the employee's work or inventions, including things created outside working hours or unrelated to the job?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E06",
+   "party": "employee",
+   "title": "Employer can change terms unilaterally",
+   "instructions": "Does this text let the employer change the employee's role, pay, location or terms at its sole discretion, without the employee's consent?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E07",
+   "party": "employee",
+   "title": "Withholding or forfeiting pay",
+   "instructions": "Does this text let the employer withhold, deduct or forfeit the employee's salary, bonus or dues (for example on resignation or breach)?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E08",
+   "party": "employee",
+   "title": "Uncapped liability or indemnity",
+   "instructions": "Must the employee compensate or indemnify the employer for losses without any cap or limit on the amount?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E09",
+   "party": "employee",
+   "title": "Confidentiality with no end date",
+   "instructions": "Does this text make the employee's confidentiality duty last indefinitely or without a stated end date?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E10",
+   "party": "employee",
+   "title": "Foreign law or foreign courts",
+   "instructions": "Does this text make a foreign law, or a court outside India, govern disputes under this contract?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E11",
+   "party": "employee",
+   "title": "Probation with easier termination",
+   "instructions": "Does this letter put the employee on probation and let the employer end the employment during probation on shorter notice, without notice, or without giving a reason?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E12",
+   "party": "employee",
+   "title": "Continuance depends on the employer's opinion of training",
+   "instructions": "Does this letter make the employee's continuance or confirmation depend on training performance judged by the employer's own opinion, with no stated standard?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E13",
+   "party": "employee",
+   "title": "Transfer or relocation at the employer's discretion",
+   "instructions": "Can the employer transfer or relocate the employee to another location, department or group company at its own discretion, without the employee's consent?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E14",
+   "party": "employee",
+   "title": "Ban on all other work during employment",
+   "instructions": "Does this letter bar the employee from any other paid work, business or public office during the employment, even work that does not compete with the employer?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E15",
+   "party": "employee",
+   "title": "Verification can end the job at any time",
+   "instructions": "Can the employer withdraw the offer or end the employment if background, reference, education or medical verification is unsatisfactory, including after the employee has joined and with no time limit?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E16",
+   "party": "employee",
+   "title": "Offer can be withdrawn before joining",
+   "instructions": "Can the employer withdraw or cancel the offer before joining at its own discretion or on broad grounds (business needs, documents, marks), without any liability to the employee?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E17",
+   "party": "employee",
+   "title": "Broad consent to use and share personal data",
+   "instructions": "Does this letter ask the employee to consent to the collection, use, sharing or transfer of personal data to group companies, third parties or other countries, for purposes not limited to the employment?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E18",
+   "party": "employee",
+   "title": "Policy breach can end the job without notice",
+   "instructions": "Does this letter say that breaching a code of conduct or a company policy can lead to termination without notice, or without an inquiry?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "E19",
+   "party": "employee",
+   "title": "Offer lapses if not accepted or joined by a date",
+   "instructions": "Does this letter say the offer lapses or is cancelled automatically if the employee does not accept, register or join by a stated date?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R01",
+   "party": "employer",
+   "title": "Relies on a post-employment restraint",
+   "instructions": "Does this text restrict the employee, AFTER the employment has ended, from competing or from soliciting the employer's customers or staff?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R02",
+   "party": "employer",
+   "title": "Confidentiality duty is missing",
+   "instructions": "Does this text impose a duty of confidentiality on the employee?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R03",
+   "party": "employer",
+   "title": "Intellectual property assignment is missing",
+   "instructions": "Does this text assign to the employer the intellectual property that the employee creates for the employer?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R04",
+   "party": "employer",
+   "title": "Employee can leave on very short notice",
+   "instructions": "Does this text let the employee leave on less than 30 days' notice, or without notice?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R05",
+   "party": "employer",
+   "title": "Bond is missing its amount or period",
+   "instructions": "Does this text set a bond or liquidated-damages payment WITHOUT stating both the amount and the minimum service period?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R06",
+   "party": "employer",
+   "title": "Employer's right to end the job is restricted",
+   "instructions": "Does this text restrict the employer's right to end the employment, for example by allowing it only for cause, or only after long notice of 60 days or more?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R07",
+   "party": "employer",
+   "title": "No governing law or dispute clause",
+   "instructions": "Does this text say which law governs the contract or how disputes are resolved (courts or arbitration)?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R08",
+   "party": "employer",
+   "title": "No return-of-property clause",
+   "instructions": "Does this text require the employee to return company property, data or documents when the employment ends?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R09",
+   "party": "employer",
+   "title": "Employer has no right to transfer the employee",
+   "instructions": "Does this letter give the employer the right to transfer or relocate the employee?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R10",
+   "party": "employer",
+   "title": "Employer has no restriction on other work",
+   "instructions": "Does this letter restrict the employee from other employment or business during the employment?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R11",
+   "party": "employer",
+   "title": "Employer has no verification or withdrawal conditions",
+   "instructions": "Does this letter make the offer or the employment conditional on verification of documents, background or references?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  },
+  {
+   "qid": "R12",
+   "party": "employer",
+   "title": "Employer has no personal data clause",
+   "instructions": "Does this letter say how the employee's personal data may be used, or give the employee notice of it or ask for consent?",
+   "severity_S": null,
+   "binds_after_exit_E": null,
+   "reason": ""
+  }
+ ]
+}

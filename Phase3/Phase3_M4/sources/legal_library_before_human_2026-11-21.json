@@ -1,0 +1,315 @@
+{
+ "about": "Legal source library for the offer-letter question bank. Paraphrases and pointers only. 'retrieved_in_milestone_4' means the claim was checked against a source found by web search on 20 Nov 2026; 'false' means carried over from Phase 2 or proposed from general knowledge, and needs a person.",
+ "accessed": "2026-11-20",
+ "entries": [
+  {
+   "id": "L01",
+   "instrument": "Indian Contract Act 1872",
+   "provision": "s.27",
+   "kind": "statute",
+   "what_it_says_paraphrase": "An agreement that restrains someone from a lawful profession, trade or business is void, apart from the goodwill-sale exception.",
+   "law_status_on_2026_11_20": "in force (unchanged)",
+   "source_urls": [
+    "https://www.legal500.com/intelligence/india/employment-and-hr/enforceability-of-post-employment-obligations-in-india",
+    "https://blog.ipleaders.in/overview-of-section-27-of-indian-contract-act-1872/"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Section text not retrieved; its operation is supported by the case sources L02 to L04."
+  },
+  {
+   "id": "L02",
+   "instrument": "Niranjan Shankar Golikari v Century Spinning and Mfg Co (SC 1967)",
+   "provision": "judgment",
+   "kind": "case",
+   "what_it_says_paraphrase": "A covenant stopping an employee from working for a competitor during the term of employment is not a restraint of trade under s.27 and can be enforced.",
+   "law_status_on_2026_11_20": "good law, widely cited",
+   "source_urls": [
+    "https://www.legal500.com/intelligence/india/employment-and-hr/enforceability-of-post-employment-obligations-in-india",
+    "https://www.mondaq.com/india/employee-rights-labour-relations/1777186/post-employment-non-compete-clauses-the-reasonableness-standard"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": ""
+  },
+  {
+   "id": "L03",
+   "instrument": "Superintendence Company of India v Krishan Murgai (SC 1980, 1980 AIR 1717)",
+   "provision": "judgment",
+   "kind": "case",
+   "what_it_says_paraphrase": "A covenant in a service agreement that operates after the employment ends is a restraint of trade and void under s.27; reasonableness of time or area does not save it.",
+   "law_status_on_2026_11_20": "good law, widely cited",
+   "source_urls": [
+    "https://api.sci.gov.in/jonew/judis/4508.pdf",
+    "https://wipolex-resources-eu-central-1-358922420655.s3.amazonaws.com/edocs/lexdocs/judgments/en/in/in026-jen.pdf"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Primary source: the Supreme Court judgment PDF. One secondary summary says the Court did not rule on the s.27 question itself; the judgment's own headnote and later cases treat post-service covenants as void, which the reviewer should confirm from the judgment."
+  },
+  {
+   "id": "L04",
+   "instrument": "Percept D'Mark (India) v Zaheer Khan (SC 2006)",
+   "provision": "judgment",
+   "kind": "case",
+   "what_it_says_paraphrase": "Reiterates that post-termination restrictive covenants fall foul of s.27.",
+   "law_status_on_2026_11_20": "good law, cited in secondary sources",
+   "source_urls": [
+    "https://manupatra.ai/assets/pdf/AI%20Analysis%20-%20Examine%20the%20enforceability%20of%20post-employment%20non-compete%20and%20nonsolicitation.pdf"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Secondary source only."
+  },
+  {
+   "id": "L05",
+   "instrument": "Code on Wages 2019",
+   "provision": "s.17",
+   "kind": "statute",
+   "what_it_says_paraphrase": "Fixes the time limit for paying wages (daily, weekly, fortnightly, monthly, and on separation); the appropriate Government may set other limits.",
+   "law_status_on_2026_11_20": "in force from 21 Nov 2025 (remaining provisions); replaces Payment of Wages Act 1936",
+   "source_urls": [
+    "https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf",
+    "https://tilakmarg.com/acts/code-on-wages-2019-chapter-iii-payment-of-wages/"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": ""
+  },
+  {
+   "id": "L06",
+   "instrument": "Code on Wages 2019",
+   "provision": "ss.18 to 24",
+   "kind": "statute",
+   "what_it_says_paraphrase": "Wages may be reduced only by deductions the Code authorises: fines (s.19), absence (s.20), damage or loss (s.21), services (s.22), advances (s.23), loans (s.24); total deductions are capped in a wage period.",
+   "law_status_on_2026_11_20": "in force from 21 Nov 2025",
+   "source_urls": [
+    "https://tilakmarg.com/?p=5183",
+    "https://PRSINDIA.org/files/bills_acts/bills_parliament/2019/Code on Wages, 2019.pdf"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "The 50% cap on total deductions is stated in a secondary source (taxtmi.com); a person confirms it from the Code."
+  },
+  {
+   "id": "L07",
+   "instrument": "Four labour codes: commencement and repeals",
+   "provision": "notifications of 21 Nov 2025",
+   "kind": "commencement",
+   "what_it_says_paraphrase": "The Code on Wages 2019 provisions not earlier in force took effect on 21 Nov 2025 (earlier provisions: 18 Dec 2020); Payment of Wages Act 1936, Minimum Wages Act 1948, Payment of Bonus Act 1965 and Equal Remuneration Act 1976 repealed.",
+   "law_status_on_2026_11_20": "in force",
+   "source_urls": [
+    "https://www.scconline.com/blog/post/2025/11/26/enforcement-dates-of-labour-codes-legal-news/amp"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": ""
+  },
+  {
+   "id": "L08",
+   "instrument": "Industrial Relations Code 2020",
+   "provision": "commencement and repeals",
+   "kind": "commencement",
+   "what_it_says_paraphrase": "In force from 21 Nov 2025; repeals the Trade Unions Act 1926, the Industrial Employment (Standing Orders) Act 1946 and the Industrial Disputes Act 1947.",
+   "law_status_on_2026_11_20": "in force",
+   "source_urls": [
+    "https://webiis08.mondaq.com/india/employee-rights-labour-relations/1715314/labour-law-reform-takes-effect-quick-primer-for-employers"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Whether a given IT employee is a 'worker' under the Code is not established here; most IT staff are likely outside the definition. A person confirms."
+  },
+  {
+   "id": "L09",
+   "instrument": "Code on Social Security 2020",
+   "provision": "commencement and repeals",
+   "kind": "commencement",
+   "what_it_says_paraphrase": "Subsumes nine earlier Acts, including the Payment of Gratuity Act 1972 and the Maternity Benefit Act 1961.",
+   "law_status_on_2026_11_20": "in force from 21 Nov 2025 (central rules also notified)",
+   "source_urls": [
+    "https://bharatlawhouse.in/?p=32255"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": ""
+  },
+  {
+   "id": "L10",
+   "instrument": "Digital Personal Data Protection Act 2023",
+   "provision": "ss.4, 5, 7(i)",
+   "kind": "statute",
+   "what_it_says_paraphrase": "Personal data may be processed for a lawful purpose on the basis of consent or for certain legitimate uses; consent requests need prior notice; s.7(i) lists processing for the purposes of employment or to safeguard the employer from loss or liability as a legitimate use, which is not a blanket licence.",
+   "law_status_on_2026_11_20": "enacted; the core provisions are NOT yet in force on 20 Nov 2026",
+   "source_urls": [
+    "https://www.mondaq.com/india/privacy-protection/1842994/can-employers-monitor-employee-devices-emails-and-communications-under-indias-dpdp-act",
+    "https://www.mondaq.com/india/privacy-protection/1759134/"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": ""
+  },
+  {
+   "id": "L11",
+   "instrument": "DPDP Act and Rules 2025: commencement",
+   "provision": "notifications of 13 Nov 2025",
+   "kind": "commencement",
+   "what_it_says_paraphrase": "Rules notified 13 Nov 2025; phased: institutional provisions 13 Nov 2025, consent managers 13 Nov 2026, main obligations (notice, consent, legitimate uses) 13 May 2027.",
+   "law_status_on_2026_11_20": "phased; main obligations start 13 May 2027",
+   "source_urls": [
+    "https://www.mondaq.com/india/privacy-protection/1759134/",
+    "https://www.azbpartners.com/?p=87811"
+   ],
+   "retrieved_in_milestone_4": true,
+   "retrieved_on": "2026-11-20",
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Until then the earlier regime (the IT Act and its SPDI Rules 2011) is understood to apply; not retrieved here, so a person confirms."
+  },
+  {
+   "id": "L12",
+   "instrument": "Indian Contract Act 1872",
+   "provision": "s.23",
+   "kind": "statute",
+   "what_it_says_paraphrase": "An agreement is void if its object or consideration is unlawful, including when it is opposed to public policy.",
+   "law_status_on_2026_11_20": "in force (carried over)",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Carried over from the Phase 2 legal sheet; not re-retrieved in milestone 4."
+  },
+  {
+   "id": "L13",
+   "instrument": "Indian Contract Act 1872",
+   "provision": "s.28",
+   "kind": "statute",
+   "what_it_says_paraphrase": "An agreement that restricts a party from enforcing rights through ordinary legal proceedings, or limits the time for doing so, is void, with exceptions.",
+   "law_status_on_2026_11_20": "in force (carried over)",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Carried over; not re-retrieved."
+  },
+  {
+   "id": "L14",
+   "instrument": "Indian Contract Act 1872",
+   "provision": "s.62",
+   "kind": "statute",
+   "what_it_says_paraphrase": "Parties may rescind or alter a contract by agreement.",
+   "law_status_on_2026_11_20": "in force (carried over)",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Carried over; not re-retrieved."
+  },
+  {
+   "id": "L15",
+   "instrument": "Indian Contract Act 1872",
+   "provision": "s.74",
+   "kind": "statute",
+   "what_it_says_paraphrase": "Where a sum is named as payable on breach, the injured party gets reasonable compensation not exceeding that sum; courts can reduce a penal amount.",
+   "law_status_on_2026_11_20": "in force (carried over)",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Carried over; not re-retrieved."
+  },
+  {
+   "id": "L16",
+   "instrument": "Indian Contract Act 1872",
+   "provision": "ss.124 to 125",
+   "kind": "statute",
+   "what_it_says_paraphrase": "Contract of indemnity and the indemnity-holder's rights.",
+   "law_status_on_2026_11_20": "in force (carried over)",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Carried over; not re-retrieved."
+  },
+  {
+   "id": "L17",
+   "instrument": "Copyright Act 1957",
+   "provision": "s.17(c)",
+   "kind": "statute",
+   "what_it_says_paraphrase": "The employer is first owner of a work made by an employee in the course of employment under a contract of service, absent an agreement to the contrary.",
+   "law_status_on_2026_11_20": "in force (carried over)",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Carried over; not re-retrieved."
+  },
+  {
+   "id": "L18",
+   "instrument": "Arbitration and Conciliation Act 1996",
+   "provision": "general",
+   "kind": "statute",
+   "what_it_says_paraphrase": "Framework for an agreed arbitration forum.",
+   "law_status_on_2026_11_20": "in force (carried over)",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "Carried over; not re-retrieved."
+  },
+  {
+   "id": "L19",
+   "instrument": "Indian Contract Act 1872",
+   "provision": "s.5",
+   "kind": "statute",
+   "what_it_says_paraphrase": "A proposal may be revoked before the acceptance is communicated to the proposer.",
+   "law_status_on_2026_11_20": "in force (proposed by the drafting agent from general knowledge)",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "NOT retrieved and not in the Phase 2 sheet: a person must retrieve and confirm before E16 relies on it."
+  },
+  {
+   "id": "L20",
+   "instrument": "State Shops and Establishments Acts",
+   "provision": "not identified",
+   "kind": "statute",
+   "what_it_says_paraphrase": "May set notice, probation or termination rules for establishments such as IT firms; differs by state.",
+   "law_status_on_2026_11_20": "unknown",
+   "source_urls": [],
+   "retrieved_in_milestone_4": false,
+   "retrieved_on": null,
+   "verbatim_text": null,
+   "verbatim_text_todo": "a person pastes the exact text from India Code or the judgment; this library holds paraphrases only",
+   "notes": "The reviewer identifies which state Acts apply to the letters' employers (Karnataka, Maharashtra, Telangana, Tamil Nadu, West Bengal, others) and whether IT exemptions apply."
+  }
+ ]
+}
